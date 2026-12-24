@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-24T1553",
+   "generado": "2026-12-24T18:53:39.609107+00:00",
+   "novedades": 27,
+   "slides": [
+    "historias/2026-12-24T1553/slide-1.jpg",
+    "historias/2026-12-24T1553/slide-2.jpg",
+    "historias/2026-12-24T1553/slide-3.jpg",
+    "historias/2026-12-24T1553/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
+     "medio": "Ministerio de Salud de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS3ZQN2l2T05VeVd6OUNzYzJ0bXMxTDRJbklHYzJCeUpxU0JqY2laWDFuWU9Yd3F2RzlsQnNRX1duMFFYUGZRMDNhQ1BTLXZka0NoQnNvOU5OS0JqTnFVSEEwOF9IS3NjeUxIOWpyTU01V3M0Q3ZZOHdPekZhN3J4M24tVm42T3lCc2NXQWpaWVpXZXR5dHV1cDktNk4zdHp2X0xmQVQzellmV1lpVEI3UXhMWExPSjBiMFV2YmQyMGpsakkwV3A4ZnpNNlV0bFRRNTdrbjdhMUVNZGFGQk0zWThaTEFNRGNpVm1Sb19WZ21Rdw?oc=5"
+    },
+    {
+     "titulo": "En vísperas de Navidad, niños, niñas y adolescentes entregan al gobernador Orrego sus sueños para Santiago y piden recuperar el río Mapocho",
+     "medio": "Gobierno de Santiago",
+     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRS1aZFhfUVhkWWdXS1hUeUlKNEwtckdLZmRZd2NCeDRFMmZQRjloZWk2NGRmLW5HNHVFTV9xRVJVTG1BSC0teVgxNlZSWDdkWElKaVJVYkhjNWJxblBtTU1rbVdrSWpMYzZuVnZUbFRDLVNwV2FaTHdPZ25JTlFyTVpYQVRmQjlVb2lKU3pNUXd0eHdZS1pFOWVYN3E3cmE0SFFOSHh6WXJOSUxkT2ZaaWpES2ZhRGd3cUFfN3dWUG16OUppM1VyYTQzNGR2ZXY5elZWNldNSW00R2gxaEhZZ29MajBheGVwUVBIZjQtM0hOMzFKdVVwakVrT3BVeW0wdW5KZkItbjV6VzA3b0E?oc=5"
+    },
+    {
+     "titulo": "Contingencia ambiental en el río Mapocho",
+     "medio": "MMA – Ministerio del Medio Ambiente",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTJpZUYyUjlPTXdtTk5QazFsTkxmRHdVNkk1SEFoZ0tDSU9UZ2pqdjZnbGVfa3RsVm96c0NpX09DN1JjRDdUQ3B6M0J1UGMtY3dxQ1RWT3BIYXdwZnpYZ1pOb1QzTUh3eEc1QUNqN1IyOEZiRkVVMmJhYlc3aDkycTdZdGJyM1FWbGlVV3VuVmZhNHYyNTVwRmljZXV3c0JEQTdUVEFFSm5kalFyTFJ6eEdQZ3ZBSmE2cVFUMGRzMWRHUXBQZG9kNnBfT19rQlBMWnd6TDl2V0lnQWJPM0x2bk54S1pwXzhC?oc=5"
+    },
+    {
+     "titulo": "ISP aporta sus capacidades técnicas y analíticas ante la contingencia del río Mapocho",
+     "medio": "Instituto de Salud Pública de Chile",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0tXV2xhV0d2dHE4a0dMTHhzVmFqaC13bWRxYkprR2JkTFA2enpBZURiZTdsZVZBVjF6R0lQUHFISkVYaWdVeGY3U0lDSjRUdW8yRW85UUZMYk04ZlRrclE5MFY0Q0ptelJwX19Wa2loTlFkWEZGaVNxcFdmMVFpV0N1cWd0QllReFdiRjZWX1pBak9pcmc3ZkowellpZG1meHJ4cnFvSnBYR0RvNXcwNy1Wd1NmVUVmUlpn?oc=5"
+    },
+    {
+     "titulo": "Anglo American admite que estima las descargas al estero San Francisco sin mediciones directas",
+     "medio": "El Desconcierto",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZzhMVkJMX2NnVVFQdWFoaENzUGxGUmFLSXBLTmtGdmw5U1JrNGtNdjg1bWRZRlZaRTkzQXc4YlhiZ29fY2I0R29VemFLVUlCU2NMcXBpZEhaRml6NHdKSm11QXZXYzhwVG5GMG9OMTRlYmhpelJCU0JRLXpPRlZ0SXRDTUs5Z2VoUkRTb0YxWGxNLTFMd1NvY1pLa1p1UlNYNEtDYlFhY25ucGUzWGs0UV9ncXNJandLY3FFa1JMRWIzLVZCV1E5S1pUaHV6YzNkcXQ0RDdKTQ?oc=5"
+    },
+    {
+     "titulo": "Análisis CR2 | Contaminación del río Mapocho: ¿qué nos enseña el caso de Los Bronces sobre la resiliencia urbana?",
+     "medio": "Centro de Ciencia del Clima y la Resiliencia",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObklyeXRRQk5LemxTcllyelhPZ3N0OC1RWldURG5XZWdUeWJCa2RoclRiUlZuM0RwT3Q2THg3dTJUZFZLTTktaW02anphcFRsY1pQWFBMd1ZvejZ4dFFoNjRsZm1mZGNZWUtLRk4wRmVhQzgtOXFYSnpLbnJrOThfR0VyMWtzZEM5QWV1LU9tX3diMnhncnNFRVQzSGNMUjk2Q1NsTW1LZWxDazBfM25KTmVqckE1TmlRUHZRQ2FCMEt5bVYzNklB?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-24T1506",
    "generado": "2026-12-24T18:06:10.723702+00:00",
    "novedades": 26,

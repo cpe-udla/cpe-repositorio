@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-24T18:06:10.723702+00:00",
+ "actualizado": "2026-12-24T18:53:39.609107+00:00",
  "items": [
+  {
+   "id": "9f4d14d3df3c",
+   "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
+   "medio": "Ministerio de Salud de Chile",
+   "dominio": "minsal.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS3ZQN2l2T05VeVd6OUNzYzJ0bXMxTDRJbklHYzJCeUpxU0JqY2laWDFuWU9Yd3F2RzlsQnNRX1duMFFYUGZRMDNhQ1BTLXZka0NoQnNvOU5OS0JqTnFVSEEwOF9IS3NjeUxIOWpyTU01V3M0Q3ZZOHdPekZhN3J4M24tVm42T3lCc2NXQWpaWVpXZXR5dHV1cDktNk4zdHp2X0xmQVQzellmV1lpVEI3UXhMWExPSjBiMFV2YmQyMGpsakkwV3A4ZnpNNlV0bFRRNTdrbjdhMUVNZGFGQk0zWThaTEFNRGNpVm1Sb19WZ21Rdw?oc=5",
+   "fecha": "2026-12-24T18:20:51+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [],
+   "visto": "2026-12-24T18:53:39.609107+00:00"
+  },
   {
    "id": "10d2f0dbab3b",
    "titulo": "Alerta sanitaria por contaminación del Mapocho: Anuncian cierres preventivos en parques de Santiago",
@@ -5221,20 +5232,6 @@
    "ejes": [
     "extractivismo",
     "politicas"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "3b99be8d9fbd",
-   "titulo": "Alerta sanitaria y paralización de Los Bronces por 10 días tras nuevo derrame al Mapocho",
-   "medio": "Cooperativa",
-   "dominio": "cooperativa.cl",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUkV3bDRNREZDMFlLSnF2Q0VWNnFoR0lDRmZsYWZySGp1UmVkMjcyUzg2SGJXRnBxQ0NlMm9IYmIxdE5oZURXMnFoZ3ZBZWFsSkZxLXVHZlpQTWlOR2hudjNOUXlyaXhkeXNrTkNhTzU3WXdIaU1UZWdfR1pxaXRTWWthcHFtX2JZQ1h4aUNrY2oxOUdkWWFNSUZjQjdiMzJ3X2Q0OWZvU0FwaFgtUzRneTNtR3BUYk5jOG1XR2ZKUWZRSFRCQTZRdGMweU9HN0dwOVBrNmlwT21CcVF5NzNoVnhaNjJmMmVRVGIzai00cWROeDTSAYwBQVVfeXFMTzFEa3g3Wk5abTVYa2NIVmNpWU8tSnVQS291S05LdzlGMmxUOGowOHpSNElESTFfZTQ5MURxRVN5bVZWc1Vzb2E0NmcyaHJ3VWNvMkpneHNCWlF4aWE4Y2dtUnNzLTExSnh4UTE0bWVxNnk3eWdoQi10WkpXR1BJZnFOb3JFcmh1QXBPcHg?oc=5",
-   "fecha": "2026-12-19T17:05:02+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "extractivismo",
-    "vulnerabilidad"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   }

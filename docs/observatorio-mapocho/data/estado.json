@@ -1,10 +1,8 @@
 {
- "ultima_verificacion": "2026-12-24T18:06:10.723702+00:00",
- "nuevos_en_esta_verificacion": 40,
+ "ultima_verificacion": "2026-12-24T18:53:39.609107+00:00",
+ "nuevos_en_esta_verificacion": 41,
  "total_items": 400,
  "consultas": 16,
- "consultas_con_error": [
-  "\"río Mapocho\": HTTPError"
- ],
+ "consultas_con_error": [],
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
 }
