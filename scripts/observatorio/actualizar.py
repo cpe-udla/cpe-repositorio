@@ -262,7 +262,7 @@ def main():
 
     orden = sorted(archivo.values(), key=lambda i: i["fecha"], reverse=True)
     escribir("archivo.json", {"actualizado": ahora.isoformat(), "items": orden})
-    escribir("feed.json", {"actualizado": ahora.isoformat(), "items": orden[:400]})
+    escribir("feed.json", {"actualizado": ahora.isoformat(), "items": orden})
 
     indice = leer("reportes.json", {"reportes": []})
     if nuevos:

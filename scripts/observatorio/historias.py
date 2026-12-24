@@ -308,7 +308,7 @@ def generar(ahora=None):
     recientes = [i for i in feed if reciente(i)]
     hay_nuevas = bool(recientes)
     base = recientes or feed[:6]
-    base = sorted(base, key=lambda i: (PRIORIDAD.get(i["tipo"], 9), -datetime.fromisoformat(i["fecha"]).timestamp()))
+    base = sorted(base, key=lambda i: datetime.fromisoformat(i["fecha"]), reverse=True)  # orden cronológico
     resto = base[3:6] or [i for i in feed if i not in base][:3]
 
     cnt = {}

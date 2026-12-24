@@ -63,3 +63,7 @@ FILAS += [
 ("{a} de {b}","{a} of {b}","{a} sur {b}","{a} de {b}","{a}/{b}","{a} из {b}","{a} من {b}"),
 ("cobertura parcial","partial coverage","couverture partielle","cobertura parcial","覆盖不完整","неполный охват","تغطية جزئية"),
 ]
+FILAS += [
+("Otro titular registrado el {f}: {t}","Another headline recorded on {f}: {t}","Autre titre enregistré le {f} : {t}","Outro título registrado em {f}: {t}","{f} 记录到另一标题：{t}","Другой заголовок, зафиксированный {f}: {t}","عنوان آخر سُجّل في {f}: {t}"),
+("La fuente modificó su texto: {f}","The source changed its text: {f}","La source a modifié son texte : {f}","A fonte modificou seu texto: {f}","来源修改了正文：{f}","Источник изменил текст: {f}","عدّل المصدر نصه: {f}"),
+]

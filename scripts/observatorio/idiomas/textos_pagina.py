@@ -96,3 +96,7 @@ FILAS = [f for f in FILAS if f[0] not in _QUITAR] + [
  "24 декабря 2026 г. Категории смешивали издателя и содержание; теперь они указывают только, кто публикует. Выпуски для соцсетей смешивали свежие публикации со старыми новостями.",
  "24 ديسمبر 2026. كانت الفئات تخلط بين الناشر والمضمون، وهي الآن تشير إلى الناشر فقط. وكانت نشرات وسائل التواصل تخلط المنشورات الحديثة بأخبار قديمة."),
 ]
+
+FILAS = FILAS + [
+("En orden cronológico de publicación, con enlace a cada fuente. Se registran los cambios de titular y de texto, y se conserva una copia de cada versión.","In chronological order of publication, with a link to each source. Changes to headlines and text are recorded, and a copy of each version is kept.","Par ordre chronologique de publication, avec un lien vers chaque source. Les changements de titre et de texte sont enregistrés et une copie de chaque version est conservée.","Em ordem cronológica de publicação, com link para cada fonte. Mudanças de título e de texto são registradas e uma cópia de cada versão é conservada.","按发布时间顺序排列，并附各来源链接。记录标题与正文的改动，并保存每个版本的副本。","В хронологическом порядке публикации, со ссылкой на каждый источник. Изменения заголовков и текста фиксируются, копия каждой версии сохраняется.","بالترتيب الزمني للنشر مع رابط لكل مصدر. تُسجَّل تغييرات العناوين والنصوص وتُحفظ نسخة من كل إصدار."),
+]

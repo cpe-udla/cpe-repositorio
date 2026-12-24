@@ -8,7 +8,7 @@
   // Antes de esta hora los contadores y boletines incluían titulares repetidos (ver Correcciones).
   var CORRECCION = Date.parse('2026-12-24T21:00:42Z');
   var EJES = {};
-  var feed = [], filtro = 'Todos', visibles = 40;
+  var feed = [], filtro = 'Todos', visibles = 40, versiones = {};
 
   function $(id) { return document.getElementById(id); }
   function el(tag, attrs, txt) {
@@ -39,6 +39,11 @@
     meta.appendChild(document.createTextNode(' · ' + (it.medio || it.dominio) + ' · ' + fecha(it.fecha)));
     li.appendChild(meta);
     li.appendChild(el('a', { 'class': 'tit', href: seguro(it.url), target: '_blank', rel: 'noopener', lang: 'es', dir: 'auto' }, it.titulo + ' ↗'));
+    (it.versiones || []).forEach(function (v) {
+      li.appendChild(el('p', { 'class': 'obs-version', dir: 'auto' }, _('Otro titular registrado el {f}: {t}', { f: fecha(v.visto), t: v.titulo })));
+    });
+    var cambios = (versiones[it.id] || {}).cambios || [];
+    if (cambios.length) li.appendChild(el('p', { 'class': 'obs-version' }, _('La fuente modificó su texto: {f}', { f: cambios.map(fecha).join(' · ') })));
     if (it.ejes && it.ejes.length) {
       var e = el('div', { 'class': 'obs-ejes' });
       it.ejes.forEach(function (k) { e.appendChild(el('span', null, _(EJES[k] ? EJES[k].nombre : k))); });
@@ -179,9 +184,10 @@
   }
 
   function iniciar() {
-    Promise.all([json(D + 'papers.json'), json(D + 'feed.json'), json(D + 'estado.json').catch(function () { return {}; })])
+    Promise.all([json(D + 'papers.json'), json(D + 'feed.json'), json(D + 'estado.json').catch(function () { return {}; }),
+      json(D + 'versiones.json').catch(function () { return {}; })])
       .then(function (r) {
-        EJES = r[0].ejes; feed = r[1].items || [];
+        EJES = r[0].ejes; feed = r[1].items || []; versiones = r[3].items || {};
         var e = r[2];
         $('obsUltima').textContent = e.ultima_verificacion ? _('{f} h', { f: fecha(e.ultima_verificacion) }) : '—';
         $('obsTotal').textContent = feed.length;

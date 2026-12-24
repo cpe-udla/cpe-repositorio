@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-24T1914",
+ "generado": "2026-12-24T22:14:27.124678+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "extractivismo": 1
+ },
+ "items": [
+  {
+   "id": "5f27f554639a",
+   "titulo": "Minera inglesa Anglo American causó vertido tóxico en el río Mapocho, Chile",
+   "medio": "Diario Huarpe",
+   "dominio": "diariohuarpe.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWhxQkh5bkNlcFdoZVhTU25YZE1LT2xzWlFPdVN6TmFlNS1yRzBPRExWQVM0N1F4dGtKbmUyYXdTQ2FlMEN1SExJVUx1cGpFaW5aeVlkVjRVZEloZFhVZ1BJd0htcUZQT1RwVldrRWJFRGNyVzgtNXJHVDRKUVRheVFHUXduWnlUOVJPeHpaajVHeWR4cWxjUU82ZHhSeUZfc2k0dGJaYzBRcVFhZ0tPY0hsSlhZZl9OZGtCTQ?oc=5",
+   "fecha": "2026-12-20T18:17:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T22:14:27.124678+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

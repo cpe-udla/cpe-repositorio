@@ -99,3 +99,5 @@
 
 /* Mapa, perfil y barras mantienen su orientación en árabe */
 html[dir="rtl"] #cartoMapa,html[dir="rtl"] #cartoPerfil,html[dir="rtl"] .mn-pista{direction:ltr}
+
+.obs-version { font-size: .8rem; margin: .25rem 0 0; opacity: .75; }

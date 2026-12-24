@@ -49,11 +49,18 @@ jobs:
           GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
         run: python scripts/observatorio/actualizar.py ${{ steps.turno.outputs.flag }}
 
+      # Copia cifrada de cada publicación y registro de sus cambios. Si falla, el sitio se actualiza igual.
+      - name: Respaldar textos
+        continue-on-error: true
+        timeout-minutes: 12
+        run: python scripts/observatorio/respaldos.py 150
+
       - name: Publicar cambios
         run: |
           git config user.name "observatorio-cpe[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add docs/observatorio-mapocho
+          if [ -d respaldos ]; then git add respaldos; fi
           if git diff --cached --quiet; then
             echo "Sin cambios."
             exit 0
