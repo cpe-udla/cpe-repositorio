@@ -1,0 +1,157 @@
+{
+ "id": "2026-12-24T1043",
+ "generado": "2026-12-24T13:43:53.622237+00:00",
+ "total": 8,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 7,
+  "Dato": 1
+ },
+ "por_eje": {
+  "extractivismo": 7,
+  "vulnerabilidad": 2,
+  "politicas": 4
+ },
+ "items": [
+  {
+   "id": "558e8ba9416b",
+   "titulo": "Alerta ambiental en Chile: qué efectos tiene en la salud el manganeso detectado en el río Mapocho",
+   "medio": "Red43",
+   "dominio": "red43.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY0xZWlpxcDA5RHFIMWRSNEZqOWxLbElCNTJ0SXU4Q1ZIN2xmdDFyOHpwOXJYcElVWEM2QktYbjkzaVV0eFV5c3l5cmRfLW5kd0ZvNXRGRzlGZmtUV3VTbU1DNU83MFR3N01Yclo4RW10eFhRQzdFV1ppYXZrUEZZZlhzMjV5czF3cG90RVlfVzQ1dGUzV3FjOWtkdXhISXVnRmJEXzBfc1hjUEZIb1lCUXJNdjlvcHNuYkkwX2RhS1M0REk3SnRXV2MzT0NScHBFNG4xV2VmVDh6RGc1OHNn?oc=5",
+   "fecha": "2026-12-24T13:22:58+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T13:43:53.622237+00:00"
+  },
+  {
+   "id": "0e8d978e8e37",
+   "titulo": "Río Mapocho tardaría 20 años en recuperarse: Cámara Minera califica contaminación como una catástrofe",
+   "medio": "El Dínamo",
+   "dominio": "eldinamo.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQjQ1Wld6LXRabGhPRTQ2RVpuX1BGUFAwRVlNYVNRNXA2YjNWcWhndktLUzZ1T0g0d3RKa3ZMel9HSzBLS3c4d1owSmFDSmtCY1U5T3pwYS1tOUR1Vy1XWHhhd1pTQmk4MUdjTVZsdU1KVTZRSVFJZmRjZlhZSlJsV1BRWG13X2VZUDdOX1lJbHNfXzVXR2tKYTZxOWd3bW1SZFpKVW5uR2VLQ0ZhLWxBbXNjSUN6SEk1MWtvZ05kenQzZThBMEUyQThydFl4b0hhWTdmdkd4b1I?oc=5",
+   "fecha": "2026-12-22T21:48:07+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-24T13:43:53.622237+00:00"
+  },
+  {
+   "id": "956746347de5",
+   "titulo": "CEO global de Anglo American ofreció disculpas por contaminación del río Mapocho",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdzljd1A0Y3JLM1haQ1Jvc1VDOENuZnZURG1DODlQVVBWc0xPQ2l5YXBPMGJBakZhU01lVkpKYmxrRnpnRlZHOVk0WDdGOEZpOEJkWklISWV6SlNqTXNOdVMzY0ZYR1ZsdGtiVGZDTWduRlpUaW52VVZJcGc0a1JHOUlUTm5Db2ZmRmdXOXFacEZxZkNsakhueGd6NGJrMjkwY3QzOERKOGlDSUoyYU1pNmVpTmcwaFQ5QzFmczZHUEtqQQ?oc=5",
+   "fecha": "2026-12-22T14:12:06+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T13:43:53.622237+00:00"
+  },
+  {
+   "id": "489a2afdf19c",
+   "titulo": "Codelco tiene cerca del 20% de Los Bronces, pero no tendría que pagar las multas por la contaminación del Mapocho",
+   "medio": "Portal Innova",
+   "dominio": "portalinnova.cl",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WRFFreEFsRXoyWDhLM1pOSUhPQjNYYVBsY2M0Wlg3YS1nM2RaZlBQal9YdVZwUGUtWFhnZEI3ZVliaTVPZmF0V1QyNGZPYTVHbzAyN1VodGtDQUhxVXJ4UThjSjBteHFNbVBv?oc=5",
+   "fecha": "2026-12-22T13:21:23+00:00",
+   "tipo": "Dato",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T13:43:53.622237+00:00"
+  },
+  {
+   "id": "5eb4ece4accf",
+   "titulo": "Crisis del Mapocho: Orrego y 18 alcaldes exigen intervenir Los Bronces y anuncian acciones legales",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUG9OdVMxdmZXbkhPdkh4NUJBQXdfTUpCeTBJYnFUcl93aFZjaXlMdHFFRWNjMlNCbzl6cTNhRzFWeFNfajdnVkRGQVNabXdSSHpwQkMwUDBpalBReFFJXzM2aVVkRFhYNWpnZUh3NUpZSVNEdHFveEFhMkdXaVl0ZUVpbnlwTnY1NS10Z1FvTnVPYkFtQUFhVWdBOEo5b1JQM3pmV0NDRTQ0ZnIyQmh6cmVzUDVka2RRa1ZUcV9jeFhPUVhOalVHVzNfLXRwQ3ZhZVU1aWQzbXc5dFk4b05lU1ZxOUY?oc=5",
+   "fecha": "2026-12-21T17:45:51+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-24T13:43:53.622237+00:00"
+  },
+  {
+   "id": "e1b04bd67a1b",
+   "titulo": "Antes del último derrame en Los Bronces, Sernageomin registró otra descarga a afluente del Mapocho y alertó por riesgo de rebalse del tranque",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNWDlvNXRqNms4X2Y1YjA5VHFiTXRoRG1CZHJUYVI3elViOGVhRk1zWFd2OTlvVjU2bEFKOGlrRlBPeE8zaWkwbVh2dlZZZUpka0EzMEwxMzc1NnNLUS0xd1VNSl9hN0hvTnZrRnFnX0k5b2lqWHV2aGlTYmRvdDNqeEk3N2JyUmRjZVN6N1R3TkZLVlhEa1NfR0RweWJoYW1FZU9USWpoUU9EUGRtSDA1eUk3WFEyaWlOTlJpN1hlRWtvZ3NrbzVfS2xaSEtUWjUyNmtBQU9GdTY5UXdDRjVNWk5idWstbThHMUFVdmFpcktkQVVtZzJKMnNqODFEaTdIRHpHeQ?oc=5",
+   "fecha": "2026-12-21T06:22:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T13:43:53.622237+00:00"
+  },
+  {
+   "id": "6daa73cb0356",
+   "titulo": "Matthei exige transparencia por contaminación del Mapocho y acusa sanciones \"ridículamente bajas\"",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSlRJWUFOLUlzZGVUcGlsVl9RWm5oYm9MT2ZUeUh1Z0JLQ2pYQnJWb1BrX0ZIOGpGcWY1UzBXRlM1bGhLQjhzNE42Nmo4aVFYRHhORjdNV2ZuaTNSRk9PWVo0Q21aR2pkaDk1MUE0N3BkZURLQzdwS3FYRFZuWWRwSkhUcUthOTlublhkSnhDaTBNX2wwSXBPZThtYkRmZHpYVF9nSEQzZVA1THNOMDM1SFVEaUk0aXNYNFVIbXFIUE5RVkVPRjJwZXM5VlM3OVVmbmhxUnNobDVaTUFQdjF2b3pSeVN5OUdkZlozVjNyTGxXckVEUXFZLVpZa1l0Q25KVkQzTE0yemNaZw?oc=5",
+   "fecha": "2026-12-20T21:26:07+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-24T13:43:53.622237+00:00"
+  },
+  {
+   "id": "b1cf820cb2b1",
+   "titulo": "Nuevo derrame de Anglo American al río San Francisco: SMA pide autorización judicial para paralizar Los Bronces",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYmk0eXM4T3QxenFtX09UUXFLdWF5MWhCZU5nQ1B4RzZfaHk4Z1AyOFdES1ZacnQ2b21PTG04UjZEaFY1VklrblZqN1JJb2JUTm55bDNyVUlXc2Q0amktTWdDSHppQUgxT1QxTHhlZFI4RnJGQVYtS29Dc3Y1c0tqM0t5dzF1TXlIZlk1Q2VpLU93dzVVUUhUcl92MXlFamM0YnJ2VHBQOUUwU0RXZ0tXbzk3RUxJUW9Bdk9JdFJiMFA3OTItUkZlVEZnc3E1NThCa2NXNjZlOUhyZ2dtSXFwTF90WmlPQ3ZqXzFTWENXNWFIUlp50gGWAkFVX3lxTFBSRS1TOGpKRnhLc2JFS1ZqT050dVNNcktFaWVVRFk2Mlk2OHYwekg2MVZQN0w4M3p5dmpnREJmWTVSLV9JT3BWTzhXT1pHUFJFMk10Mk5KRnlKdGhGRGx4TjZydEdaZ09vRHVvb1B5Rjl4Q2QwZ3gzNnIxR2lDYW5fb0hhZDBqYk1UX1JPVkx6SW4wdURjVThvSUxHMno2TGF3a1pSWEpMbVI1NXFlYzg3WnJNcmlyZjBmeFZScjNDMUg4R2R0Qlh6a0pFY0RuUWtXUUVqazdQNkVHb25DYTJJaTlwOUl4clJ4TlR4ckZWMmRFVnNoRHBNbXRQRUVXX1BNZmtYQ2xPMExoNzVWcFYzVE5CTmpR?oc=5",
+   "fecha": "2026-12-19T13:17:56+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-24T13:43:53.622237+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
