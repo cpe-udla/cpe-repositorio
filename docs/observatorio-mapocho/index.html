@@ -121,9 +121,16 @@
     </div>
   </aside>
   <main class="main">
+    <figure class="obs-portada">
+      <img src="img/padre-letelier.jpg" width="2200" height="1467" alt="El río Mapocho, de agua color café, corre entre muros de hormigón con grafitis; al fondo, edificios de Providencia y el cerro San Cristóbal.">
+      <div class="titulo">
+        <p class="kicker">Observatorio · Centro Producción del Espacio · UDLA</p>
+        <h1>Observatorio del río Mapocho</h1>
+      </div>
+    </figure>
+    <p class="obs-pie">Río Mapocho desde el puente Padre Letelier, 23 de diciembre de 2026, 11:13. Foto: Francisco Vergara-Perucich. El color del agua, por sí solo, no permite inferir su composición.</p>
+
     <section class="hero">
-      <p class="kicker">Observatorio · Centro Producción del Espacio · UDLA</p>
-      <h1>Observatorio del río Mapocho</h1>
       <p class="sub">Registro abierto de noticias, comunicados oficiales, informes y datos sobre la crisis por las descargas de la faena Los Bronces al estero San Francisco y al río Mapocho, puesto en diálogo con la investigación del CPE sobre extractivismo, políticas del espacio y vulnerabilidad territorial.</p>
       <div class="obs-status" aria-live="polite">
         <span>Última verificación: <strong id="obsUltima">—</strong></span>
@@ -133,6 +140,54 @@
       </div>
       <p class="obs-aviso">Durante los días festivos este observatorio se actualiza de forma automática, con ayuda de inteligencia artificial, para suplir labores del equipo. Cada entrada reproduce el titular publicado por su fuente original y enlaza a ella: verifica siempre en la fuente. Para emergencias sigue las indicaciones de las autoridades sanitarias.</p>
     </section>
+
+    <h2 class="section"><span>Cartografía analítica: del Túnel Ortiga al Maipo</span></h2>
+    <p class="sub">El recorrido del agua desde la cordillera, las muestras de manganeso, las comunas que cruza y los suelos agrícolas cercanos. Toca un punto o una comuna para ver su ficha.</p>
+    <div class="carto-barra">
+      <button type="button" data-vista="cuenca">Toda la cuenca</button>
+      <button type="button" data-vista="cordillera">Cordillera</button>
+      <button type="button" data-vista="ciudad">Ciudad</button>
+      <button type="button" data-vista="abajo">Aguas abajo</button>
+      <button type="button" id="cartoMas" aria-label="Acercar">+</button>
+      <button type="button" id="cartoMenos" aria-label="Alejar">−</button>
+      <label>Sombrear comunas por
+        <select id="cartoModo">
+          <option value="ninguno">nada</option>
+          <option value="titulares">titulares que las nombran</option>
+          <option value="agro">suelo agrícola cerca del río</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="cartoAgro" checked> Suelo agrícola</label>
+    </div>
+    <div class="carto-marco">
+      <svg id="cartoMapa" role="group" aria-label="Mapa interactivo de la cuenca del Mapocho"></svg>
+      <div id="cartoFicha" aria-live="polite"><h3>Ficha</h3><p>Elige una estación, una comuna o una foto en el mapa.</p></div>
+    </div>
+    <div class="carto-leyenda">
+      <span><i style="background:#2a78d6;height:4px"></i>Río y recorrido del agua</span>
+      <span><i style="background:#eda100;opacity:.6"></i>Suelo agrícola a menos de 2 km</span>
+      <span><i style="background:#b8461a;border-radius:50%"></i>Estación de muestreo (más grande y oscura: más manganeso)</span>
+      <span>▲ Faena Los Bronces</span>
+      <span><i style="background:#2a78d6"></i>Planta de agua potable</span>
+      <span><i style="background:#0b0b0b"></i>Foto en terreno</span>
+    </div>
+    <p class="obs-pie" id="cartoEscala"></p>
+
+    <h3 class="carto-sub">Perfil del recorrido: altitud y estaciones</h3>
+    <div id="cartoPerfil"></div>
+
+    <h3 class="carto-sub">Manganeso total por estación, 3 de diciembre de 2026 (mg/L)</h3>
+    <div id="cartoMn"></div>
+    <details class="carto-tabla"><summary>Ver tabla de valores</summary>
+      <table><thead><tr><th>Código</th><th>Punto</th><th>Mn total (mg/L)</th><th>Mn disuelto (mg/L)</th><th>pH</th></tr></thead><tbody id="cartoTabla"></tbody></table>
+    </details>
+    <p class="obs-aviso">Cómo leerlo: son muestras de un solo día informadas por el titular de la faena (<a href="https://snifa.sma.gob.cl/General/Descargar/2071300009351" target="_blank" rel="noopener">reporte del 3 de diciembre en SNIFA ↗</a>) y transcritas por el CPE; no son mediciones actuales. Las concentraciones no son cargas, porque falta el caudal. La norma chilena de riego (NCh 1333) fija 0,2 mg/L de manganeso como referencia. El suelo agrícola proviene de OpenStreetMap, puede estar incompleto y su cercanía al río no significa que haya sido regado o afectado. Base: © colaboradores de <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>; altitudes: Copernicus DEM vía Open-Meteo.</p>
+
+    <h2 class="section"><span>Registro en terreno</span></h2>
+    <div class="obs-terreno">
+      <figure><img src="img/san-enrique.jpg" loading="lazy" alt="El río en el valle precordillerano, entre árboles y una ribera derrumbada."><figcaption class="obs-pie">Desde el puente San Enrique, 23 de diciembre de 2026, 10:30. Foto: Francisco Vergara-Perucich.</figcaption></figure>
+      <figure><img src="img/agua.jpg" loading="lazy" alt="Detalle de la superficie del agua, gris, con espuma en las crestas."><figcaption class="obs-pie">Superficie del agua desde el puente Padre Letelier, 23 de diciembre de 2026, 11:17. Foto: Francisco Vergara-Perucich.</figcaption></figure>
+    </div>
 
     <h2 class="section"><span>Contexto verificado</span></h2>
     <ul class="obs-contexto" id="obsContexto"></ul>
@@ -169,6 +224,7 @@
 <!-- ZONA-DIALECTICA:FIN -->
 <script src="../assets/site.js"></script>
 <script src="observatorio.js"></script>
+<script src="cartografia.js"></script>
 <script src="../terminal/terminal.js" data-servidor="https://terminal-dialectica.franciscovergarap.workers.dev" data-reiniciar="../assets/site.js" defer></script>
 </body>
 </html>

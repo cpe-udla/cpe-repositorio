@@ -31,3 +31,54 @@
 .obs-contexto li{padding-left:14px;border-left:3px solid var(--ink)}
 .obs-contexto .src{font-size:.78rem;color:var(--gray)}
 @media (max-width:700px){.obs-historia{grid-template-columns:repeat(2,1fr)}}
+
+/* Portada */
+.obs-portada{position:relative;margin:0 0 4px}
+.obs-portada img{display:block;width:100%;height:min(68vh,620px);object-fit:cover;object-position:center 60%}
+.obs-portada .titulo{position:absolute;left:0;right:0;bottom:0;padding:70px 24px 20px;background:linear-gradient(transparent,rgba(0,0,0,.72));color:#fff}
+.obs-portada .titulo h1,.obs-portada .titulo p{color:#fff;margin:0}
+.obs-pie{font-size:.76rem;color:var(--gray);margin:6px 0 0}
+/* Cartografía */
+.carto-barra{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;font-size:.8rem;margin:10px 0}
+.carto-barra button,.carto-barra select{font:inherit;background:var(--paper);color:var(--ink);border:1px solid var(--ink);padding:4px 10px;cursor:pointer}
+.carto-marco{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:14px}
+#cartoMapa{width:100%;height:560px;border:1px solid var(--ink);background:#fff;touch-action:none;cursor:grab}
+#cartoMapa path{vector-effect:non-scaling-stroke}
+.c-comuna{fill:#000;fill-opacity:0;stroke:#b5b4ad;stroke-width:.8;cursor:pointer}
+.c-agro path{fill:#eda100;fill-opacity:.45;pointer-events:none}
+.c-rio{fill:none;stroke:#2a78d6;stroke-width:1.2;stroke-linecap:round}
+.c-rio.principal{stroke-width:2}
+.c-recorrido{fill:none;stroke:#2a78d6;stroke-width:3.2;pointer-events:none}
+.c-rotulo{font-size:11px;fill:#52514e;paint-order:stroke;stroke:#fff;stroke-width:3px;pointer-events:none}
+.c-estacion,.c-lugar{cursor:pointer}
+.c-estacion circle{stroke:#fff;stroke-width:2}
+.c-lugar path,.c-lugar rect{fill:#0b0b0b;stroke:#fff;stroke-width:2}
+.c-lugar.planta rect{fill:#2a78d6}
+.c-lugar.foto circle{fill:#fff}
+.c-estacion:focus,.c-lugar:focus{outline:2px solid var(--ink)}
+.c-cursor circle{fill:none;stroke:#0b0b0b;stroke-width:2.5}
+#cartoFicha{border:1px solid var(--ink);padding:14px;font-size:.84rem;max-height:560px;overflow:auto}
+#cartoFicha h3{font-size:.95rem;margin:0 0 8px}
+#cartoFicha p{margin:0 0 8px}
+#cartoFicha img{width:100%;display:block}
+.carto-leyenda{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.76rem;color:var(--gray);margin:8px 0}
+.carto-leyenda i{display:inline-block;width:11px;height:11px;margin-right:5px;vertical-align:-1px}
+.carto-sub{font-size:.95rem;margin:26px 0 8px}
+.p-rejilla{stroke:#e4e3de}
+.p-eje{font-size:11px;fill:#6b6a65}
+.p-linea{fill:none;stroke:#2a78d6;stroke-width:2}
+.p-punto{stroke:#fff;stroke-width:2;cursor:pointer}
+.p-rotulo,.p-lectura{font-size:11px;fill:#0b0b0b;paint-order:stroke;stroke:#fff;stroke-width:3px}
+.p-guia{stroke:#0b0b0b;stroke-dasharray:3 3}
+.mn-fila{display:grid;grid-template-columns:minmax(120px,240px) 1fr 52px;gap:10px;align-items:center;width:100%;background:none;border:0;padding:5px 0;font:inherit;font-size:.82rem;text-align:left;cursor:pointer;color:var(--ink)}
+.mn-pista{display:block}
+.mn-barra{display:block;height:14px;background:#b8461a;border-radius:0 4px 4px 0}
+.mn-valor{text-align:right;font-variant-numeric:tabular-nums}
+.carto-tabla{font-size:.8rem;overflow-x:auto}
+.carto-tabla table{border-collapse:collapse;margin-top:8px}
+.carto-tabla th,.carto-tabla td{border:1px solid var(--line);padding:4px 9px;text-align:left}
+.obs-terreno{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.obs-terreno figure{margin:0}
+.obs-terreno img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+@media (max-width:900px){.carto-marco{grid-template-columns:1fr}#cartoMapa{height:420px}}
+@media (max-width:700px){.obs-terreno{grid-template-columns:1fr}.mn-fila{grid-template-columns:110px 1fr 46px}}
