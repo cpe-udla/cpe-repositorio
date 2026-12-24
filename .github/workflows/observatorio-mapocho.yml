@@ -4,7 +4,7 @@ name: Observatorio río Mapocho
 # Cada 3 horas (00, 03, 06 … hora de Chile en verano): genera 4 slides de historia.
 on:
   schedule:
-    - cron: "11 * * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
     inputs:
       historias:
