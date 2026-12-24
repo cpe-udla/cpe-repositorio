@@ -1,0 +1,3 @@
+Jost, por Owen Earl (indestructible type*). Licencia SIL Open Font License 1.1 (https://openfontlicense.org).
+Liberation Sans, por Red Hat. Licencia SIL Open Font License 1.1.
+Ambas se usan como sustitutos libres de Futura (encabezados) y Helvetica (textos).
