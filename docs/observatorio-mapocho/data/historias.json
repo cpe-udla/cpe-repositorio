@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-24T1105",
+   "generado": "2026-12-24T14:05:19.252135+00:00",
+   "novedades": 13,
+   "slides": [
+    "historias/2026-12-24T1105/slide-1.jpg",
+    "historias/2026-12-24T1105/slide-2.jpg",
+    "historias/2026-12-24T1105/slide-3.jpg",
+    "historias/2026-12-24T1105/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Mapocho supera 16 veces el límite de manganeso para riego: los resultados del ensayo de Buenos Días a Todos",
+     "medio": "TVN",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVJJTDBBR0tvLVZoRnJJRkswdjduRG5oWDNSN3J5Q21lZGh3Mm9iUmFpZ2hvNWVsQ19XejBuc19KN0ZjbWRsaWRwUW9IaGlJOHZab0ZEZFNWZVAzeEd5RUdwejBWczVCcmxZdWdnazZrTTBMaGE3SExFcURHWVlDa1VSTXFRakttWktQWnlMdl9GWDcyVFpTS2kxT0VOOWJxQkhuXzJueTlaSlJFODJTWWQ0eUNrN05LTnh2aVhYTHFUVWV0bXpReDhhaG0?oc=5"
+    },
+    {
+     "titulo": "Desastre en el Río Mapocho: U. de Chile pone sus capacidades científicas y técnicas al servicio del país",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPck5qaU4wbXVwcExrZnNGOVFQYmkwbnp5SWtmemVLUmJQSHM4a1U1UlRuOUM0WnM2LTYyZG1pcGFrZDZvTGtpRWZuYkZ2T0k0THFvV21CdUEzdmRGZjBxNkUxMC1wanF3ZjN1SExYbVZKdDY3OVdpcndobVNiUU1abzJOWmlQT2NTeFdJT2dGTmNGSnVocDJVcjg1cmtOWWVhal9jRHU2V2Z5ck5XZGJhdV9jT0IwSlZURDJrUWFuRjE1N3BxcG1BOGVKT1lYVDMtenFJSw?oc=5"
+    },
+    {
+     "titulo": "Contaminación del río Mapocho: ¿Por qué las plantas de agua potable no pueden eliminar el exceso de manganeso?",
+     "medio": "www.elrancahuaso.cl",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSnQyYnk2dFRPMUZpTEtUWmhmWDgtbnlxbGFhMkFWUDZwdXdOcXl4MVNfTVRJSlNhdDJaVUV1N2tNOHNsSlllcGRUSE9sSlVJbzRUY05iM0phZWhfRko0V0ljRkU1N1dra21MVEg5ZS1YYXZWMWFWZTlmYU9TRmlQODNPOVVUdHJfSldCRTdkUjk4Y0NqY1JGNVBaaFRGTmVTU2JkdHFQLUtLUHJXU0EyR2tKSlNFdWFhYV9OVi01ZUdDODJPWHEw?oc=5"
+    },
+    {
+     "titulo": "Alerta sanitaria Mapocho: cronología y recomendaciones",
+     "medio": "portalredsalud.cl",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTUpjSkJpck5MWnNVSERiSFk1akJfSzF6dlJZVEUwWFd5dS1SOV9KUU1QMUhnbF9Za2dwLTItU09KNTZ5NU5hLUc2U3NTMUlLelo1MGFlU3NjV3FTa0VZZ3NoZEF4aUxodHJmdUVxcDB6UUtQMlRwbmQxLWJwdDJTSnozeWdEX2UxWlIxRWNJbHNCRTQ?oc=5"
+    },
+    {
+     "titulo": "Alerta ambiental en Chile: qué efectos tiene en la salud el manganeso detectado en el río Mapocho",
+     "medio": "Red43",
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY0xZWlpxcDA5RHFIMWRSNEZqOWxLbElCNTJ0SXU4Q1ZIN2xmdDFyOHpwOXJYcElVWEM2QktYbjkzaVV0eFV5c3l5cmRfLW5kd0ZvNXRGRzlGZmtUV3VTbU1DNU83MFR3N01Yclo4RW10eFhRQzdFV1ppYXZrUEZZZlhzMjV5czF3cG90RVlfVzQ1dGUzV3FjOWtkdXhISXVnRmJEXzBfc1hjUEZIb1lCUXJNdjlvcHNuYkkwX2RhS1M0REk3SnRXV2MzT0NScHBFNG4xV2VmVDh6RGc1OHNn?oc=5"
+    },
+    {
+     "titulo": "Contaminación de manganeso en el río Mapocho en Chile: cuáles son los riesgos para la salud",
+     "medio": "Perfil",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONTVMZlg4bU9pSXJSVU9zclpYQWJWdlFGdXBOcmZUdWlUXzFRdEd1X3N1RVYzaVVHd1hUSTFxMl9rNnVndlpQc19JWEpMOTlfUFRSRG5DWFRvZUEtbzV1RUdmSFlxYjNxT0lVd2N2TlZHMEFYRTFCWEFjZGtwZzllTlpUOVBkWTRBc0N0dmdPaHBZY3d0VTM3eE9uQndINFhsbHVyTUFnaWw5QTh6bTFwNnRab1YyRDVtakhmanlxYzVwNE11cl8ydXJ0bGRZZWZQQUVlQ0xyamJHODdX?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Green (ing) extractivisms: Chile's mining evolution and adaptation to the global energy transition",
+    "revista": "The Extractive Industries and Society (2025)",
+    "url": "../publicaciones.html#pub-25-green-ing-extractivisms-chile-s-mining-e",
+    "externo": "https://doi.org/10.1016/j.exis.2025.101618"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-24T1043",
    "generado": "2026-12-24T13:43:53.622237+00:00",
    "novedades": 12,

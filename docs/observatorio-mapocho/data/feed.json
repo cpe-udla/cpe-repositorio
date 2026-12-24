@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-24T13:43:53.622237+00:00",
+ "actualizado": "2026-12-24T14:05:19.252135+00:00",
  "items": [
+  {
+   "id": "948ebcb085f0",
+   "titulo": "Contaminación del río Mapocho: ¿Por qué las plantas de agua potable no pueden eliminar el exceso de manganeso?",
+   "medio": "www.elrancahuaso.cl",
+   "dominio": "elrancahuaso.cl",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSnQyYnk2dFRPMUZpTEtUWmhmWDgtbnlxbGFhMkFWUDZwdXdOcXl4MVNfTVRJSlNhdDJaVUV1N2tNOHNsSlllcGRUSE9sSlVJbzRUY05iM0phZWhfRko0V0ljRkU1N1dra21MVEg5ZS1YYXZWMWFWZTlmYU9TRmlQODNPOVVUdHJfSldCRTdkUjk4Y0NqY1JGNVBaaFRGTmVTU2JkdHFQLUtLUHJXU0EyR2tKSlNFdWFhYV9OVi01ZUdDODJPWHEw?oc=5",
+   "fecha": "2026-12-24T14:02:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T14:05:19.252135+00:00"
+  },
+  {
+   "id": "5a8d76789115",
+   "titulo": "Alerta sanitaria Mapocho: cronología y recomendaciones",
+   "medio": "portalredsalud.cl",
+   "dominio": "portalredsalud.cl",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTUpjSkJpck5MWnNVSERiSFk1akJfSzF6dlJZVEUwWFd5dS1SOV9KUU1QMUhnbF9Za2dwLTItU09KNTZ5NU5hLUc2U3NTMUlLelo1MGFlU3NjV3FTa0VZZ3NoZEF4aUxodHJmdUVxcDB6UUtQMlRwbmQxLWJwdDJTSnozeWdEX2UxWlIxRWNJbHNCRTQ?oc=5",
+   "fecha": "2026-12-24T13:50:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T14:05:19.252135+00:00"
+  },
   {
    "id": "558e8ba9416b",
    "titulo": "Alerta ambiental en Chile: qué efectos tiene en la salud el manganeso detectado en el río Mapocho",
@@ -742,6 +769,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "36946948e6f4",
+   "titulo": "Confirman que CEO de Anglo American declara como imputado por contaminación al río Mapocho",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMWFSTElxay1CUWVwWk1xV0pEVk5zd1d1dFA2ZmU2UkN4YWxOU0lQQ2NJdVRhWTZZNDdndWg5c0Y1dUlRaEF6ZV9laUlNcl8tdVVxQUpzcUIyOG5adWtSakl4WDdsTWhfUEpnTkk0Q2hNUE5YZWlNOVVyZE0xTVBwUFdMNDJ2czlXcFdfUWYwM0txN1p0NFZhalFYdER2c3lob3BFOGFVSmgtVmkzMEpkbEcyV3Uyc1JXTDVZSA?oc=5",
+   "fecha": "2026-12-23T13:04:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T14:05:19.252135+00:00"
   },
   {
    "id": "c90ca9fa6ee6",
@@ -1897,6 +1937,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "9f11c8c45053",
+   "titulo": "Antes de contaminar el Mapocho, la antecesora de Los Bronces pasó 22 años sin pagar impuesto a la renta y se vendió por US$1.300 millones",
+   "medio": "Interferencia |",
+   "dominio": "interferencia.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRFpsX1Nxa0lydFlDcHQ5NTVXck51TkNuZEgyZHpldU1RUThrdzFtNnNJc1lnRjlVRy1fSFJ0cXNiNnhCTzFTNWFUendKa29WYUVJbEtQN1Z0QVJFZkl4UExrUV9vWFJJc3dkZFlLbzVzeXVUUEo0LXhDTkt1QS11X0c2MjhFT05MSEQ5QkxMV09JT1paRWZwVG5zV2RVbFZXTVNROVZQU1U2bHBuTXFfV2RkX0pWUXJh?oc=5",
+   "fecha": "2026-12-22T09:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T14:05:19.252135+00:00"
   },
   {
    "id": "08ad489c2609",
@@ -5200,61 +5253,6 @@
    "ejes": [
     "extractivismo",
     "politicas"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "a1840b42ad11",
-   "titulo": "GORE RM y municipios plantean decretar alerta sanitaria por contaminación del río Mapocho",
-   "medio": "BioBioChile",
-   "dominio": "biobiochile.cl",
-   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQVVzWkFhOGd6dVdBV0VJM2dDVHJzdUcxTm03TTJ0RndQZUZBNEdtM3dwdU1mNk1SWGVpcy1SVmlRNUI4a2lVX3pNbWlVbExNSkd4ejNab1l6aDlPaEdqc0V1TVFnSlVsVjlockdBb3BUN2dQUV9taEJ5bkVNLW4xNGlZNjJtdk41Rk95NDNoaXVoNmoxemZxN01iVF9Xak9sVm5URFNrbE85ZXhWLVRXV1E3VGR6WVVUM0FYamJnd2R3cjZUNTA2TXV1SE5JSjFfZ29fdVRKMFFuRHQycVZRLVNrZV9FMmc5Mldfb1BiVHo4ckVhbTk0NDg2RUJJd05mdGc?oc=5",
-   "fecha": "2026-12-17T18:49:42+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "vulnerabilidad"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "6cdd577bcf17",
-   "titulo": "SMA formula cargos a Anglo American Los Bronces por daño ambiental a causa de descargas al estero San Francisco",
-   "medio": "Electrominería",
-   "dominio": "electromineria.cl",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdmdLSk9DQmItdFRPVjFSZF9oUnNUSjh0cEpYcmNsVmpyOUhCRXpaSE5kRTJGTWZUeDg4U3FONXhwVlBLZXl4YkdxV2xIZmxISVhjVHpJMlRRS2oxYTE1eDdsakJFWTdPSXEyZVdWbTNBbzNvUkt6WEZzcVpuNWo4Rk1GS1U2b1JTTkp4SWF3ajE5OC1vOGVpVA?oc=5",
-   "fecha": "2026-12-17T18:27:58+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "extractivismo",
-    "politicas"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "c41afda8aaf9",
-   "titulo": "SMA formula cargos a Anglo American Los Bronces por descargas al estero San Francisco y reporte tardío",
-   "medio": "24horas",
-   "dominio": "24horas.cl",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFFUX2NaSlpJNVllWERGUWlFeWtlTmVVbS1rZnBCV2NSS29vUHhaZzRBQzF3U1p6cmxCQm4zQjRDY1JEMmJRRE0xNU9PUGx2TEZveWM4Qmk5YkhDb3ZBaVU2cGFlaWIzUGlQQkxvUUs1RUNKWjlKU0FZWVJIamt3ZHNBdDlWRW53c3hJREJ4MXpjUFN3TVMzZWxhYTFUTFBZd2dsQi12dHJwd2tYN3A4MzB2Q23SAboBQVVfeXFMTl9QcW9LbzZZTU40bnhvellxWFA1N0FLWm1lYzFvOWtfODluQUJiTk5wRzkxYmdVREpWckludmI2WkZHaFlUc091UEtELVpLeDRmZHhxNkMxanlsX2JFYm1OcmI2R3BNVVhUOXlOWjdWWThIeE1rQm1weEVoWkthdEFFZnZsU3l1YUlnT0QwSUprS2ZOLTdzRmFXU3pZM1NKczJlMlB6RVB5MDJ5ZkM2NUJkLU1fbzBrcnVR?oc=5",
-   "fecha": "2026-12-17T17:30:00+00:00",
-   "tipo": "Informe / reporte",
-   "ejes": [
-    "extractivismo",
-    "politicas"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "a6621271e704",
-   "titulo": "Decretar alerta sanitaria y compensaciones: las secuelas de la formulación de cargos de la SMA por contaminación del Río Mapocho",
-   "medio": "La Tercera",
-   "dominio": "latercera.com",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPOXpjbGNBU0RmMlpMdlZyVTBWaHR2cVJDajhhaFBWaG1aZGEtdmUxdDY0MVVTVk5hUHN3eDJpcmVkMmtrcE9yNENpUmZlUm4yQS1ZbDZIYy1zY0xRSkhrbWIwNWlORDlfZk1lNnh5NmJPUEJuWmdVY0pNVkhhY2N5TWdTdElvR2tCdkwxaGtIa0tzelQxMFlSYlNEYjV0aU9SVk5RWmNyUERqbFJQT3hfX25NYlFjVTN0VW9Dd294OWhnWFZjMjFBR2NQTkJ1SDUxTUNpQXJ6S2RNOG5hZzNVX3BvaTJoUE5RaHlrRWVEaUp1aHIxQjVLczJrcm5VZnlZ?oc=5",
-   "fecha": "2026-12-17T16:30:00+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "politicas",
-    "vulnerabilidad"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   }
