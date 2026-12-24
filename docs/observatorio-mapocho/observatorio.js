@@ -61,7 +61,7 @@
   }
 
   function filtros() {
-    var c = $('obsFiltros');
+    var c = $('obsFiltros'); c.textContent = '';
     TIPOS.forEach(function (t) {
       var n = t === 'Todos' ? feed.length : feed.filter(function (i) { return i.tipo === t; }).length;
       var b = el('button', { type: 'button', 'aria-pressed': t === filtro ? 'true' : 'false' }, _(t) + ' (' + n + ')');
@@ -73,7 +73,6 @@
       });
       c.appendChild(b);
     });
-    $('obsMas').addEventListener('click', function () { visibles += 40; pintarFeed(); });
   }
 
   function pintarDatos() {
@@ -126,12 +125,15 @@
   }
 
   function pintarReportes(idx) {
-    var c = $('obsReportes'); c.textContent = '';
+    var c = $('obsReportes'), previos = c.querySelectorAll('details').length > 0;
+    var abiertos = Array.prototype.map.call(c.querySelectorAll('details[open]'), function (x) { return x.getAttribute('data-id'); });
+    c.textContent = '';
     var lista = idx.reportes.slice(0, 24);
     if (!lista.length) { c.appendChild(el('p', { 'class': 'obs-vacio' }, _('El primer reporte se publicará en la próxima actualización horaria.'))); return; }
     lista.forEach(function (r, n) {
-      var d = el('details', { 'class': 'obs-reporte' });
-      if (n === 0) d.open = true;
+      var d = el('details', { 'class': 'obs-reporte', 'data-id': r.id });
+      // Al refrescar se respeta lo que el lector tenía abierto.
+      if (previos ? abiertos.indexOf(r.id) >= 0 : n === 0) d.open = true;
       var tipos = Object.keys(r.por_tipo).map(function (k) { return r.por_tipo[k] + ' ' + _(k).toLowerCase(); }).join(' · ');
       if (r.total_anunciado != null) {
         d.appendChild(el('summary', null, _('Reporte {f}', { f: _('{f} h', { f: fecha(r.generado) }) }) + ' — ' + _('anunció {a} novedades; {n} eran realmente nuevas', { a: r.total_anunciado, n: r.total })));
@@ -183,12 +185,15 @@
     });
   }
 
-  function iniciar() {
+  var ultima = null, cargando = false;
+  function cargar(refresco) {
+    cargando = true;
     Promise.all([json(D + 'papers.json'), json(D + 'feed.json'), json(D + 'estado.json').catch(function () { return {}; }),
       json(D + 'versiones.json').catch(function () { return {}; })])
       .then(function (r) {
         EJES = r[0].ejes; feed = r[1].items || []; versiones = r[3].items || {};
         var e = r[2];
+        ultima = e.ultima_verificacion || ultima;
         $('obsUltima').textContent = e.ultima_verificacion ? _('{f} h', { f: fecha(e.ultima_verificacion) }) : '—';
         $('obsTotal').textContent = feed.length;
         function num(v) { return v != null ? v : '—'; }
@@ -199,10 +204,27 @@
         $('obsConsultas').textContent = e.consultas ? _('{a} de {b}', { a: e.consultas - fallidas.length, b: e.consultas }) + (fallidas.length ? ' · ' + _('cobertura parcial') : '') : '—';
         filtros(); pintarFeed(); pintarDatos(); pintarPapers(r[0]);
       })
-      .catch(function () { $('obsFeed').appendChild(el('li', { 'class': 'obs-vacio' }, _('No se pudieron cargar los datos. Intenta recargar la página.'))); });
-    json(D + 'contexto.json').then(pintarContexto).catch(function () {});
-    json(D + 'reportes.json').then(pintarReportes).catch(function () { pintarReportes({ reportes: [] }); });
-    json(D + 'historias.json').then(pintarHistorias).catch(function () { pintarHistorias({ historias: [] }); });
+      .catch(function () { if (!refresco) $('obsFeed').appendChild(el('li', { 'class': 'obs-vacio' }, _('No se pudieron cargar los datos. Intenta recargar la página.'))); })
+      .then(function () { cargando = false; });
+    if (!refresco) json(D + 'contexto.json').then(pintarContexto).catch(function () {});
+    json(D + 'reportes.json').then(pintarReportes).catch(function () { if (!refresco) pintarReportes({ reportes: [] }); });
+    json(D + 'historias.json').then(pintarHistorias).catch(function () { if (!refresco) pintarHistorias({ historias: [] }); });
+  }
+
+  // Con la página abierta, mira cada 5 minutos si hubo otra consulta y solo entonces
+  // vuelve a leer los datos. No recarga la página: conserva filtro, mapa, videos y terminal.
+  function revisar() {
+    if (document.hidden || cargando || !$('obsFeed')) return;
+    json(D + 'estado.json').then(function (e) {
+      if (!cargando && $('obsFeed') && e.ultima_verificacion && e.ultima_verificacion !== ultima) cargar(true);
+    }).catch(function () {});
+  }
+
+  function iniciar() {
+    $('obsMas').addEventListener('click', function () { visibles += 40; pintarFeed(); });
+    cargar(false);
+    setInterval(revisar, 5 * 60 * 1000);
+    document.addEventListener('visibilitychange', revisar);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();

@@ -24,7 +24,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      # ref: main toma lo último publicado; sin esto, una corrida que esperó en la cola
+      # trabaja con datos antiguos y no ve el boletín que acaba de salir.
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -36,8 +40,8 @@ jobs:
       - name: ¿Toca historia?
         id: turno
         run: |
-          H=$(TZ=America/Santiago date +%H)
-          if [ "${{ github.event.inputs.historias }}" = "true" ] || [ $((10#$H % 3)) -eq 0 ]; then
+          # Un solo boletín por bloque de 3 horas, salvo que se pida a mano.
+          if [ "${{ github.event.inputs.historias }}" = "true" ] || python scripts/observatorio/toca_historia.py; then
             echo "flag=--historias" >> "$GITHUB_OUTPUT"
           else
             echo "flag=" >> "$GITHUB_OUTPUT"
