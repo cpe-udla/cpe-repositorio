@@ -22,7 +22,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -44,6 +44,9 @@ jobs:
           fi
 
       - name: Actualizar observatorio
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_IMAGE_MODEL: ${{ vars.GEMINI_IMAGE_MODEL }}
         run: python scripts/observatorio/actualizar.py ${{ steps.turno.outputs.flag }}
 
       - name: Publicar cambios
@@ -60,4 +63,35 @@ jobs:
             git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
             sleep 10
           done
+          exit 1
+
+      # Solo cuando se generaron historias y existen los secretos de Instagram.
+      # Espera a que GitHub Pages publique las imágenes y las sube como historias.
+      - name: Publicar historias en Instagram
+        id: instagram
+        if: steps.turno.outputs.flag == '--historias'
+        continue-on-error: true
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_API_HOST: ${{ vars.IG_API_HOST }}
+          IG_API_VER: ${{ vars.IG_API_VER }}
+        run: python scripts/observatorio/publicar_instagram.py
+
+      - name: Registrar estado de Instagram
+        if: steps.turno.outputs.flag == '--historias'
+        run: |
+          git add docs/observatorio-mapocho/data/historias.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Observatorio Mapocho: estado de publicación en Instagram"
+          for i in 1 2 3; do
+            git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1
+
+      - name: Avisar si Instagram falló
+        if: steps.instagram.outcome == 'failure'
+        run: |
+          echo "::error::No se pudieron publicar las historias en Instagram. Revisa el paso 'Publicar historias en Instagram' (token vencido, cupo o permisos)."
           exit 1

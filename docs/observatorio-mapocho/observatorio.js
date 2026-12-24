@@ -147,10 +147,12 @@
     if (!lista.length) { c.appendChild(el('p', { 'class': 'obs-vacio' }, 'Las historias se generan cada 3 horas.')); return; }
     lista.forEach(function (h) {
       var b = el('div', { 'class': 'obs-hist-bloque' });
-      b.appendChild(el('p', null, 'Boletín ' + fecha(h.generado) + ' h · ' + h.novedades + ' novedades en 3 horas · toca una imagen para descargarla'));
+      var ig = h.instagram && h.instagram.estado === 'publicado' ? ' · publicado en Instagram' : '';
+      var ia = h.ilustracion_ia ? ' · ilustración de fondo generada con IA' : '';
+      b.appendChild(el('p', null, 'Boletín ' + fecha(h.generado) + ' h · ' + h.novedades + ' novedades en 3 horas' + ia + ig + ' · toca una imagen para descargarla'));
       var g = el('div', { 'class': 'obs-historia' });
       h.slides.forEach(function (s, n) {
-        var a = el('a', { href: s, download: 'mapocho-' + h.id + '-' + (n + 1) + '.png' });
+        var a = el('a', { href: s, download: 'mapocho-' + h.id + '-' + (n + 1) + '.jpg' });
         a.appendChild(el('img', { src: s, alt: 'Slide ' + (n + 1) + ' de 4, boletín ' + fecha(h.generado), loading: 'lazy' }));
         g.appendChild(a);
       });
