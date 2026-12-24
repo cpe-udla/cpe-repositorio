@@ -1,6 +1,44 @@
 {
- "actualizado": "2026-12-24T22:18:16.292742+00:00",
+ "actualizado": "2026-12-24T23:05:39.485127+00:00",
  "items": [
+  {
+   "id": "0463b3fa3bdb",
+   "titulo": "El Mapocho nos está avisando",
+   "medio": "noticiaslosrios.cl",
+   "dominio": "noticiaslosrios.cl",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xaWVOaHR5aHNfZVBiQXFRZVEtQTNpSXBLOGpieExFUTZtVEF5T081NXpOclNhT3ZSMjdZdS1QX1cyMGRtVUhlU2xQVkh2RGRPZ3hyOVN5bnVyWHdfR3hVNXppNHdLMVRRcWc5eXo2Mkc0TzFKbHVZSlU0WQ?oc=5",
+   "fecha": "2026-12-24T22:31:55+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-24T23:05:39.485127+00:00"
+  },
+  {
+   "id": "37742a5d573d",
+   "titulo": "Emergencia en el Mapocho: ¿Cómo aseguramos la inocuidad del agua y los alimentos?",
+   "medio": "Universidad de Chile",
+   "dominio": "veterinaria.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX1Q2R0RCb1paMjAycE1zNnE1bTNfTmVQSm9CZ01DakJVRnlPWl9qX3Ezb3pwck5kZUlQOUN1R0luMkZyZDRtMFFob1oyS0pJRTNRa0RmU3M5YllsdUZ6RmhSTE56cm5IbTFtR3NqTC0tZGlsd1pkRV9peFRYUVNGMHI0dWF6NkVYRzBOR05FVklOQlRrX3JSRmJFOFBrZ1At?oc=5",
+   "fecha": "2026-12-24T22:07:30+00:00",
+   "tipo": "Universidad",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T23:05:39.485127+00:00"
+  },
+  {
+   "id": "c754fbeef7a6",
+   "titulo": "Antes de la crisis del Mapocho, cortes de luz ya habían provocado derrames ácidos en Los Bronces",
+   "medio": "Interferencia",
+   "dominio": "interferencia.cl",
+   "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/antes-de-la-crisis-del-mapocho-cortes-de-luz-ya-habian-provocado-derrames-acidos-en-los%22%3EAntes%20de%20la%20crisis%20del%20Mapocho%2C%20cortes%20de%20luz%20ya%20hab%C3%ADan%20provocado%20derrames%20%C3%A1cidos%20en%20Los%20Bronces%3C/a%3E",
+   "fecha": "2026-12-24T21:41:56+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T23:05:39.485127+00:00"
+  },
   {
    "id": "04a2b9e0d406",
    "titulo": "Ministro de Minería actualizó situación en Los Bronces: relaves del tranque Pérez Caldera siguen sin ser bombeados",
@@ -75,6 +113,19 @@
     "politicas"
    ],
    "visto": "2026-12-24T22:05:34.073818+00:00"
+  },
+  {
+   "id": "3f6fa399fd69",
+   "titulo": "Renuncia en masa de los expertos del Consejo de Sostenibilidad de Anglo American por caso Los Bronces: “No se encuentran dadas las condiciones”",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQNS1jM3BSTVNfVi1uU1lwbWRUT3pOVXNlUkVDUkFmYWMxWHR4VzlwTy14NkhPSGtHTVZQSmhKV1NJcFRJNTZfekZYNWNQVEZCWDluUVNiRHFEY3BMOXZ6SnRERkNvdmotXzJadndiV2dQR2E5c3MtOC1XaVhIcThLckczQWJMWTRSbF9ZT1VZSWhlU2piNTJJY3p3azZNcDNaak43bGM0aGI4U1NCTFJ0NlFTcVJUZDRYSzYzVVRBR1Z6WkExRmdic01YcllqSHhyeUtZSWdzYmJBQ2NqakhWQTRpY2ZfeWdXTDFvT3FXZW5hZ0Y3Wmpkd2hiNVFuUzltNjJhWXpOam4?oc=5",
+   "fecha": "2026-12-24T18:37:01+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T23:05:39.485127+00:00"
   },
   {
    "id": "bbd202639898",
@@ -253,6 +304,17 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T18:06:10.723702+00:00"
+  },
+  {
+   "id": "349c99178094",
+   "titulo": "Contaminación en el río Mapocho: expertos U. de Chile advierten las graves consecuencias en animales",
+   "medio": "Universidad de Chile",
+   "dominio": "portaluchile.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnlkMk9vTHU1WENCVFVXTUtYWGlQUFBqTXhmUzhtMUp0UHF3ZGVBd3hUVHFwYld4aDFsQW8yNVkxTDJZRWEyclRSSHl2YmpVUVZhZzNoeUdrLVA5ek8yd1ZmWU0yM19oQjEtbC1HRmxBamY5X2s3UWRfNnF1VUJjOVpmOXE5ZkJFQmtnc0EtaWJkaGVvbVpQT19ZUUt2d01fYUdYYUhHSG5Ubzd4cEp3ZU5BT0dKdw?oc=5",
+   "fecha": "2026-12-24T16:43:53+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-24T23:05:39.485127+00:00"
   },
   {
    "id": "832183aeb6a0",
