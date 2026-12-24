@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Observatoire du fleuve Mapocho — Centre de la Production de l'Espace</title>
+<meta name="description" content="Registre ouvert d'actualités, de communiqués officiels, de rapports et de données sur la crise provoquée par les rejets de la mine Los Bronces dans le ruisseau San Francisco et le Mapocho, mis en dialogue avec les recherches du CPE sur l'extractivisme, les politiques de l'espace et la vulnérabilité territoriale.">
+<link rel="icon" type="image/png" href="../assets/logo-cpe-small.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../terminal/terminal.css">
+<!-- Estética propia de esta página: la terminal dialéctica puede reescribirla. -->
+<style id="estilo-dialectico"></style>
+<link rel="stylesheet" href="../observatorio-mapocho/observatorio.css?v=4">
+</head>
+<body data-menu-open="Menu" data-menu-close="Fermer">
+<!-- Página generada por scripts/observatorio/idiomas.py: no editar a mano. -->
+<!-- ZONA-DIALECTICA:INICIO -->
+  <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">Menu</button>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <img src="../assets/logo-cpe.png" alt="Centre de la Production de l'Espace">
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="sobre.html">À propos du CPE</a></li>
+        <li><a href="proyectos.html">Projets de recherche</a></li>
+        <li><a href="publicaciones.html">Publications</a></li>
+        <li><a href="observatorio.html" class="active">Observatoire du Mapocho</a></li>
+        <li><a href="videos.html">Vidéos</a></li>
+        <li><a href="seminario-arquitectura-etnografia.html">Séminaire Architecture & Ethnographie</a></li>
+        <li><a href="../constelacion_lefebvriana.html">Triade</a></li>
+        <li><a href="../vectorcad/index.html">vectorCAD</a></li>
+      </ul>
+    </nav>
+    <a class="mpse-link" href="https://mpse.cl/" target="_blank" rel="noopener" title="Magíster en Prácticas Socio-Espaciales" lang="es"><img src="../assets/mpse-logo-v2.png" alt="Magíster en Prácticas Socio-Espaciales" width="640" height="278"></a>
+    <div class="side-pubs">
+      <p class="side-label">— Dépôt</p>
+      <ul class="side-github">
+        <li><a href="https://github.com/cpe-udla/cpe-repositorio" target="_blank" rel="noopener">Dépôt GitHub du CPE ↗</a></li>
+      </ul>
+      <ul>
+        <li><a href="publicaciones.html#pub-1-a-caring-smart-city-a-bottom-up-approach">A caring smart city: A bottom-up approach with older adults in Santiago de Chile</a></li>
+        <li><a href="publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v">Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio</a></li>
+        <li><a href="publicaciones.html#pub-3-central-bank-influence-and-housing-finan">Central bank influence and housing financialisation: an empirical analysis on the case of Chile</a></li>
+        <li><a href="publicaciones.html#pub-4-dashboards-without-dwellings-big-data-re">Dashboards Without Dwellings: Big Data, Real-Time Interfaces, and the Tokenisation of Housing in the Chilean Smart City</a></li>
+        <li><a href="publicaciones.html#pub-5-dimensions-of-surplus-value-in-construct">Dimensions of surplus value in construction: contributions to labor Economics from the real estate sector</a></li>
+        <li><a href="publicaciones.html#pub-6-excluded-before-arrival-labour-informali">Excluded Before Arrival: Labour Informality, Foreign Nationality, and Housing as a Barrier to Immigrant Integration in Chile</a></li>
+        <li><a href="publicaciones.html#pub-7-extractivism">Extractivism</a></li>
+        <li><a href="publicaciones.html#pub-8-from-survival-to-solidarity-reclaiming-s">From Survival to Solidarity: Reclaiming Santiago&#x27;s Streets and Plazas Through Food, Care, and Collective Resistance in Ollas Comunes</a></li>
+        <li><a href="publicaciones.html#pub-9-housing-policy-in-latin-america-a-system">Housing policy in Latin America: a systematic review</a></li>
+        <li><a href="publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path">Locked in extraction: unveiling the path dependence of Chile&#x27;s neoextractivist economy in a global transition era</a></li>
+        <li><a href="publicaciones.html#pub-11-memoir-carnivals-anarchitecture-and-coll">Memoir Carnivals: Anarchitecture and Collective Pedagogies from Disciplinary Borders</a></li>
+        <li><a href="publicaciones.html#pub-12-rural-gentrification-and-health-the-case">Rural gentrification and health: The case of Pucón, Chile</a></li>
+        <li><a href="publicaciones.html#pub-13-shomin-jutaku-no-kenkyu-metodo-grafico-e">Shomin Jūtaku no Kenkyū: Método gráfico e investigación empírica en la vivienda popular japonesa. Uzō Nishiyama, 1935–36</a></li>
+        <li><a href="publicaciones.html#pub-14-small-models-big-cities-a-low-cost-ai-pi">Small Models, Big Cities: A Low-Cost AI Pipeline for Urban Regulatory Document Analysis in Metropolitan Planning</a></li>
+        <li><a href="publicaciones.html#pub-15-the-vertical-ghetto-a-semiotic-analysis">The Vertical Ghetto: A Semiotic Analysis</a></li>
+        <li><a href="publicaciones.html#pub-16-unveiling-place-based-effects-at-scale-a">Unveiling Place-Based Effects at Scale: A Multiscale Geographically Weighted Regression of Food Deserts and Cardiovascular Risk in Chile</a></li>
+        <li><a href="publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi">Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Housing in Chilean Cities</a></li>
+        <li><a href="publicaciones.html#pub-18-ai-driven-deconstruction-of-urban-regula">AI-Driven Deconstruction of Urban Regulatory Frameworks: Unveiling Social Sustainability Gaps in Santiago&#x27;s Communal Zoning</a></li>
+        <li><a href="publicaciones.html#pub-19-bargaining-the-dark-side-fragmented-extr">Bargaining the dark side? Fragmented extractivist governance under hybrid political arrangements in the Chilean copper and lithium industries</a></li>
+        <li><a href="publicaciones.html#pub-20-beyond-the-drawing-ethnography-and-archi">Beyond the Drawing: Ethnography and Architecture as Contested Narratives of the Human Experience of Dwelling</a></li>
+        <li><a href="publicaciones.html#pub-21-can-public-housing-truly-be-innovative-l">Can Public Housing Truly Be Innovative? Lessons from Vienna to Reimagine the Future of Local Governance</a></li>
+        <li><a href="publicaciones.html#pub-22-contesting-the-right-to-sustainable-citi">Contesting the right to sustainable cities under neoliberalism: The case of macrocampamento Los Arenales, Chile</a></li>
+        <li><a href="publicaciones.html#pub-23-feeding-the-city-addressing-nutritional">Feeding the city: addressing nutritional inequality in Santiago&#x27;s urban planning</a></li>
+        <li><a href="publicaciones.html#pub-24-food-insecurity-and-overcrowding-the-con">Food Insecurity and Overcrowding: The Concurrence Between Two Social Determinants of Health in Urban Chilean Households</a></li>
+        <li><a href="publicaciones.html#pub-25-green-ing-extractivisms-chile-s-mining-e">Green (ing) extractivisms: Chile&#x27;s mining evolution and adaptation to the global energy transition</a></li>
+        <li><a href="publicaciones.html#pub-26-housing-affordability-in-the-united-stat">Housing Affordability in the United States: Price-to-Income Ratio by Pareto Distribution</a></li>
+        <li><a href="publicaciones.html#pub-27-la-tokenizacion-de-la-vivienda-en-chile">La tokenización de la vivienda en Chile. Especulación, ficción y desmaterialización</a></li>
+        <li><a href="publicaciones.html#pub-28-new-financial-frontiers-in-housing-innov">New financial frontiers in housing: Innovation, accessibility, and tokenization in emerging markets</a></li>
+        <li><a href="publicaciones.html#pub-29-nuevas-fronteras-de-la-investigacion-arq">Nuevas fronteras de la investigación arquitectónica: una revisión sistemática</a></li>
+        <li><a href="publicaciones.html#pub-30-pedagogical-anarchitectures-critical-pra">Pedagogical anarchitectures: critical practices and territorial contestations in the Spatial Academy of Santiago de Chile</a></li>
+        <li><a href="publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el">Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario en el gran Valparaíso, Chile</a></li>
+        <li><a href="publicaciones.html#pub-32-radical-pedagogies-for-territorial-conte">Radical pedagogies for territorial contestations</a></li>
+        <li><a href="publicaciones.html#pub-33-spatial-epidemiology-and-food-accessibil">Spatial Epidemiology and Food Accessibility in Cities</a></li>
+        <li><a href="publicaciones.html#pub-34-the-15-minute-city-and-real-estate-capit">The 15-minute city and real estate capital: contributions from Chile&#x27;s major cities</a></li>
+        <li><a href="publicaciones.html#pub-35-donde-estudian-los-mas-pequenos-desigual">¿Dónde estudian los más pequeños? Desigualdad espacial en la oferta de educación preescolar en el Área Metropolitana de Santiago, Chile</a></li>
+        <li><a href="publicaciones.html#pub-36-financiarizacion-o-financierizacion-prec">¿Financiarización o financierización? Precisiones etimológicas para un concepto crítico en la literatura de estudios urbanos en Hispanoamérica</a></li>
+        <li><a href="publicaciones.html#pub-37-culturality-index-of-chile-a-methodologi">Culturality index of Chile: A methodological approach to cultural materialism</a></li>
+        <li><a href="publicaciones.html#pub-38-desiertos-alimentarios-y-enfermedades-ca">DESIERTOS ALIMENTARIOS Y ENFERMEDADES CARDIOVASCULARES: ANÁLISIS EPIDEMIOLÓGICO ESPACIAL EN LA REGIÓN METROPOLITANA DE SANTIAGO</a></li>
+        <li><a href="publicaciones.html#pub-39-does-land-price-affect-housing-prices-ev">Does land price affect housing prices? Evidence from Santiago, Chile 2008–2019.</a></li>
+        <li><a href="publicaciones.html#pub-40-el-capital-en-la-era-del-antropoceno-una">El capital en la era del Antropoceno. Una llamada a liberar la imaginación para cambiar el sistema y frenar el cambio climático, de Kohei Saito</a></li>
+        <li><a href="publicaciones.html#pub-41-exploring-the-contradiction-in-the-ethos">Exploring the contradiction in the ethos of urban practitioners under neoliberalism: A case study of housing production in Chile</a></li>
+        <li><a href="publicaciones.html#pub-42-inflacion-en-desarrollo-inmobiliario-un">Inflación en desarrollo inmobiliario: un análisis por serie de tiempo sobre variables incidentales sobre los costos edificatorios en Chile</a></li>
+        <li><a href="publicaciones.html#pub-43-learning-by-failing-better-coproducing-c">Learning by failing better: Coproducing creativity in the informal city of Los Arenales, Chile</a></li>
+        <li><a href="publicaciones.html#pub-44-lefebvre-revisitado-capitalismo-vida-cot">Lefebvre revisitado: capitalismo, vida cotidiana y el derecho a la ciudad</a></li>
+        <li><a href="publicaciones.html#pub-45-los-arenales-hacia-el-derecho-a-la-ciuda">Los Arenales: hacia el derecho a la ciudad</a></li>
+        <li><a href="publicaciones.html#pub-46-mapping-nutritional-inequality-a-primary">Mapping nutritional inequality: a primary socio-spatial analysis of food deserts in Santiago de Chile</a></li>
+        <li><a href="publicaciones.html#pub-47-neoliberal-urbanism-in-chile-a-review">Neoliberal Urbanism in Chile: A Review</a></li>
+        <li><a href="publicaciones.html#pub-48-rasse-alejandra-y-trebilcock-maria-paz-2">Rasse, Alejandra y Trebilcock, María Paz (2022). Sabatini</a></li>
+        <li><a href="publicaciones.html#pub-49-socio-spatial-analysis-of-migrant-school">Socio-spatial analysis of migrant school students according to Bourdieu&#x27;s capitals in Santiago de Chile (2017–2020)</a></li>
+        <li><a href="publicaciones.html#pub-50-the-spatial-impact-of-crowds-in-the-chil">The Spatial Impact of Crowds in the Chilean Social Explosion: A Case Study of Postpolitical Democracy</a></li>
+        <li><a href="publicaciones.html#pub-51-urban-food-deserts-and-cardiovascular-he">Urban food deserts and cardiovascular health: Evaluating the impact of nutritional inequities on elderly populations in Santiago</a></li>
+      </ul>
+    </div>
+    <div class="side-meta">
+      <ul class="side-links">
+        <li><a href="mailto:jvergara@udla.cl">Contact</a></li>
+        <li><a href="https://www.instagram.com/cpe.udla" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+      <div class="udla-logos">
+        <a href="https://arquitectura.udla.cl/" target="_blank" rel="noopener"><img src="../assets/udla-facultad.png" alt="Facultad de Arquitectura, Animación, Diseño y Construcción UDLA"></a>
+        <a href="https://www.udla.cl/" target="_blank" rel="noopener"><img src="../assets/udla-logo.png" alt="Universidad de Las Américas"></a>
+      </div>
+    </div>
+    <div class="side-lang">
+      <p class="side-label">Langue</p>
+      <ul class="lang-list">
+        <li><a href="../observatorio-mapocho/index.html">ES</a></li>
+        <li><a href="../en/observatorio.html">EN</a></li>
+        <li><a href="observatorio.html" class="active">FR</a></li>
+        <li><a href="../pt/observatorio.html">PT</a></li>
+        <li><a href="../zh/observatorio.html">中文</a></li>
+        <li><a href="../ru/observatorio.html">RU</a></li>
+        <li><a href="../ar/observatorio.html">AR</a></li>
+      </ul>
+    </div>
+  </aside>
+  <main class="main">
+    <section class="cintillo" id="cintillo" aria-label="Citations de recherches publiées par le CPE" hidden>
+      <div class="cintillo-barra">
+        <span>Recherche CPE</span>
+        <span><button type="button" data-pausa aria-pressed="false">Pause</button><button type="button" data-siguiente>Suivant</button></span>
+      </div>
+      <div class="cintillo-ventana"></div>
+    </section>
+    <figure class="obs-portada">
+      <img src="../observatorio-mapocho/img/padre-letelier.jpg" width="2200" height="1467" style="display:block;width:100%;height:min(68vh,620px);object-fit:cover;object-position:center 60%" alt="Le Mapocho, à l'eau couleur café, coule entre des murs de béton couverts de graffitis ; au fond, des immeubles de Providencia et la colline San Cristóbal.">
+      <div class="titulo">
+        <p class="kicker">Observatoire · Centre Production de l'Espace · UDLA</p>
+        <h1>Observatoire du fleuve Mapocho</h1>
+      </div>
+    </figure>
+    <p class="obs-pie">Le Mapocho vu du pont Padre Letelier, 23 décembre 2026, 11 h 13. Photo : Francisco Vergara-Perucich. La couleur de l'eau ne permet pas, à elle seule, d'en déduire la composition.</p>
+
+    <section class="hero">
+      <p class="sub">Registre ouvert d'actualités, de communiqués officiels, de rapports et de données sur la crise provoquée par les rejets de la mine Los Bronces dans le ruisseau San Francisco et le Mapocho, mis en dialogue avec les recherches du CPE sur l'extractivisme, les politiques de l'espace et la vulnérabilité territoriale.</p>
+      <div class="obs-status" aria-live="polite">
+        <span>Dernière vérification : <strong id="obsUltima">—</strong></span>
+        <span>Entrées enregistrées : <strong id="obsTotal">—</strong></span>
+        <span>Nouvelles à la dernière vérification : <strong id="obsNuevos">—</strong></span>
+        <span>Mise à jour chaque heure · stories toutes les 3 heures</span>
+      </div>
+      <p class="obs-aviso">Pendant les jours fériés, cet observatoire se met à jour automatiquement, avec l'aide de l'intelligence artificielle, pour suppléer l'équipe. Chaque entrée reproduit le titre publié par sa source d'origine et y renvoie : vérifiez toujours à la source. En cas d'urgence, suivez les consignes des autorités sanitaires.</p>
+    </section>
+
+    <h2 class="section"><span>Cartographie analytique : du tunnel Ortiga au Maipo</span></h2>
+    <p class="sub">Le parcours de l'eau depuis la cordillère, les prélèvements de manganèse, les communes traversées et les terres agricoles proches. Touchez un point ou une commune pour voir sa fiche.</p>
+    <div class="carto-barra">
+      <button type="button" data-vista="cuenca">Tout le bassin</button>
+      <button type="button" data-vista="cordillera">Cordillère</button>
+      <button type="button" data-vista="ciudad">Ville</button>
+      <button type="button" data-vista="abajo">Aval</button>
+      <button type="button" id="cartoMas" aria-label="Zoom avant">+</button>
+      <button type="button" id="cartoMenos" aria-label="Zoom arrière">−</button>
+      <label>Ombrer les communes selon
+        <select id="cartoModo">
+          <option value="ninguno">rien</option>
+          <option value="titulares">titres qui les citent</option>
+          <option value="agro">terres agricoles près du fleuve</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="cartoAgro" checked> Terres agricoles</label>
+    </div>
+    <div class="carto-marco">
+      <svg id="cartoMapa" role="group" aria-label="Carte interactive du bassin du Mapocho"></svg>
+      <div id="cartoFicha" aria-live="polite"><h3>Fiche</h3><p>Choisissez une station, une commune ou une photo sur la carte.</p></div>
+    </div>
+    <div class="carto-leyenda">
+      <span><i style="background:#2a78d6;height:4px"></i>Fleuve et parcours de l'eau</span>
+      <span><i style="background:#eda100;opacity:.6"></i>Terres agricoles à moins de 2 km</span>
+      <span><i style="background:#b8461a;border-radius:50%"></i>Station de prélèvement (plus grande et foncée : plus de manganèse)</span>
+      <span>▲ Mine Los Bronces</span>
+      <span><i style="background:#2a78d6"></i>Usine d'eau potable</span>
+      <span><i style="background:#0b0b0b"></i>Photo de terrain</span>
+    </div>
+    <p class="obs-pie" id="cartoEscala"></p>
+
+    <h3 class="carto-sub">Profil du parcours : altitude et stations</h3>
+    <div id="cartoPerfil"></div>
+
+    <h3 class="carto-sub">Manganèse total par station, 3 décembre 2026 (mg/L)</h3>
+    <div id="cartoMn"></div>
+    <details class="carto-tabla"><summary>Voir le tableau des valeurs</summary>
+      <table><thead><tr><th>Code</th><th>Point</th><th>Mn total (mg/L)</th><th>Mn dissous (mg/L)</th><th>pH</th></tr></thead><tbody id="cartoTabla"></tbody></table>
+    </details>
+    <p class="obs-aviso">Comment lire : il s'agit de prélèvements d'une seule journée, communiqués par l'exploitant (<a href="https://snifa.sma.gob.cl/General/Descargar/2071300009351" target="_blank" rel="noopener">rapport du 3 décembre sur SNIFA ↗</a>) et transcrits par le CPE ; ce ne sont pas des mesures actuelles. Les concentrations ne sont pas des charges, faute de débit. La norme chilienne d'irrigation (NCh 1333) fixe 0,2 mg/L de manganèse comme référence. Les terres agricoles proviennent d'OpenStreetMap, peuvent être incomplètes et leur proximité du fleuve ne signifie pas qu'elles aient été irriguées ou touchées. Fond : © contributeurs d'<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> ; altitudes : Copernicus DEM via Open-Meteo.</p>
+
+    <h2 class="section"><span>Relevé de terrain</span></h2>
+    <div class="obs-terreno">
+      <figure><img src="../observatorio-mapocho/img/san-enrique.jpg" loading="lazy" alt="Le fleuve dans la vallée du piémont, entre des arbres et une berge effondrée."><figcaption class="obs-pie">Depuis le pont San Enrique, 23 décembre 2026, 10 h 30. Photo : Francisco Vergara-Perucich.</figcaption></figure>
+      <figure><img src="../observatorio-mapocho/img/agua.jpg" loading="lazy" alt="Détail de la surface de l'eau, grise, avec de l'écume sur les crêtes."><figcaption class="obs-pie">Surface de l'eau depuis le pont Padre Letelier, 23 décembre 2026, 11 h 17. Photo : Francisco Vergara-Perucich.</figcaption></figure>
+    </div>
+
+    <h2 class="section"><span>Contexte vérifié</span></h2>
+    <ul class="obs-contexto" id="obsContexto"></ul>
+
+    <h2 class="section"><span>Données et communiqués officiels</span></h2>
+    <ul class="obs-lista" id="obsDatos"></ul>
+
+    <h2 class="section"><span>Rapports horaires</span></h2>
+    <div id="obsReportes"></div>
+
+    <h2 class="section"><span>Stories Instagram</span></h2>
+    <div id="obsHistorias"></div>
+
+    <h2 class="section"><span>Lectures du CPE pour la crise</span></h2>
+    <p class="obs-vacio">Publications antérieures du CPE classées par axe thématique. Aucune ne traite spécifiquement de ce déversement ; elles offrent des cadres pour l'interpréter.</p>
+    <div class="obs-grid" id="obsPapers"></div>
+
+    <h2 class="section"><span>Toutes les entrées</span></h2>
+    <div class="obs-filtros" id="obsFiltros" role="group" aria-label="Filtrer par type"></div>
+    <ul class="obs-lista" id="obsFeed"></ul>
+    <button type="button" class="obs-mas" id="obsMas" hidden>Voir plus</button>
+
+    <p class="obs-aviso">Méthode : chaque heure, des index d'actualités (Google News) sont interrogés sur le Mapocho, Los Bronces et le ruisseau San Francisco, y compris sur des sites officiels (gob.cl, SMA, MMA, Minsal, SAG, MOP, CDE, Gouvernement de Santiago) et universitaires. Les entrées sont classées par domaine et mots-clés du titre, puis associées aux axes du CPE. Le contenu des sources n'est ni réécrit ni résumé. Les rapports et les stories ont été réalisés avec l'aide de l'intelligence artificielle pour suppléer le travail pendant les fêtes. Les titres de presse, les stories et les titres de publications restent dans leur langue d'origine. Corrections : <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
+
+    <footer class="footer">
+      <p>Centre de la Production de l'Espace — Facultad de Arquitectura, Animación, Diseño y Construcción, Universidad de Las Américas.</p>
+      <p><a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a> · <a href="https://www.instagram.com/cpe.udla" target="_blank" rel="noopener">@cpe.udla</a></p>
+    </footer>
+  </main>
+<!-- ZONA-DIALECTICA:FIN -->
+<script src="../assets/site.js"></script>
+<script src="../observatorio-mapocho/i18n/fr.js"></script>
+<script src="../observatorio-mapocho/i18n.js"></script>
+<script src="../observatorio-mapocho/observatorio.js?v=4"></script>
+<script src="../observatorio-mapocho/cartografia.js?v=4"></script>
+<script src="../observatorio-mapocho/videos.js?v=4"></script>
+<script src="../observatorio-mapocho/cintillo.js?v=4"></script>
+<script src="../terminal/terminal.js" data-servidor="https://terminal-dialectica.franciscovergarap.workers.dev" data-reiniciar="../assets/site.js" defer></script>
+</body>
+</html>

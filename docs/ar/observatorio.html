@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مرصد نهر مابوتشو — مركز إنتاج الفضاء</title>
+<meta name="description" content="سجل مفتوح للأخبار والبيانات الرسمية والتقارير والمعطيات حول الأزمة الناجمة عن تصريفات منجم لوس برونسيس في جدول سان فرانسيسكو ونهر مابوتشو، في حوار مع أبحاث CPE حول الاستخراجية وسياسات الفضاء والهشاشة الإقليمية.">
+<link rel="icon" type="image/png" href="../assets/logo-cpe-small.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="stylesheet" href="../terminal/terminal.css">
+<!-- Estética propia de esta página: la terminal dialéctica puede reescribirla. -->
+<style id="estilo-dialectico"></style>
+<link rel="stylesheet" href="../observatorio-mapocho/observatorio.css?v=4">
+</head>
+<body data-menu-open="القائمة" data-menu-close="إغلاق">
+<!-- Página generada por scripts/observatorio/idiomas.py: no editar a mano. -->
+<!-- ZONA-DIALECTICA:INICIO -->
+  <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">القائمة</button>
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html">
+      <img src="../assets/logo-cpe.png" alt="مركز إنتاج الفضاء">
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="sobre.html">عن CPE</a></li>
+        <li><a href="proyectos.html">مشاريع البحث</a></li>
+        <li><a href="publicaciones.html">المنشورات</a></li>
+        <li><a href="observatorio.html" class="active">مرصد نهر مابوتشو</a></li>
+        <li><a href="videos.html">الفيديوهات</a></li>
+        <li><a href="seminario-arquitectura-etnografia.html">ندوة العمارة والإثنوغرافيا</a></li>
+        <li><a href="../constelacion_lefebvriana.html">الثالوث</a></li>
+        <li><a href="../vectorcad/index.html">vectorCAD</a></li>
+      </ul>
+    </nav>
+    <a class="mpse-link" href="https://mpse.cl/" target="_blank" rel="noopener" title="Magíster en Prácticas Socio-Espaciales" lang="es"><img src="../assets/mpse-logo-v2.png" alt="Magíster en Prácticas Socio-Espaciales" width="640" height="278"></a>
+    <div class="side-lang">
+      <p class="side-label">اللغة</p>
+      <ul class="lang-list">
+        <li><a href="../observatorio-mapocho/index.html">ES</a></li>
+        <li><a href="../en/observatorio.html">EN</a></li>
+        <li><a href="../fr/observatorio.html">FR</a></li>
+        <li><a href="../pt/observatorio.html">PT</a></li>
+        <li><a href="../zh/observatorio.html">中文</a></li>
+        <li><a href="../ru/observatorio.html">RU</a></li>
+        <li><a href="observatorio.html" class="active">AR</a></li>
+      </ul>
+    </div>
+    <div class="side-pubs">
+      <p class="side-label">— المستودع</p>
+      <ul class="side-github">
+        <li><a href="https://github.com/cpe-udla/cpe-repositorio" target="_blank" rel="noopener">مستودع CPE على GitHub ↗</a></li>
+      </ul>
+      <ul>
+        <li><a href="publicaciones.html#pub-1-a-caring-smart-city-a-bottom-up-approach">A caring smart city: A bottom-up approach with older adults in Santiago de Chile</a></li>
+        <li><a href="publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v">Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio</a></li>
+        <li><a href="publicaciones.html#pub-3-central-bank-influence-and-housing-finan">Central bank influence and housing financialisation: an empirical analysis on the case of Chile</a></li>
+        <li><a href="publicaciones.html#pub-4-dashboards-without-dwellings-big-data-re">Dashboards Without Dwellings: Big Data, Real-Time Interfaces, and the Tokenisation of Housing in the Chilean Smart City</a></li>
+        <li><a href="publicaciones.html#pub-5-dimensions-of-surplus-value-in-construct">Dimensions of surplus value in construction: contributions to labor Economics from the real estate sector</a></li>
+        <li><a href="publicaciones.html#pub-6-excluded-before-arrival-labour-informali">Excluded Before Arrival: Labour Informality, Foreign Nationality, and Housing as a Barrier to Immigrant Integration in Chile</a></li>
+        <li><a href="publicaciones.html#pub-7-extractivism">Extractivism</a></li>
+        <li><a href="publicaciones.html#pub-8-from-survival-to-solidarity-reclaiming-s">From Survival to Solidarity: Reclaiming Santiago&#x27;s Streets and Plazas Through Food, Care, and Collective Resistance in Ollas Comunes</a></li>
+        <li><a href="publicaciones.html#pub-9-housing-policy-in-latin-america-a-system">Housing policy in Latin America: a systematic review</a></li>
+        <li><a href="publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path">Locked in extraction: unveiling the path dependence of Chile&#x27;s neoextractivist economy in a global transition era</a></li>
+        <li><a href="publicaciones.html#pub-11-memoir-carnivals-anarchitecture-and-coll">Memoir Carnivals: Anarchitecture and Collective Pedagogies from Disciplinary Borders</a></li>
+        <li><a href="publicaciones.html#pub-12-rural-gentrification-and-health-the-case">Rural gentrification and health: The case of Pucón, Chile</a></li>
+        <li><a href="publicaciones.html#pub-13-shomin-jutaku-no-kenkyu-metodo-grafico-e">Shomin Jūtaku no Kenkyū: Método gráfico e investigación empírica en la vivienda popular japonesa. Uzō Nishiyama, 1935–36</a></li>
+        <li><a href="publicaciones.html#pub-14-small-models-big-cities-a-low-cost-ai-pi">Small Models, Big Cities: A Low-Cost AI Pipeline for Urban Regulatory Document Analysis in Metropolitan Planning</a></li>
+        <li><a href="publicaciones.html#pub-15-the-vertical-ghetto-a-semiotic-analysis">The Vertical Ghetto: A Semiotic Analysis</a></li>
+        <li><a href="publicaciones.html#pub-16-unveiling-place-based-effects-at-scale-a">Unveiling Place-Based Effects at Scale: A Multiscale Geographically Weighted Regression of Food Deserts and Cardiovascular Risk in Chile</a></li>
+        <li><a href="publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi">Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Housing in Chilean Cities</a></li>
+        <li><a href="publicaciones.html#pub-18-ai-driven-deconstruction-of-urban-regula">AI-Driven Deconstruction of Urban Regulatory Frameworks: Unveiling Social Sustainability Gaps in Santiago&#x27;s Communal Zoning</a></li>
+        <li><a href="publicaciones.html#pub-19-bargaining-the-dark-side-fragmented-extr">Bargaining the dark side? Fragmented extractivist governance under hybrid political arrangements in the Chilean copper and lithium industries</a></li>
+        <li><a href="publicaciones.html#pub-20-beyond-the-drawing-ethnography-and-archi">Beyond the Drawing: Ethnography and Architecture as Contested Narratives of the Human Experience of Dwelling</a></li>
+        <li><a href="publicaciones.html#pub-21-can-public-housing-truly-be-innovative-l">Can Public Housing Truly Be Innovative? Lessons from Vienna to Reimagine the Future of Local Governance</a></li>
+        <li><a href="publicaciones.html#pub-22-contesting-the-right-to-sustainable-citi">Contesting the right to sustainable cities under neoliberalism: The case of macrocampamento Los Arenales, Chile</a></li>
+        <li><a href="publicaciones.html#pub-23-feeding-the-city-addressing-nutritional">Feeding the city: addressing nutritional inequality in Santiago&#x27;s urban planning</a></li>
+        <li><a href="publicaciones.html#pub-24-food-insecurity-and-overcrowding-the-con">Food Insecurity and Overcrowding: The Concurrence Between Two Social Determinants of Health in Urban Chilean Households</a></li>
+        <li><a href="publicaciones.html#pub-25-green-ing-extractivisms-chile-s-mining-e">Green (ing) extractivisms: Chile&#x27;s mining evolution and adaptation to the global energy transition</a></li>
+        <li><a href="publicaciones.html#pub-26-housing-affordability-in-the-united-stat">Housing Affordability in the United States: Price-to-Income Ratio by Pareto Distribution</a></li>
+        <li><a href="publicaciones.html#pub-27-la-tokenizacion-de-la-vivienda-en-chile">La tokenización de la vivienda en Chile. Especulación, ficción y desmaterialización</a></li>
+        <li><a href="publicaciones.html#pub-28-new-financial-frontiers-in-housing-innov">New financial frontiers in housing: Innovation, accessibility, and tokenization in emerging markets</a></li>
+        <li><a href="publicaciones.html#pub-29-nuevas-fronteras-de-la-investigacion-arq">Nuevas fronteras de la investigación arquitectónica: una revisión sistemática</a></li>
+        <li><a href="publicaciones.html#pub-30-pedagogical-anarchitectures-critical-pra">Pedagogical anarchitectures: critical practices and territorial contestations in the Spatial Academy of Santiago de Chile</a></li>
+        <li><a href="publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el">Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario en el gran Valparaíso, Chile</a></li>
+        <li><a href="publicaciones.html#pub-32-radical-pedagogies-for-territorial-conte">Radical pedagogies for territorial contestations</a></li>
+        <li><a href="publicaciones.html#pub-33-spatial-epidemiology-and-food-accessibil">Spatial Epidemiology and Food Accessibility in Cities</a></li>
+        <li><a href="publicaciones.html#pub-34-the-15-minute-city-and-real-estate-capit">The 15-minute city and real estate capital: contributions from Chile&#x27;s major cities</a></li>
+        <li><a href="publicaciones.html#pub-35-donde-estudian-los-mas-pequenos-desigual">¿Dónde estudian los más pequeños? Desigualdad espacial en la oferta de educación preescolar en el Área Metropolitana de Santiago, Chile</a></li>
+        <li><a href="publicaciones.html#pub-36-financiarizacion-o-financierizacion-prec">¿Financiarización o financierización? Precisiones etimológicas para un concepto crítico en la literatura de estudios urbanos en Hispanoamérica</a></li>
+        <li><a href="publicaciones.html#pub-37-culturality-index-of-chile-a-methodologi">Culturality index of Chile: A methodological approach to cultural materialism</a></li>
+        <li><a href="publicaciones.html#pub-38-desiertos-alimentarios-y-enfermedades-ca">DESIERTOS ALIMENTARIOS Y ENFERMEDADES CARDIOVASCULARES: ANÁLISIS EPIDEMIOLÓGICO ESPACIAL EN LA REGIÓN METROPOLITANA DE SANTIAGO</a></li>
+        <li><a href="publicaciones.html#pub-39-does-land-price-affect-housing-prices-ev">Does land price affect housing prices? Evidence from Santiago, Chile 2008–2019.</a></li>
+        <li><a href="publicaciones.html#pub-40-el-capital-en-la-era-del-antropoceno-una">El capital en la era del Antropoceno. Una llamada a liberar la imaginación para cambiar el sistema y frenar el cambio climático, de Kohei Saito</a></li>
+        <li><a href="publicaciones.html#pub-41-exploring-the-contradiction-in-the-ethos">Exploring the contradiction in the ethos of urban practitioners under neoliberalism: A case study of housing production in Chile</a></li>
+        <li><a href="publicaciones.html#pub-42-inflacion-en-desarrollo-inmobiliario-un">Inflación en desarrollo inmobiliario: un análisis por serie de tiempo sobre variables incidentales sobre los costos edificatorios en Chile</a></li>
+        <li><a href="publicaciones.html#pub-43-learning-by-failing-better-coproducing-c">Learning by failing better: Coproducing creativity in the informal city of Los Arenales, Chile</a></li>
+        <li><a href="publicaciones.html#pub-44-lefebvre-revisitado-capitalismo-vida-cot">Lefebvre revisitado: capitalismo, vida cotidiana y el derecho a la ciudad</a></li>
+        <li><a href="publicaciones.html#pub-45-los-arenales-hacia-el-derecho-a-la-ciuda">Los Arenales: hacia el derecho a la ciudad</a></li>
+        <li><a href="publicaciones.html#pub-46-mapping-nutritional-inequality-a-primary">Mapping nutritional inequality: a primary socio-spatial analysis of food deserts in Santiago de Chile</a></li>
+        <li><a href="publicaciones.html#pub-47-neoliberal-urbanism-in-chile-a-review">Neoliberal Urbanism in Chile: A Review</a></li>
+        <li><a href="publicaciones.html#pub-48-rasse-alejandra-y-trebilcock-maria-paz-2">Rasse, Alejandra y Trebilcock, María Paz (2022). Sabatini</a></li>
+        <li><a href="publicaciones.html#pub-49-socio-spatial-analysis-of-migrant-school">Socio-spatial analysis of migrant school students according to Bourdieu&#x27;s capitals in Santiago de Chile (2017–2020)</a></li>
+        <li><a href="publicaciones.html#pub-50-the-spatial-impact-of-crowds-in-the-chil">The Spatial Impact of Crowds in the Chilean Social Explosion: A Case Study of Postpolitical Democracy</a></li>
+        <li><a href="publicaciones.html#pub-51-urban-food-deserts-and-cardiovascular-he">Urban food deserts and cardiovascular health: Evaluating the impact of nutritional inequities on elderly populations in Santiago</a></li>
+      </ul>
+    </div>
+    <div class="side-meta">
+      <ul class="side-links">
+        <li><a href="mailto:jvergara@udla.cl">اتصل بنا</a></li>
+        <li><a href="https://www.instagram.com/cpe.udla" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+      <div class="udla-logos">
+        <a href="https://arquitectura.udla.cl/" target="_blank" rel="noopener"><img src="../assets/udla-facultad.png" alt="Facultad de Arquitectura, Animación, Diseño y Construcción UDLA"></a>
+        <a href="https://www.udla.cl/" target="_blank" rel="noopener"><img src="../assets/udla-logo.png" alt="Universidad de Las Américas"></a>
+      </div>
+    </div>
+    </aside>
+  <main class="main">
+    <section class="cintillo" id="cintillo" aria-label="اقتباسات من أبحاث منشورة لمركز CPE" hidden>
+      <div class="cintillo-barra">
+        <span>أبحاث CPE</span>
+        <span><button type="button" data-pausa aria-pressed="false">إيقاف مؤقت</button><button type="button" data-siguiente>التالي</button></span>
+      </div>
+      <div class="cintillo-ventana"></div>
+    </section>
+    <figure class="obs-portada">
+      <img src="../observatorio-mapocho/img/padre-letelier.jpg" width="2200" height="1467" style="display:block;width:100%;height:min(68vh,620px);object-fit:cover;object-position:center 60%" alt="نهر مابوتشو بمياه بلون القهوة يجري بين جدران خرسانية تغطيها رسوم الغرافيتي، وفي الخلفية مبانٍ من بروفيدنسيا وتل سان كريستوبال.">
+      <div class="titulo">
+        <p class="kicker">المرصد · مركز إنتاج الفضاء · UDLA</p>
+        <h1>مرصد نهر مابوتشو</h1>
+      </div>
+    </figure>
+    <p class="obs-pie">نهر مابوتشو من جسر بادري ليتيلير، 23 ديسمبر 2026، الساعة 11:13. تصوير: Francisco Vergara-Perucich. لا يكفي لون الماء وحده لاستنتاج تركيبه.</p>
+
+    <section class="hero">
+      <p class="sub">سجل مفتوح للأخبار والبيانات الرسمية والتقارير والمعطيات حول الأزمة الناجمة عن تصريفات منجم لوس برونسيس في جدول سان فرانسيسكو ونهر مابوتشو، في حوار مع أبحاث CPE حول الاستخراجية وسياسات الفضاء والهشاشة الإقليمية.</p>
+      <div class="obs-status" aria-live="polite">
+        <span>آخر تحقق: <strong id="obsUltima">—</strong></span>
+        <span>المدخلات المسجلة: <strong id="obsTotal">—</strong></span>
+        <span>الجديد في آخر تحقق: <strong id="obsNuevos">—</strong></span>
+        <span>يُحدَّث كل ساعة · القصص كل 3 ساعات</span>
+      </div>
+      <p class="obs-aviso">خلال أيام العطل يُحدَّث هذا المرصد تلقائيًا بمساعدة الذكاء الاصطناعي لتعويض عمل الفريق. تنقل كل مادة العنوان كما نشره مصدره الأصلي مع رابط إليه: تحقق دائمًا من المصدر. في حالات الطوارئ اتبع تعليمات السلطات الصحية.</p>
+    </section>
+
+    <h2 class="section"><span>خرائط تحليلية: من نفق أورتيغا إلى نهر مايبو</span></h2>
+    <p class="sub">مسار المياه من الجبال، وعينات المنغنيز، والبلديات التي تعبرها، والأراضي الزراعية القريبة. المس نقطة أو بلدية لعرض بطاقتها.</p>
+    <div class="carto-barra">
+      <button type="button" data-vista="cuenca">الحوض كله</button>
+      <button type="button" data-vista="cordillera">الجبال</button>
+      <button type="button" data-vista="ciudad">المدينة</button>
+      <button type="button" data-vista="abajo">أسفل المجرى</button>
+      <button type="button" id="cartoMas" aria-label="تكبير">+</button>
+      <button type="button" id="cartoMenos" aria-label="تصغير">−</button>
+      <label>تظليل البلديات حسب
+        <select id="cartoModo">
+          <option value="ninguno">لا شيء</option>
+          <option value="titulares">العناوين التي تذكرها</option>
+          <option value="agro">الأراضي الزراعية قرب النهر</option>
+        </select>
+      </label>
+      <label><input type="checkbox" id="cartoAgro" checked> الأراضي الزراعية</label>
+    </div>
+    <div class="carto-marco">
+      <svg id="cartoMapa" role="group" aria-label="خريطة تفاعلية لحوض مابوتشو"></svg>
+      <div id="cartoFicha" aria-live="polite"><h3>البطاقة</h3><p>اختر محطة أو بلدية أو صورة على الخريطة.</p></div>
+    </div>
+    <div class="carto-leyenda">
+      <span><i style="background:#2a78d6;height:4px"></i>النهر ومسار المياه</span>
+      <span><i style="background:#eda100;opacity:.6"></i>أراضٍ زراعية على بُعد أقل من كيلومترين</span>
+      <span><i style="background:#b8461a;border-radius:50%"></i>محطة أخذ العينات (الأكبر والأغمق: منغنيز أكثر)</span>
+      <span>▲ منجم لوس برونسيس</span>
+      <span><i style="background:#2a78d6"></i>محطة مياه الشرب</span>
+      <span><i style="background:#0b0b0b"></i>صورة ميدانية</span>
+    </div>
+    <p class="obs-pie" id="cartoEscala"></p>
+
+    <h3 class="carto-sub">مقطع المسار: الارتفاع والمحطات</h3>
+    <div id="cartoPerfil"></div>
+
+    <h3 class="carto-sub">المنغنيز الكلي حسب المحطة، 3 ديسمبر 2026 (ملغ/ل)</h3>
+    <div id="cartoMn"></div>
+    <details class="carto-tabla"><summary>عرض جدول القيم</summary>
+      <table><thead><tr><th>الرمز</th><th>الموقع</th><th>المنغنيز الكلي (ملغ/ل)</th><th>المنغنيز المذاب (ملغ/ل)</th><th>pH</th></tr></thead><tbody id="cartoTabla"></tbody></table>
+    </details>
+    <p class="obs-aviso">كيف تُقرأ: هذه عينات ليوم واحد أبلغ عنها مشغّل المنجم (<a href="https://snifa.sma.gob.cl/General/Descargar/2071300009351" target="_blank" rel="noopener">تقرير 3 ديسمبر في SNIFA ↗</a>) ونقلها CPE، وليست قياسات حالية. التراكيز ليست أحمالًا لغياب معدل التدفق. يحدد المعيار التشيلي للري (NCh 1333) قيمة 0.2 ملغ/ل من المنغنيز مرجعًا. بيانات الأراضي الزراعية من OpenStreetMap وقد تكون ناقصة، وقربها من النهر لا يعني أنها رُويت منه أو تضررت. الخريطة الأساس: © مساهمو <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>؛ الارتفاعات: Copernicus DEM عبر Open-Meteo.</p>
+
+    <h2 class="section"><span>توثيق ميداني</span></h2>
+    <div class="obs-terreno">
+      <figure><img src="../observatorio-mapocho/img/san-enrique.jpg" loading="lazy" alt="النهر في وادي السفوح بين الأشجار وضفة منهارة."><figcaption class="obs-pie">من جسر سان إنريكي، 23 ديسمبر 2026، الساعة 10:30. تصوير: Francisco Vergara-Perucich.</figcaption></figure>
+      <figure><img src="../observatorio-mapocho/img/agua.jpg" loading="lazy" alt="تفصيل لسطح الماء الرمادي مع رغوة على قمم الموج."><figcaption class="obs-pie">سطح الماء من جسر بادري ليتيلير، 23 ديسمبر 2026، الساعة 11:17. تصوير: Francisco Vergara-Perucich.</figcaption></figure>
+    </div>
+
+    <h2 class="section"><span>سياق موثَّق</span></h2>
+    <ul class="obs-contexto" id="obsContexto"></ul>
+
+    <h2 class="section"><span>معطيات وبيانات رسمية</span></h2>
+    <ul class="obs-lista" id="obsDatos"></ul>
+
+    <h2 class="section"><span>تقارير كل ساعة</span></h2>
+    <div id="obsReportes"></div>
+
+    <h2 class="section"><span>قصص إنستغرام</span></h2>
+    <div id="obsHistorias"></div>
+
+    <h2 class="section"><span>قراءات CPE حول الأزمة</span></h2>
+    <p class="obs-vacio">منشورات سابقة لـ CPE مصنفة حسب المحاور. لا يتناول أي منها هذا التسرب تحديدًا، لكنها تقدم أطرًا لتفسيره.</p>
+    <div class="obs-grid" id="obsPapers"></div>
+
+    <h2 class="section"><span>جميع المدخلات</span></h2>
+    <div class="obs-filtros" id="obsFiltros" role="group" aria-label="التصفية حسب النوع"></div>
+    <ul class="obs-lista" id="obsFeed"></ul>
+    <button type="button" class="obs-mas" id="obsMas" hidden>عرض المزيد</button>
+
+    <p class="obs-aviso">المنهجية: تُستعلم كل ساعة فهارس الأخبار (Google News) عن نهر مابوتشو ولوس برونسيس وجدول سان فرانسيسكو، بما في ذلك عمليات بحث محصورة في المواقع الرسمية (gob.cl وSMA وMMA وMinsal وSAG وMOP وCDE وحكومة سانتياغو) والجامعات. تُصنَّف المواد حسب النطاق وكلمات العنوان وتُربط بمحاور CPE. لا يُعاد كتابة محتوى المصادر ولا تلخيصه. أُعدّت التقارير والقصص بمساعدة الذكاء الاصطناعي خلال أيام العطل. تبقى عناوين الأخبار والقصص وعناوين المنشورات بلغتها الأصلية. للتصويبات: <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
+
+    <footer class="footer">
+      <p>مركز إنتاج الفضاء — Facultad de Arquitectura, Animación, Diseño y Construcción, Universidad de Las Américas.</p>
+      <p><a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a> · <a href="https://www.instagram.com/cpe.udla" target="_blank" rel="noopener">@cpe.udla</a></p>
+    </footer>
+  </main>
+<!-- ZONA-DIALECTICA:FIN -->
+<script src="../assets/site.js"></script>
+<script src="../observatorio-mapocho/i18n/ar.js"></script>
+<script src="../observatorio-mapocho/i18n.js"></script>
+<script src="../observatorio-mapocho/observatorio.js?v=4"></script>
+<script src="../observatorio-mapocho/cartografia.js?v=4"></script>
+<script src="../observatorio-mapocho/videos.js?v=4"></script>
+<script src="../observatorio-mapocho/cintillo.js?v=4"></script>
+<script src="../terminal/terminal.js" data-servidor="https://terminal-dialectica.franciscovergarap.workers.dev" data-reiniciar="../assets/site.js" defer></script>
+</body>
+</html>

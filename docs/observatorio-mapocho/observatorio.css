@@ -96,3 +96,6 @@
 .cintillo.quieto .cintillo-linea{display:block;white-space:normal;padding:10px clamp(16px,3vw,32px)}
 .cintillo.quieto .cintillo-fuente{display:block;margin:8px 0 0}
 @media (max-width:860px){.cintillo{margin:-36px -20px 22px}}
+
+/* Mapa, perfil y barras mantienen su orientación en árabe */
+html[dir="rtl"] #cartoMapa,html[dir="rtl"] #cartoPerfil,html[dir="rtl"] .mn-pista{direction:ltr}
