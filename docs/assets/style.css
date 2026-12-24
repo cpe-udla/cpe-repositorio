@@ -41,6 +41,10 @@ a{color:var(--ink)}
   background:var(--ink);color:var(--paper);outline:none;
 }
 
+/* Magíster en Prácticas Socio-Espaciales */
+.mpse-link{display:block;flex:none}
+.mpse-link img{width:100%;max-width:210px;height:auto}
+
 /* listado infinito de publicaciones */
 .side-pubs{border-top:1px solid var(--line);padding-top:18px}
 .side-label{
@@ -278,6 +282,7 @@ html[dir="rtl"] .side-lang{right:auto;left:14px}
     padding:20px 20px 18px;gap:20px;
   }
   .brand img{max-width:170px}
+  .mpse-link img{max-width:170px}
   .nav,.side-pubs,.side-meta{display:none}
   body.menu-open .nav{display:block}
   body.menu-open .side-pubs{display:block;max-height:50vh;overflow-y:auto}
