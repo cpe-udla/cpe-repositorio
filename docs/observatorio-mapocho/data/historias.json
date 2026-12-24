@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-24T1307",
+   "generado": "2026-12-24T16:07:21.631878+00:00",
+   "novedades": 24,
+   "slides": [
+    "historias/2026-12-24T1307/slide-1.jpg",
+    "historias/2026-12-24T1307/slide-2.jpg",
+    "historias/2026-12-24T1307/slide-3.jpg",
+    "historias/2026-12-24T1307/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Contingencia ambiental en el río Mapocho",
+     "medio": "MMA – Ministerio del Medio Ambiente",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTJpZUYyUjlPTXdtTk5QazFsTkxmRHdVNkk1SEFoZ0tDSU9UZ2pqdjZnbGVfa3RsVm96c0NpX09DN1JjRDdUQ3B6M0J1UGMtY3dxQ1RWT3BIYXdwZnpYZ1pOb1QzTUh3eEc1QUNqN1IyOEZiRkVVMmJhYlc3aDkycTdZdGJyM1FWbGlVV3VuVmZhNHYyNTVwRmljZXV3c0JEQTdUVEFFSm5kalFyTFJ6eEdQZ3ZBSmE2cVFUMGRzMWRHUXBQZG9kNnBfT19rQlBMWnd6TDl2V0lnQWJPM0x2bk54S1pwXzhC?oc=5"
+    },
+    {
+     "titulo": "Anglo American admite que estima las descargas al estero San Francisco sin mediciones directas",
+     "medio": "El Desconcierto",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZzhMVkJMX2NnVVFQdWFoaENzUGxGUmFLSXBLTmtGdmw5U1JrNGtNdjg1bWRZRlZaRTkzQXc4YlhiZ29fY2I0R29VemFLVUlCU2NMcXBpZEhaRml6NHdKSm11QXZXYzhwVG5GMG9OMTRlYmhpelJCU0JRLXpPRlZ0SXRDTUs5Z2VoUkRTb0YxWGxNLTFMd1NvY1pLa1p1UlNYNEtDYlFhY25ucGUzWGs0UV9ncXNJandLY3FFa1JMRWIzLVZCV1E5S1pUaHV6YzNkcXQ0RDdKTQ?oc=5"
+    },
+    {
+     "titulo": "Mapocho supera 16 veces el límite de manganeso para riego: los resultados del ensayo de Buenos Días a Todos",
+     "medio": "TVN",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVJJTDBBR0tvLVZoRnJJRkswdjduRG5oWDNSN3J5Q21lZGh3Mm9iUmFpZ2hvNWVsQ19XejBuc19KN0ZjbWRsaWRwUW9IaGlJOHZab0ZEZFNWZVAzeEd5RUdwejBWczVCcmxZdWdnazZrTTBMaGE3SExFcURHWVlDa1VSTXFRakttWktQWnlMdl9GWDcyVFpTS2kxT0VOOWJxQkhuXzJueTlaSlJFODJTWWQ0eUNrN05LTnh2aVhYTHFUVWV0bXpReDhhaG0?oc=5"
+    },
+    {
+     "titulo": "Manifestaciones por crisis ambiental del Mapocho llegan a casa del ministro Quiroz: Gobierno confirma un detenido",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONHA5QUJuMmlUUjdPcldGbW5GNHlBUUhmZFhXcmhITk5zOWN6M2M1MzM1VTRpTnByem9ZeHI2SXlyVnhmUlhMRlhSdlNhenZuSW5jUjdmZVp6blBRRjN4YzVxWDdtczVoSndUcWJob1U1VmMxN2F2QTR3UEZJNlpYVC1oeXo2dVRvOVU0cDJQTy04SnhmQU1NQk1tYU9XQ1ZtTDZXS0lIRmNWTWgzZzQwNDBwd0RoR25jTGxieVdqUDZIUGl0aVpnWjR4QkdHODBadjlYdHZ0aTBCVkdrTDY2QS1R?oc=5"
+    },
+    {
+     "titulo": "Desastre en el Río Mapocho: U. de Chile pone sus capacidades científicas y técnicas al servicio del país",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPck5qaU4wbXVwcExrZnNGOVFQYmkwbnp5SWtmemVLUmJQSHM4a1U1UlRuOUM0WnM2LTYyZG1pcGFrZDZvTGtpRWZuYkZ2T0k0THFvV21CdUEzdmRGZjBxNkUxMC1wanF3ZjN1SExYbVZKdDY3OVdpcndobVNiUU1abzJOWmlQT2NTeFdJT2dGTmNGSnVocDJVcjg1cmtOWWVhal9jRHU2V2Z5ck5XZGJhdV9jT0IwSlZURDJrUWFuRjE1N3BxcG1BOGVKT1lYVDMtenFJSw?oc=5"
+    },
+    {
+     "titulo": "Los Bronces: los hallazgos del tribunal ambiental en visita",
+     "medio": "Ex-ante",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvLTl0TTBTQW43LU5rc29Ta2dHZFBzeXN1eTlyVnprSkQtWVg1QXg2TEpteVNMc0haNHhCbmNsTnNQbE03RGhJX2VzcktYbFJmZmNzVjBaYUZQMFpRblJNekIxOHZzU0hvTHNlQVpwS3lsbmNMQ0V1X2pIVlFleDg?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "El capital en la era del Antropoceno. Una llamada a liberar la imaginación para cambiar el sistema",
+    "revista": "AIBR: Revista de Antropología Iberoamericana (2024)",
+    "url": "../publicaciones.html#pub-40-el-capital-en-la-era-del-antropoceno-una",
+    "externo": "https://doi.org/10.46661/rec.10326"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-24T1105",
    "generado": "2026-12-24T14:05:19.252135+00:00",
    "novedades": 13,
