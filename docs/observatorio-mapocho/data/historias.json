@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-24T1802",
+   "generado": "2026-12-24T21:02:53.521506+00:00",
+   "novedades": 6,
+   "slides": [
+    "historias/2026-12-24T1802/slide-1.jpg",
+    "historias/2026-12-24T1802/slide-2.jpg",
+    "historias/2026-12-24T1802/slide-3.jpg",
+    "historias/2026-12-24T1802/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Denuncias fauna silvestre que presenta signos de afectación por contaminación río Mapocho",
+     "medio": "Home | SAG",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ0dLVEI4Ul8tWi1ZOC1Oc0dwbkNMUmJQUDl3OGJhN09oU1p6bTNzSUFZY0t1X3ZZNGdmMENZeFR2Z2dINk1lUV9DTnlVOThrMmpVaVJnOU5OdmUxVGlLVk1LalRJN1g3TWpMM2RmX0FjQk9qMVg2cnpaRndrSFQwLVVnYjBqU1JEdlNFRnFzb3k4NmZ3YzhmNWRjamxhU0VVTUVTSjFfWkZoM21mZGZ3S2xKYTJENWJIWVUxODZ3?oc=5"
+    },
+    {
+     "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
+     "medio": "Ministerio de Salud de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS3ZQN2l2T05VeVd6OUNzYzJ0bXMxTDRJbklHYzJCeUpxU0JqY2laWDFuWU9Yd3F2RzlsQnNRX1duMFFYUGZRMDNhQ1BTLXZka0NoQnNvOU5OS0JqTnFVSEEwOF9IS3NjeUxIOWpyTU01V3M0Q3ZZOHdPekZhN3J4M24tVm42T3lCc2NXQWpaWVpXZXR5dHV1cDktNk4zdHp2X0xmQVQzellmV1lpVEI3UXhMWExPSjBiMFV2YmQyMGpsakkwV3A4ZnpNNlV0bFRRNTdrbjdhMUVNZGFGQk0zWThaTEFNRGNpVm1Sb19WZ21Rdw?oc=5"
+    },
+    {
+     "titulo": "Crisis ambiental en el río Mapocho",
+     "medio": "Facultad de Derecho - Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeFJyOUtjUEpPVmxaUndiRllKVGNoSmxKZVBjcG1qb1RoQjJUZ19KOE1aaVlSNG1yWVR1bnhnbHF5NVlzalRlNE9fOTFxc3MxSHU2RjJvYXlUZ1RCU05mR3BfaTNZZ1FOM05JRmZVY1JhYnVjQ0xzS08tYWdUNnYtNA?oc=5"
+    },
+    {
+     "titulo": "Mapa interactivo muestra como se dispersa el manganeso en el río Mapocho por derrame de Los Bronces",
+     "medio": "elciudadano.com",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ01aRlE5RXZCcUROVF9UYUxiLXMwbGdUT3hRcUQtQkRCRUpMSnVXbjNwNW9PWG9JYlVpUFRsZUtwTGNUUU1TaFJJYUpfUmwyNFB5OHJWY29ZeUJVVnByRVdqSEVZR2VqaUgwREFTS0Mzb2VtVldfZFNpcl9kV1VMR2lNMFVya04xOW0yX3hJTkZzT3hDWEJGQnpSOE05MkFSSk45Y3JuaVNydDB3a29pY2tSREpxeWgxaWVVSDVJS3RhSk94RWJqTVJkQ19NeThmMmRJLTZmQQ?oc=5"
+    },
+    {
+     "titulo": "Derrame minero en el río Mapocho, Chile: expertos advierten efectos \"irreparables\" y a largo plazo",
+     "medio": "Mongabay",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUC12T21JUFVtNDRxSHZVU0tUcnBENGFneUdjUVJFbjA3eEhPb0k3RlljSGRfeS1IX3NTUkVvRnB6RWk3aGhWZllnc3dIUjdkQjIzQjFNUllQdGtGQk5wQTdTdXI2eXBVV08zNENLbElRVkNub1ZseVpEdG9WZnRaR1NEVHJIWk9ZeDR2VzRiaFNoWVdjRlg3b09PRzl1M1Z6V2ZkNUFVOWx6bWZzMkVmU1pULTB0OVJUaGlUMG9BN0pxNWxKSkE?oc=5"
+    },
+    {
+     "titulo": "Gobierno pide no comercializar lechugas regadas por el río Mapocho: contienen cobre por sobre lo esperado",
+     "medio": "La Hora",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQ3FTYW1Zb2Noc1VEMjliOTNmeEJXejNNWW9GcWtnUS1PaU91VkUxTWhra3JoSFlKTmNSNmZqTUhMbjlFX1pGbENvbnc0eGZ2Q0l5VG9iVTRSVjh1ODJmdkNNSFZmc0xraGNBeEx3aXB5QTM2TlNJem9rVzhfTGZQdjdacFhMWDBXUDl6N1FkZ2NNZFFYajVndl9ZSDVEZXVZbDBIZmdyZmt1WHR2YzBYV0tqQ29Kdm1zbV9Dc3hZcXVPOUFJX0o1THlWcW1PemdIMUxCaF9QMW1vdw?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Extractivism",
+    "revista": "Climate and Development (2026)",
+    "url": "../publicaciones.html#pub-7-extractivism",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-24T1553",
    "generado": "2026-12-24T18:53:39.609107+00:00",
    "novedades": 27,

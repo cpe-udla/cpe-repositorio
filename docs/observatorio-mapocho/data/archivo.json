@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T21:00:42.252003+00:00",
+ "actualizado": "2026-12-24T21:02:53.521506+00:00",
  "items": [
   {
    "id": "cc7d7a1b0e90",
@@ -46,6 +46,19 @@
    "tipo": "Comunicado oficial",
    "ejes": [],
    "visto": "2026-12-24T18:53:39.609107+00:00"
+  },
+  {
+   "id": "1dc30e80a9d2",
+   "titulo": "Derrame minero en el río Mapocho, Chile: expertos advierten efectos \"irreparables\" y a largo plazo",
+   "medio": "Mongabay",
+   "dominio": "es.mongabay.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUC12T21JUFVtNDRxSHZVU0tUcnBENGFneUdjUVJFbjA3eEhPb0k3RlljSGRfeS1IX3NTUkVvRnB6RWk3aGhWZllnc3dIUjdkQjIzQjFNUllQdGtGQk5wQTdTdXI2eXBVV08zNENLbElRVkNub1ZseVpEdG9WZnRaR1NEVHJIWk9ZeDR2VzRiaFNoWVdjRlg3b09PRzl1M1Z6V2ZkNUFVOWx6bWZzMkVmU1pULTB0OVJUaGlUMG9BN0pxNWxKSkE?oc=5",
+   "fecha": "2026-12-24T18:15:18+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T21:02:53.521506+00:00"
   },
   {
    "id": "0a2dc7ef6bd9",
@@ -721,6 +734,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "c320dc83f3ca",
+   "titulo": "Desde 2007, Anglo American debía cambiar tubería que apareció tapada durante derrame: agua limpia corrió a botadero con ácido",
+   "medio": "Interferencia",
+   "dominio": "interferencia.cl",
+   "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/desde-2007-anglo-american-debia-cambiar-tuberia-que-aparecio-tapada-durante-derrame-agua%22%3EDesde%202007%2C%20Anglo%20American%20deb%C3%ADa%20cambiar%20tuber%C3%ADa%20que%20apareci%C3%B3%20tapada%20durante%20derrame%3A%20agua%20limpia%20corri%C3%B3%20a%20botadero%20con%20%C3%A1cido%3C/a%3E",
+   "fecha": "2026-12-24T09:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T21:02:53.521506+00:00"
   },
   {
    "id": "adaabbff6ec7",
@@ -1432,6 +1458,19 @@
     "politicas"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "6e8a65a2c9a1",
+   "titulo": "Desde 1999 Los Bronces debía tener generadores que se encendieran solos ante un corte de luz: la crisis del Mapocho empezó con uno",
+   "medio": "Interferencia",
+   "dominio": "interferencia.cl",
+   "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/desde-1999-los-bronces-debia-tener-generadores-que-se-encendieran-solos-ante-un-corte-de%22%3EDesde%201999%20Los%20Bronces%20deb%C3%ADa%20tener%20generadores%20que%20se%20encendieran%20solos%20ante%20un%20corte%20de%20luz%3A%20la%20crisis%20del%20Mapocho%20empez%C3%B3%20con%20uno%3C/a%3E",
+   "fecha": "2026-12-23T15:54:50+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T21:02:53.521506+00:00"
   },
   {
    "id": "7f5504068289",
@@ -3241,6 +3280,19 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "a0f6ebe0f517",
+   "titulo": "Más allá de Los Bronces: Los otros incidentes medioambientales que han involucrado a Anglo American",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd3NzZUpyTTl3UFZNT3B4Qk9GN19KMzdkTGdmSmlSc21vMlhLSV8ydVhEQ0hOZGhWYzZ6SWFqOE1BLTZqakdUNjBJaXB1SUN0Q19oSFI0WmkwNGFUQU1pMmdibFJpc0NQS1JxajlqaHIwOGhpM0tZVmp4cnJGNjBZYjJMSTM2R18zaG9rcFMwT2lrTHFqZjVraWw5TEFPRFpLRGJSYU9UdXYzUFctaWpqdEE3S2E4Zw?oc=5",
+   "fecha": "2026-12-22T01:45:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T21:02:53.521506+00:00"
   },
   {
    "id": "2f9adeb4e9a7",
