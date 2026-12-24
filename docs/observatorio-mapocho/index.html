@@ -10,11 +10,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css">
 <link rel="stylesheet" href="../terminal/terminal.css">
 <!-- Estética propia de esta página: la terminal dialéctica puede reescribirla. -->
 <style id="estilo-dialectico"></style>
-<link rel="stylesheet" href="observatorio.css?v=2">
+<link rel="stylesheet" href="observatorio.css?v=3">
 </head>
 <body data-menu-open="Menú" data-menu-close="Cerrar">
 <!-- Todo lo que está entre estos marcadores puede ser transformado desde la terminal dialéctica, sin borrar información. -->
@@ -121,6 +122,13 @@
     </div>
   </aside>
   <main class="main">
+    <section class="cintillo" id="cintillo" aria-label="Citas de investigaciones publicadas por el CPE" hidden>
+      <div class="cintillo-barra">
+        <span>Investigación CPE</span>
+        <span><button type="button" data-pausa aria-pressed="false">Pausar</button><button type="button" data-siguiente>Siguiente</button></span>
+      </div>
+      <div class="cintillo-ventana"></div>
+    </section>
     <figure class="obs-portada">
       <img src="img/padre-letelier.jpg" width="2200" height="1467" style="display:block;width:100%;height:min(68vh,620px);object-fit:cover;object-position:center 60%" alt="El río Mapocho, de agua color café, corre entre muros de hormigón con grafitis; al fondo, edificios de Providencia y el cerro San Cristóbal.">
       <div class="titulo">
@@ -226,6 +234,7 @@
 <script src="observatorio.js"></script>
 <script src="cartografia.js?v=2"></script>
 <script src="videos.js"></script>
+<script src="cintillo.js"></script>
 <script src="../terminal/terminal.js" data-servidor="https://terminal-dialectica.franciscovergarap.workers.dev" data-reiniciar="../assets/site.js" defer></script>
 </body>
 </html>

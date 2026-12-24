@@ -82,3 +82,17 @@
 .obs-terreno img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
 @media (max-width:900px){.carto-marco{grid-template-columns:1fr}#cartoMapa{height:420px}}
 @media (max-width:700px){.obs-terreno{grid-template-columns:1fr}.mn-fila{grid-template-columns:110px 1fr 46px}}
+
+/* Encabezado rotativo de citas */
+.cintillo{background:#2b2b2b;color:#f4f4f4;margin:-56px calc(-1 * clamp(24px,5vw,72px)) 28px;padding:12px 0 8px}
+.cintillo[hidden]{display:none}
+.cintillo-barra{display:flex;flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:12px;padding:0 clamp(16px,3vw,32px);font:500 .7rem/1.4 "IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;text-transform:uppercase;letter-spacing:.14em;color:#bdbdbd}
+.cintillo-barra button{font:inherit;text-transform:uppercase;letter-spacing:.1em;background:none;color:#f4f4f4;border:1px solid #777;padding:3px 9px;cursor:pointer;margin-left:6px}
+.cintillo-barra button[hidden]{display:none}
+.cintillo-ventana{overflow:hidden;position:relative;min-height:3.2rem}
+.cintillo-linea{display:inline-block;white-space:nowrap;margin:0;padding:10px 0;font:500 clamp(1.15rem,2.4vw,1.75rem)/1.4 "IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;will-change:transform}
+.cintillo-fuente{margin-left:1.2em;font-size:.6em;font-weight:400;color:#c9c9c9;text-decoration:underline;text-underline-offset:3px}
+.cintillo-fuente:hover,.cintillo-fuente:focus{color:#fff}
+.cintillo.quieto .cintillo-linea{display:block;white-space:normal;padding:10px clamp(16px,3vw,32px)}
+.cintillo.quieto .cintillo-fuente{display:block;margin:8px 0 0}
+@media (max-width:860px){.cintillo{margin:-36px -20px 22px}}
