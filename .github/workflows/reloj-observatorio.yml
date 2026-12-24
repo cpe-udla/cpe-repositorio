@@ -1,0 +1,58 @@
+name: Reloj del observatorio
+
+# La programación "schedule" de GitHub no se está ejecutando en este repositorio.
+# Este reloj espera la próxima hora, lanza la actualización y se vuelve a lanzar.
+# Para DETENERLO: Actions → Reloj del observatorio → menú "…" → Disable workflow.
+# Para REINICIARLO si se corta: Actions → Reloj del observatorio → Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      minutos:
+        description: "Minutos hasta la primera actualización (vacío: próxima hora en punto y 5)"
+        required: false
+        default: ""
+  schedule:
+    - cron: "47 * * * *" # respaldo: reinicia el reloj si alguna vez GitHub lo ejecuta
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: reloj-observatorio
+  cancel-in-progress: false
+
+jobs:
+  esperar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - name: Esperar
+        env:
+          MINUTOS: ${{ github.event.inputs.minutos }}
+        run: |
+          if [[ "$MINUTOS" =~ ^[0-9]{1,2}$ ]]; then
+            S=$((10#$MINUTOS * 60))
+          else
+            S=$(( 3600 - ($(date +%s) - 300) % 3600 ))
+            [ "$S" -lt 600 ] && S=$((S + 3600))
+          fi
+          echo "Próxima actualización en $S segundos"
+          sleep "$S"
+
+      - name: Lanzar la actualización y el siguiente turno
+        if: always() && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          lanzar() {
+            for i in 1 2 3 4 5; do
+              gh workflow run "$1" --repo "$GITHUB_REPOSITORY" --ref main && return 0
+              sleep 30
+            done
+            return 1
+          }
+          r=0
+          lanzar observatorio-mapocho.yml || r=1
+          lanzar reloj-observatorio.yml || r=1
+          exit $r
