@@ -1,6 +1,47 @@
 {
- "actualizado": "2026-12-24T16:07:21.631878+00:00",
+ "actualizado": "2026-12-24T16:39:20.814939+00:00",
  "items": [
+  {
+   "id": "06c50f86fa67",
+   "titulo": "Alerta por lechugas posiblemente contaminadas por el Mapocho: Ministra de Salud hizo urgente llamado",
+   "medio": "La Cuarta",
+   "dominio": "lacuarta.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaktVWjBfUXdReS1zZjhJeC0zekdUWDI0dWt3RXdUR0dxMmh2c0FYR1VBX3JITU5JSnhfdlVSMlhIdlE1QXdCT1JiQjB3ekN0MDBHak5zSXZ5Nm45TzFpend2ZUFTbk5BUUZQa1JUUHBPZHNTcWZFWGRtM0NlRDB2eW04VzlEM0UzZ3V1NGJ6ek5PLTR4UEpsd0FuNllkRlpsOHRZWUlFTGpLdjdPX0RPem43azJsUkp5anpzMUxETFdzRm93S2tObFJ5eHZTVGZ3dXdCZENB0gH3AUFVX3lxTFBQOTdQVFNNdzdJS01RTVhDMVpUakJjekdBSW1SYWllOFpuTmhUTVdiUDVOWEstYU0ydFlxY3FLd2lacUNCbF9qZUFXRDR1cDhxNjlSY0U1X25Kc3dhQnZBTDJXQjJ0aFYxQXE3bzlQSmZVMzJQMVVabVZ3Z0Zyb01iQTFwSEY1a2QtQ1N3S3JWZmZCMjhtMTZMS1lRcGRmVjB0M0c5YUE3Tm9QcHFnclJfTFI5MG1ZUjVualJkU01waFZtWTdySFFYUGJubkUwMk9leXpmOVBxbnJwejhNNy1yX0FicDdNQjJQSWZ2RmNZUG9pSWNfT0k?oc=5",
+   "fecha": "2026-12-24T16:20:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T16:39:20.814939+00:00"
+  },
+  {
+   "id": "46386afba920",
+   "titulo": "Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado en medio de emergencia en el Mapocho",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb3pKREgtMmFoV0RzTW9UZnRwWUM5ekZQS1VDdGtZT0NIb2JMQTlWSU1vcEpqYUxhMVBZbnludFB1d3BtQnZiRnRPUm95bi1Way1DZ2NWVmVEeWZmZ2o5cjFFRVlqSjAtWTFQRWh1UW9IVmVTa1BDM1lrLVBBa2d1RVEwWnBoY3FBZ1B0SUZ2SUNUWmxKNVp6YlAwZnZyWGN5eGtFWGc5QlZma052eEdpRHdHNi1jZkFMVjU3VTJ1RjBEVS00dlVmamVuMW9VZ2pUdFoxT2ljVHdBcXVGVUtHYXhhN1ZXNUk?oc=5",
+   "fecha": "2026-12-24T16:09:35+00:00",
+   "tipo": "Académico",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-24T16:39:20.814939+00:00"
+  },
+  {
+   "id": "c744dc4d4bda",
+   "titulo": "Ahora en DF | Subsecretario del Medio Ambiente confirma que Los Bronces sigue paralizado y asegura que ya no hay descargas al estero San Francisco",
+   "medio": "Diario Financiero",
+   "dominio": "df.cl",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS0NDX3owTDRqemtmNkhBYmZLRVlHLWRhOFlHT2Y0LVlJOXpDRW1LMkpyV0t4WmZMUnlIdS05SlZ1MWRZOVk4amxhM0k3bzFLQmNwZ09FUXN5al9PXzhSZmhhQnFWbE9LVWp4WlpsN3BPU1gza05sbzctcVZ3Vld4STAzYVhYZGx2UDVFVm5ia21wUTdDMkgxUE15d2J2Zy1uUl9oQ01Rcw?oc=5",
+   "fecha": "2026-12-24T16:09:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T16:39:20.814939+00:00"
+  },
   {
    "id": "9a6dfdfa7e86",
    "titulo": "Los Bronces: los hallazgos del tribunal ambiental en visita",
@@ -44,6 +85,19 @@
    "visto": "2026-12-24T16:03:39.818195+00:00"
   },
   {
+   "id": "e25f18d383b0",
+   "titulo": "Anglo American por estado de Los Bronces: sistema de aguas sigue vulnerable y Tranque Pérez Caldera no presenta riesgos",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMTJyQWh3MXdyWGVYYnJCN1Q1MlEwanR5YVZXNjhDdXEwNzNhUTZIVmRrdFVaWFVhb3VtMHNlaUljNnRodGdTZG53a21DYmhoQ1oyOHM0NGpPYmNtSG02NVU3SElFZzNwVWVDUmc0eWJNY2dSNFZ3WndKTEZWeVZCcjZjdGtGZmd4ZVhGZmpRdDZoLWJmZnZ4amlBNjI2OHpHb1p4a1MwVkl3YmV4cnp6R0Q3NUFnYk1XZWo3bDY4U2t2OUZoVXhzdEE3dkptRkV1OTlnaVIwbWszWmhvWmRDbEozcXlKeGxFeDl2NGdYQ3AyTUR60gGWAkFVX3lxTE8xZ01pM0hvRE01VTB0SnV2RERlSG5VMGpDeDg4d21ZaW5BMVAwb3BSQzNuZ3hhZ2NTVVJlaFpsS2xHcGdiNk1DSXNqVDNtaFBrSXJrZElfU2xvQkJ5V2NvbEcxckU4UmtvZDMteVNtNy0wMThvVHkwZXJZRFZ6REFVWk1fOHVNQnVhTmRzTjc2bDYtdXRUTFZKSW9rZEMzUTBFY1FYY1ZxZ2Y0ZmJTY29HeElPZUo5NmlQenNzbld1NE9kRUNBaGk1cm9ha0xsOUFmWjdnQ0F6bG5UOWlMWW52aVBobnJLTkVsVU5jbGlxeVZDemJXQk1KY1B4VjNkakFUZnBJYmFDSkdvT2JMQ2Q4SU1DeWNn?oc=5",
+   "fecha": "2026-12-24T15:44:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T16:39:20.814939+00:00"
+  },
+  {
    "id": "0dd695817f60",
    "titulo": "Contingencia ambiental en el río Mapocho",
    "medio": "MMA – Ministerio del Medio Ambiente",
@@ -66,6 +120,17 @@
     "politicas"
    ],
    "visto": "2026-12-24T16:03:39.818195+00:00"
+  },
+  {
+   "id": "4ee30326636c",
+   "titulo": "ISP aporta sus capacidades técnicas y analíticas ante la contingencia del río Mapocho",
+   "medio": "Instituto de Salud Pública de Chile",
+   "dominio": "ispch.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0tXV2xhV0d2dHE4a0dMTHhzVmFqaC13bWRxYkprR2JkTFA2enpBZURiZTdsZVZBVjF6R0lQUHFISkVYaWdVeGY3U0lDSjRUdW8yRW85UUZMYk04ZlRrclE5MFY0Q0ptelJwX19Wa2loTlFkWEZGaVNxcFdmMVFpV0N1cWd0QllReFdiRjZWX1pBak9pcmc3ZkowellpZG1meHJ4cnFvSnBYR0RvNXcwNy1Wd1NmVUVmUlpn?oc=5",
+   "fecha": "2026-12-24T14:48:45+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [],
+   "visto": "2026-12-24T16:39:20.814939+00:00"
   },
   {
    "id": "677037cae791",
@@ -174,6 +239,34 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T16:03:39.818195+00:00"
+  },
+  {
+   "id": "3726c80236bb",
+   "titulo": "¿Qué verduras llevar a la mesa? Colmed recomienda preferir las congeladas ante emergencia sanitaria por crisis del río Mapocho",
+   "medio": "laconexion.cl",
+   "dominio": "laconexion.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORk5MYjJhN2txTUpzeW5XX1o1YTdBOHIwdmZLRUhlbkp3aGhRTWRISUZ2SVVtNFVNVFNqRWoyLUNlSVFKWnNjOGFWeUNPdzV3ckc1ay1aVHlwNHlPQ0FoZ0lZekxqLUxkZ0lULWRzRlNseFE4LUtOM1pLNk4wWXZZajJ6bEpELXVIRnA5RHpkTUlRYXlRUHdCM05RMjk2M0lGQVpUSFI5bVFvUWdvWWlFbUV6aFdmbnFONjVjN3ExM1hxTWJLVUNtQ3RuZ0RPUHU2bERITmtCVkRUc09nYlF1bQ?oc=5",
+   "fecha": "2026-12-24T13:08:29+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T16:39:20.814939+00:00"
+  },
+  {
+   "id": "99843ed22a9e",
+   "titulo": "Alcaldesa de Vitacura emplaza a Anglo American por crisis en Los Bronces: “Que no seamos el plan B los habitantes de Santiago”",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMF9ibWROdl9mdENlU1NRaGl2RFpUbHI0TDRSU3NuTVpqcjNHMnJibjUtUFJ4QV9OMGlkbzBCREdKOFNFQ25rQXcyYkxYbUg4dTJmU0NhUnVPMVc3dUlicWd0a2xQOGVQcm5CRTNpZXk5VjVMdko4eDIzNWJTejhYX3V0ZVBrNUlqZ2xGUU1HTWg0a1dybXozU1JVVlhKaDJSRGVkVWI2YXE5MGhWMjc1dC1aNDVjWEU5NWY5NlBPb3FoQWx5MjVaRG8wTWhkeDV0ZGpZcWttU3NLb1kzYmhtbTIza2EzQzh0bFRENk11UGJGUQ?oc=5",
+   "fecha": "2026-12-24T12:26:51+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-24T16:39:20.814939+00:00"
   },
   {
    "id": "dd015781192b",
@@ -559,6 +652,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "fdb04d757bdd",
+   "titulo": "Chile clausura las faenas de la mina Los Bronces de Anglo American por incumplir las normas de seguridad",
+   "medio": "EL PAÍS",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMFNSTl8yWkRkZHBzRS1jZXRNZ3ZzdjJrOTBvb3NYcUlSYkRFTFdEcVNzTzFHTEFqOEl4ZUE5TUVRck80NnNaRWhyNldqWjN5dHIwRFZlUzBBTThMRG13dkZzbDAzN19HblhJVWRXY2dTeUFOR09jX2NwVDlmaUVlQklwTm5qUUJXZWZtV2dLSkhITHNzRjRxUmZTckJhQklobG1BS0J0TTBqOXdWU0RLUTlXN1pTaHo1YjBjMGc2dE1sTlM4enhpTU5USWJ3d0k3OGxnWjVWNXFGN1gxT1HSAfIBQVVfeXFMUFZuYjdVemYxcjFPQm4xcTJxY1VPT2pReTZSVWFQQ0hXcjZZUkIycWkwbWNhT042SnBMT2pQNmduX2hwa3J0dmhxOG9DV1F4eGpkT0ZVcVAxN1U2N1lpejFkZnhCN1p2UEhRRGU0emdoNGUtMmtqbVc2dnNLZHF6R1VxWi1jWW4xdnBPWm1lcllrM3JjWng4WHhkczhzUmhMN3BRYmdwNHl1WmVfMjNtQWVxUlJOZW5ZSmk0VXhVUkV0TnpYWDloZ1lGbU9RcnprNWFRcTAtVWpBUThqbTVkS3dDbll1QU55N1pfcTIzeFJoR2c?oc=5",
+   "fecha": "2026-12-23T20:20:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T16:39:20.814939+00:00"
+  },
+  {
    "id": "d928e405acc7",
    "titulo": "Se constituye comisión investigadora por contaminación del río Mapocho: Cristián Araya (REP) la presidirá",
    "medio": "CNN Chile",
@@ -810,6 +916,20 @@
     "politicas"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "1824b80ed301",
+   "titulo": "CDE advierte que río Mapocho tardará 30 años en retomar normalidad tras crisis en Los Bronces",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdDZ2d055aHozOER5Mm5DNnhZTDRHMDdDemtGbVVCMmYyTnVJdGpwN19WS19mcEFQT1JSRTRsMUJiVkktWlE2NHFxalF0VkxNSFNWSUpuZmVJdHFORW1WZURWeGwzR0xtRU01cVY0THM1TzQ0Nk1zaW40eHlyelBFa05JRHBmdFlieEtLc2dmUXN2TGNfcE5GZzNnblMwdjNWWW9TdEY2Ny1CSmNWaEk4VEs4bV9nYmdOQzJ2LU1IMENoZ2QzYzByeVRLVnRXaWo4SnlfVEVoSURydVEtdWkxMXhiOHhfcjVEaHpndjlmeDR5VzZHZnVOQnlZSU1lcjR2SHBBbjR4Yw?oc=5",
+   "fecha": "2026-12-23T15:24:06+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-24T16:39:20.814939+00:00"
   },
   {
    "id": "4b301dd7e0e3",
@@ -1573,6 +1693,19 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "8c78e8093d87",
+   "titulo": "El daño invisible de los derrames en el río Mapocho: expertos advierten sobre la acumulación de metales pesados en los sedimentos",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNW01U2tzYUVzWU5rRFpoT3hsQXo4Q3lneU9IWWQyU3pBcEZObVU0QmU0cHc1V29KOVlpODZFOVdZbHhFQ0pBdjZBV1hVN1VKVGJQUXVuOWxfM0VzWUZqWUp2aGNMZkUyb3ZVMVVkQVUySUgyMjB6NHAtUWo4TklEZUFnd0YxTDd3aDNFSHhtVEdOZDVVUnllTUh2dmFTWHpscW5FUWdiRU9RWjhPYnJvSUlKZzhieG9SdEtsUFFzVFh6SVVRZjk3anUxZmlvb2JpT1B6MHR1dUxQN0NlczlNRmJoclhHRFJlVUFMTTdNSFF3dXpHbi1QSQ?oc=5",
+   "fecha": "2026-12-22T18:02:05+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T16:39:20.814939+00:00"
   },
   {
    "id": "ff90ba475b6f",
@@ -2740,6 +2873,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "0224d7214be5",
+   "titulo": "Los Bronces: cronología de las fallas, riesgos y posibles sanciones",
+   "medio": "Diario Financiero",
+   "dominio": "df.cl",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNanA5VGlsdTRKZ19nZzlfV2JybTl1UWVkT1pXZUJqelF1MzFRbEx2N1VqbDFhYXRZNHhfbHh4bzBHSnRKYWRKNGNIQ19uT3V2VGRCdktfOHNkR2NhMWVUdXVadVM3Wm1XUl9ieGh3VXVRYUhhOF9tX0FCY3BrSkluSTVGcGY2UXRDaVo2eHg4TTZ4a0RhRWluR044U2NHWGh5cVE?oc=5",
+   "fecha": "2026-12-21T19:35:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-24T16:39:20.814939+00:00"
   },
   {
    "id": "cc8662acc95d",
@@ -5094,156 +5241,6 @@
    "tipo": "Noticia",
    "ejes": [
     "extractivismo"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "91532fc5c255",
-   "titulo": "Alerta por derrame ácido en el Mapocho: ¿qué significa que las aguas no estén neutralizadas?",
-   "medio": "Teletrece",
-   "dominio": "t13.cl",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGVWWDF3Z2dYcEZSRHpKSjg3OVNKU3UySTdsUlVFcFdhWGVyVFl0OG9lRlRqMkV1ZWRGbmdGbzRxUFJHLW1aSXhBRF9fMlEtWkRjdldEME1uRlc0dDVCWDV0TERqZ09sU1MxdlNpV3V6QWVPdURPV3Faa054WkMxLU05N0tNLWhiSnotSnUzbGxqYWRpSHFBV0NWS0lvWXN2emdwblFVRW9OdEZ5N1VCOERPX3BZenk1aWNwRjRMYw?oc=5",
-   "fecha": "2026-12-19T14:20:03+00:00",
-   "tipo": "Dato",
-   "ejes": [
-    "extractivismo"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "8b3c42ba39ed",
-   "titulo": "SMA pide al Tribunal Ambiental paralizar Los Bronces por 30 días tras nueva descarga al estero San Francisco",
-   "medio": "Radio Paulina",
-   "dominio": "radiopaulina.cl",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNVAwVVVLTHhMenJFN0FMdEJTNHozWGhlVGJhWi15RmVHQi1HVFlZNkFMMTB6bW54elRuYm9nTWxBSjc4R3Q2a1UtRzRJWEg4bVlMb09DUFUzN0RBTHBXVXRiV1hjZVE2eDNIcE45V1FPMS1FSG9SR2RWaGFUNGxJdkw2dFVkeDk2Zk12VDZVWnY4NW5ubWx1aXZoM0xGNTNqMy1ibWQybDMxRnJ0MFhB?oc=5",
-   "fecha": "2026-12-19T14:17:09+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "extractivismo",
-    "politicas"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "eef8a1bfa6ef",
-   "titulo": "SMA solicita al Segundo Tribunal Ambiental autorizar la paralización de la faena Los Bronces por 30 días",
-   "medio": "Universidad de Chile",
-   "dominio": "radio.uchile.cl",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMnFyV3Jsa0RfWUdJN1FxcXc1MFE3Y0pZQ3Nsd2k1YlZ5SWs3TE95SlhnWXdzY01fRGRpRnY3UEVSS0lsRVl3TFNJMng5VDZsSS1BLWp2MURYSm9BMEMtMXNId21tTlNWRUpIb0Jqa1lnanBIQzFQdW5VSWFvdTF5em14aS1sNmItUjJJU19fcTJoeGlDYVFZdjAwWFBuenFiazcxNUY5QTVtLXBSSFpvT3U3Z08tNXFXY3BwcDVrbExUNTQ2NEZHY2JxQjhIZ1g0VEdtSmZMRQ?oc=5",
-   "fecha": "2026-12-19T14:14:24+00:00",
-   "tipo": "Académico",
-   "ejes": [
-    "extractivismo",
-    "politicas"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "88ba893aaf31",
-   "titulo": "Contaminación en el Mapocho: Revisa las recomendaciones del Gobierno de Santiago para la población, los animales y la agricultura",
-   "medio": "Meganoticias",
-   "dominio": "meganoticias.cl",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZUJxeUlxVWlFQzFZSnRVeVdZQ1Iybm9kQW1rWVY5djR5S3oxdVZlbHhrVDBPb1ZtY001Ri0tc3JHdGRuN3dLRE5lU2hRWE1LX21FbmxhSF85SnJTVkduZ2JzNTdFU3d2RWJvaTJtVTVobVM4LVNfNktmVmZTanhTMXJwTklwWkVLWF9jSE45QW5PeVRJeS1KSTdjNGh6bm94OVdj0gGoAUFVX3lxTE9zbkpyQzN1V0gxWDllYzdlcnFtQlNJM1hDRmFEUlVhX3JjVnRBRjZSUjhsYzBpRmVlRlRQWEhJU0loNmhFb2ttN2FOUG1uTkJvOENER0k1Z1BmRXV5czJCaWcxb2ZuNzdpbFE3MHY0ZDQzRFhmWWpnUm5SR2RJeUVNd05ZanJ2MjRRdThRLWdXZjdVWXAzM3B4V1M1OVRzUndidmZPaXBOUA?oc=5",
-   "fecha": "2026-12-19T13:55:00+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "politicas"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "a4a7ec79e05c",
-   "titulo": "Captan en video la impactante coloración verde en estero San Francisco cerca del yacimiento Los Bronces",
-   "medio": "Teletrece",
-   "dominio": "t13.cl",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOXR4czBtLV84V2pqcmh3T0phYW95TnNZVWJiZUxmS3VlNGlWc0VfZElnRjlMR21BTk9NcklodjF4ZVgwejgtZDZNdWc1Q0liaFBtRjdwd2Vvd2VOSzc0ZWJ0YklsU0V6bFlma0pWWElWTjZVSGpxTVpFZHZZWWRJUVk3N2JGandUZHRMLXhXMy1Ud1JmUTA4?oc=5",
-   "fecha": "2026-12-19T13:31:54+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "extractivismo"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "fd8214a3e5c9",
-   "titulo": "Nuevo derrame al Mapocho: SMA da giro y pide paralizar Los Bronces de Anglo American",
-   "medio": "El Mostrador",
-   "dominio": "elmostrador.cl",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1NFbFIzNkhUbVY2UXdFWDNmVWhPbnZLU05XN1Jsd2VJSEp6ZGpvUVNzeC1GNy1rcVY1cW9aVDFKWWN4M2dsMllCN1BCVHZZYTFEOVFYQlMxYm54SDFGYjUwRUJXVllLZDVtNEwyT2poWVdLQ2pnSXNRRkVvbGduWEVkLXVzVlRJWUNETkRZbG5kRy1nZlZoUkttMEs5dkJaaHNpTXhxTjJHNW9QZXAwYi05Q080NDlQMDV3QmZ0Q1QxYl9QRm5XMkpUcUJCRVlpb3c?oc=5",
-   "fecha": "2026-12-19T13:22:51+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "extractivismo",
-    "politicas"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "c28fad79e5e0",
-   "titulo": "Paralizadas por 10 días las faenas de la mina Los Bronces de Anglo American por un nuevo derrame en el río Mapocho",
-   "medio": "EL PAÍS",
-   "dominio": "elpais.com",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOb0tsRjJfcHRfR2hTaXJwSnZqNV9hUGE5RVFqZEFqdDliVE9rSDYtWWNKcDc5VkJJN2pKM2toTjF4MF9FbkRsNlk3RE1ZcXVLSkNHY29MczRQNFUzRlk1R2ZybUNCOTRfUHViakFlRjIxR0ttWkMwcFRlUWJpTnJuTnBmYS1FVTdjYnpMREY1UVdwcFotdk5aVGNIMEl6dzNJdFdBLUg0aUduLU95NTBLSjY3Mm5ZQ0g2SndXWXJUR0Y2WDM3b2VvVUtkTThiTThlaU5GU0JkTzI4YTdxNnNXb0xpUVNwUGRlY3JN0gH_AUFVX3lxTE1BWW5tdkpPQmV0akpWSE5rdTNkOG15RHdVUWhQaTFOSWZjSzh1MFJaMWZmdk5YQUtZVW85WlprR0hfaWVZZGRxU0JPY0c0aUNGeFdRZ2pXR3poZFpFaGlSbXJoQm5QM1NSSmZBWDh2MzFKVGtfVm1mM1ZGUjJZc25GUnRUTFdXMGVEWk53RHFmUFRhTFpGalJUQ1Y2TTJiOFdhM3VpcnVXcmtpUy1reU5famFPTWVKQWc5REFjcmNNelRSQ2ZzOFpwUVExdTNTbEJpbUJTWkE2Q3hFZHRIeEJ6d19LUFVEWjdNWkx1cnZJWmhuNmdFRU5SSFBneUJoQQ?oc=5",
-   "fecha": "2026-12-19T13:21:32+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "extractivismo"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "b1cf820cb2b1",
-   "titulo": "Nuevo derrame de Anglo American al río San Francisco: SMA pide autorización judicial para paralizar Los Bronces",
-   "medio": "La Tercera",
-   "dominio": "latercera.com",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNYmk0eXM4T3QxenFtX09UUXFLdWF5MWhCZU5nQ1B4RzZfaHk4Z1AyOFdES1ZacnQ2b21PTG04UjZEaFY1VklrblZqN1JJb2JUTm55bDNyVUlXc2Q0amktTWdDSHppQUgxT1QxTHhlZFI4RnJGQVYtS29Dc3Y1c0tqM0t5dzF1TXlIZlk1Q2VpLU93dzVVUUhUcl92MXlFamM0YnJ2VHBQOUUwU0RXZ0tXbzk3RUxJUW9Bdk9JdFJiMFA3OTItUkZlVEZnc3E1NThCa2NXNjZlOUhyZ2dtSXFwTF90WmlPQ3ZqXzFTWENXNWFIUlp50gGWAkFVX3lxTFBSRS1TOGpKRnhLc2JFS1ZqT050dVNNcktFaWVVRFk2Mlk2OHYwekg2MVZQN0w4M3p5dmpnREJmWTVSLV9JT3BWTzhXT1pHUFJFMk10Mk5KRnlKdGhGRGx4TjZydEdaZ09vRHVvb1B5Rjl4Q2QwZ3gzNnIxR2lDYW5fb0hhZDBqYk1UX1JPVkx6SW4wdURjVThvSUxHMno2TGF3a1pSWEpMbVI1NXFlYzg3WnJNcmlyZjBmeFZScjNDMUg4R2R0Qlh6a0pFY0RuUWtXUUVqazdQNkVHb25DYTJJaTlwOUl4clJ4TlR4ckZWMmRFVnNoRHBNbXRQRUVXX1BNZmtYQ2xPMExoNzVWcFYzVE5CTmpR?oc=5",
-   "fecha": "2026-12-19T13:17:56+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "extractivismo",
-    "politicas"
-   ],
-   "visto": "2026-12-24T13:43:53.622237+00:00"
-  },
-  {
-   "id": "55d8e36195bc",
-   "titulo": "SMA pide suspender operaciones de minera Los Bronces tras nueva descarga al estero San Francisco",
-   "medio": "CNN Chile",
-   "dominio": "cnnchile.com",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcVIzOWNyZUYzWnItaVhjbTA5R0NWSUJXM3EyOG5fOUFtTkFkcWJBTm50ckRDdUVPRGZ0YnVGdzRYVFVsUGZ1Qldmclc2Y2V6NWF5WnN3Zm5lbHMydlgtWkZ3UWFVNldhZEFueTN4SnFHWUVrb0ZsQ3k4REd0RmtSQXVQc1hiWWVQZjNfSzdzOFhQb21oUk5fQWV3WHp2R3h5T1pFcWxadUhnTm1tRW81YXQ5Uk5fTTFCVFF6cXdSeGFxNG5iR1E?oc=5",
-   "fecha": "2026-12-19T13:15:44+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "extractivismo",
-    "politicas"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "1472ee592f37",
-   "titulo": "SMA solicita paralizar faena de Anglo American Los Bronces tras nueva descarga al estero San Francisco",
-   "medio": "24horas",
-   "dominio": "24horas.cl",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEh1NHNKbEhvSmxlRXFqdzg5ckgzbDk0dkN0RGZQRjZ2WTZsbWJsdDJoVlQ5LVNHVVZnaDBJNHpCS2l5X09wemI4V3hKcEtfS29NX2l4dGluSU14dk5vVG1PaTNQQWUwR2FnV01CcTA4bjJzd0ZoSTJneTA3cF9BajhzYVBFVUJtWXBNbEhibHBtMjgtZk1YWnV4ajY4TTZsU2dWRE1JaHVYQVRfWFRyRUd5b9IBuAFBVV95cUxPRElGVVVpMm5fa05iVk1KVFNCRlQ5QkJkbWZSdHUxX0V3NnpzdnJ2MXVpdVM5Y0RsT05FSzJKNlp2TTBkbDJOMFl5dGtPWmphb0JWN1dMZFZCcFVQTFhpTXo1YUYzajA0NVJrSVVXblRaNG16QnRKVVNYR1RCaUZuLURkclRIUHV6bTQ3Z1N6NGNfVnp1SHZ1aUFPbFBfRl9FNl9qcW9JUFNoTXBKYVdhbzhzZXBLQjI4?oc=5",
-   "fecha": "2026-12-19T13:11:00+00:00",
-   "tipo": "Noticia",
-   "ejes": [
-    "extractivismo",
-    "politicas"
-   ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
-  },
-  {
-   "id": "35f81b3baa7b",
-   "titulo": "Orrego y Consejo Regional exigen al Gobierno revisar la RCA de Los Bronces",
-   "medio": "Universidad de Chile",
-   "dominio": "radio.uchile.cl",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLVFEM015dWFzaTRXWTJ4V0Fqc0laSU1kSmFkQURxR2d4MEJKeHd4UHEySW0tR24tbTBfenBPZ1dOR2VmQzZaRnR0ODJkcmZ5dWxKSWp1TGtrYWdkTDdLZk5DUDBqMHA0bFlQNVljdlFhWXh6bnViamFTcm9CcjltUEpxX1RuQm5aREljZGdRZW54T0d1aGVDY3FhSjRrOF83Ti1McnZsNFhvZTVWTEdF?oc=5",
-   "fecha": "2026-12-19T12:54:03+00:00",
-   "tipo": "Académico",
-   "ejes": [
-    "extractivismo",
-    "politicas"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   }
