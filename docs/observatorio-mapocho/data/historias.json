@@ -1,6 +1,56 @@
 {
  "historias": [
   {
+   "id": "2026-12-24T1039",
+   "generado": "2026-12-24T13:39:30.388073+00:00",
+   "novedades": 11,
+   "slides": [
+    "historias/2026-12-24T1039/slide-1.png",
+    "historias/2026-12-24T1039/slide-2.png",
+    "historias/2026-12-24T1039/slide-3.png",
+    "historias/2026-12-24T1039/slide-4.png"
+   ],
+   "fuentes": [
+    {
+     "titulo": "Mapocho supera 16 veces el límite de manganeso para riego: los resultados del ensayo de Buenos Días a Todos",
+     "medio": "TVN",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVJJTDBBR0tvLVZoRnJJRkswdjduRG5oWDNSN3J5Q21lZGh3Mm9iUmFpZ2hvNWVsQ19XejBuc19KN0ZjbWRsaWRwUW9IaGlJOHZab0ZEZFNWZVAzeEd5RUdwejBWczVCcmxZdWdnazZrTTBMaGE3SExFcURHWVlDa1VSTXFRakttWktQWnlMdl9GWDcyVFpTS2kxT0VOOWJxQkhuXzJueTlaSlJFODJTWWQ0eUNrN05LTnh2aVhYTHFUVWV0bXpReDhhaG0?oc=5"
+    },
+    {
+     "titulo": "Desastre en el Río Mapocho: U. de Chile pone sus capacidades científicas y técnicas al servicio del país",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPck5qaU4wbXVwcExrZnNGOVFQYmkwbnp5SWtmemVLUmJQSHM4a1U1UlRuOUM0WnM2LTYyZG1pcGFrZDZvTGtpRWZuYkZ2T0k0THFvV21CdUEzdmRGZjBxNkUxMC1wanF3ZjN1SExYbVZKdDY3OVdpcndobVNiUU1abzJOWmlQT2NTeFdJT2dGTmNGSnVocDJVcjg1cmtOWWVhal9jRHU2V2Z5ck5XZGJhdV9jT0IwSlZURDJrUWFuRjE1N3BxcG1BOGVKT1lYVDMtenFJSw?oc=5"
+    },
+    {
+     "titulo": "Contaminación de manganeso en el río Mapocho en Chile: cuáles son los riesgos para la salud",
+     "medio": "Perfil",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONTVMZlg4bU9pSXJSVU9zclpYQWJWdlFGdXBOcmZUdWlUXzFRdEd1X3N1RVYzaVVHd1hUSTFxMl9rNnVndlpQc19JWEpMOTlfUFRSRG5DWFRvZUEtbzV1RUdmSFlxYjNxT0lVd2N2TlZHMEFYRTFCWEFjZGtwZzllTlpUOVBkWTRBc0N0dmdPaHBZY3d0VTM3eE9uQndINFhsbHVyTUFnaWw5QTh6bTFwNnRab1YyRDVtakhmanlxYzVwNE11cl8ydXJ0bGRZZWZQQUVlQ0xyamJHODdX?oc=5"
+    },
+    {
+     "titulo": "Anglo American reconoce ante la SMA graves fallas instrumentales y descargas estimadas al estero San Francisco",
+     "medio": "Enfoque Digital TV",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGJZT2dMTURMcl82WWM3MHBodFdud0txR2M3aWJJbF9wUzE0czhhSXI4X1BBT1VDQ0FyOGNXVFBsLWR6NXdKQ1YyLVJZVVJBcjVrNlVGdzNYSmZiY2dkay1PazNtVUFDdTJjNlBaTzA1ekdBSFpyRURIbGhRbXY4Ym9JNkRPdXNBc25pdHJhX1RFaWhhQkJBZVJUQ09Lc2U1NkNzY19FY05idGtvSGRtcWNVYnk3Z3ZYQnNpOVlYM3ZVMWdOS0NMVGlvckxwaF9hbW9J?oc=5"
+    },
+    {
+     "titulo": "Anglo American anuncia que Los Bronces estará paralizada por 15 días hábiles más y Wanblad confirma apoyo a los afectados",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdVdBVDNNS0VuQlJ4cmhwc2xMOVh5NENYcFB3OHVFZC1RdUh4VlhCbVdHMVBUbWVBanFNTVg5QUV6aTZ4Nks5ZGl5M2VSSTRJZWVtbnZkZ3RKQVJ2WFFGbWNiTEw2Y3VweHJiRFZlcW93TFl3LXJoQnpiSWtwNFhqcG9tNmFLM3I3Uk5UWF9SUW9jNm91REkwUjJDS3VOUE5FZGNselVMSzVlNVBmWE02RHRiYTFIazhiTFdndnBHeG4tcC16MlFxSzdSMzhWQlJfbG9ZWnZOaF9QeHFEYmRpQXpURWUtRmVNbUdBTkFSUTVqcFJZ?oc=5"
+    },
+    {
+     "titulo": "Manganeso en el río Mapocho: seis preguntas sobre los posibles riesgos para la salud y el medioambiente",
+     "medio": "De Mar a Cordillera TV",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWXd2OWwycEJic09RMVp3ZXp4b2VCWU1FdnhSM0QySVR4NVJ3M1JvY1Jneml3bUVfN09hdjRzQ1R4TzJ5UW1qVUdVZFFFbXhFYkdjZ3NDc29rQW9PcGJ4Rjd2VlJqLUNMSV9lTzdPY1pmOGJYT3IwazZRVDZRRWFZOVMxQ3pKRHcwYzdFRlRWU1NGNHpPMHpYMW9vd05xUVFXQmRxcmh5SVBIa01rMDR5MllYZWR4U1UzbEtNSFFkcG5KaGRZaXJmVzE0TmVGc1pBbEg2WmF4dGhxb21I?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Green (ing) extractivisms: Chile's mining evolution and adaptation to the global energy transition",
+    "revista": "The Extractive Industries and Society (2025)",
+    "url": "../publicaciones.html#pub-25-green-ing-extractivisms-chile-s-mining-e",
+    "externo": "https://doi.org/10.1016/j.exis.2025.101618"
+   }
+  },
+  {
    "id": "2026-12-24T1028",
    "generado": "2026-12-24T13:28:37.971808+00:00",
    "novedades": 10,

@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-24T13:28:37.971808+00:00",
+ "actualizado": "2026-12-24T13:39:30.388073+00:00",
  "items": [
+  {
+   "id": "b2df53556d54",
+   "titulo": "Mapocho supera 16 veces el límite de manganeso para riego: los resultados del ensayo de Buenos Días a Todos",
+   "medio": "TVN",
+   "dominio": "tvn.cl",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVJJTDBBR0tvLVZoRnJJRkswdjduRG5oWDNSN3J5Q21lZGh3Mm9iUmFpZ2hvNWVsQ19XejBuc19KN0ZjbWRsaWRwUW9IaGlJOHZab0ZEZFNWZVAzeEd5RUdwejBWczVCcmxZdWdnazZrTTBMaGE3SExFcURHWVlDa1VSTXFRakttWktQWnlMdl9GWDcyVFpTS2kxT0VOOWJxQkhuXzJueTlaSlJFODJTWWQ0eUNrN05LTnh2aVhYTHFUVWV0bXpReDhhaG0?oc=5",
+   "fecha": "2026-12-24T13:20:00+00:00",
+   "tipo": "Informe / reporte",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T13:39:30.388073+00:00"
+  },
   {
    "id": "e47c40c0d6c5",
    "titulo": "Desastre en el Río Mapocho: U. de Chile pone sus capacidades científicas y técnicas al servicio del país",
@@ -2449,6 +2463,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "aa83638498a4",
+   "titulo": "Senado realizará sesión especial por contaminación del río Mapocho: citaron a cinco ministros",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTUJNMXNnY1pOSVNhZm1sTE5nVGlITnl3M2xOSG5FdUw3d1ZfNVZDUWFwQ2dIeWhWNDRwX1pwLXI3UnVXeXRUQ0p6SmRsX3ZweHZtUk0xRWY2d294X2tkVGVUYmJfVG5rdEE2MnZESGl6NHhjM0YtMU95VkVlLVlSeU5FeUtQQW9GV2ZpTHEwa0xveUdwTEc3WXEzS3M5YU1BVUdKdWlXamt6cjdfbFZJWWNxQWk5MUNieFdaZGVuRkduVTls?oc=5",
+   "fecha": "2026-12-21T19:25:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-24T13:39:30.388073+00:00"
+  },
+  {
    "id": "661edaba6149",
    "titulo": "¿Qué riesgos para la salud tiene el manganeso? Expertos responden por derrame en el Río Mapocho",
    "medio": "Chilevisión",
@@ -3423,6 +3450,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "66b84bcc5abf",
+   "titulo": "Alcalde de Talagante advierte pérdida total de siembras por contaminación del Mapocho: \"Es Chernóbil\"",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPbl9laWhMcWxkM3UtV2RISEhGWUlNY0RIX3kyeV91NUNKZ0ZhYlBSSzV3Zy1WVDRPdTZIa0h4eHRWb3gwZXFQdHpyT1hFajhnNGQ2YnhmOHM3Z1FmcVRGemZWLUdHVXo0aU9LMFFHbFdxTmtweW53ZXY1Vjk3aDF0Z3JOelFVSkdfZFI0elRjZHQ5Tm9FZ21SNU5sSHVWT0lIZ05URDF4aEdpVVp2V3JXOWE2UmZWWnI0a3p0Tkx6QTlDdW1keHZlcENWVnZxNWFlWF9TanBROFNFMnFhUXN0Y3BXNG1xSWM2bGtSUzVTMXNDRzByeTVMVjZvaXRDTndPR2dxQTdFMmJJY0hzSGc?oc=5",
+   "fecha": "2026-12-21T02:20:43+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T13:39:30.388073+00:00"
   },
   {
    "id": "2c384a593817",

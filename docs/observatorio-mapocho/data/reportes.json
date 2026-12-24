@@ -1,6 +1,16 @@
 {
  "reportes": [
   {
+   "id": "2026-12-24T1039",
+   "generado": "2026-12-24T13:39:30.388073+00:00",
+   "total": 3,
+   "inicial": false,
+   "por_tipo": {
+    "Informe / reporte": 1,
+    "Noticia": 2
+   }
+  },
+  {
    "id": "2026-12-24T1028",
    "generado": "2026-12-24T13:28:37.971808+00:00",
    "total": 396,
