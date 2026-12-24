@@ -101,7 +101,7 @@
    "dominio": "t13.cl",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU4yR1k2dWx4bmkxN05yTGhEUjJuamd5VFN6WGo3T0hqX3RUYldDUGktdDNKQUp6RHllS2plV0ZvZnFjSWN6ek9PZnlTd0E0MTAxckFGMVYydUxnU0EwaUtIMWE5WTV0ZTlUOXJRSlhnZV95Rkd2ZnZ6SFU3ZXkyXzNtVGNKQkx0SlE5RmtrLW9YRm04Uk1EdDZJM0RRdkI1V2VSbThFd2NBY29kdERjQXEtNjdnVURSWGNGNEwzb3l1YXFM?oc=5",
    "fecha": "2026-12-19T15:45:19+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -156,7 +156,7 @@
    "dominio": "t13.cl",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGVWWDF3Z2dYcEZSRHpKSjg3OVNKU3UySTdsUlVFcFdhWGVyVFl0OG9lRlRqMkV1ZWRGbmdGbzRxUFJHLW1aSXhBRF9fMlEtWkRjdldEME1uRlc0dDVCWDV0TERqZ09sU1MxdlNpV3V6QWVPdURPV3Faa054WkMxLU05N0tNLWhiSnotSnUzbGxqYWRpSHFBV0NWS0lvWXN2emdwblFVRW9OdEZ5N1VCOERPX3BZenk1aWNwRjRMYw?oc=5",
    "fecha": "2026-12-19T14:20:03+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -183,7 +183,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMnFyV3Jsa0RfWUdJN1FxcXc1MFE3Y0pZQ3Nsd2k1YlZ5SWs3TE95SlhnWXdzY01fRGRpRnY3UEVSS0lsRVl3TFNJMng5VDZsSS1BLWp2MURYSm9BMEMtMXNId21tTlNWRUpIb0Jqa1lnanBIQzFQdW5VSWFvdTF5em14aS1sNmItUjJJU19fcTJoeGlDYVFZdjAwWFBuenFiazcxNUY5QTVtLXBSSFpvT3U3Z08tNXFXY3BwcDVrbExUNTQ2NEZHY2JxQjhIZ1g0VEdtSmZMRQ?oc=5",
    "fecha": "2026-12-19T14:14:24+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -306,7 +306,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLVFEM015dWFzaTRXWTJ4V0Fqc0laSU1kSmFkQURxR2d4MEJKeHd4UHEySW0tR24tbTBfenBPZ1dOR2VmQzZaRnR0ODJkcmZ5dWxKSWp1TGtrYWdkTDdLZk5DUDBqMHA0bFlQNVljdlFhWXh6bnViamFTcm9CcjltUEpxX1RuQm5aREljZGdRZW54T0d1aGVDY3FhSjRrOF83Ti1McnZsNFhvZTVWTEdF?oc=5",
    "fecha": "2026-12-19T12:54:03+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -388,7 +388,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUpKOVQyemh0X3h2ZkhGV0owWHBydVNpb3BVelI4UExTYmg1SElUd1ZyQV84eW9rRldqbktVMUhXYTNHY3A2emEzRGdKQzFGRVRHUk5yakF5NVZsSVd1MXBSc1NRVmlra3pkdE50NW9kajZqU0dfcjBFWkpwUnZLZ1hhdkJTcTRmbVhwcUI2RUJkTmw4RGUyUWhBeVN3TE1td1lfc3hZa2YwSm5kM295Z0RRZXhaNS1lOFZKMlVQdld1UGIxRVNqTGktX3phQm55YnBnWGdnMndsaTZ5UllCZ1k3d2hZSjVVZThYOXByejUyUQ?oc=5",
    "fecha": "2026-12-18T19:38:45+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "politicas"
    ],
@@ -401,7 +401,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS3NDR0U5VGRCS21mMFlPLTdTdVhfcGFQUkZnTFg4a1pmM19mZ0p0Z1ZhWVdoZFRLdHVSUl9qYkRzOHhtMDc2b3czSGRGUzZoeGRNWlNxUDg5S0xGZ0pfSEk5b2JidlhoT01FTnZhdThvaVNTdFhRUVYxTzE5VVdQS2MtMjFreHUxV0dQaFAwdkZFWWR2NWFiY3ZVZ0s2WTU2YUtkZ21pdGdqZDFCSDBHcEVpSUJlc19FdUtjejlUY0xCU19kLW1wMEpVenB2X1VHbzI4OFVqZVZpVkk?oc=5",
    "fecha": "2026-12-18T19:14:22+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -537,7 +537,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWThDQnR1SFhhSlZHUlRId3Fub01neGdxQ2dEQVRkSFRJZHg2NjlvY1phM2tPd1dvbjk2Mnk4V2owekFvb1hNaTVYV2QybGI3OUFTTldJQUVZWkV6R3had0VFOGh2NlVOOVp3aHR4QW02UWN3a1NsMEc0N21SZUZReHQ5VzBOSWUxUlE2ZGdnMkwwX1p2MVFNRHNiM3RNWWk5R0FVdXhHWFFweVdFRkJOdzloekNaMS1GZUdXeDZiaEQ?oc=5",
    "fecha": "2026-12-17T19:35:05+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -565,7 +565,7 @@
    "dominio": "paiscircular.cl",
    "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNNHRlWXJvTmpJODBTLThQNmZtdDBuNk5UTXBzWnZaWXJZV1ZFWThIYnlZYWprc0ZXSVVyZGwwdXVBZV93WEpTdjJBRUROX0xYMnl5OGNicXhvX1U0dGhaWFFfc0I5bjFmSmJnVjg2V1JYOUdja0JvUkM5dUNwVXRjX3cyT3BLbE4tbXEyMktrRmFYMS1BSmNGSkJHTjV2dEhwVXFhUFRuY1FRa2RPbTJld3NZMDdNQmxvNlR1WFQ0SVRoQUtiMlo1dVFtaWRfR3hsVFlUYjgzN2NMTHZWV2RkblVUS3oyVEQ5TlFTTHN4T29JRmNQc2VmQ19IMkhpNGJuMU1YZlk4TGlkcFpmSjd1YzVVNWRIczh2bklpNDJ4RmJYak8tVkcxSjRoNWpHUlpDaE1LMQ?oc=5",
    "fecha": "2026-12-17T18:55:38+00:00",
-   "tipo": "Informe / reporte",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"

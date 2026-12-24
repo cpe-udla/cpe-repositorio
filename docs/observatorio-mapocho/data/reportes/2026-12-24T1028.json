@@ -23,7 +23,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPck5qaU4wbXVwcExrZnNGOVFQYmkwbnp5SWtmemVLUmJQSHM4a1U1UlRuOUM0WnM2LTYyZG1pcGFrZDZvTGtpRWZuYkZ2T0k0THFvV21CdUEzdmRGZjBxNkUxMC1wanF3ZjN1SExYbVZKdDY3OVdpcndobVNiUU1abzJOWmlQT2NTeFdJT2dGTmNGSnVocDJVcjg1cmtOWWVhal9jRHU2V2Z5ck5XZGJhdV9jT0IwSlZURDJrUWFuRjE1N3BxcG1BOGVKT1lYVDMtenFJSw?oc=5",
    "fecha": "2026-12-24T12:05:54+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
@@ -270,7 +270,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRzFoX3JydVV1REFucnl3ZlMxVTFkYlJzdFRDSVVaMS1wZFhtemZkSVYwME1XajhkSkdzOUN1eTNRZElGLXB0R1JCZmRZaFczNVBLcUFGeTJWY1RqeTA5Zm9XSFNhY0Q3RlFuak00SWE0cEc4ZXBXSko2SzFUbnpnQnlZMjVma2NwT21GYnU2cGkzMk5YY0pLbkVFYkpMaUVZMy1EeXh1VktYdE1jN2IxNlJucnU1clU5ckRPMFIwTlN3em16UGZuZkY0TVZfdjJqMHdRdDVUWjNEcGMxb2pFTGVmWWRWWmppcUppN1NMU3kxS09zZjdLTA?oc=5",
    "fecha": "2026-12-23T22:18:55+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -284,7 +284,7 @@
    "dominio": "veterinaria.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbVl0Q3lGckNWQlM0SFBGZFVvRU5TSnBkSDBtSWtJdVlIclRkNTBWS25mUElYLTBxSW1RbTNMdlBtNHNXaExHSTdEZHVheVRBS3dLcHBZbnllcGpIQ3g4RkFBNml4bUJWcTQzM1EwNkhwcWtFMHBialg3eGpfTGdxVXZkOUpYTlQ2OGlYVkZyaXVaejh2TU45TzFBQXczbThsVk1UQlBUOF8wMnRHTlZjbVdmdDQ?oc=5",
    "fecha": "2026-12-23T21:48:39+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
@@ -452,7 +452,7 @@
    "dominio": "uoh.cl",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbm1HaWI5RVVjbHhUZ01YUHdCZkpJX0daNkE1YVJ1d3pGQmF5U251OWZHVDV6NXVMdnFUWkV1MGNGcHZJUk1vZDdxTzB6aTRCVU5xanplMkp4c2QzSnVsTENoeDZKazEwdUwwT3Y1cVlzZFluSHV4RWJyaFVXRlhaZmYxeEVnbXhONjlLdjRKbTRKZXFOWEJBTkJ0Rkl3dVlXTFNTcjk3SmRIOXVVZU9iU1lMZmpvdlFKM1pIek1CVWlTZ19iVlBWaklZV0l1amRoQmgtd2VhNTdHZjJlcDVUOTZB?oc=5",
    "fecha": "2026-12-23T18:24:53+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "extractivismo"
    ],
@@ -555,7 +555,7 @@
    "dominio": "medicina.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa2VNS1U3YW1teHNZVWRkNlBsdkpSSjBoNldPT0haVkNnaEdvdnRiZWpfSkkxVTBndl9ONVY1X0UwTzZCT0ZHY1N5a1BabnJYc0lLaUlkMC1SdkZWN2haMDZrcEEtZTVsanhNLVJFZjl3alpPSnhrWGFLUFNJQlVkUTh6UFdLUUJoejNINTBVekJraGR6ZkRaUHNNcnc?oc=5",
    "fecha": "2026-12-23T15:48:46+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "vulnerabilidad"
    ],
@@ -581,7 +581,7 @@
    "dominio": "biologia.uc.cl",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZSVN1TVg2azA1WW1wRExwSE1kTGtuYjRMVUhsMEdFRW4xRFpRb3FWdGVZTXFVUnZSYkRCT2VPb2pMMkJCRDNmQ0RwVXE0clZp?oc=5",
    "fecha": "2026-12-23T15:39:15+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "extractivismo"
    ],
@@ -594,7 +594,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPUWtIRmJhU0pXSFIxSF95MzUxeGEtRV9FdDdUZ2VpS0hVdjF2cUlsMjk4R0RTN1FwUXNRY2dwcTZRODhNQjFjazVUNWVYU0ZYQ2g4NndPNE1rZjFtZ0JHV29UVDZUa2VtN0I5aUdmVTFWc0l2cnVkdXM1N2Q4ekxITXhfX3lWSG54Y3FyTXpWU2JMT3N1MUdZSDVHUnpjdUIwcmI0UFV4dklsVFliQi1idE8teFJjbTVHendMNVVQNWoyZWNJTEQwWFJUWnlONlNOOVl0Nm9fd0otRVR5dzBDMlY5WEZtQQ?oc=5",
    "fecha": "2026-12-23T15:34:35+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "politicas"
    ],
@@ -633,7 +633,7 @@
    "dominio": "ing.uc.cl",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbC1jek5mS01USUlTZU1kQXJoYUlyRGo0MDdrMDZNVnBteGVTQ29JRGNZdno4UWlCNFdMWkdDbHZYZ2V5SGxvR2p5NnFicU5NN2g5OTA2UnVpQkhRaVpvTzJfVUhWejlmTlJWdmVyMnB2YUJZZkQ4RzJJY2k1N2tOUzkzRXB1emY4X28tSk5OY1U5eTBUdkxvSTU5YV9XbGxfSFhFSTU0cUJMclNiZ0l1eTdGYlpkVzdaWXprSjA1eFRsRUVsaFh0emE2Vk9iQnRfcFRHZ2gzQ3EzRm1mRDZqazdZZG5yTy1LSVFrSQ?oc=5",
    "fecha": "2026-12-23T14:46:43+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -687,7 +687,7 @@
    "dominio": "biologia.uc.cl",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQQXhUWFVQNWI4eTZkMEs1SGV4WmxFRTJJMmJ6eGluaExnZ3o5UE9NNmQ0cjVYU2o3WEV6Z1R1bW9DcnRDZFJrYlgzdk1kTkxaNm1KaWk4enRacjB5RHVHSmVVaTNVQTFfWEZYRW1NTFZKd3ZHdWVKbjdiSDI1MHQ5bDg5YTdNaDBFZDRDZ3BleUlDLXVoODA0dEg1d0V6dFJPTUFxd3d2MVV4SWFvaTdGN3o4ZlZPQ1JScUZBMHRub1FDUE5Rejl1X0EyMElGVHFIdGNSVEdzMXBzZmdxbEVYY0hHcGYyWFB4SENSZ1VUY0NQbnhjVnZzRnVBNGU2SFdnX216aWtfM2RmMFZVZTBj?oc=5",
    "fecha": "2026-12-23T13:45:32+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "extractivismo"
    ],
@@ -737,7 +737,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOEQxbVN6UWQzOHVPLWg4bWxrTTBQOHpINmY5V1dRYjFUZnZaZkNhTGM2T3g0dXZSOGRwZzJRQ3FTOUZXMTkzYV9oNTdNRF9KVTJIdEZjNnJFc1ZVXzRldmthLXRDMHY5bEdwcnk4ZTl5d242TjZ2UjUyLTZZVzdpZVp5eGdLd2tqNU9iT1RhVFZQNDZpS3BWUjZ2V1h5TFExc0R0UjdyZG5reldPSUZUUVZ6cG83X2dKSDl1cGhycGlKNFdw?oc=5",
    "fecha": "2026-12-23T12:58:50+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -773,7 +773,7 @@
    "dominio": "radio13c.cl",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTFN4YjVhMkJSajhEcS1LMXNuZUppMWUzQTB6WmdRV000dXgtQ3BWTkdFRzRDWTBOYUZJSXZzb1Q0UnoxV04yOVlFSU1sZjVHMjNScmJRUXc3WVZfM0JPVmw1U2Y2V2tDZFBjM0RkQWVCelZNd0otdVhvdmFkOGlGcEgxQWJkYXB4UER4emhUZXlUdnlESVRXUURnMjdzckxCNWt0dmtadk9lNS1pWEh3eWFHaFhsTGNIYlFvYUtMOFl6NjV4YWM1UHdFMDJmLVR1d2VqYktKSUktQ21uVkZ3?oc=5",
    "fecha": "2026-12-23T12:22:13+00:00",
-   "tipo": "Informe / reporte",
+   "tipo": "Noticia",
    "ejes": [
     "politicas"
    ],
@@ -811,7 +811,7 @@
    "dominio": "columnadigital.com",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOejBKNlBwMnY3T2RGZG1OVElXcWh2MC1XNU8zbEJFV0d5OVNNS0FUOGZwdEU5bDZJdVhWVzBDTksxVUdHV3FjakZaYjZjT3NDQ1RlSkNUaU51aGxiSzVTX0VFU2tDWUNuMk5Sc19aT2RZMkpNOG1lOEtMV1VFUFUwdDlHMzBvYVhpVUJTVFpreFhIcHh6cDdUZTZ3?oc=5",
    "fecha": "2026-12-23T12:07:31+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -861,7 +861,7 @@
    "dominio": "biobiochile.cl",
    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQdTBBR1oxbGZZb01uV2oyLW1UUzlrR3hGUVVMVThIY0YxRzJISFphTHZ5dDJlU2czNnRnclp5c3lURzBJUERtNFgtOVpYcXpsV0N6alR3dkxOQXVBb0JZUWJzZkdCV3dHbzZvTHh0MXkyWWc0RU5veENUbHFrU3BxVEp2Ukt0aDVVNzhRbUd1dGtxUnRkUEJ5NmRVRmVjYTh4QXg4R3BKUUM1cDF6ZkFvTEtGLW1FdnZ6NXQyVHRSbXktb2hOUFRLUXlRQThsNHgzSUNnWklhLXEtZTBlZjJKMGNLSzA4VkdTS21TcXhJZ0hzQVBEdGhyREpXelVtOEU5RDJ3Wkkyak9JdmNJSDNpVmNWN0Q?oc=5",
    "fecha": "2026-12-23T10:09:23+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -899,7 +899,7 @@
    "dominio": "t13.cl",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQWthbXp1bmdlUi1ZRUNFdThUc2VmekZuNmNMZS16cmltaldRcGszLXBzMFVXbzNzREhxWWtmdTdQR1p6ZWhvOEtGLWZWMXpUVGdaLWtNMUpFYk9vZlkxcnhGSFNpVmg5MnV5Ml9mUm9wVG5KN3NwWU80YTFJVGh1UzRNUHFMT1hMT0VmTkJGdzB3UFBIMk9zdGI0eU1KaHFCNWc?oc=5",
    "fecha": "2026-12-23T07:50:23+00:00",
-   "tipo": "Informe / reporte",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -1018,7 +1018,7 @@
    "dominio": "agronomia.uc.cl",
    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTUY2enRjOFNpZTlRdnUzTWxOU2w4SVg2OHRmTlZ3NThyU2p0NEl0Ym5GRklIMHNsNjI0emkxZ1YxMTRrcWJMTUVIbW5ieV9HYmRvWlE0Y05FbURpaVkwQ0tMakVLWEtBQV90V0Vrb2VOTW1GRFhYbnZ0NF9lc3BMN3hvaFRNX3FoUWJCM29WS01Kb3VGMEkza3FfNU9NclJWNG9nWVFTamFibGZMM0ZHVXJKVDFTVjdaaTFPZmNXVFV3WV9kbkFCM08xc0hJSnlrbDN4akpRSTFmS3cwNElEVTYtTk5MZFhFQ09vZkQtN3h6M0U?oc=5",
    "fecha": "2026-12-22T22:36:07+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "extractivismo"
    ],
@@ -1042,7 +1042,7 @@
    "dominio": "diariousach.cl",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbGgzbjdGZjlHczU4T1dJTWhGTldrM0w3SERmWTdhM0g2emhUMnNmdWNwMURQNjZJYktIRDZDN19Nb3dBaWxsTG1ucjF5VFg4aHVMWjZxMzBobVdQbDJTRzUwcW81RmhIZVVsbXpFZWdoWkJ1aDRQeTNBSjBYd1RNWFZBaVhhSGE1eW5uNFdSTjRKMFBxZ280ZFpSQQ?oc=5",
    "fecha": "2026-12-22T22:00:46+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "politicas"
    ],
@@ -1115,7 +1115,7 @@
    "dominio": "visionuniversitaria.uc.cl",
    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNc1JlcFk4X29OWUY5WHN2RGJaaXl5UWJmMnQ3QlhhaGxVdWlxN0IxOHBTay1MaFlQUDgxNXFveFloNG5kSTBaX2VIOHJwTTFVWWdmN3NDVFJaNFc2NHZLdGI4eUtsMlVMWm43YkhCWFZHZTF3a0ZaQWNiaHJpMTNzT3RWdU9mQU1lUVlFWHVXSHVFdjJCMzZDbTFENTJieXp2S0pzTk1PLTltTDdyOFhHTEwyVlhWT0xGbDVkc3BTelZ2TEJEc2lVOVZoZzRCQk45aHg1c2g3bGFySS1VakVyWEZR?oc=5",
    "fecha": "2026-12-22T21:11:33+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
@@ -1191,7 +1191,7 @@
    "dominio": "ciencias.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSU9XcWE4ZW5iS1ZpcEJGeVlXZUtNS3NncU5fUFB4WGlfamMzdXNYUFNNWDZmWmg3dm00Rmtza2tCX0QzN1ROWVpiTDFOYkRCdFZlS1g1a05nT3dvT0ZrN3BCTTdGbU9yNFNRMXFOTnhHYVJ1aGtGTXFCcEdyODdvV3ZOM3JzYWNicGZqSENKZUJ0MGJpc2lJV0pSU1ZPMTdoWVR0OHcwQ0t2Zw?oc=5",
    "fecha": "2026-12-22T20:44:27+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "vulnerabilidad"
    ],
@@ -1204,7 +1204,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLUlzYkRqYmJzYVZPbXdVaHQ1SGwtN05hREdUY3VzUHE5Yy1ScFdPMUtuMXo0Ui1oUjZQLWs3TFhqTEdreWM1Q2lwSWxFVGVYdjYyU2czYndDUzFEZWhURmZyaVY5M0NhTGZKeFp2cVVicmRFQTZQbEFKUjF3VDRpTUFsTXdzdXJxNHlN?oc=5",
    "fecha": "2026-12-22T20:24:37+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
@@ -1215,7 +1215,7 @@
    "dominio": "visionuniversitaria.uc.cl",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcGxNZTBtZjFORVpMT2NKQ0Y4dHp1R05EeWRxYWk0US1wZzc0MU10SGdkdW9NcGRZV2JtQnNlUlhiemJXZXp5UG5GUkNSOGlEaW1XT3FkQmlERUNsNTl4TlVNRWFmcU5PSUlhaGRyODJ6QzE2cGVpX0NoRTJXeU5QdUJ2VV9rcm5DRG50M2dtUVFKdVZGLXhGWkVWZEhrMTJrTkE0cFZUZVoyMVpwNHd1UTcwVmNLeF9hdkZsc05Rdw?oc=5",
    "fecha": "2026-12-22T20:16:22+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "politicas"
    ],
@@ -1250,7 +1250,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdGt3OEdtZVpyN19lQWF5Vm9XaC0ycUVzQVV4dXNfMlVtZXlxeDZxeDRqaC1xOUF1T1A2TDNZSFFPTTVvc256ZllPd2FjRVlXc2dvNlE5RnBMd2xQcHYtRkRwMEllYXAySXFad0tSUndIZ192d3Nfam5QcHJOLWdNY0RQcVlOWTVuVVlhc3Nrdkd4dDlHS1Y1c1RDTTlBZEpUbk5hQ3EzRVgyREgzNFZ1WTJoRHFiYlR6MU8tbnZoY29XR3Rvb2d3a3lRcEtkRFFBd2ZwUFNzOA?oc=5",
    "fecha": "2026-12-22T19:50:46+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -1277,7 +1277,7 @@
    "dominio": "saludpublica.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdjNpWjFhcFFlSjhLZXVzakVDbllHWXRhY3BSZWl3d3BuTjQ5bFV5VjJ2ZmM5eTd0Y1VXSkUtenhhbEF3amU0NXU0X2NxemwxeFJfYmhuRmljWmtReEFEWjdnb095VGo4cnhYVVVYeHREbUYtdXdGQmZ0MjRWc0pSUU02NWtzYkVlS2NacmE0NVg1RWdtUVNxeURGY29seDJCaDFBNUZyRENFZw?oc=5",
    "fecha": "2026-12-22T19:11:32+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
@@ -1288,7 +1288,7 @@
    "dominio": "uv.cl",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOV09ybFJTVEM1UEQwN3V4WDJId3NDQnZmUXdfaE9URzYySmtYNFJTYWRrVUVzRElHRjF4a25lMERIekJ4WFZFYUxkWGdXUzd0bTc3S1hVcDVfR3VqOW9mMlJLenZQQzNiRW4wY0RvaTFQSFlDOVpiV3I4SWhIVXhfMzlYOEZsV2VYSDRsR3hPX0tselZsZWNSXzZmNXEwdDlhMWdBczZXc01LNXVFcUM5NXpQVTd6Q1RfTlZ2ZjVzMS1JZXFKWUJsSVhBSWRyNlBheW8tNnE3ZGdoVnBqeUc0VVlzWUdQM0E?oc=5",
    "fecha": "2026-12-22T18:54:59+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "politicas",
     "vulnerabilidad"
@@ -1315,7 +1315,7 @@
    "dominio": "centralnoticia.cl",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYnAzamFkNjJaUFgyR3FoblFBWTRDWFk1TndaanFERVhUZVhLeTVvX1JycnExbnotU01ZdnJVRVVIT3RPc3E1QUI5d2xseHFkS095V09sQ0lNOWZzNFFIRXhxZ3dWb2s0cWw0aFpyMU9RTWd5M3RrOXhfVW9SaTZfUUt6eENldHRqQVBwUw?oc=5",
    "fecha": "2026-12-22T18:25:12+00:00",
-   "tipo": "Informe / reporte",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -1343,7 +1343,7 @@
    "dominio": "adnradio.cl",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORTFkWjFoUkJjMVNnTWZCSmxnV3Jfb18yYkNzcGdqMmZyNTU4NU1HcHN4X3paNmI2Q0Q1TWdLNjZRT195ajdVNkhjYmlVek9yTnlockJqWW5mdUNpZDJvNHpsU1FwQXJvR2d1c1lsbzNmbnRvVlRtRmFrSXlGRVRXWFFwZHJTVUc2c1dWZFM3ZWdUczJDYi1uV3FMRHVYUHk3UEFhTzR0ekpNWThmMGZIWFNPUnF2b1pOdFlFWFVmTWQtblhUZ1RpQzNNTkM5WHYtM3lJVlIxSnnSAewBQVVfeXFMTWdxbXBiV1A3NGNEdWFmQjNGOGFTWmFWMDh4TVdfWWxwdng0alBENnZ3c1ZhSVFDbC13WnFFUTMtZGNfckZoa1VtOGRfbDdvRzJJajBBemY3aDFFUmVkOUtWLXRmWjItS1l1X3FwUFhaWDN0bnA1SW1mZi1ELXN2X1o4Q1IxY2h5cFFobGpCY2dEVjdyVTdkNTQxQU80SkNhby1TbVFqZWk2V1k5bUtqUk1pM3JTS0lwMXZIYXdXbm44NjB2YWVWWlhsRUFsU3NxbmNnVmdXb3ZSc2hSaDU4dlhhZHgxZXg2WWRGZHA?oc=5",
    "fecha": "2026-12-22T17:49:43+00:00",
-   "tipo": "Informe / reporte",
+   "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
@@ -1406,7 +1406,7 @@
    "dominio": "ex-ante.cl",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YZmRpUjdjTGkxZ2dGbnpraUI4ZHFmWHJkYUpVVVJwUmMxOWpwd2N0UDhDcHJ5RVR3Sk5VWUlRR0FjbFNfUWtBYTktc3FFcEQ1QmJyUGNGRE9pR3B5bEF4QVBwUUFVTlR2WUhGNjJRMk5OamhTeW40R25R?oc=5",
    "fecha": "2026-12-22T16:56:46+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -1470,7 +1470,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQjhZOFNUNm9UU0pmMTZxR1VsLWQwNHVJbU5aYk5ZWWJkZGZoSXlCX2ZWeEpBOG9nYnJENW1lOG04N2I4bE1ES0JtbVdpSXJnUGV6b2JhRmVvQS1ISmUxWDNMZ01yeDlRYjdOb1JDeVg5RGxhRF92RzdYSldsUmxFUFVBVlJDU1lvNy12UlRhM1FYRzBxWU91enB3N2VIR2FZY0xZMWJIMmg3alFZQXhiekJrNXBGOXU2dzlwVmJoWnFVS08zck9YeDg1MnNFei0tZ0dMWndzZWdpbUZhdUJpSFhzLXV4NUM3QkdrY2dscVMyQ1l6UFFPTG5SSWJ2N2JpcHFXYQ?oc=5",
    "fecha": "2026-12-22T16:04:35+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "politicas",
     "vulnerabilidad"
@@ -1512,7 +1512,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNHRuY2ZyR2N6QkxxR1NUZG9CUi1KZUdfMjYwWVJlZ2VyRjlzVlZJWElTd01kUjd4ZDhSMFFKeTZwM1c0WWtzMWtnbDBFTmlTckNlUnVMNm1XUG1uRmY2Zm9raWhpS3J4VnNYSlc3THRaV3VoaWdBOUEwbkZPZjAwRGdkTXRsbEY3emdxaEh5TlA4bHNVVFRoMHlaU1ZhMVFleUEzdThTQzJ3aW9HMXduLVNSUmlCYUxDb0lFTkdxaFQ1dmtyM0hVZVprMTdUSUxmeDVkcmI1T0tNa2c?oc=5",
    "fecha": "2026-12-22T15:53:49+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -1617,7 +1617,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQjFEcVhoc0pxUDdFRWxHMXdFQmlraVppdzBvVHd3eFJtZHQ2MlI3TUp4RmlDSlJ6b1ZHV29kRkY4aHJtck5HeXNsNGlCZ3c5OXAzNzh3a2I3N2VzczBLOVZhOUFwd09xaXltYVd5M3F2M2RQalJndEJtcnB1UHpqejVEVmNnU0FOcE9ZZ3pYelNqSW1SQTg3RWhQd1F5bTY0T3NfQ1AxOVg2WkEwczRhTDdkQmtfSERQSWtTWDVqQ1dVT25iVlB5eXRKRDhOSzUzTmdYY215ZXhzS1dsSDd4OGlIMXZEaUk?oc=5",
    "fecha": "2026-12-22T14:38:49+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -1642,7 +1642,7 @@
    "dominio": "24horas.cl",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQekRhWkNFVHo1cDZhN1BjSHVRaEtjX1VrVjcwTDl1dHlteHhTdXJMeVlVWDk1TWtPSUVwWlQtTVAzcy1ZTWhjUUEwa0tFbG15MGs3UjIyWXZvV2JzYlNCUmxObVBjRjNETHZ6b2REOEFvN21rb21NclF1ZkdsZ3dkZi1RdjdSSjDSAYwBQVVfeXFMUC1XU1JveThhZFVlRmdES2FOQlo0VU9DY0VaRmFONlFHSFVRdmxDYnFCdkRWRDFBWUN3TFhiRzMzQ1BlSUZGWkFNQXBnbEU1eDNmOWZIRmNxbkg3YTNYa2Z3YzhYSkZ4cVlUWjF4NmVyeEYzRTY0TzhRZW94ZWtyZEVwMXNVajJfbDJZSDM?oc=5",
    "fecha": "2026-12-22T14:21:00+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "vulnerabilidad"
    ],
@@ -1695,7 +1695,7 @@
    "dominio": "inta.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOenZYdjVuQWNuYnIwOXdhRWt6NGdySWROemtyakVXX29HcDdWcElVNV96YURhMEEzOEFpV2tkeXJDU2Y1aU5jenpsSm9MVXpNRGRUUHhiOFkxNWZtWktlQzJVY1FGRGJ4b00wME9WaW0wb19CUHVBdkctMHM2VWdJbHFlQ2tBUEZnaGV2TzhJQk13Y3UzUG54S0tma3ZoRjBKMENCWUxJTDcxZ2l1d2c?oc=5",
    "fecha": "2026-12-22T13:38:57+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "politicas",
     "vulnerabilidad"
@@ -1749,7 +1749,7 @@
    "dominio": "nuevopoder.cl",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlhtUTVBekNFMklOa1JyY2RiWC1Eek40M09BTXNQSm55R2pTMHo4NWU4eDA3NldWVHZGYzBkMnN6NnRSTVUwenJKM0g1TkZ1U0FyUkxBNDNOdnlqY1IwUU4xOUZFdW1VdTJGZHFLMVNKUU9mVWFLUmNjRkpLZXR6QU1DU0VicU9LZFNDYUhlT0pzYTZPcElpTUxVTWI1X3FNTzQ0eHRYc3Y3WUFfenBlZU8yYjZDZzZrd1E?oc=5",
    "fecha": "2026-12-22T13:21:00+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -1762,7 +1762,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzV0QlNuUVpuTmNIdzBnSExfRUtyTUl5NUMyblpjMXB4X0l5ZVFCTXJuV0Y3eTlKWEFBN3ZJNUxuT1V1NDU5YTVjMGVIWk5ERkc4SWRiYUY4UFprX29KeDhtRUhJdkItdGNjRjEwcGtCbm9CTzZLLTB4Z3oxQThyOFlMb3E1V1pXRmRtaVVfSE1IRnl2eXB0Zg?oc=5",
    "fecha": "2026-12-22T13:09:36+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -1865,7 +1865,7 @@
    "dominio": "uc.cl",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPalkwNkRFSUoxc3NvVndmMU1SQTFzRlhkbmQteXVHU3AzQlhEZmlJamlDb1RJRW1EWnZhZ1BZVmNLZ1ZZMEVpcTJXNklObTUwYWdzMUNNLXJ5UHhEdlR3SGp0SVZPb3BKYTlMbmVqejNuLUVjQWo2TUlxeGE3UDdEQkdpeWxlS1JWN0R5dHBnZktZRjUwdGIwcFpyaw?oc=5",
    "fecha": "2026-12-22T08:00:00+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
@@ -1901,7 +1901,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTm5wR1dSNVpTV3FqSUk1RllTWXdvZmtTcGxIN250YVFCMTJSRjdEeDlicGhfSW9zUkd1NmZEczgwQjRfc2UxbDV4VnVMaHN5d01MU1doVkxqVGhGczhvbUZVaUxyN3FUWV9fOHhJalB1bEFocjdSeEhuZUJNeWdBdkt0V214eDJWRTRqYi1BRWt3cE9jM0QtMHpJdzN1VDBiSllHbVoyXzFkcW44WmJmdjZ2TC1mcGVEVTUzUVowR1hySzMtQzFNZ2o4RkJ2R3c0ZTRxY2FscHVMY2k1cXJwUXFsUQ?oc=5",
    "fecha": "2026-12-22T01:59:35+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -2031,7 +2031,7 @@
    "dominio": "timeline.cl",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWJYX2JQVDd6R3h5X0VzYVA2Z0dJeWxXV2F4amlHMWt4RjNjRTVxMnl0eHItek1wbDdVNU9PSVBYVkFaVkRGUUE1dmdvbW9rZ2x1WHVNS1l1dWNISFZHbTB0anFvQzZ5WDBzZjVueTFxVE9TUHVCcFU3S21hclZURWgxSzVJQW5HT3lKTHkyRDVoUmlkY3F1dWZYSmMwWGo5N2NUU25yWXp0RlcyUVUwY1JYNVdHbGNDcnp2NjNn?oc=5",
    "fecha": "2026-12-22T00:43:48+00:00",
-   "tipo": "Informe / reporte",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "vulnerabilidad"
@@ -2219,7 +2219,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWx2Q0I5ZlRmd3k5Rmk1SUpIYkxmeGd4RUduVy10bWpuYzJFSXFXLXRfMWdjUW5hSHhsdmhscXBtd2RKbks4b0RXWG1RUi1YMkJTVmlxY3ZnU2hraXJTUVNQbFk3bzBQSXViTWQ0YkhvYkVlUUI5cldvYzRDUTU0d1V2U2xmaFQ5UDJqRTRjM0RVQ2sySHNjaTVHRUlCS0Y2SHlOVy1BSnFKN1BtSXBTa2EzQ2dZaVlEdzJXYTA2V0Q1dnlsTjdaM2JCMA?oc=5",
    "fecha": "2026-12-21T21:44:58+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -2260,7 +2260,7 @@
    "dominio": "uv.cl",
    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd1dlTkhwRGROYWs0VWpmR1R1WmhkVzkwVThrRGNIOFQxQjM4UFJtN1BGVVI5T1FPYzlodlJPaW9aZ042c3ZQanN5QXBoeFEzdU0xSVAxNHpOMmhYdXNXQjZ2RjlIVE1ENFRuOGZBXy1DbFptNzhWRTk5cHJVb2xXMVFFcDU3QTFhUEFWRkZTdzB1b3FMaWRoQS1yS21xaXF1V0NMMmk2QmYxVEJNck00dWVybV80bDI3NW54QTdYNlVNSWNBS1YyS2lBTW9aM050MUlmVmNnSXlicXVaR0RuYzU2WQ?oc=5",
    "fecha": "2026-12-21T21:16:49+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "vulnerabilidad"
    ],
@@ -2429,7 +2429,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWkxMNExZSU96bW9pbjNJN0FBdlBDbDVORkJaVld4anFVcXhrZU1qM2ZDdUhHV01SN3FURzJCR2YyWmVUNW9qTmdtcDQ3dmoxaW4xU0ZYSmFUNzF0RzE0ODN5Qk5hWHJka3NWYndENF8zNXVsbVBqRTZldk40RUF1ZTZYSTRCLUVvejMxdzI5N2diVjdYYjFnbW1WWmhMY3Vzd1ZoNkdIbGM3Ti1FNENzeDcySnBHdmZvR0d3V2NHVkVfNi01RGJiTGRkd05qOFA4amg3c0twVTkwamdkNEE?oc=5",
    "fecha": "2026-12-21T19:54:37+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -2484,7 +2484,7 @@
    "dominio": "agronomia.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMkt1WTlUUHRpV0w3ZTBjUjdxYXl2UVY2MWpEa092LXQ3aTVwTWhPNFluUlZVZnJYc2QyRlZualpJeHFyWmhtemhtcF9zdHFucTA3VW84QzM4R0RXVmdQU3ZvRlBqLTdUTEhEczh4OFhFWkIxS3FEY0ZIOVJ3aTJ6V2c2S05RWTMtSkh6Z2hnZ05LRXpQeWdFTjdJTm5XZENvV2YxNjFCTTBQZ2l5Q1ZET1YxeVlZMXNO?oc=5",
    "fecha": "2026-12-21T18:40:33+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "extractivismo"
    ],
@@ -2617,7 +2617,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWnl5aXFWbXg3LUN5QVJrR2twalBIMGtYaXlmeEMzZTJGbGtSRFY1T1cxdXZoUWZyZ2loUWtUdHIxcEJqZ08tTUI3aHc3eG8wRkE2OGFYcU42UjM1bUVKdmNCT0FNYk9VcmRQRmVmSmRmOHg1ekJxT1J4OE1WTU9zVVp4YXNlZ0VQZE91YUxHSlMtaWdKeUFXa2o1RVFwUExEZkdIcTJlZDdIQkQyTmUxNzY1UFRFeGdiLTJtdnZ0dEI?oc=5",
    "fecha": "2026-12-21T17:09:06+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -2645,7 +2645,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPN0Q3U3FYazNONXg3M205eU5aLWJ0T3Y3OEJ3TkkyQ0EzM24tV2xZcXlOU2p1OXhuWXNkeXphRHYxbjRBX2N6TlljSWVKT2hHQkN5aHJ6ZXNJXzE2WklYYTZUc3BYcGF5ZGVISGhJVDJGTTJ4UXAzbHczR242cWlRRHdhdC1icjhSYnpkLURLdGxKdGt4SXZ5QTNVbTcyc0RibXdMQkVOenBNQnpaam13TGRSMTZwUFUtRnp4Wng0X3BpRlNzZjdubUR5d25NeFVlMGxBX1BMZW9YdnpRQ3prN1lGMWtCX2c?oc=5",
    "fecha": "2026-12-21T16:59:35+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -2748,7 +2748,7 @@
    "dominio": "ciencias.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVTFITHpZQnFwaGY5QkJPQTNybVQxOERlT2oxcW41dGpzZVRrYllxNzVPLWFNbEVjeUVmZ3JwVEwxUGI1Z1RKYnhCc2ozTDU4dnBYY0g0S2Z0YkREQzlreVJ4eFhjLWVqRnVnY1dCNmJwV0FZdE1qTUw3S3FDOFRrekw2YWl5ZHlKYkRkTU04cDV0TGotVExseDJieVFoN2NCWHp2NFhKc3RmZjVOUnc?oc=5",
    "fecha": "2026-12-21T16:24:09+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
@@ -2812,7 +2812,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRzMyVGtmaG91dmZIOG1CTDJvX0s5T1N2MHJidlA4MExVQVFKQi1UaC1WaHBjZ2luVHRGNllUTHJDZkNKUXZTemR1Z2I5QUsyZ0hOLWREc0dhd1BxS09xMTV3TmxpcHgyVWFhRWxFWHpDQlRneXFvSThlcHdUUk9lTGp0eHZvbXE4emFMTTNRbUxpSUdxWnV4MUNGb0oxcTdpblhIRFVhM0Q5S01VN21Pc1ItNjdZaTZoSlhDV2hlREVBWUZSTTlqWnA2TXJRMlVpLTlsZjhXY3g?oc=5",
    "fecha": "2026-12-21T15:24:35+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -2945,7 +2945,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY0FLVm5CWVdPTElLX2NNeGJwa2pNSXJfN3U0N1E0VEEyX2E2cktOYXFvcU5TVUFGanJka25PYTloajJuT01qRUJrS1pKOGNBZVUwOV8yTVAyM09OOWN1UkdXR1p1TEFfR05XM0Zac3MzYUFLd2YyYVdjU3ZSSlBBOHpELXpYR3ZMWDFSa1o4eGlMRUFxeTdiaU9PYXdFWVRkUkhIdHplb0VNa2FXa0laejh0NW9MMGJSSV92ajUxejlwM214?oc=5",
    "fecha": "2026-12-21T14:03:35+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -3340,7 +3340,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOVN4am5BRHYwd2x3NmNEd0FvN1VhLVNJR1UzQ0t6Nkk5VE5lX3hLQW9nSUY1WlRvQzlSN2F3MkpGUTdWYU1PeXEyWVMyWnhxbWhCTnF1LWJpczhrUDNqMWJ0Zm5OMWo3bnRKcUstODZGZVFzdkRlR21Dek8xck5UNTNqQjNvN1pQV0MtdS1VMzJ1WTdBTXpnMllvWUpCWkRDdFhJUjAtbDMxcG9WT05Td2otRVkzUWtidHpvZTRxOUktSUdHc0E?oc=5",
    "fecha": "2026-12-21T09:31:50+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "vulnerabilidad"
    ],
@@ -3406,7 +3406,7 @@
    "dominio": "uc.cl",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbkViYm10VlhhaUl6VFN0SnhxeDNwWUc3ejBGNXNoZHhfV2Y3UFA2cDBqS2hRblJRVXI5VGpzSm1hSmRGRnBFUjhqQ2NJUHNXdEZRbWpGNGMzVWN2bWJxY2dfQzhvS3R4U1c0Y1dmSUdOUUhlNW9yN25yM3NUNk9CZVc4ZU56aWthemljQ2daR3JKTnJDcjRnMkY1R19wcVFmZUNZSVF6VUxLbnl2ZHBGWnotVDU?oc=5",
    "fecha": "2026-12-21T08:00:00+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "extractivismo",
     "vulnerabilidad"
@@ -3567,7 +3567,7 @@
    "dominio": "facultadmedicina.uc.cl",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNzh2bXdUckRMcnhjQVNTU3VnU0Z4UVVoZnJkRkE2OVJVUklmbmkwdnV0MFZIWEFGN1JkVURZdk01ZGYyVTlzUFhkUDdnUEx1eVIwYlIyeWZvTXdKQzZWV3EwcE50RlN0aUFMbVNVV0FkTXo2YkxXMk93R1lOcjkxSWdlTzJFaGpNMWxsaWV4OWRMcGRIMXVRMFJaaFdZN2JjcHVXb0hxS0JiMFZtNUNzSVRHRGpHaWJuSENEY1RjWQ?oc=5",
    "fecha": "2026-12-20T23:09:47+00:00",
-   "tipo": "Académico",
+   "tipo": "Universidad",
    "ejes": [
     "extractivismo",
     "vulnerabilidad"
@@ -3729,7 +3729,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeHZrWlhSbjdHLUdqZkhlNXVBS1JsSXJ2OVAyZ2tRLU5WaDFjZlZuTXY1V3ZaWlpCZDBxZWM0LW93SnFwUHNfNDk4VVlsTTZDaGlIYURhMmM4eFRPdEpwdGRUVjl3U2JXc05CWjB6LWticHRpWWUzQ2VSTE9TdkttMUpzSlZ0d00tQmVMNkZTbkVfYktfYThGWm1rVW1TWFpZYXkyUHhmTnRkU1NHRi1kWWZLVDJBRVRtaWxleVNtTVhORkl6czlEd2hIeXg4ZDVzd2NGT1R3bXBQa2Y1YTdJ?oc=5",
    "fecha": "2026-12-20T20:32:34+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -3755,7 +3755,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNUpZbm5GQ2g5MDlWM1hNWEJhTVk2eDl3TV9qTVVHb1laSWlaTXFTSWtzd0xwR2g0cnpYbkRHTVZnSUZzaTEtUng4RFNydlNMQ3M5NGs2MDVLSG9RNmkyMzBka0N5M1VNaHUyREVnX1VGcldjR1ZMQ0o0emIzZWQxZVFjdWZJSWJDdndQeDFxQ2ZoOWdtblU3cTFUUDZ2bGE0WmtjcHg5NHlPeDF4cnNBQVVZUzFfNm55YmFfaWlNcWpWX1NRM1lybWZtZl9XODIyNUgxaHhTRUo1OVU4eDdB?oc=5",
    "fecha": "2026-12-20T19:28:37+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -3885,7 +3885,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaGlaZDBuSHpKLUxEclE4R3loamZnMEZnYUlWbWNNbTVxSTRWeDBVOXF2U3FLWHlJVUs5RkZ4Qm85cFhiY2tmZTNObjliOXBQdExpYkMwc0pPU0pKVTdVR09iR0x5eExRZ0w5eUpnSUdwWkpSenFKbVlUWHZlSVRla184WHloS2dPNkRTdUFqTkhVaGJXQkM0ZlFsN1FXNGpZYjJvcm5xcUswU3lrZWpDRzFCQnNCa2Y5cEl2VXVock5FelE1LUU5cUhDSjlxRVNPWWFZOGh0Zk8?oc=5",
    "fecha": "2026-12-20T15:14:05+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -3953,7 +3953,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSHFFZmhDX2dJNjNuWFJTNVp4QzNwa2xrd1Q3QW9ac295ZGxxbmotcTdiWGJsR2xMOWh6RGNKSVlfb0ZNc2M1WjF3TV9NajJPSl9QY1UwQk1fa2FjckpmZlVNQmNrYlhFQlhjTGY5NEdZaWtpWE9Uand5T09iS0pYOWJtOFF3YmFqMFJXS3J6VVN4Ry1td0pXS2pvbjlEM3dDSDZfejFYTnRhdnVBX1FORVpnTHFFd2d3VFg2enhOWDRmWEpIc3R4UDN0a05vMFR4YjZVN25SVThEWlpIZkpTakxUVG9tdw?oc=5",
    "fecha": "2026-12-20T13:23:31+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas",
@@ -4370,7 +4370,7 @@
    "dominio": "clarin.com",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNE1vMUxKR05XMVBrY0hxak9nbUw5ZTEzaElkTEhUU3FuNVR0LVpWOVFJUjlVcnBoMGZOTE9vSnN3TXQ1WUtfTElEZ1RpMTNjMmZHMkc4NUdCVjhVUW9WRjdydnUxaWplWXVWV0pob2J4c0ZBc202VmpGdzczbnpkQlA4QkdXelltTGJoRWtORXZ6aVVBNjNOcHk4NUlnVVYybjE2STN1V3dKX21NY2VXbGlfT0FlOGVDYnU2T29MRERSYjg3U1VLMEFOYlV0Y0t5?oc=5",
    "fecha": "2026-12-19T21:17:03+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "vulnerabilidad"
@@ -4384,7 +4384,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNTVNFMjlkcVlQeWVWLVJaY3pmSzJFZFNFNnd2M2ZKNHBfemxtd3FLeVpDaUJySGRtbjV3cC1PZDEtV1dLYUhwRm1iS2VCS2tXTUlFNTd5bjl4Zm5LN3Rhd01OeGVFUjBLQ0ZraW9ScXlwVWVzdWZ4Rk43RTNzeDAwQ2FTb19hTnZIZVJRS2lPcFpyRDNCQW5UblJHM2p3TFk5dXBWSVhVc1JWd1VKZEtfWVkzRDF2S05IR3BKM1NyWkFlS0dTNUpweGZfa2F4VEc2cFVjdmFqeU1vSEdVMUt3TUlteVNPbk9WSmc?oc=5",
    "fecha": "2026-12-19T20:53:31+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -4464,7 +4464,7 @@
    "dominio": "t13.cl",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUwwdGtPbF82aVBZUlBabXZrZlBUY19SRS01Q0llRllPRnJGSzVIa2duZUF1MFoxY3dRVmROQVJseFYzNEdmUHdlc29ZWFQzcmdRTlNCd0Zva3ladlI2ZEdIbjcxTjNaaGF0QWpqRGlPUE4xUlE1dGU0bURfOTNzdXhPdS0yQVl2QnVPWl9CcUtkeFVIN1l6T0E1dGlQeEVxdlhNcURYOFBFend0c2dkMmpfU2pCZnY2?oc=5",
    "fecha": "2026-12-19T19:36:49+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -4556,7 +4556,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE13azRqa296QVphdUdUVmdiNmNqc3hZTHJBak1QNmtxMUVpbGY5T3FEcEJUOFY1NDRmMUt6a2NueWplZjdpa0ZJb0xsTUdDZk42Qlhvcw?oc=5",
    "fecha": "2026-12-19T17:14:24+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -4651,7 +4651,7 @@
    "dominio": "t13.cl",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU4yR1k2dWx4bmkxN05yTGhEUjJuamd5VFN6WGo3T0hqX3RUYldDUGktdDNKQUp6RHllS2plV0ZvZnFjSWN6ek9PZnlTd0E0MTAxckFGMVYydUxnU0EwaUtIMWE5WTV0ZTlUOXJRSlhnZV95Rkd2ZnZ6SFU3ZXkyXzNtVGNKQkx0SlE5RmtrLW9YRm04Uk1EdDZJM0RRdkI1V2VSbThFd2NBY29kdERjQXEtNjdnVURSWGNGNEwzb3l1YXFM?oc=5",
    "fecha": "2026-12-19T15:45:19+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -4706,7 +4706,7 @@
    "dominio": "t13.cl",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaGVWWDF3Z2dYcEZSRHpKSjg3OVNKU3UySTdsUlVFcFdhWGVyVFl0OG9lRlRqMkV1ZWRGbmdGbzRxUFJHLW1aSXhBRF9fMlEtWkRjdldEME1uRlc0dDVCWDV0TERqZ09sU1MxdlNpV3V6QWVPdURPV3Faa054WkMxLU05N0tNLWhiSnotSnUzbGxqYWRpSHFBV0NWS0lvWXN2emdwblFVRW9OdEZ5N1VCOERPX3BZenk1aWNwRjRMYw?oc=5",
    "fecha": "2026-12-19T14:20:03+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo"
    ],
@@ -4733,7 +4733,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMnFyV3Jsa0RfWUdJN1FxcXc1MFE3Y0pZQ3Nsd2k1YlZ5SWs3TE95SlhnWXdzY01fRGRpRnY3UEVSS0lsRVl3TFNJMng5VDZsSS1BLWp2MURYSm9BMEMtMXNId21tTlNWRUpIb0Jqa1lnanBIQzFQdW5VSWFvdTF5em14aS1sNmItUjJJU19fcTJoeGlDYVFZdjAwWFBuenFiazcxNUY5QTVtLXBSSFpvT3U3Z08tNXFXY3BwcDVrbExUNTQ2NEZHY2JxQjhIZ1g0VEdtSmZMRQ?oc=5",
    "fecha": "2026-12-19T14:14:24+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -4828,7 +4828,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOLVFEM015dWFzaTRXWTJ4V0Fqc0laSU1kSmFkQURxR2d4MEJKeHd4UHEySW0tR24tbTBfenBPZ1dOR2VmQzZaRnR0ODJkcmZ5dWxKSWp1TGtrYWdkTDdLZk5DUDBqMHA0bFlQNVljdlFhWXh6bnViamFTcm9CcjltUEpxX1RuQm5aREljZGdRZW54T0d1aGVDY3FhSjRrOF83Ti1McnZsNFhvZTVWTEdF?oc=5",
    "fecha": "2026-12-19T12:54:03+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -4910,7 +4910,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORUpKOVQyemh0X3h2ZkhGV0owWHBydVNpb3BVelI4UExTYmg1SElUd1ZyQV84eW9rRldqbktVMUhXYTNHY3A2emEzRGdKQzFGRVRHUk5yakF5NVZsSVd1MXBSc1NRVmlra3pkdE50NW9kajZqU0dfcjBFWkpwUnZLZ1hhdkJTcTRmbVhwcUI2RUJkTmw4RGUyUWhBeVN3TE1td1lfc3hZa2YwSm5kM295Z0RRZXhaNS1lOFZKMlVQdld1UGIxRVNqTGktX3phQm55YnBnWGdnMndsaTZ5UllCZ1k3d2hZSjVVZThYOXByejUyUQ?oc=5",
    "fecha": "2026-12-18T19:38:45+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "politicas"
    ],
@@ -4923,7 +4923,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS3NDR0U5VGRCS21mMFlPLTdTdVhfcGFQUkZnTFg4a1pmM19mZ0p0Z1ZhWVdoZFRLdHVSUl9qYkRzOHhtMDc2b3czSGRGUzZoeGRNWlNxUDg5S0xGZ0pfSEk5b2JidlhoT01FTnZhdThvaVNTdFhRUVYxTzE5VVdQS2MtMjFreHUxV0dQaFAwdkZFWWR2NWFiY3ZVZ0s2WTU2YUtkZ21pdGdqZDFCSDBHcEVpSUJlc19FdUtjejlUY0xCU19kLW1wMEpVenB2X1VHbzI4OFVqZVZpVkk?oc=5",
    "fecha": "2026-12-18T19:14:22+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -4991,7 +4991,7 @@
    "dominio": "diariofruticola.cl",
    "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNHcxX0YzSVkzNXRHa3NCQm9tb3Z5ZFpBWXgxMWJuZ05vaTZIUjJ6cXYyeEZETEkwb2Jka3Z6VTlEZzIwSUJOQTFkSFB6c1NsdDR4M0swb0VZQ0hhZnB4eDIzekhKcDd0WDJvcGREQkUwR0tXNlR0cEtocHpRWGRhRjJTWEF1ek0tN1oyQWVmNDRlbndyZUZEQWxHUnRwTE1IMWk5aHl4Z2xhaUpfTFJfQ25RRHJFLXBySTlrM3pIX3BIRk1DNHdvNHJjOVg4bHBpVTRwdWxROFRibGdQZHVNUE85cVhZbDI2R2stcDQ5SGxWVGJsZVh2eWU0d2o?oc=5",
    "fecha": "2026-12-18T12:30:00+00:00",
-   "tipo": "Dato",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas",
@@ -5047,7 +5047,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWThDQnR1SFhhSlZHUlRId3Fub01neGdxQ2dEQVRkSFRJZHg2NjlvY1phM2tPd1dvbjk2Mnk4V2owekFvb1hNaTVYV2QybGI3OUFTTldJQUVZWkV6R3had0VFOGh2NlVOOVp3aHR4QW02UWN3a1NsMEc0N21SZUZReHQ5VzBOSWUxUlE2ZGdnMkwwX1p2MVFNRHNiM3RNWWk5R0FVdXhHWFFweVdFRkJOdzloekNaMS1GZUdXeDZiaEQ?oc=5",
    "fecha": "2026-12-17T19:35:05+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -5102,7 +5102,7 @@
    "dominio": "24horas.cl",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUFFUX2NaSlpJNVllWERGUWlFeWtlTmVVbS1rZnBCV2NSS29vUHhaZzRBQzF3U1p6cmxCQm4zQjRDY1JEMmJRRE0xNU9PUGx2TEZveWM4Qmk5YkhDb3ZBaVU2cGFlaWIzUGlQQkxvUUs1RUNKWjlKU0FZWVJIamt3ZHNBdDlWRW53c3hJREJ4MXpjUFN3TVMzZWxhYTFUTFBZd2dsQi12dHJwd2tYN3A4MzB2Q23SAboBQVVfeXFMTl9QcW9LbzZZTU40bnhvellxWFA1N0FLWm1lYzFvOWtfODluQUJiTk5wRzkxYmdVREpWckludmI2WkZHaFlUc091UEtELVpLeDRmZHhxNkMxanlsX2JFYm1OcmI2R3BNVVhUOXlOWjdWWThIeE1rQm1weEVoWkthdEFFZnZsU3l1YUlnT0QwSUprS2ZOLTdzRmFXU3pZM1NKczJlMlB6RVB5MDJ5ZkM2NUJkLU1fbzBrcnVR?oc=5",
    "fecha": "2026-12-17T17:30:00+00:00",
-   "tipo": "Informe / reporte",
+   "tipo": "Noticia",
    "ejes": [
     "extractivismo",
     "politicas"
@@ -5213,7 +5213,7 @@
    "dominio": "radio.uchile.cl",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY05nNDV3N3prZ20zYTE0VUNVMk8wUTZKc0ptdmxhaS00Rk0zbjRyZUFlRnlYMmppNGdFWnBuMWVwT1VpZ1drdlVnbzUzdDJVbTB6QkxTUHBWUkxnUkV3c25jNzRXQ1AxSjBqdmctRE54QXZPMG95S1J1MEtiRnJJazBSTEtBLTZEM2xaY2NIRnFsSGRVSEFycGFfUW1DNHRkM2doUDNxRk0zaERVSFR2TVdqTllKTFhKRGplQjFVakE5ZW0x?oc=5",
    "fecha": "2026-12-17T14:34:18+00:00",
-   "tipo": "Académico",
+   "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
   }

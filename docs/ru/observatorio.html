@@ -141,11 +141,14 @@
     <section class="hero">
       <p class="sub">Открытая хроника новостей, официальных сообщений, докладов и данных о кризисе, вызванном сбросами с рудника Лос-Бронсес в ручей Сан-Франциско и реку Мапочо, в диалоге с исследованиями CPE об экстрактивизме, политике пространства и территориальной уязвимости.</p>
       <div class="obs-status" aria-live="polite">
-        <span>Последняя проверка: <strong id="obsUltima">—</strong></span>
-        <span>Записей в реестре: <strong id="obsTotal">—</strong></span>
-        <span>Новых при последней проверке: <strong id="obsNuevos">—</strong></span>
-        <span>Обновляется каждый час · сторис каждые 3 часа</span>
+        <span>Последний автоматический запрос: <strong id="obsUltima">—</strong></span>
+        <span>Отвеченные запросы: <strong id="obsConsultas">—</strong></span>
+        <span>Заголовков в архиве: <strong id="obsTotal">—</strong></span>
+        <span>Обнаружено впервые: <strong id="obsNuevos">—</strong></span>
+        <span>Опубликовано за последний час: <strong id="obsPublicados">—</strong></span>
+        <span>Периодические запросы · сторис каждые 3 часа</span>
       </div>
+      <p class="obs-aviso">Автоматический запрос лишь подтверждает, что заголовок найден: содержание он не проверяет. <a href="#correcciones">См. исправления</a>.</p>
       <p class="obs-aviso">В праздничные дни обсерватория обновляется автоматически, с помощью искусственного интеллекта, заменяя работу команды. Каждая запись воспроизводит заголовок первоисточника и даёт на него ссылку: всегда проверяйте по источнику. В экстренной ситуации следуйте указаниям органов здравоохранения.</p>
     </section>
 
@@ -200,7 +203,10 @@
     <h2 class="section"><span>Проверенный контекст</span></h2>
     <ul class="obs-contexto" id="obsContexto"></ul>
 
-    <h2 class="section"><span>Данные и официальные сообщения</span></h2>
+    <h2 class="section"><span>Документы и прямые источники</span></h2>
+    <ul class="obs-lista" id="obsDocumentos"></ul>
+
+    <h2 class="section"><span>Сообщения органов власти и компании</span></h2>
     <ul class="obs-lista" id="obsDatos"></ul>
 
     <h2 class="section"><span>Ежечасные сводки</span></h2>
@@ -218,7 +224,14 @@
     <ul class="obs-lista" id="obsFeed"></ul>
     <button type="button" class="obs-mas" id="obsMas" hidden>Показать ещё</button>
 
-    <p class="obs-aviso">Методика: каждый час опрашиваются новостные индексы (Google News) по запросам о реке Мапочо, Лос-Бронсес и ручье Сан-Франциско, в том числе по официальным сайтам (gob.cl, SMA, MMA, Minsal, SAG, MOP, CDE, правительство Сантьяго) и университетам. Записи классифицируются по домену и ключевым словам заголовка и связываются с тематическими направлениями CPE. Содержание источников не переписывается и не пересказывается. Сводки и сторис подготовлены с помощью искусственного интеллекта в праздничные дни. Заголовки, сторис и названия публикаций сохраняются на языке оригинала. Исправления: <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
+    <h2 class="section" id="correcciones"><span>Исправления</span></h2>
+    <ul class="obs-contexto">
+      <li><p>24 декабря 2026 г. В счётчик новых записей попадали уже зарегистрированные заголовки: архив помнил только 400 записей. Из 41, объявленной в 15:53, новыми были 2. В прежних сводках теперь указаны обе цифры.</p></li>
+      <li><p>24 декабря 2026 г. В площадь сельхозземель включались целые участки вблизи реки. После пересчёта строго в полосе 2 км она составляет 4 937 га вместо 5 677.</p></li>
+      <li><p>24 декабря 2026 г. Категории смешивали издателя и содержание; теперь они указывают только, кто публикует. Выпуски для соцсетей смешивали свежие публикации со старыми новостями.</p></li>
+    </ul>
+
+    <p class="obs-aviso">Методика: при каждом автоматическом запросе проверяются Google News (включая поиск по официальным сайтам, университетам, CIPER и Anglo American) и ленты Sernageomin, DGA, CIPER и Interferencia. Каждый заголовок записывается один раз для каждого издателя в архив, который не обрезается, классифицируется по тому, кто его публикует, и связывается с направлениями CPE по ключевым словам. Ничего не переписывается и не пересказывается, содержание автоматически не проверяется. Ежечасный запуск пока не работает: время последнего запроса показывает актуальность страницы. Сводки и сторис подготовлены с помощью ИИ в праздничные дни. Заголовки, сторис и названия публикаций сохраняются на языке оригинала. Исправления: <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
 
     <footer class="footer">
       <p>Центр производства пространства — Facultad de Arquitectura, Animación, Diseño y Construcción, Universidad de Las Américas.</p>
@@ -229,7 +242,7 @@
 <script src="../assets/site.js"></script>
 <script src="../observatorio-mapocho/i18n/ru.js"></script>
 <script src="../observatorio-mapocho/i18n.js"></script>
-<script src="../observatorio-mapocho/observatorio.js?v=4"></script>
+<script src="../observatorio-mapocho/observatorio.js?v=5"></script>
 <script src="../observatorio-mapocho/cartografia.js?v=4"></script>
 <script src="../observatorio-mapocho/videos.js?v=4"></script>
 <script src="../observatorio-mapocho/cintillo.js?v=4"></script>

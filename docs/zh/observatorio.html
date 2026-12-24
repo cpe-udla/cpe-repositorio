@@ -141,11 +141,14 @@
     <section class="hero">
       <p class="sub">这是一份开放记录，汇集关于 Los Bronces 矿区向 San Francisco 溪和马波乔河排放所引发危机的新闻、官方公告、报告与数据，并与 CPE 关于采掘主义、空间政治和地域脆弱性的研究相对照。</p>
       <div class="obs-status" aria-live="polite">
-        <span>最近核查： <strong id="obsUltima">—</strong></span>
-        <span>已记录条目： <strong id="obsTotal">—</strong></span>
-        <span>最近一次新增： <strong id="obsNuevos">—</strong></span>
-        <span>每小时更新 · 快拍每3小时生成</span>
+        <span>最近一次自动查询： <strong id="obsUltima">—</strong></span>
+        <span>成功的查询： <strong id="obsConsultas">—</strong></span>
+        <span>存档标题数： <strong id="obsTotal">—</strong></span>
+        <span>首次发现： <strong id="obsNuevos">—</strong></span>
+        <span>过去一小时发布： <strong id="obsPublicados">—</strong></span>
+        <span>定期查询 · 快拍每3小时生成</span>
       </div>
+      <p class="obs-aviso">自动查询仅表明找到了某条标题，并不核实其内容。 <a href="#correcciones">查看更正</a>.</p>
       <p class="obs-aviso">节假日期间，本观察站借助人工智能自动更新，以替代团队的部分工作。每个条目照录原始来源发布的标题并附链接：请务必以来源为准。如遇紧急情况，请遵循卫生部门的指示。</p>
     </section>
 
@@ -200,7 +203,10 @@
     <h2 class="section"><span>经核实的背景</span></h2>
     <ul class="obs-contexto" id="obsContexto"></ul>
 
-    <h2 class="section"><span>数据与官方公告</span></h2>
+    <h2 class="section"><span>文件与直接来源</span></h2>
+    <ul class="obs-lista" id="obsDocumentos"></ul>
+
+    <h2 class="section"><span>机构与企业公告</span></h2>
     <ul class="obs-lista" id="obsDatos"></ul>
 
     <h2 class="section"><span>每小时报告</span></h2>
@@ -218,7 +224,14 @@
     <ul class="obs-lista" id="obsFeed"></ul>
     <button type="button" class="obs-mas" id="obsMas" hidden>查看更多</button>
 
-    <p class="obs-aviso">方法：每小时检索新闻索引（Google News）中关于马波乔河、Los Bronces 和 San Francisco 溪的内容，包括限定于官方网站（gob.cl、SMA、MMA、Minsal、SAG、MOP、CDE、圣地亚哥大区政府）和大学的检索。条目按域名和标题关键词分类，并关联到 CPE 的研究主题。不改写也不摘要来源内容。报告和快拍借助人工智能制作，以替代节假日期间的工作。新闻标题、快拍和出版物标题保留原文。更正请联系：<a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>。</p>
+    <h2 class="section" id="correcciones"><span>更正</span></h2>
+    <ul class="obs-contexto">
+      <li><p>2026年12月24日。此前的新增计数包含已记录过的标题，因为存档只保留400条。15:53 公布的41条中仅2条为新内容。此前的报告现同时显示两个数字。</p></li>
+      <li><p>2026年12月24日。此前的农地面积将河流附近的整块地全部计入。仅按2公里范围重新计算后，由5677公顷变为4937公顷。</p></li>
+      <li><p>2026年12月24日。原分类混淆了发布者与内容，现仅表明发布者。此前的社交媒体简报将新近发布与旧新闻混在一起。</p></li>
+    </ul>
+
+    <p class="obs-aviso">方法：每次自动查询检索 Google News（包括对官方网站、大学、CIPER 和 Anglo American 的检索）以及 Sernageomin、水务总局（DGA）、CIPER 和 Interferencia 的订阅源。每条标题按发布者仅记录一次，存档不作删减；按发布者分类，并依关键词关联到 CPE 研究主题。不改写、不摘要，也不自动核实内容。每小时定时任务尚未生效：最近查询时间即页面的实际时效。报告和快拍在节假日期间借助人工智能制作。新闻标题、快拍和出版物标题保留原文。更正请联系：<a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>。</p>
 
     <footer class="footer">
       <p>空间生产中心 — Facultad de Arquitectura, Animación, Diseño y Construcción, Universidad de Las Américas.</p>
@@ -229,7 +242,7 @@
 <script src="../assets/site.js"></script>
 <script src="../observatorio-mapocho/i18n/zh.js"></script>
 <script src="../observatorio-mapocho/i18n.js"></script>
-<script src="../observatorio-mapocho/observatorio.js?v=4"></script>
+<script src="../observatorio-mapocho/observatorio.js?v=5"></script>
 <script src="../observatorio-mapocho/cartografia.js?v=4"></script>
 <script src="../observatorio-mapocho/videos.js?v=4"></script>
 <script src="../observatorio-mapocho/cintillo.js?v=4"></script>

@@ -4,7 +4,9 @@
   var O = window.OBS, _ = O.t;
   var D = O.base + 'data/';
   var MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
-  var TIPOS = ['Todos', 'Comunicado oficial', 'Informe / reporte', 'Dato', 'Académico', 'Noticia'];
+  var TIPOS = ['Todos', 'Comunicado oficial', 'Comunicado de empresa', 'Universidad', 'Noticia'];
+  // Antes de esta hora los contadores y boletines incluían titulares repetidos (ver Correcciones).
+  var CORRECCION = Date.parse('2026-12-24T21:00:42Z');
   var EJES = {};
   var feed = [], filtro = 'Todos', visibles = 40;
 
@@ -71,7 +73,7 @@
 
   function pintarDatos() {
     var c = $('obsDatos'); c.textContent = '';
-    var sel = feed.filter(function (i) { return i.tipo === 'Comunicado oficial' || i.tipo === 'Dato' || i.tipo === 'Informe / reporte'; }).slice(0, 12);
+    var sel = feed.filter(function (i) { return i.tipo === 'Comunicado oficial' || i.tipo === 'Comunicado de empresa'; }).slice(0, 12);
     if (!sel.length) { c.appendChild(el('li', { 'class': 'obs-vacio' }, _('Aún no hay comunicados ni datos registrados.'))); return; }
     sel.forEach(function (i) { c.appendChild(itemNodo(i)); });
   }
@@ -102,9 +104,19 @@
       var li = el('li');
       li.appendChild(el('p', null, _(h.texto)));
       var s = el('p', { 'class': 'src' }, _('Fuente: '));
-      s.appendChild(el('a', { href: seguro(h.url), target: '_blank', rel: 'noopener' }, _(h.fuente) + ' ↗'));
+      h.fuentes.forEach(function (f, k) {
+        if (k) s.appendChild(document.createTextNode(' · '));
+        s.appendChild(el('a', { href: seguro(f.url), target: '_blank', rel: 'noopener' }, _(f.fuente) + ' ↗'));
+      });
       li.appendChild(s);
       ul.appendChild(li);
+    });
+    var docs = $('obsDocumentos'); docs.textContent = '';
+    c.documentos.forEach(function (d) {
+      var li = el('li', { 'class': 'obs-item' });
+      li.appendChild(el('p', { 'class': 'obs-meta' }, _(d.emisor) + ' · ' + _(d.fecha)));
+      li.appendChild(el('a', { 'class': 'tit', href: seguro(d.url), target: '_blank', rel: 'noopener' }, _(d.titulo) + ' ↗'));
+      docs.appendChild(li);
     });
   }
 
@@ -116,7 +128,9 @@
       var d = el('details', { 'class': 'obs-reporte' });
       if (n === 0) d.open = true;
       var tipos = Object.keys(r.por_tipo).map(function (k) { return r.por_tipo[k] + ' ' + _(k).toLowerCase(); }).join(' · ');
-      d.appendChild(el('summary', null, _(r.inicial ? 'Reporte inicial (últimos 7 días) · {f}' : 'Reporte {f}', { f: _('{f} h', { f: fecha(r.generado) }) }) + ' — ' + _('{n} novedades', { n: r.total }) + ' (' + tipos + ')'));
+      if (r.total_anunciado != null) {
+        d.appendChild(el('summary', null, _('Reporte {f}', { f: _('{f} h', { f: fecha(r.generado) }) }) + ' — ' + _('anunció {a} novedades; {n} eran realmente nuevas', { a: r.total_anunciado, n: r.total })));
+      } else d.appendChild(el('summary', null, _(r.inicial ? 'Reporte inicial (últimos 7 días) · {f}' : 'Reporte {f}', { f: _('{f} h', { f: fecha(r.generado) }) }) + ' — ' + _('{n} novedades', { n: r.total }) + ' (' + tipos + ')'));
       var cuerpo = el('div'); d.appendChild(cuerpo);
       var cargado = false;
       function cargar() {
@@ -149,9 +163,10 @@
     if (!lista.length) { c.appendChild(el('p', { 'class': 'obs-vacio' }, _('Las historias se generan cada 3 horas.'))); return; }
     lista.forEach(function (h) {
       var b = el('div', { 'class': 'obs-hist-bloque' });
+      if (Date.parse(h.generado) < CORRECCION) b.appendChild(el('p', { 'class': 'obs-aviso' }, _('Boletín anterior a la corrección: su conteo incluye titulares repetidos o antiguos. No difundir.')));
       var ig = h.instagram && h.instagram.estado === 'publicado' ? ' · ' + _('publicado en Instagram') : '';
       var ia = h.ilustracion_ia ? ' · ' + _('ilustración de fondo generada con IA') : '';
-      b.appendChild(el('p', null, _('Boletín {f} · {n} novedades en 3 horas', { f: _('{f} h', { f: fecha(h.generado) }), n: h.novedades }) + ia + ig + ' · ' + _('toca una imagen para descargarla')));
+      b.appendChild(el('p', null, _('Boletín {f} · {n} titulares nuevos en 3 horas', { f: _('{f} h', { f: fecha(h.generado) }), n: h.novedades }) + ia + ig + ' · ' + _('toca una imagen para descargarla')));
       var g = el('div', { 'class': 'obs-historia' });
       h.slides.forEach(function (s, n) {
         var a = el('a', { href: O.url(s), download: 'mapocho-' + h.id + '-' + (n + 1) + '.jpg' });
@@ -170,7 +185,12 @@
         var e = r[2];
         $('obsUltima').textContent = e.ultima_verificacion ? _('{f} h', { f: fecha(e.ultima_verificacion) }) : '—';
         $('obsTotal').textContent = feed.length;
-        $('obsNuevos').textContent = e.nuevos_en_esta_verificacion != null ? e.nuevos_en_esta_verificacion : '—';
+        function num(v) { return v != null ? v : '—'; }
+        $('obsTotal').textContent = num(e.total_items);
+        $('obsNuevos').textContent = num(e.nuevos_en_esta_verificacion);
+        $('obsPublicados').textContent = num(e.publicados_ultima_hora);
+        var fallidas = e.consultas_con_error || [];
+        $('obsConsultas').textContent = e.consultas ? _('{a} de {b}', { a: e.consultas - fallidas.length, b: e.consultas }) + (fallidas.length ? ' · ' + _('cobertura parcial') : '') : '—';
         filtros(); pintarFeed(); pintarDatos(); pintarPapers(r[0]);
       })
       .catch(function () { $('obsFeed').appendChild(el('li', { 'class': 'obs-vacio' }, _('No se pudieron cargar los datos. Intenta recargar la página.'))); });

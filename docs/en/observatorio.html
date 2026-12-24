@@ -141,11 +141,14 @@
     <section class="hero">
       <p class="sub">An open record of news, official statements, reports and data on the crisis caused by discharges from the Los Bronces mine into the San Francisco stream and the Mapocho River, read alongside CPE research on extractivism, the politics of space and territorial vulnerability.</p>
       <div class="obs-status" aria-live="polite">
-        <span>Last checked: <strong id="obsUltima">—</strong></span>
-        <span>Entries on record: <strong id="obsTotal">—</strong></span>
-        <span>New at last check: <strong id="obsNuevos">—</strong></span>
-        <span>Updated hourly · stories every 3 hours</span>
+        <span>Last automatic query: <strong id="obsUltima">—</strong></span>
+        <span>Queries answered: <strong id="obsConsultas">—</strong></span>
+        <span>Headlines in archive: <strong id="obsTotal">—</strong></span>
+        <span>Detected for the first time: <strong id="obsNuevos">—</strong></span>
+        <span>Published in the last hour: <strong id="obsPublicados">—</strong></span>
+        <span>Periodic queries · stories every 3 hours</span>
       </div>
+      <p class="obs-aviso">The automatic query only shows that a headline was found: it does not verify its content. <a href="#correcciones">See corrections</a>.</p>
       <p class="obs-aviso">Over the holidays this observatory updates automatically, with the help of artificial intelligence, to cover the team's tasks. Each entry reproduces the headline published by its original source and links to it: always check the source. In an emergency, follow the health authorities' instructions.</p>
     </section>
 
@@ -200,7 +203,10 @@
     <h2 class="section"><span>Verified context</span></h2>
     <ul class="obs-contexto" id="obsContexto"></ul>
 
-    <h2 class="section"><span>Data and official statements</span></h2>
+    <h2 class="section"><span>Documents and direct sources</span></h2>
+    <ul class="obs-lista" id="obsDocumentos"></ul>
+
+    <h2 class="section"><span>Statements from public bodies and the company</span></h2>
     <ul class="obs-lista" id="obsDatos"></ul>
 
     <h2 class="section"><span>Hourly reports</span></h2>
@@ -218,7 +224,14 @@
     <ul class="obs-lista" id="obsFeed"></ul>
     <button type="button" class="obs-mas" id="obsMas" hidden>Show more</button>
 
-    <p class="obs-aviso">Method: every hour, news indexes (Google News) are queried for the Mapocho River, Los Bronces and the San Francisco stream, including searches restricted to official sites (gob.cl, SMA, MMA, Minsal, SAG, MOP, CDE, Santiago Regional Government) and universities. Entries are classified by domain and headline keywords and linked to CPE themes. Source content is not rewritten or summarised. Reports and stories were produced with the help of artificial intelligence to cover tasks over the holidays. Headlines, stories and publication titles are kept in their original language. Corrections: <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
+    <h2 class="section" id="correcciones"><span>Corrections</span></h2>
+    <ul class="obs-contexto">
+      <li><p>24 December 2026. The count of new items included headlines already on record: the archive remembered only 400 entries. Of the 41 announced at 15:53, 2 were new. Earlier reports now show both figures.</p></li>
+      <li><p>24 December 2026. The farmland figure added up whole plots near the river. Recalculated strictly within the 2 km strip, it goes from 5,677 to 4,937 hectares.</p></li>
+      <li><p>24 December 2026. The categories mixed publisher and content; they now only indicate who publishes. The social media bulletins mixed recent publications with older news.</p></li>
+    </ul>
+
+    <p class="obs-aviso">Method: each automatic query checks Google News (including searches on official sites, universities, CIPER and Anglo American) and the feeds of Sernageomin, the water authority (DGA), CIPER and Interferencia. Each headline is recorded once per publisher in an archive that is never trimmed, classified by who publishes it and linked to CPE themes by keywords. Nothing is rewritten or summarised, and content is not automatically verified. The hourly schedule is not working yet: the time of the last query shows how current the page is. Reports and stories were produced with the help of artificial intelligence to cover tasks over the holidays. Headlines, stories and publication titles are kept in their original language. Corrections: <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
 
     <footer class="footer">
       <p>Centre Production of Space — Facultad de Arquitectura, Animación, Diseño y Construcción, Universidad de Las Américas.</p>
@@ -229,7 +242,7 @@
 <script src="../assets/site.js"></script>
 <script src="../observatorio-mapocho/i18n/en.js"></script>
 <script src="../observatorio-mapocho/i18n.js"></script>
-<script src="../observatorio-mapocho/observatorio.js?v=4"></script>
+<script src="../observatorio-mapocho/observatorio.js?v=5"></script>
 <script src="../observatorio-mapocho/cartografia.js?v=4"></script>
 <script src="../observatorio-mapocho/videos.js?v=4"></script>
 <script src="../observatorio-mapocho/cintillo.js?v=4"></script>

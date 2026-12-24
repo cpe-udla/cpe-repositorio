@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' https: data:; frame-src https://www.youtube-nocookie.com https://www.youtube.com; connect-src 'self' https://*.workers.dev; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Observatorio del río Mapocho — Centro Producción del Espacio</title>
-<meta name="description" content="Observatorio del río Mapocho del Centro Producción del Espacio (UDLA): noticias, comunicados oficiales, informes y datos sobre la crisis del Mapocho, actualizados cada hora, con lecturas críticas del CPE.">
+<meta name="description" content="Observatorio del río Mapocho del Centro Producción del Espacio (UDLA): noticias, comunicados oficiales, informes y datos sobre la crisis del Mapocho, actualizados periódicamente, con lecturas críticas del CPE.">
 <link rel="icon" type="image/png" href="../assets/logo-cpe-small.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -142,11 +142,14 @@
     <section class="hero">
       <p class="sub">Registro abierto de noticias, comunicados oficiales, informes y datos sobre la crisis por las descargas de la faena Los Bronces al estero San Francisco y al río Mapocho, puesto en diálogo con la investigación del CPE sobre extractivismo, políticas del espacio y vulnerabilidad territorial.</p>
       <div class="obs-status" aria-live="polite">
-        <span>Última verificación: <strong id="obsUltima">—</strong></span>
-        <span>Entradas registradas: <strong id="obsTotal">—</strong></span>
-        <span>Nuevas en la última hora: <strong id="obsNuevos">—</strong></span>
-        <span>Se actualiza cada hora · historias cada 3 horas</span>
+        <span>Última consulta automática: <strong id="obsUltima">—</strong></span>
+        <span>Consultas respondidas: <strong id="obsConsultas">—</strong></span>
+        <span>Titulares en el archivo: <strong id="obsTotal">—</strong></span>
+        <span>Detectados por primera vez: <strong id="obsNuevos">—</strong></span>
+        <span>Publicados en la última hora: <strong id="obsPublicados">—</strong></span>
+        <span>Consultas periódicas · historias cada 3 horas</span>
       </div>
+      <p class="obs-aviso">La consulta automática solo acredita que se encontró un titular: no verifica su contenido. <a href="#correcciones">Ver correcciones</a>.</p>
       <p class="obs-aviso">Durante los días festivos este observatorio se actualiza de forma automática, con ayuda de inteligencia artificial, para suplir labores del equipo. Cada entrada reproduce el titular publicado por su fuente original y enlaza a ella: verifica siempre en la fuente. Para emergencias sigue las indicaciones de las autoridades sanitarias.</p>
     </section>
 
@@ -201,7 +204,10 @@
     <h2 class="section"><span>Contexto verificado</span></h2>
     <ul class="obs-contexto" id="obsContexto"></ul>
 
-    <h2 class="section"><span>Datos y comunicados oficiales</span></h2>
+    <h2 class="section"><span>Documentos y fuentes directas</span></h2>
+    <ul class="obs-lista" id="obsDocumentos"></ul>
+
+    <h2 class="section"><span>Comunicados de organismos y empresa</span></h2>
     <ul class="obs-lista" id="obsDatos"></ul>
 
     <h2 class="section"><span>Reportes horarios</span></h2>
@@ -219,7 +225,14 @@
     <ul class="obs-lista" id="obsFeed"></ul>
     <button type="button" class="obs-mas" id="obsMas" hidden>Ver más</button>
 
-    <p class="obs-aviso">Metodología: cada hora se consultan índices de noticias (Google News) con búsquedas sobre el río Mapocho, Los Bronces y el estero San Francisco, incluidas búsquedas restringidas a sitios oficiales (gob.cl, SMA, MMA, Minsal, SAG, MOP, CDE, Gobierno de Santiago) y universidades. Las entradas se clasifican por dominio y palabras clave del titular, y se asocian a ejes temáticos del CPE. No se reescribe ni resume el contenido de las fuentes. Los reportes y las historias fueron realizados con ayuda de inteligencia artificial para suplir labores en días festivos. Correcciones: <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
+    <h2 class="section" id="correcciones"><span>Correcciones</span></h2>
+    <ul class="obs-contexto">
+      <li><p>24 de diciembre de 2026. El conteo de novedades incluía titulares ya registrados: el archivo recordaba solo 400 entradas. De las 41 anunciadas a las 15:53, 2 eran nuevas. Los reportes anteriores muestran ahora ambas cifras.</p></li>
+      <li><p>24 de diciembre de 2026. La superficie agrícola sumaba predios completos cercanos al río. Recalculada solo dentro de la franja de 2 km, pasa de 5.677 a 4.937 hectáreas.</p></li>
+      <li><p>24 de diciembre de 2026. Las categorías mezclaban emisor y contenido; ahora indican solo quién publica. Los boletines para redes mezclaban publicaciones recientes con noticias antiguas.</p></li>
+    </ul>
+
+    <p class="obs-aviso">Metodología: cada consulta automática revisa Google News (incluidas búsquedas en sitios oficiales, universidades, CIPER y Anglo American) y los canales propios de Sernageomin, la DGA, CIPER e Interferencia. Cada titular se registra una sola vez por emisor en un archivo que no se recorta, se clasifica según quién lo publica y se asocia a ejes del CPE por palabras clave. No se reescribe ni resume, y no se verifica automáticamente su contenido. La programación horaria no está funcionando todavía: la hora de la última consulta indica la vigencia real. Los reportes y las historias fueron realizados con ayuda de inteligencia artificial para suplir labores en días festivos. Correcciones: <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
 
     <footer class="footer">
       <p>Centro Producción del Espacio — Facultad de Arquitectura, Animación, Diseño y Construcción, Universidad de Las Américas.</p>
@@ -233,7 +246,7 @@
 <!-- ZONA-DIALECTICA:FIN -->
 <script src="../assets/site.js"></script>
 <script src="i18n.js"></script>
-<script src="observatorio.js?v=4"></script>
+<script src="observatorio.js?v=5"></script>
 <script src="cartografia.js?v=4"></script>
 <script src="videos.js?v=4"></script>
 <script src="cintillo.js?v=4"></script>

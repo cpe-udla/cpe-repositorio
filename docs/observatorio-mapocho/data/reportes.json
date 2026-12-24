@@ -1,9 +1,21 @@
 {
  "reportes": [
   {
+   "id": "2026-12-24T1800",
+   "generado": "2026-12-24T21:00:30.610744+00:00",
+   "total": 79,
+   "inicial": false,
+   "por_tipo": {
+    "Comunicado oficial": 6,
+    "Noticia": 70,
+    "Universidad": 2,
+    "Comunicado de empresa": 1
+   }
+  },
+  {
    "id": "2026-12-24T1553",
    "generado": "2026-12-24T18:53:39.609107+00:00",
-   "total": 41,
+   "total": 2,
    "inicial": false,
    "por_tipo": {
     "Comunicado oficial": 2,
@@ -11,12 +23,13 @@
     "Dato": 2,
     "Académico": 5,
     "Informe / reporte": 1
-   }
+   },
+   "total_anunciado": 41
   },
   {
    "id": "2026-12-24T1506",
    "generado": "2026-12-24T18:06:10.723702+00:00",
-   "total": 40,
+   "total": 10,
    "inicial": false,
    "por_tipo": {
     "Noticia": 28,
@@ -24,12 +37,13 @@
     "Comunicado oficial": 2,
     "Informe / reporte": 2,
     "Dato": 1
-   }
+   },
+   "total_anunciado": 40
   },
   {
    "id": "2026-12-24T1339",
    "generado": "2026-12-24T16:39:20.814939+00:00",
-   "total": 33,
+   "total": 13,
    "inicial": false,
    "por_tipo": {
     "Noticia": 24,
@@ -37,12 +51,13 @@
     "Comunicado oficial": 2,
     "Dato": 1,
     "Informe / reporte": 2
-   }
+   },
+   "total_anunciado": 33
   },
   {
    "id": "2026-12-24T1307",
    "generado": "2026-12-24T16:07:21.631878+00:00",
-   "total": 25,
+   "total": 1,
    "inicial": false,
    "por_tipo": {
     "Noticia": 17,
@@ -50,30 +65,33 @@
     "Comunicado oficial": 3,
     "Dato": 1,
     "Informe / reporte": 1
-   }
+   },
+   "total_anunciado": 25
   },
   {
    "id": "2026-12-24T1303",
    "generado": "2026-12-24T16:03:39.818195+00:00",
-   "total": 25,
+   "total": 17,
    "inicial": false,
    "por_tipo": {
     "Noticia": 19,
     "Comunicado oficial": 3,
     "Académico": 1,
     "Informe / reporte": 2
-   }
+   },
+   "total_anunciado": 25
   },
   {
    "id": "2026-12-24T1105",
    "generado": "2026-12-24T14:05:19.252135+00:00",
-   "total": 11,
+   "total": 4,
    "inicial": false,
    "por_tipo": {
     "Noticia": 8,
     "Comunicado oficial": 2,
     "Académico": 1
-   }
+   },
+   "total_anunciado": 11
   },
   {
    "id": "2026-12-24T1043",

@@ -1,9 +1,105 @@
 {
  "nota": "Contexto verificado editado a mano por el CPE. Cada hecho cita su fuente. Actualizar al confirmar nuevos hechos.",
  "hechos": [
-  {"texto": "Las descargas de la faena Los Bronces (Anglo American) hacia el estero San Francisco, afluente del río Mapocho, comenzaron el 25 de noviembre de 2026; durante el fin de semana del 19–20 de diciembre se reportaron nuevos vertimientos que cambiaron el color del agua.", "fuente": "T13, 22 dic 2026", "url": "https://www.t13.cl/noticia/mundo/prensa-internacional-sobre-crisis-del-rio-mapocho-derrames-22-12-2026"},
-  {"texto": "La Superintendencia del Medio Ambiente (SMA) resolvió detener las operaciones de la empresa.", "fuente": "T13, 22 dic 2026", "url": "https://www.t13.cl/noticia/mundo/prensa-internacional-sobre-crisis-del-rio-mapocho-derrames-22-12-2026"},
-  {"texto": "Se declaró una alerta sanitaria y una emergencia agrícola en la Región Metropolitana tras los vertimientos.", "fuente": "BBC Mundo, citado por T13, 22 dic 2026", "url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo"},
-  {"texto": "El Consejo de Defensa del Estado (CDE) presentó una querella contra dos ejecutivos de Anglo American.", "fuente": "T13, 22 dic 2026", "url": "https://www.t13.cl/noticia/nacional/cde-se-querella-contra-dos-ejecutivos-anglo-american-por-crisis-del-rio-mapocho-22-12-2026"}
+  {
+   "texto": "Las descargas de la faena Los Bronces (Anglo American) hacia el estero San Francisco, afluente del río Mapocho, comenzaron el 25 de noviembre de 2026; durante el fin de semana del 19–20 de diciembre se reportaron nuevos vertimientos que cambiaron el color del agua.",
+   "fuentes": [
+    {
+     "fuente": "SMA, formulación de cargos D-310-2026",
+     "url": "https://snifa.sma.gob.cl/Sancionatorio/Ficha/4797"
+    },
+    {
+     "fuente": "T13, 22 dic 2026",
+     "url": "https://www.t13.cl/noticia/mundo/prensa-internacional-sobre-crisis-del-rio-mapocho-derrames-22-12-2026"
+    }
+   ]
+  },
+  {
+   "texto": "La Superintendencia del Medio Ambiente (SMA) ordenó el 19 de diciembre una medida provisional de detención en Los Bronces.",
+   "fuentes": [
+    {
+     "fuente": "SMA, MP-018-2026 (Res. 3473)",
+     "url": "https://snifa.sma.gob.cl/MedidaProvisional/Ficha/538"
+    },
+    {
+     "fuente": "T13, 22 dic 2026",
+     "url": "https://www.t13.cl/noticia/mundo/prensa-internacional-sobre-crisis-del-rio-mapocho-derrames-22-12-2026"
+    }
+   ]
+  },
+  {
+   "texto": "La Dirección General de Aguas dispuso el 19 de diciembre el cierre preventivo de bocatomas (Res. Ex. 2425).",
+   "fuentes": [
+    {
+     "fuente": "DGA",
+     "url": "https://dga.mop.gob.cl/direccion-general-de-aguas-del-mop-ha-estado-desplegada-en-terreno-por-contingencia-de-los-bronces/"
+    }
+   ]
+  },
+  {
+   "texto": "Sernageomin paralizó el 23 de diciembre la función productiva de la faena, mediante una medida provisional distinta de la de la SMA.",
+   "fuentes": [
+    {
+     "fuente": "Sernageomin, 23 dic 2026",
+     "url": "https://www.sernageomin.cl/sernageomin-dispone-clausura-temporal-de-la-funcion-productiva-de-los-bronces-tras-incumplimientos-de-anglo-american/"
+    }
+   ]
+  },
+  {
+   "texto": "Se declaró una alerta sanitaria y una emergencia agrícola en la Región Metropolitana tras los vertimientos.",
+   "fuentes": [
+    {
+     "fuente": "BBC Mundo, citado por T13, 22 dic 2026",
+     "url": "https://www.bbc.com/mundo/articles/cm0ll8lgpnjpo"
+    }
+   ]
+  },
+  {
+   "texto": "El Consejo de Defensa del Estado (CDE) presentó una querella contra dos ejecutivos de Anglo American.",
+   "fuentes": [
+    {
+     "fuente": "T13, 22 dic 2026",
+     "url": "https://www.t13.cl/noticia/nacional/cde-se-querella-contra-dos-ejecutivos-anglo-american-por-crisis-del-rio-mapocho-22-12-2026"
+    }
+   ]
+  }
+ ],
+ "documentos": [
+  {
+   "titulo": "Actualización de la empresa: el sistema de manejo de aguas aún presenta condiciones de vulnerabilidad",
+   "emisor": "Anglo American (parte interesada)",
+   "fecha": "24 dic 2026",
+   "url": "https://chile.angloamerican.com/es-es/medios/noticias/pr-2026/2026-12-24"
+  },
+  {
+   "titulo": "Monitoreos de calidad de aguas y cierre de bocatomas",
+   "emisor": "Dirección General de Aguas",
+   "fecha": "dic 2026",
+   "url": "https://dga.mop.gob.cl/direccion-general-de-aguas-del-mop-ha-estado-desplegada-en-terreno-por-contingencia-de-los-bronces/"
+  },
+  {
+   "titulo": "Expediente sancionatorio D-310-2026",
+   "emisor": "SMA · SNIFA",
+   "fecha": "desde el 17 dic 2026",
+   "url": "https://snifa.sma.gob.cl/Sancionatorio/Ficha/4797"
+  },
+  {
+   "titulo": "Medida provisional MP-018-2026",
+   "emisor": "SMA · SNIFA",
+   "fecha": "desde el 19 dic 2026",
+   "url": "https://snifa.sma.gob.cl/MedidaProvisional/Ficha/538"
+  },
+  {
+   "titulo": "Inicio del muestreo de hortalizas y suelos (sin resultados publicados)",
+   "emisor": "INTA, Universidad de Chile",
+   "fecha": "22 dic 2026",
+   "url": "https://inta.uchile.cl/noticias/248792/emergencia-ambiental-inta-y-seremi-de-salud-toman-muestras-de-verduras"
+  },
+  {
+   "titulo": "Investigación sobre fallas en la planta de tratamiento de aguas",
+   "emisor": "CIPER Chile (periodismo de investigación)",
+   "fecha": "22 dic 2026",
+   "url": "https://www.ciperchile.cl/2026/12/22/descargas-al-rio-mapocho-anglo-american-no-reporto-a-la-sma-falla-en-su-planta-de-tratamiento-de-aguas-que-agudizo-la-crisis/"
+  }
  ]
 }

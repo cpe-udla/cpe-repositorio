@@ -34,10 +34,10 @@ M = 84                    # margen lateral
 TOP, BOTTOM = 220, 1660   # zona segura (deja libre la interfaz de Instagram)
 URL_OBS = "cpe-udla.org/observatorio-mapocho"
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
-PRIORIDAD = {"Comunicado oficial": 0, "Informe / reporte": 1, "Dato": 2, "Académico": 3, "Noticia": 4}
+PRIORIDAD = {"Comunicado oficial": 0, "Comunicado de empresa": 1, "Universidad": 2, "Noticia": 3}
 CONSERVAR = 40
-PLURAL = {"Comunicado oficial": "comunicados oficiales", "Informe / reporte": "informes o reportes",
-          "Dato": "datos", "Académico": "académicos", "Noticia": "noticias"}
+PLURAL = {"Comunicado oficial": "comunicados oficiales", "Comunicado de empresa": "comunicados de empresa",
+          "Universidad": "de universidades", "Noticia": "noticias"}
 
 # Paleta del observatorio (solo azules, verdes, cafés y amarillos)
 AZUL_MEDIO = (0x6B, 0xA4, 0xB8)     # PANTONE 549 C
@@ -302,7 +302,8 @@ def generar(ahora=None):
     def reciente(i):
         f = datetime.fromisoformat(i["fecha"])
         v = datetime.fromisoformat(i.get("visto", i["fecha"]))
-        return f >= desde or (v >= desde and f >= ahora - timedelta(hours=12))
+        # Solo cuenta lo publicado y detectado por primera vez en las últimas 3 horas.
+        return f >= desde and v >= desde
 
     recientes = [i for i in feed if reciente(i)]
     hay_nuevas = bool(recientes)
@@ -348,7 +349,7 @@ def generar(ahora=None):
         fn = titular(200)
         der(d, yb + 2, n, fn, ACENTO, xd_p)
         xn = xd_p - d.textlength(n, font=fn) - 26
-        bloque(d, yb + 64, "novedades verificables en las últimas 3 horas", fuente(42, True),
+        bloque(d, yb + 64, "titulares nuevos publicados en las últimas 3 horas", fuente(42, True),
                xd=xn, ancho=xn - M - 20)
         conteo = {}
         for i in recientes:
@@ -358,14 +359,14 @@ def generar(ahora=None):
         bloque(d, yb + 260, resumen, fuente(34), color=ARENA, xd=xd_p, ancho=W - 2 * M - 40, max_lineas=3)
     else:
         bloque(d, yb + 40, "Sin novedades nuevas en las últimas 3 horas.", titular(56), xd=xd_p, ancho=W - 2 * M - 40)
-        bloque(d, yb + 230, "Repasamos lo último confirmado por las fuentes.", fuente(38), color=ARENA,
+        bloque(d, yb + 230, "Repasamos lo último publicado por las fuentes.", fuente(38), color=ARENA,
                xd=xd_p, ancho=W - 2 * M - 40)
     guardar(im, os.path.join(carpeta, "slide-1.jpg"))
 
     # 2 y 3 · Titulares
     guardar(slide_titulares(f_texto, 2, fecha_txt, base[:3], "Lo que informan las fuentes", con_ia),
             os.path.join(carpeta, "slide-2.jpg"))
-    guardar(slide_titulares(f_texto, 3, fecha_txt, resto, "Más novedades", con_ia),
+    guardar(slide_titulares(f_texto, 3, fecha_txt, resto, "Más novedades" if len(base) > 3 and hay_nuevas else "Publicado antes", con_ia),
             os.path.join(carpeta, "slide-3.jpg"))
 
     # 4 · Lectura CPE + aviso

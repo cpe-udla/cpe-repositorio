@@ -6,6 +6,7 @@ Muestras: reporte del titular del 3-12-2026 (SNIFA), transcripción del CPE.
 Requiere shapely.  Uso: python cartografia.py [carpeta_cache]
 """
 import heapq, json, math, os, sys, tempfile, time, urllib.parse, urllib.request
+from shapely.affinity import scale
 from shapely.geometry import LineString, Polygon
 from shapely.ops import polygonize, unary_union
 
@@ -125,6 +126,11 @@ def main():
 
     recorrido = LineString(camino)
     agro = unary_union([Polygon(pts(w["geometry"])).buffer(0) for w in osm("agro") if len(w.get("geometry", [])) > 3])
+
+    # Solo cuenta la parte de cada predio que cae a menos de 2 km del Mapocho (recorte en kilómetros).
+    cauce = unary_union([LineString(pts(w["geometry"])) for w in aguas if w.get("tags", {}).get("name") == "Río Mapocho"])
+    franja = scale(scale(cauce, KX, KY, origin=(0, 0)).buffer(2.0), 1 / KX, 1 / KY, origin=(0, 0))
+    agro = agro.intersection(franja)
 
     comunas = []
     for r in osm("comunas"):

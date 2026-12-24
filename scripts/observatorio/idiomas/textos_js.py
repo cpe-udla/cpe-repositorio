@@ -54,3 +54,12 @@ FILAS = [
 ("Muestreo","Sampling","Prélèvement","Amostragem","采样","Отбор проб","أخذ عينات"),
 ]
 FILAS.append(("{f} h","{f}","{f}","{f}","{f}","{f}","{f}"))
+FILAS += [
+("Comunicado de empresa","Company statement","Communiqué d'entreprise","Comunicado da empresa","企业公告","Сообщение компании","بيان الشركة"),
+("Universidad","University","Université","Universidade","大学","Университет","جامعة"),
+("anunció {a} novedades; {n} eran realmente nuevas","announced {a} new items; {n} were actually new","annonçait {a} nouveautés ; {n} l'étaient réellement","anunciou {a} novidades; {n} eram realmente novas","公布新增 {a} 条；实际新增 {n} 条","объявлено новых: {a}; действительно новых: {n}","أعلن {a} جديدًا؛ والجديد فعلًا {n}"),
+("Boletín anterior a la corrección: su conteo incluye titulares repetidos o antiguos. No difundir.","Bulletin issued before the correction: its count includes repeated or old headlines. Do not share.","Bulletin antérieur à la correction : son décompte inclut des titres répétés ou anciens. Ne pas diffuser.","Boletim anterior à correção: sua contagem inclui títulos repetidos ou antigos. Não divulgar.","此简报早于更正：其计数包含重复或陈旧标题，请勿转发。","Выпуск до исправления: в подсчёт входят повторные или старые заголовки. Не распространять.","نشرة سابقة للتصويب: يشمل عدّها عناوين مكررة أو قديمة. لا تنشروها."),
+("Boletín {f} · {n} titulares nuevos en 3 horas","Bulletin {f} · {n} new headlines in 3 hours","Bulletin {f} · {n} nouveaux titres en 3 heures","Boletim {f} · {n} títulos novos em 3 horas","简报 {f} · 3小时内新标题 {n} 条","Выпуск {f} · новых заголовков за 3 часа: {n}","نشرة {f} · العناوين الجديدة خلال 3 ساعات: {n}"),
+("{a} de {b}","{a} of {b}","{a} sur {b}","{a} de {b}","{a}/{b}","{a} из {b}","{a} من {b}"),
+("cobertura parcial","partial coverage","couverture partielle","cobertura parcial","覆盖不完整","неполный охват","تغطية جزئية"),
+]

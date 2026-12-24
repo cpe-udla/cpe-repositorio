@@ -141,11 +141,14 @@
     <section class="hero">
       <p class="sub">سجل مفتوح للأخبار والبيانات الرسمية والتقارير والمعطيات حول الأزمة الناجمة عن تصريفات منجم لوس برونسيس في جدول سان فرانسيسكو ونهر مابوتشو، في حوار مع أبحاث CPE حول الاستخراجية وسياسات الفضاء والهشاشة الإقليمية.</p>
       <div class="obs-status" aria-live="polite">
-        <span>آخر تحقق: <strong id="obsUltima">—</strong></span>
-        <span>المدخلات المسجلة: <strong id="obsTotal">—</strong></span>
-        <span>الجديد في آخر تحقق: <strong id="obsNuevos">—</strong></span>
-        <span>يُحدَّث كل ساعة · القصص كل 3 ساعات</span>
+        <span>آخر استعلام آلي: <strong id="obsUltima">—</strong></span>
+        <span>الاستعلامات المجابة: <strong id="obsConsultas">—</strong></span>
+        <span>العناوين في الأرشيف: <strong id="obsTotal">—</strong></span>
+        <span>رُصدت لأول مرة: <strong id="obsNuevos">—</strong></span>
+        <span>نُشرت في الساعة الأخيرة: <strong id="obsPublicados">—</strong></span>
+        <span>استعلامات دورية · القصص كل 3 ساعات</span>
       </div>
+      <p class="obs-aviso">يثبت الاستعلام الآلي العثور على عنوان فقط، ولا يتحقق من مضمونه. <a href="#correcciones">عرض التصويبات</a>.</p>
       <p class="obs-aviso">خلال أيام العطل يُحدَّث هذا المرصد تلقائيًا بمساعدة الذكاء الاصطناعي لتعويض عمل الفريق. تنقل كل مادة العنوان كما نشره مصدره الأصلي مع رابط إليه: تحقق دائمًا من المصدر. في حالات الطوارئ اتبع تعليمات السلطات الصحية.</p>
     </section>
 
@@ -200,7 +203,10 @@
     <h2 class="section"><span>سياق موثَّق</span></h2>
     <ul class="obs-contexto" id="obsContexto"></ul>
 
-    <h2 class="section"><span>معطيات وبيانات رسمية</span></h2>
+    <h2 class="section"><span>وثائق ومصادر مباشرة</span></h2>
+    <ul class="obs-lista" id="obsDocumentos"></ul>
+
+    <h2 class="section"><span>بيانات الهيئات والشركة</span></h2>
     <ul class="obs-lista" id="obsDatos"></ul>
 
     <h2 class="section"><span>تقارير كل ساعة</span></h2>
@@ -218,7 +224,14 @@
     <ul class="obs-lista" id="obsFeed"></ul>
     <button type="button" class="obs-mas" id="obsMas" hidden>عرض المزيد</button>
 
-    <p class="obs-aviso">المنهجية: تُستعلم كل ساعة فهارس الأخبار (Google News) عن نهر مابوتشو ولوس برونسيس وجدول سان فرانسيسكو، بما في ذلك عمليات بحث محصورة في المواقع الرسمية (gob.cl وSMA وMMA وMinsal وSAG وMOP وCDE وحكومة سانتياغو) والجامعات. تُصنَّف المواد حسب النطاق وكلمات العنوان وتُربط بمحاور CPE. لا يُعاد كتابة محتوى المصادر ولا تلخيصه. أُعدّت التقارير والقصص بمساعدة الذكاء الاصطناعي خلال أيام العطل. تبقى عناوين الأخبار والقصص وعناوين المنشورات بلغتها الأصلية. للتصويبات: <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
+    <h2 class="section" id="correcciones"><span>التصويبات</span></h2>
+    <ul class="obs-contexto">
+      <li><p>24 ديسمبر 2026. كان عدّاد الجديد يشمل عناوين مسجلة سابقًا لأن الأرشيف كان يتذكر 400 مدخلة فقط. من أصل 41 أُعلنت الساعة 15:53 كانت 2 فقط جديدة. تعرض التقارير السابقة الآن الرقمين معًا.</p></li>
+      <li><p>24 ديسمبر 2026. كانت المساحة الزراعية تجمع قطعًا كاملة قريبة من النهر. بعد إعادة حسابها داخل نطاق الكيلومترين فقط أصبحت 4937 هكتارًا بدلًا من 5677.</p></li>
+      <li><p>24 ديسمبر 2026. كانت الفئات تخلط بين الناشر والمضمون، وهي الآن تشير إلى الناشر فقط. وكانت نشرات وسائل التواصل تخلط المنشورات الحديثة بأخبار قديمة.</p></li>
+    </ul>
+
+    <p class="obs-aviso">المنهجية: يفحص كل استعلام آلي Google News (بما في ذلك البحث في المواقع الرسمية والجامعات وCIPER وAnglo American) وخلاصات Sernageomin وDGA وCIPER وInterferencia. يُسجَّل كل عنوان مرة واحدة لكل ناشر في أرشيف لا يُقتطع، ويُصنَّف حسب ناشره ويُربط بمحاور CPE بالكلمات المفتاحية. لا يُعاد كتابة شيء ولا تلخيصه، ولا يُتحقق من المضمون آليًا. الجدولة الساعية لا تعمل بعد: وقت آخر استعلام يبيّن مدى حداثة الصفحة. أُعدّت التقارير والقصص بمساعدة الذكاء الاصطناعي خلال أيام العطل. تبقى عناوين الأخبار والقصص والمنشورات بلغتها الأصلية. للتصويبات: <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
 
     <footer class="footer">
       <p>مركز إنتاج الفضاء — Facultad de Arquitectura, Animación, Diseño y Construcción, Universidad de Las Américas.</p>
@@ -229,7 +242,7 @@
 <script src="../assets/site.js"></script>
 <script src="../observatorio-mapocho/i18n/ar.js"></script>
 <script src="../observatorio-mapocho/i18n.js"></script>
-<script src="../observatorio-mapocho/observatorio.js?v=4"></script>
+<script src="../observatorio-mapocho/observatorio.js?v=5"></script>
 <script src="../observatorio-mapocho/cartografia.js?v=4"></script>
 <script src="../observatorio-mapocho/videos.js?v=4"></script>
 <script src="../observatorio-mapocho/cintillo.js?v=4"></script>

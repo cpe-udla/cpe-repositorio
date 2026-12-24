@@ -141,11 +141,14 @@
     <section class="hero">
       <p class="sub">Registro aberto de notícias, comunicados oficiais, relatórios e dados sobre a crise causada pelas descargas da mina Los Bronces no córrego San Francisco e no rio Mapocho, em diálogo com a pesquisa do CPE sobre extrativismo, políticas do espaço e vulnerabilidade territorial.</p>
       <div class="obs-status" aria-live="polite">
-        <span>Última verificação: <strong id="obsUltima">—</strong></span>
-        <span>Entradas registradas: <strong id="obsTotal">—</strong></span>
-        <span>Novas na última verificação: <strong id="obsNuevos">—</strong></span>
-        <span>Atualizado a cada hora · stories a cada 3 horas</span>
+        <span>Última consulta automática: <strong id="obsUltima">—</strong></span>
+        <span>Consultas respondidas: <strong id="obsConsultas">—</strong></span>
+        <span>Títulos no arquivo: <strong id="obsTotal">—</strong></span>
+        <span>Detectados pela primeira vez: <strong id="obsNuevos">—</strong></span>
+        <span>Publicados na última hora: <strong id="obsPublicados">—</strong></span>
+        <span>Consultas periódicas · stories a cada 3 horas</span>
       </div>
+      <p class="obs-aviso">A consulta automática apenas comprova que um título foi encontrado: não verifica seu conteúdo. <a href="#correcciones">Ver correções</a>.</p>
       <p class="obs-aviso">Durante os feriados este observatório é atualizado automaticamente, com ajuda de inteligência artificial, para suprir tarefas da equipe. Cada entrada reproduz o título publicado pela fonte original e traz o link: verifique sempre na fonte. Em emergências, siga as orientações das autoridades de saúde.</p>
     </section>
 
@@ -200,7 +203,10 @@
     <h2 class="section"><span>Contexto verificado</span></h2>
     <ul class="obs-contexto" id="obsContexto"></ul>
 
-    <h2 class="section"><span>Dados e comunicados oficiais</span></h2>
+    <h2 class="section"><span>Documentos e fontes diretas</span></h2>
+    <ul class="obs-lista" id="obsDocumentos"></ul>
+
+    <h2 class="section"><span>Comunicados de órgãos públicos e da empresa</span></h2>
     <ul class="obs-lista" id="obsDatos"></ul>
 
     <h2 class="section"><span>Relatórios horários</span></h2>
@@ -218,7 +224,14 @@
     <ul class="obs-lista" id="obsFeed"></ul>
     <button type="button" class="obs-mas" id="obsMas" hidden>Ver mais</button>
 
-    <p class="obs-aviso">Metodologia: a cada hora são consultados índices de notícias (Google News) sobre o rio Mapocho, Los Bronces e o córrego San Francisco, incluindo buscas restritas a sites oficiais (gob.cl, SMA, MMA, Minsal, SAG, MOP, CDE, Governo de Santiago) e universidades. As entradas são classificadas por domínio e palavras-chave do título e associadas a eixos temáticos do CPE. O conteúdo das fontes não é reescrito nem resumido. Os relatórios e stories foram feitos com ajuda de inteligência artificial para suprir tarefas nos feriados. Títulos de notícias, stories e publicações permanecem no idioma original. Correções: <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
+    <h2 class="section" id="correcciones"><span>Correções</span></h2>
+    <ul class="obs-contexto">
+      <li><p>24 de dezembro de 2026. A contagem de novidades incluía títulos já registrados: o arquivo lembrava apenas 400 entradas. Das 41 anunciadas às 15h53, 2 eram novas. Os relatórios anteriores agora mostram os dois números.</p></li>
+      <li><p>24 de dezembro de 2026. A área agrícola somava propriedades inteiras próximas do rio. Recalculada apenas dentro da faixa de 2 km, passa de 5.677 para 4.937 hectares.</p></li>
+      <li><p>24 de dezembro de 2026. As categorias misturavam emissor e conteúdo; agora indicam apenas quem publica. Os boletins para redes misturavam publicações recentes com notícias antigas.</p></li>
+    </ul>
+
+    <p class="obs-aviso">Metodologia: cada consulta automática verifica o Google News (incluindo buscas em sites oficiais, universidades, CIPER e Anglo American) e os canais do Sernageomin, da DGA, do CIPER e da Interferencia. Cada título é registrado uma vez por emissor em um arquivo que não é recortado, classificado por quem o publica e associado a eixos do CPE por palavras-chave. Nada é reescrito nem resumido, e o conteúdo não é verificado automaticamente. A programação horária ainda não funciona: a hora da última consulta indica a vigência real. Relatórios e stories foram feitos com ajuda de inteligência artificial nos feriados. Títulos de notícias, stories e publicações permanecem no idioma original. Correções: <a href="mailto:jvergara@udla.cl">jvergara@udla.cl</a>.</p>
 
     <footer class="footer">
       <p>Centro de Produção do Espaço — Facultad de Arquitectura, Animación, Diseño y Construcción, Universidad de Las Américas.</p>
@@ -229,7 +242,7 @@
 <script src="../assets/site.js"></script>
 <script src="../observatorio-mapocho/i18n/pt.js"></script>
 <script src="../observatorio-mapocho/i18n.js"></script>
-<script src="../observatorio-mapocho/observatorio.js?v=4"></script>
+<script src="../observatorio-mapocho/observatorio.js?v=5"></script>
 <script src="../observatorio-mapocho/cartografia.js?v=4"></script>
 <script src="../observatorio-mapocho/videos.js?v=4"></script>
 <script src="../observatorio-mapocho/cintillo.js?v=4"></script>
