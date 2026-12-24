@@ -1,6 +1,19 @@
 {
  "reportes": [
   {
+   "id": "2026-12-24T1506",
+   "generado": "2026-12-24T18:06:10.723702+00:00",
+   "total": 40,
+   "inicial": false,
+   "por_tipo": {
+    "Noticia": 28,
+    "Académico": 7,
+    "Comunicado oficial": 2,
+    "Informe / reporte": 2,
+    "Dato": 1
+   }
+  },
+  {
    "id": "2026-12-24T1339",
    "generado": "2026-12-24T16:39:20.814939+00:00",
    "total": 33,
