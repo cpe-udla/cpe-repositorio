@@ -1,0 +1,8 @@
+# Un video por línea:  tipo | medio | fecha | descripción | enlace de YouTube
+# Tipo: Sobrevuelo o Muestreo. Las líneas con # no se muestran.
+Sobrevuelo | T13 | 20 dic 2026 | Tomas aéreas del cauce junto a la faena Los Bronces durante la fiscalización de las autoridades. | https://www.youtube.com/watch?v=uD6M4rQUKJw
+Sobrevuelo | MegaTiempo | 20 dic 2026 | Imágenes de dron del río San Francisco a 32 horas del inicio del derrame. | https://www.youtube.com/watch?v=pTTttM2SJ6E
+Sobrevuelo | 24 Horas TVN | 21 dic 2026 | Tomas aéreas de la desembocadura del río Maipo, en Llolleo, tras el cambio de color del agua. | https://www.youtube.com/watch?v=BXgN6McyTGE
+Muestreo | Associated Press | 20 dic 2026 | Toma de una muestra en la ribera y vistas aéreas del río, tras el nuevo derrame. | https://www.youtube.com/watch?v=mWgn0oyAGg4
+Muestreo | Mucho Gusto, Mega | 22 dic 2026 | Un experto en emergencias analiza imágenes de equipos que toman muestras en el cauce y la protección que requieren. | https://www.youtube.com/watch?v=OWMQHthWa1U&t=45
+Muestreo | El Periodista TV | 14 dic 2026 | El diputado Jaime Mulet explica por qué tomó muestras en dos puntos del río para contrastar los datos de la empresa. | https://www.youtube.com/watch?v=CVpreuxRBso
