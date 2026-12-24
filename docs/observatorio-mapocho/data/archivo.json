@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-24T21:02:53.521506+00:00",
+ "actualizado": "2026-12-24T21:18:18.848480+00:00",
  "items": [
   {
    "id": "cc7d7a1b0e90",
@@ -3780,6 +3780,20 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "59b065b52abc",
+   "titulo": "Anglo American descarta riesgo de rebalse en los tranques de relaves de Los Bronces",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "dominio": "canal9.cl",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONnlOVzFiZmJYYUNxdUtKZUpFRnFfVmExTVNpLWtIZkE0V3JkcmV2MzRhbW9yLXo2dzZmU09zbUgwRFBjaTVWN0NQMTBObmdwb3k0ejN1WU01MFgxWnJ3ZnpJcGstdGMya1hHdVhjaHd1QS1CbEFTMFVyRGd6bkhUTk1ydHgxVFAyUWo3cFBIa3R6bGJwcEFaNkM3YlVFc2hWdlVNSDdKWWR2Q21EV2FzcFZJYndocVliaGVaZTNpNkhNTkl2WDVoenhfcXd6Zw?oc=5",
+   "fecha": "2026-12-21T20:25:37+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T21:18:18.848480+00:00"
+  },
+  {
    "id": "5210b34b7e90",
    "titulo": "Anglo American destruye US$ 1.700 millones en valor bursátil en un solo día por paralización de Los Bronces",
    "medio": "La Tercera",
@@ -5716,6 +5730,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "83a013163df8",
+   "titulo": "El daño ambiental que dejó Los Bronces en el Mapocho, de un derrame ácido a una mina paralizada tras tres episodios de contaminación",
+   "medio": "Interferencia |",
+   "dominio": "interferencia.cl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUUpVNjlRU2Uya1pVZ0xZS1BKdXZOczVRTEFrOWhzcW1YTDl1aS1mWUFxQllMTi0ybDFoZG83REtnSDJyNnFLVmNIbjg1dXZzZ1lpZWd6Ykd0X3ZSQTlYcjNYeEhwRDFBMDRVZGZyZjM0Z0JuLVVZeEMzbEFkdWdfYk1FZmZZWHhXMlNUY2xKRW9RTnJ6bVJIQXhjcGY3RWdaUzBJWnB4NEZneFdhTWhENGRPLXNJSzA?oc=5",
+   "fecha": "2026-12-20T09:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T21:18:18.848480+00:00"
+  },
+  {
    "id": "2c2d99c73579",
    "titulo": "Emergencia en Los Bronces: Anglo American informa avances",
    "medio": "El Diario Santiago",
@@ -6265,6 +6292,21 @@
     "politicas"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "31ff55addae2",
+   "titulo": "Gobierno declara alerta sanitaria tras nueva descarga de material contaminante al río San Francisco",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTmxpbVZ2SjlockRFT3JxaVAyTFFNQmh6a3dWRXlmWHZ4ZWg5Y3lmODFfODFJb2dVUkVDX3Q4VlZEQTJNUUNjd0Y0UXpjbENPV0RxRm96eU1UOHNobjR0SXZWM09Dbjc1QWhfZnlRb3ZUMndCUGVOYW5nVWVEaGQwTng4ay1pWmNJbzlYUE1kaGtvOXVmcm1zQTBLRzZkdHhIWVRXUHN3WVliTm5ZOGZEM0c4QUpsYVZJZzdmN0lqcG50RkZlTThYN196ekI3YUxQb1VLTm0zS2bSAfoBQVVfeXFMT1U0SEI0NlBaZVhiYUMycHlfbG5WLWtzWnVscXJ2RnJidGxuTlBLemVRbC1UbXg4MWNzMmhSeVNoc21ka0F0eUpYMGpkV2sxR2FxVXNfV0dyTlY0aHllanlfY2RTV0FFckw5QTJpMFZFRmcySkRPYkY1NHZfbkdxb0VlX090OE5mTVVySXdjbElvQkpjTWNrclhBRFRKUE5Vcl9meExyMXFkWVQ4LVFDSTdZeE8tS1JiVG1ra2N5MjZDOTc4UkxDOUY0QnhkUGdCU2oyY3FxQUU1SjQxTUZxd3J0dUZOOFNPMzJKZ2g3YmdaWlUyZFlPZVFTUQ?oc=5",
+   "fecha": "2026-12-19T17:08:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T21:18:18.848480+00:00"
   },
   {
    "id": "86f8c30273de",

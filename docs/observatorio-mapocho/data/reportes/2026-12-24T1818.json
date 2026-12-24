@@ -1,0 +1,89 @@
+{
+ "id": "2026-12-24T1818",
+ "generado": "2026-12-24T21:18:18.848480+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "extractivismo": 3,
+  "vulnerabilidad": 2,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "59b065b52abc",
+   "titulo": "Anglo American descarta riesgo de rebalse en los tranques de relaves de Los Bronces",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "dominio": "canal9.cl",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONnlOVzFiZmJYYUNxdUtKZUpFRnFfVmExTVNpLWtIZkE0V3JkcmV2MzRhbW9yLXo2dzZmU09zbUgwRFBjaTVWN0NQMTBObmdwb3k0ejN1WU01MFgxWnJ3ZnpJcGstdGMya1hHdVhjaHd1QS1CbEFTMFVyRGd6bkhUTk1ydHgxVFAyUWo3cFBIa3R6bGJwcEFaNkM3YlVFc2hWdlVNSDdKWWR2Q21EV2FzcFZJYndocVliaGVaZTNpNkhNTkl2WDVoenhfcXd6Zw?oc=5",
+   "fecha": "2026-12-21T20:25:37+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T21:18:18.848480+00:00"
+  },
+  {
+   "id": "83a013163df8",
+   "titulo": "El daño ambiental que dejó Los Bronces en el Mapocho, de un derrame ácido a una mina paralizada tras tres episodios de contaminación",
+   "medio": "Interferencia |",
+   "dominio": "interferencia.cl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUUpVNjlRU2Uya1pVZ0xZS1BKdXZOczVRTEFrOWhzcW1YTDl1aS1mWUFxQllMTi0ybDFoZG83REtnSDJyNnFLVmNIbjg1dXZzZ1lpZWd6Ykd0X3ZSQTlYcjNYeEhwRDFBMDRVZGZyZjM0Z0JuLVVZeEMzbEFkdWdfYk1FZmZZWHhXMlNUY2xKRW9RTnJ6bVJIQXhjcGY3RWdaUzBJWnB4NEZneFdhTWhENGRPLXNJSzA?oc=5",
+   "fecha": "2026-12-20T09:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-24T21:18:18.848480+00:00"
+  },
+  {
+   "id": "31ff55addae2",
+   "titulo": "Gobierno declara alerta sanitaria tras nueva descarga de material contaminante al río San Francisco",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTmxpbVZ2SjlockRFT3JxaVAyTFFNQmh6a3dWRXlmWHZ4ZWg5Y3lmODFfODFJb2dVUkVDX3Q4VlZEQTJNUUNjd0Y0UXpjbENPV0RxRm96eU1UOHNobjR0SXZWM09Dbjc1QWhfZnlRb3ZUMndCUGVOYW5nVWVEaGQwTng4ay1pWmNJbzlYUE1kaGtvOXVmcm1zQTBLRzZkdHhIWVRXUHN3WVliTm5ZOGZEM0c4QUpsYVZJZzdmN0lqcG50RkZlTThYN196ekI3YUxQb1VLTm0zS2bSAfoBQVVfeXFMT1U0SEI0NlBaZVhiYUMycHlfbG5WLWtzWnVscXJ2RnJidGxuTlBLemVRbC1UbXg4MWNzMmhSeVNoc21ka0F0eUpYMGpkV2sxR2FxVXNfV0dyTlY0aHllanlfY2RTV0FFckw5QTJpMFZFRmcySkRPYkY1NHZfbkdxb0VlX090OE5mTVVySXdjbElvQkpjTWNrclhBRFRKUE5Vcl9meExyMXFkWVQ4LVFDSTdZeE8tS1JiVG1ra2N5MjZDOTc4UkxDOUY0QnhkUGdCU2oyY3FxQUU1SjQxTUZxd3J0dUZOOFNPMzJKZ2g3YmdaWlUyZFlPZVFTUQ?oc=5",
+   "fecha": "2026-12-19T17:08:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-24T21:18:18.848480+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
