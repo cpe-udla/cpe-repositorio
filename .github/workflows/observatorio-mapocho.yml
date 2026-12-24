@@ -1,0 +1,63 @@
+name: Observatorio río Mapocho
+
+# Cada hora: recoge noticias, comunicados, informes y datos y publica un reporte.
+# Cada 3 horas (00, 03, 06 … hora de Chile en verano): genera 4 slides de historia.
+on:
+  schedule:
+    - cron: "11 * * * *"
+  workflow_dispatch:
+    inputs:
+      historias:
+        description: "Generar también las historias en esta corrida"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: observatorio-mapocho
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar Pillow
+        run: pip install --quiet pillow==11.*
+
+      - name: ¿Toca historia?
+        id: turno
+        run: |
+          H=$(TZ=America/Santiago date +%H)
+          if [ "${{ github.event.inputs.historias }}" = "true" ] || [ $((10#$H % 3)) -eq 0 ]; then
+            echo "flag=--historias" >> "$GITHUB_OUTPUT"
+          else
+            echo "flag=" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Actualizar observatorio
+        run: python scripts/observatorio/actualizar.py ${{ steps.turno.outputs.flag }}
+
+      - name: Publicar cambios
+        run: |
+          git config user.name "observatorio-cpe[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/observatorio-mapocho
+          if git diff --cached --quiet; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git commit -m "Observatorio Mapocho: actualización $(TZ=America/Santiago date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3; do
+            git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
+            sleep 10
+          done
+          exit 1

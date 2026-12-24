@@ -1,0 +1,178 @@
+/* Observatorio del río Mapocho — lectura de datos (CPE-UDLA) */
+(function () {
+  'use strict';
+  var D = 'data/';
+  var MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  var TIPOS = ['Todos', 'Comunicado oficial', 'Informe / reporte', 'Dato', 'Académico', 'Noticia'];
+  var EJES = {};
+  var feed = [], filtro = 'Todos', visibles = 40;
+
+  function $(id) { return document.getElementById(id); }
+  function el(tag, attrs, txt) {
+    var e = document.createElement(tag);
+    for (var k in attrs || {}) e.setAttribute(k, attrs[k]);
+    if (txt != null) e.textContent = txt;
+    return e;
+  }
+  function fecha(iso) {
+    var d = new Date(iso);
+    var p = new Intl.DateTimeFormat('es-CL', { timeZone: 'America/Santiago', day: 'numeric', month: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(d);
+    var o = {}; p.forEach(function (x) { o[x.type] = x.value; });
+    return o.day + ' ' + MESES[+o.month - 1] + ' ' + o.hour + ':' + o.minute;
+  }
+  function json(ruta) {
+    return fetch(ruta + '?t=' + Date.now(), { cache: 'no-store' }).then(function (r) {
+      if (!r.ok) throw new Error(ruta);
+      return r.json();
+    });
+  }
+  function seguro(url) { return /^https?:\/\//.test(url) ? url : '#'; }
+
+  function itemNodo(it) {
+    var li = el('li', { 'class': 'obs-item' });
+    var meta = el('p', { 'class': 'obs-meta' });
+    meta.appendChild(el('span', { 'class': 'tipo' }, it.tipo));
+    meta.appendChild(document.createTextNode(' · ' + (it.medio || it.dominio) + ' · ' + fecha(it.fecha)));
+    li.appendChild(meta);
+    li.appendChild(el('a', { 'class': 'tit', href: seguro(it.url), target: '_blank', rel: 'noopener' }, it.titulo + ' ↗'));
+    if (it.ejes && it.ejes.length) {
+      var e = el('div', { 'class': 'obs-ejes' });
+      it.ejes.forEach(function (k) { e.appendChild(el('span', null, EJES[k] ? EJES[k].nombre : k)); });
+      li.appendChild(e);
+    }
+    return li;
+  }
+
+  function pintarFeed() {
+    var ul = $('obsFeed'); ul.textContent = '';
+    var lista = feed.filter(function (i) { return filtro === 'Todos' || i.tipo === filtro; });
+    lista.slice(0, visibles).forEach(function (i) { ul.appendChild(itemNodo(i)); });
+    if (!lista.length) ul.appendChild(el('li', { 'class': 'obs-vacio' }, 'Sin entradas de este tipo por ahora.'));
+    $('obsMas').hidden = lista.length <= visibles;
+  }
+
+  function filtros() {
+    var c = $('obsFiltros');
+    TIPOS.forEach(function (t) {
+      var n = t === 'Todos' ? feed.length : feed.filter(function (i) { return i.tipo === t; }).length;
+      var b = el('button', { type: 'button', 'aria-pressed': t === filtro ? 'true' : 'false' }, t + ' (' + n + ')');
+      b.addEventListener('click', function () {
+        filtro = t; visibles = 40;
+        Array.prototype.forEach.call(c.children, function (x) { x.setAttribute('aria-pressed', 'false'); });
+        b.setAttribute('aria-pressed', 'true');
+        pintarFeed();
+      });
+      c.appendChild(b);
+    });
+    $('obsMas').addEventListener('click', function () { visibles += 40; pintarFeed(); });
+  }
+
+  function pintarDatos() {
+    var c = $('obsDatos'); c.textContent = '';
+    var sel = feed.filter(function (i) { return i.tipo === 'Comunicado oficial' || i.tipo === 'Dato' || i.tipo === 'Informe / reporte'; }).slice(0, 12);
+    if (!sel.length) { c.appendChild(el('li', { 'class': 'obs-vacio' }, 'Aún no hay comunicados ni datos registrados.')); return; }
+    sel.forEach(function (i) { c.appendChild(itemNodo(i)); });
+  }
+
+  function pintarPapers(p) {
+    var g = $('obsPapers'); g.textContent = '';
+    var cnt = {};
+    feed.forEach(function (i) { (i.ejes || []).forEach(function (e) { cnt[e] = (cnt[e] || 0) + 1; }); });
+    Object.keys(p.ejes).forEach(function (k) {
+      var card = el('article', { 'class': 'obs-card' });
+      card.appendChild(el('h3', null, p.ejes[k].nombre));
+      card.appendChild(el('p', { 'class': 'meta' }, (cnt[k] || 0) + ' entradas del observatorio vinculadas a este eje'));
+      var ul = el('ul');
+      p.papers.filter(function (x) { return x.eje === k; }).forEach(function (x) {
+        var li = el('li');
+        li.appendChild(el('a', { href: x.url }, x.titulo));
+        li.appendChild(el('span', { 'class': 'meta' }, ' — ' + x.revista));
+        ul.appendChild(li);
+      });
+      card.appendChild(ul);
+      g.appendChild(card);
+    });
+  }
+
+  function pintarContexto(c) {
+    var ul = $('obsContexto'); ul.textContent = '';
+    c.hechos.forEach(function (h) {
+      var li = el('li');
+      li.appendChild(el('p', null, h.texto));
+      var s = el('p', { 'class': 'src' }, 'Fuente: ');
+      s.appendChild(el('a', { href: seguro(h.url), target: '_blank', rel: 'noopener' }, h.fuente + ' ↗'));
+      li.appendChild(s);
+      ul.appendChild(li);
+    });
+  }
+
+  function pintarReportes(idx) {
+    var c = $('obsReportes'); c.textContent = '';
+    var lista = idx.reportes.slice(0, 24);
+    if (!lista.length) { c.appendChild(el('p', { 'class': 'obs-vacio' }, 'El primer reporte se publicará en la próxima actualización horaria.')); return; }
+    lista.forEach(function (r, n) {
+      var d = el('details', { 'class': 'obs-reporte' });
+      if (n === 0) d.open = true;
+      var tipos = Object.keys(r.por_tipo).map(function (k) { return r.por_tipo[k] + ' ' + k.toLowerCase(); }).join(' · ');
+      d.appendChild(el('summary', null, (r.inicial ? 'Reporte inicial (últimos 7 días) · ' : 'Reporte ') + fecha(r.generado) + ' h — ' + r.total + ' novedades (' + tipos + ')'));
+      var cuerpo = el('div'); d.appendChild(cuerpo);
+      var cargado = false;
+      function cargar() {
+        if (cargado) return; cargado = true;
+        json(D + 'reportes/' + r.id + '.json').then(function (rep) {
+          var ul = el('ul', { 'class': 'obs-lista' });
+          rep.items.slice(0, 30).forEach(function (i) { ul.appendChild(itemNodo(i)); });
+          cuerpo.appendChild(ul);
+          if (rep.items.length > 30) cuerpo.appendChild(el('p', { 'class': 'obs-vacio' }, '+ ' + (rep.items.length - 30) + ' entradas más en el registro completo.'));
+          if (rep.lecturas_cpe && rep.lecturas_cpe.length) {
+            var p = el('p', { 'class': 'obs-meta' }, 'Lecturas CPE relacionadas: ');
+            rep.lecturas_cpe.forEach(function (x, k) {
+              if (k) p.appendChild(document.createTextNode(' · '));
+              p.appendChild(el('a', { href: x.url }, x.titulo));
+            });
+            cuerpo.appendChild(p);
+          }
+          cuerpo.appendChild(el('p', { 'class': 'pie' }, rep.aviso));
+        }).catch(function () { cuerpo.appendChild(el('p', { 'class': 'obs-vacio' }, 'No se pudo cargar este reporte.')); });
+      }
+      d.addEventListener('toggle', function () { if (d.open) cargar(); });
+      if (d.open) cargar();
+      c.appendChild(d);
+    });
+  }
+
+  function pintarHistorias(idx) {
+    var c = $('obsHistorias'); c.textContent = '';
+    var lista = idx.historias.slice(0, 8);
+    if (!lista.length) { c.appendChild(el('p', { 'class': 'obs-vacio' }, 'Las historias se generan cada 3 horas.')); return; }
+    lista.forEach(function (h) {
+      var b = el('div', { 'class': 'obs-hist-bloque' });
+      b.appendChild(el('p', null, 'Boletín ' + fecha(h.generado) + ' h · ' + h.novedades + ' novedades en 3 horas · toca una imagen para descargarla'));
+      var g = el('div', { 'class': 'obs-historia' });
+      h.slides.forEach(function (s, n) {
+        var a = el('a', { href: s, download: 'mapocho-' + h.id + '-' + (n + 1) + '.png' });
+        a.appendChild(el('img', { src: s, alt: 'Slide ' + (n + 1) + ' de 4, boletín ' + fecha(h.generado), loading: 'lazy' }));
+        g.appendChild(a);
+      });
+      b.appendChild(g);
+      c.appendChild(b);
+    });
+  }
+
+  function iniciar() {
+    Promise.all([json(D + 'papers.json'), json(D + 'feed.json'), json(D + 'estado.json').catch(function () { return {}; })])
+      .then(function (r) {
+        EJES = r[0].ejes; feed = r[1].items || [];
+        var e = r[2];
+        $('obsUltima').textContent = e.ultima_verificacion ? fecha(e.ultima_verificacion) + ' h' : '—';
+        $('obsTotal').textContent = feed.length;
+        $('obsNuevos').textContent = e.nuevos_en_esta_verificacion != null ? e.nuevos_en_esta_verificacion : '—';
+        filtros(); pintarFeed(); pintarDatos(); pintarPapers(r[0]);
+      })
+      .catch(function () { $('obsFeed').appendChild(el('li', { 'class': 'obs-vacio' }, 'No se pudieron cargar los datos. Intenta recargar la página.')); });
+    json(D + 'contexto.json').then(pintarContexto).catch(function () {});
+    json(D + 'reportes.json').then(pintarReportes).catch(function () { pintarReportes({ reportes: [] }); });
+    json(D + 'historias.json').then(pintarHistorias).catch(function () { pintarHistorias({ historias: [] }); });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
+})();
