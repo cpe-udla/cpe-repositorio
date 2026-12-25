@@ -1,6 +1,44 @@
 {
- "actualizado": "2026-12-25T12:05:27.993038+00:00",
+ "actualizado": "2026-12-25T13:05:26.999594+00:00",
  "items": [
+  {
+   "id": "73c7a4a61e86",
+   "titulo": "Ministra del Medio Ambiente recibe ayuda de la ONU por emergencia de Los Bronces",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRk9EbTAxdDE4dWk3R2lFck05ZmFOWWo2bk1WcDN5UGpWcVFIbndpUmdQbnd1SDRieFJrN3JYOFR3MHFWOUxEcmJJVDc3ZzJlVmVZOEgxUGxJTVJBSWJJYlFxRFJ1cWIyTEJsUGhzWFRyRW5jM1cxZDkxTF9KSENISGtfWUdUa2FJa29YX2NNMUpManp6OXF0NGxBLWg3eXZZZ3NZeGJoRVlLVzh4WkRnNlE1V1ZaM1U?oc=5",
+   "fecha": "2026-12-25T12:49:37+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T13:05:26.999594+00:00"
+  },
+  {
+   "id": "bf13546fa94b",
+   "titulo": "SAG monitorea fauna silvestre del río Mapocho y pide ayuda para ubicar animales afectados",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNXRJblhBbnFnamZYUVR0aV8wazloRWpFWW14VkVwQVhVOG9obDBKS2JuemdFWUxCT2ZNR0dLbTRSdVZQREFna2dHcVBIX290TTJiMnlEVXJJNmNPNE1LM2FaY1pxR0pkMDI2YlF2RnQtZnJkUzI0Qk9sMUVQWDBqV2VrUlV0WURCRk1wdVNYS3JFeUVxQmM2MDVHc1kzSnZ6S0Z5T2hmWXJYdFRyamQxeGV1NDU4dnRiY2Z0Z3hEZVE2anc?oc=5",
+   "fecha": "2026-12-25T12:47:07+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-25T13:05:26.999594+00:00"
+  },
+  {
+   "id": "053b4ec2fe06",
+   "titulo": "Los Bronces: el costo de la crisis para Codelco",
+   "medio": "Ex-ante",
+   "dominio": "ex-ante.cl",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RU29KejFqajRnSm5PUVhkRlREdHk0OUtZa1dNQzBJT2R4QURKekVxNHhLczR6Znktc3lHNDI4cjd1bXMxU1pXWkprOGFLSHFBbm1jR2E2bWZOWTMtVnlxZ3U1WUpMYy02b2dZZy1OakpkRlZ2c3c?oc=5",
+   "fecha": "2026-12-25T12:07:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T13:05:26.999594+00:00"
+  },
   {
    "id": "d305751a64d8",
    "titulo": "Emergencia ambiental del Mapocho: Tribunal Ambiental refuerza medidas cautelares tras derrames de Anglo American",
@@ -4324,6 +4362,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "e2dddf3fb44b",
+   "titulo": "En plena crisis del Mapocho: alto ejecutivo de Anglo American faltó a cita clave con el ministro Mas",
+   "medio": "TVN",
+   "dominio": "tvn.cl",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0VLdWcwSndsVEtoeWYwLWdpRTRaVy1NWERlRTFLeTROS3FWbjdMMm9CdUMyUDNBOHQ0b05yM2JZT29PQ3JwOHRnRGtIUGIwMkVoNHBKajMyNkdCWldaSlhaS0xMcEZ1R2FwQ3pJM0ZQWUJyaVNuY3VZWEVldWo3QjRlYm1pRzY1Y0FnWllIUllMbjNyc0JwS2QtR0RfaXBmNXlEeHFaSFNSdmtFQ21UemdKOWrSAboBQVVfeXFMTmplc0pzMTVVZ2RiRmNDTVo2ZzktaXFEOHA0X1NwUmlqUDRPSUNpTWdnQkFPYmxRWXl1S3AyRE5zbGYxNXJBalN5bEpJMXlWMHpzMjhnTThnS05hMzBfdzFqRHpybkpUdFQzUHpPTkIzcmg4d1Ezc2ZIV2w1dVlYam4xWXpNOVBrWWNkcmxKQ01zak5qNEFKdWIzc29mUWlCZU54dExnWDlSVzFYWDJJXzVObzREZEVPWHZR?oc=5",
+   "fecha": "2026-12-21T19:55:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T13:05:26.999594+00:00"
   },
   {
    "id": "7411f2f6a13a",

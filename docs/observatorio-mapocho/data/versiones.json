@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T12:05:39.126019+00:00",
+ "actualizado": "2026-12-25T13:05:39.325909+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -72,6 +72,12 @@
    "huella": "5ec2d51b5ac0f29adb64624c99f653a0aa9afba42e1152d9e01f5855eb06fe82",
    "original": "https://www.24horas.cl/actualidad/nacional/mapocho-maipo-agua-acidez-los-bronces",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
+  },
+  "053b4ec2fe06": {
+   "copias": 1,
+   "huella": "205f7b9c71a9ab340f270e71f9cbd73148b8c99542621353beb78bfde9e30ccb",
+   "original": "https://www.ex-ante.cl/negocios/codelco-los-bronces-minera-mapocho/",
+   "revisado": "2026-12-25T13:05:39.325909+00:00"
   },
   "056ea18d2c3a": {
    "copias": 1,
@@ -1584,6 +1590,12 @@
    "original": "https://radio.uchile.cl/2026/12/22/la-minera-los-bronces-debe-pagar-por-su-irresponsabilidad/",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
   },
+  "73c7a4a61e86": {
+   "copias": 1,
+   "huella": "16a8389aeb5d52ef55392d7414d7ed2b4d32ee2f2530dc6a8c688741ac2d0fd5",
+   "original": "https://radio.uchile.cl/2026/12/25/ministra-del-medio-ambiente-recibe-ayuda-de-la-onu-por-emergencia-de-los-bronces/",
+   "revisado": "2026-12-25T13:05:39.325909+00:00"
+  },
   "73f77c6f40a0": {
    "copias": 1,
    "huella": "18e988f7307e6921e635a07d2c2a10af2a5d567257d2983dc9cfd0bf67863640",
@@ -2607,6 +2619,12 @@
    "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/24/tras-contaminacion-en-el-rio-mapocho-gobierno-ordena-acelerar-proyectos-ante-posibles-deshielos.shtml",
    "revisado": "2026-12-25T12:05:39.126019+00:00"
   },
+  "bf13546fa94b": {
+   "copias": 1,
+   "huella": "63d9abee08730b71dc212c5a34dcb176055baccc63ff27a9d90ba071e73c1033",
+   "original": "https://radio.uchile.cl/2026/12/25/sag-monitorea-fauna-silvestre-del-rio-mapocho-y-pide-ayuda-para-ubicar-animales-afectados/",
+   "revisado": "2026-12-25T13:05:39.325909+00:00"
+  },
   "bf145167da94": {
    "copias": 1,
    "huella": "92a668ce0d0d7ed227c9684a35f5e487cdec2cf8eb233f73996fc327c792de31",
@@ -3126,6 +3144,12 @@
    "huella": "219cce17ccae3c99b1609efea443e8a3c6cd6e952e51255b455de17c2adc1157",
    "original": "https://www.24horas.cl/actualidad/nacional/academica-efectos-contaminacion-mapocho-salud",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
+  },
+  "e2dddf3fb44b": {
+   "copias": 1,
+   "huella": "e391c6b8caf62eee4d790b243f10698265d9b4608482deed797f5ece60adca84",
+   "original": "https://www.tvn.cl/noticias/en-plena-crisis-del-mapocho-alto-ejecutivo-de-anglo-american-falto-a-cita-con-ministro",
+   "revisado": "2026-12-25T13:05:39.325909+00:00"
   },
   "e2f177c5518f": {
    "error": "ValueError",

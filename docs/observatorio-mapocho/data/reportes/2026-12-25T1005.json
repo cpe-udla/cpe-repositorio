@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-25T1005",
+ "generado": "2026-12-25T13:05:26.999594+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 4
+ },
+ "por_eje": {
+  "extractivismo": 3,
+  "politicas": 2
+ },
+ "items": [
+  {
+   "id": "73c7a4a61e86",
+   "titulo": "Ministra del Medio Ambiente recibe ayuda de la ONU por emergencia de Los Bronces",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRk9EbTAxdDE4dWk3R2lFck05ZmFOWWo2bk1WcDN5UGpWcVFIbndpUmdQbnd1SDRieFJrN3JYOFR3MHFWOUxEcmJJVDc3ZzJlVmVZOEgxUGxJTVJBSWJJYlFxRFJ1cWIyTEJsUGhzWFRyRW5jM1cxZDkxTF9KSENISGtfWUdUa2FJa29YX2NNMUpManp6OXF0NGxBLWg3eXZZZ3NZeGJoRVlLVzh4WkRnNlE1V1ZaM1U?oc=5",
+   "fecha": "2026-12-25T12:49:37+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T13:05:26.999594+00:00"
+  },
+  {
+   "id": "bf13546fa94b",
+   "titulo": "SAG monitorea fauna silvestre del río Mapocho y pide ayuda para ubicar animales afectados",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNXRJblhBbnFnamZYUVR0aV8wazloRWpFWW14VkVwQVhVOG9obDBKS2JuemdFWUxCT2ZNR0dLbTRSdVZQREFna2dHcVBIX290TTJiMnlEVXJJNmNPNE1LM2FaY1pxR0pkMDI2YlF2RnQtZnJkUzI0Qk9sMUVQWDBqV2VrUlV0WURCRk1wdVNYS3JFeUVxQmM2MDVHc1kzSnZ6S0Z5T2hmWXJYdFRyamQxeGV1NDU4dnRiY2Z0Z3hEZVE2anc?oc=5",
+   "fecha": "2026-12-25T12:47:07+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-25T13:05:26.999594+00:00"
+  },
+  {
+   "id": "053b4ec2fe06",
+   "titulo": "Los Bronces: el costo de la crisis para Codelco",
+   "medio": "Ex-ante",
+   "dominio": "ex-ante.cl",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5RU29KejFqajRnSm5PUVhkRlREdHk0OUtZa1dNQzBJT2R4QURKekVxNHhLczR6Znktc3lHNDI4cjd1bXMxU1pXWkprOGFLSHFBbm1jR2E2bWZOWTMtVnlxZ3U1WUpMYy02b2dZZy1OakpkRlZ2c3c?oc=5",
+   "fecha": "2026-12-25T12:07:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T13:05:26.999594+00:00"
+  },
+  {
+   "id": "e2dddf3fb44b",
+   "titulo": "En plena crisis del Mapocho: alto ejecutivo de Anglo American faltó a cita clave con el ministro Mas",
+   "medio": "TVN",
+   "dominio": "tvn.cl",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0VLdWcwSndsVEtoeWYwLWdpRTRaVy1NWERlRTFLeTROS3FWbjdMMm9CdUMyUDNBOHQ0b05yM2JZT29PQ3JwOHRnRGtIUGIwMkVoNHBKajMyNkdCWldaSlhaS0xMcEZ1R2FwQ3pJM0ZQWUJyaVNuY3VZWEVldWo3QjRlYm1pRzY1Y0FnWllIUllMbjNyc0JwS2QtR0RfaXBmNXlEeHFaSFNSdmtFQ21UemdKOWrSAboBQVVfeXFMTmplc0pzMTVVZ2RiRmNDTVo2ZzktaXFEOHA0X1NwUmlqUDRPSUNpTWdnQkFPYmxRWXl1S3AyRE5zbGYxNXJBalN5bEpJMXlWMHpzMjhnTThnS05hMzBfdzFqRHpybkpUdFQzUHpPTkIzcmg4d1Ezc2ZIV2w1dVlYam4xWXpNOVBrWWNkcmxKQ01zak5qNEFKdWIzc29mUWlCZU54dExnWDlSVzFYWDJJXzVObzREZEVPWHZR?oc=5",
+   "fecha": "2026-12-21T19:55:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T13:05:26.999594+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
