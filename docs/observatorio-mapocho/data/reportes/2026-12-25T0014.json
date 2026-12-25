@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-25T0014",
+ "generado": "2026-12-25T03:14:33.629277+00:00",
+ "total": 2,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 2
+ },
+ "por_eje": {
+  "extractivismo": 2,
+  "politicas": 1,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "a27341258ad1",
+   "titulo": "Contaminación de Los Bronces llegó al río Maipo en la Región de Valparaíso: análisis confirman manganeso sobre la norma en todos los puntos de muestreo",
+   "medio": "SoyChile.cl",
+   "dominio": "soychile.cl",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0g0OVRxSXNPaGdjT3Npd210Ulp3OTBhdGV4QjV6cmhwalFKWTFIRUQxMjlULXV3SFlIU0xLT3NfX2xycVl0NlFDSXQ5QzBpWnBNRHJtem1Id1h3OGNfd0dWYnI0ZHpwTlU2N25QTnNFaDk0MEhQUU9WT3FtTWxQQU9EQV9EZVZlczhZWEt2Ylo4N2d6OWtfSVZ2OXA?oc=5",
+   "fecha": "2026-12-25T03:07:45+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T03:14:33.629277+00:00"
+  },
+  {
+   "id": "7980982a196f",
+   "titulo": "Jorge Canals advierte que reparación del río Mapocho por derrame de Los Bronces “va a tomar décadas”",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdmk4THE2UmVHR255aldQSHhCU2UxYnNnNHZBSXNvWVQyMmRJeWhweFhHN3Q2NUJ3NExJZlQ0Szd0UGczYUFrR1NlWkNKRGU1M1ZzYndUb2EzRS1nNUNDRDJ2VE11UVd2bm9CeEpNWHhneTg5YTBNdWxTYk1VbTBLaVpGcG5pMk1mQ2J3dkFtUkFPMlZrbllIYmtkaWhmU2k4by1VVl9XcnVnVW9MdnNQNldCUDc1ZHEzTzhoUHFzOEpIbXJCV1ZLSUplT05xR3fSAeMBQVVfeXFMUGZuU0FCZDBPZFZqTEkwSUdLVGRPdTRxa3RUZl9mNlJjMFRiZUE2SEh3WXZRNlBQdkx5djNUWUkyalNaYlgxV1JkRGpIR1J6SVFTV0JweERTV3ZhdG5FcTNnVTZfS1gtdlRGLWFNNGxBX2NaaU1hYl96WWdDMVJ1QTgtZGVHV3EwcW9ZX25kczhNdXBJTGpudlFRMW9QenphUWRaNHhQUGtFeHp0Q3RZeGx1UjljOFJuQ2thaWZENkZieUlsVlZlM0p1Q0kxSThUOW9HM2dfOXdUamhEWWVzdkVtdGc?oc=5",
+   "fecha": "2026-12-24T22:37:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T03:14:33.629277+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
