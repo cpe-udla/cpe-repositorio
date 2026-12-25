@@ -1,6 +1,55 @@
 {
  "historias": [
   {
+   "id": "2026-12-25T0905",
+   "generado": "2026-12-25T12:05:27.993038+00:00",
+   "novedades": 2,
+   "slides": [
+    "historias/2026-12-25T0905/slide-1.jpg",
+    "historias/2026-12-25T0905/slide-2.jpg",
+    "historias/2026-12-25T0905/slide-3.jpg",
+    "historias/2026-12-25T0905/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Emergencia ambiental del Mapocho: Tribunal Ambiental refuerza medidas cautelares tras derrames de Anglo American",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeFpEaENPM05kOTZuVjZQNjlZNy1SZmlZX2Fjb1Q5Q1ZhRDJlT2l2aV9admYtcWpNRUJoRHdCSkIwOFdXTHFPdmVvS2ZDQnpRRjBUSXpXX2FNb2E2UHFaVVlZTVNyaThkd1NHanRQSjJvSE1qWEd2VEtvOXExWmJjeTdCQnpLc1FwNVd1X09CYWNPR1JXc19fTWp1Q215SW1JY1NDR29tTkFhMERFbHRPcHpzUXFCS2RJUlJaNEtiYmxhZjIyTWluUGhYX0NBSmRyTWxuSXBNc2laQ0RSR2o0Xw?oc=5"
+    },
+    {
+     "titulo": "El río Mapocho, un mes bajo contaminación tóxica: la crisis ambiental que golpea a Santiago",
+     "medio": "EL PAÍS",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNEs5VHUtVmNTajhpbGhoSE1IdWdnYWh5Q25QZkRwQ3dWUkt2bkVJaElsV1l0REpZZmhwTFBGNWdoSEs4Y1I1UVBfTFhRNUJWR0Y4TC11Zk5aOGVoSEwwMjUwb0VWaHA4bm53UFZ1c1JKVEVscXFaaWNORzBEUWhOTlNmRFc4a2tOaWdyb1RsRU9MMU04QjJMVnVyZlEwTjNpcklXNkVRaTctTy1DMVpCeVgyc1I5YlRDMkhwdC1DTVVXeTZZM2wwYl9n0gHeAUFVX3lxTE5xTzNtaGtqTnYwM2hGZ3lFQW5Lb1pVc0FzbmJGR2N6X0RJLWZIdFVSTWJTU0xvdmRWalh1YkJISUU5NndYbWtZVnZVZzExaldma2VBaDFkc0h1cm1DZ0JhZVphZzM4ZDFtdnFwR0FRYTRsdlJkSHdoRU9Kb2piMzZpMnRFM1ZPeTJRTHNPMzBEWWNMWlVULU9oMFRzWjhjenBsXzFNRmJvTFVTeVlIb0oyUnhTb2lRYm5wWHNZaXByYWNkWUtpOHVoUjA3R1pfSk5UMkM0T1phRlM0WU5fZw?oc=5"
+    },
+    {
+     "titulo": "Contaminación de Los Bronces llegó al río Maipo en la Región de Valparaíso: análisis confirman manganeso sobre la norma en todos los puntos de muestreo",
+     "medio": "SoyChile.cl",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0g0OVRxSXNPaGdjT3Npd210Ulp3OTBhdGV4QjV6cmhwalFKWTFIRUQxMjlULXV3SFlIU0xLT3NfX2xycVl0NlFDSXQ5QzBpWnBNRHJtem1Id1h3OGNfd0dWYnI0ZHpwTlU2N25QTnNFaDk0MEhQUU9WT3FtTWxQQU9EQV9EZVZlczhZWEt2Ylo4N2d6OWtfSVZ2OXA?oc=5"
+    },
+    {
+     "titulo": "Los Bronces sigue sin poder extraer soluciones del tranque Pérez Caldera: Gobierno mantiene clausura pese a avances operacionales",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVXIzR0hrOThOZWVsS2JYYWZ2bkxCSHJQUi1hUEpMaC1yMC1SR0h3ZTJIeDZKMXZJbVF4NHdOQkhIXzhjVk1FRXQ3ZkRXRU1qRHNMdWZyenBsazYzTmpONEdZY1FISXhzUlVJMWhraGJpSTNLUG9IZzdOS2wyV0N2Q0twN3BUUHBfNHNycjQwZ1BCcHdScmdZS2RMemQ5T1BKWXhrU185dHVqT0Z3QWhaZ2hUOTFWdFlwRVlhbTgxWkcyWlU3cnFBTFdQZnFyMllNMnU1MzNIVGJSb0VCUW83ZVFhNFduZw?oc=5"
+    },
+    {
+     "titulo": "MEGA | Académica UNAB aborda la emergencia por contaminación del río Mapocho",
+     "medio": "Noticias UNAB",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWpXSXRMV0RvSzl6Y3RWa0x4UHkzZ05UemFTaUxWNWJLQXY5YV83ZnVuTldkYnB2Y01uLUMydjJHb011dzF5QW5ubWIzVWV0T0ZqV3FES3dSN2FRdXJscW9BN3BsTnVoYVlSMjNuVExwNE1GUFNRUWxwblgxejUyd0FKaFdyd0pncUlBMDJEYllWczlzLXJ4OEJBSXpIUHFBWGc?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Green (ing) extractivisms: Chile's mining evolution and adaptation to the global energy transition",
+    "revista": "The Extractive Industries and Society (2025)",
+    "url": "../publicaciones.html#pub-25-green-ing-extractivisms-chile-s-mining-e",
+    "externo": "https://doi.org/10.1016/j.exis.2025.101618"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-25T0605",
    "generado": "2026-12-25T09:05:22.800933+00:00",
    "novedades": 0,
