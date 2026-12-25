@@ -41,7 +41,12 @@
     "externo": ""
    },
    "instagram": {
-    "estado": "pendiente"
+    "estado": "error",
+    "motivo": "POST 17841414527909833/media_publish: HTTP 400 {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El archivo multimedia no está listo para publicar; espera un momento\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_id\":\"A5rX2SkjVd7AJ9AdMJM7Be2\"}}",
+    "ids": [
+     "17934234087433239"
+    ],
+    "fecha": "2026-12-25T03:07:02.034003+00:00"
    }
   },
   {
