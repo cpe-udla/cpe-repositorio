@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-25T1605",
+ "generado": "2026-12-25T19:05:20.271489+00:00",
+ "total": 5,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 5
+ },
+ "por_eje": {
+  "extractivismo": 5,
+  "vulnerabilidad": 1,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "27dfeb5b6420",
+   "titulo": "Metales pesados y acidez extrema en el río Mapocho: académicos UCHILE alertan riesgos severos para la fauna y la cadena alimentaria",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcFBEWUMzdlN2dWcwVEx4VnNXTVZ2MmN1bnZCUEppbjJTTzZ3aGp5Wng5bk5NcFlwU280SllIR1N2SnV0cFN1TVE2eFJ6bTZhZnBIZS1Fejl3R19CbFFXTXE5WXBmRFp3VzZQOUlFNEtCOFNPNmhxTlZpUGw3YlZfQ1FSMkdRRWdPUF9MQTRoRVZ3dE5ReWlBSWFqTF9FbkljNG9NQ2pKcUtOX2ZVUzA0SGpkUUQ2Q3BqYnVtTWg4bXlaS0pGVFhzSi1YS3ZZWUVPRXhlelNGLW9nM3J3QlBxa1JtN0E3bzBkenNEQU9VSWJ5by0yWFVJS3dn?oc=5",
+   "fecha": "2026-12-25T18:43:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T19:05:20.271489+00:00"
+  },
+  {
+   "id": "24e91c5e7dae",
+   "titulo": "Agricultura identifica a 36 productores que deberán eliminar 18 hectáreas de lechugas tras derrame en el Mapocho",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOFJNd3RRTmxXNjhkc1dkNDNnX2ZhOGpZR1NuRUExTkxobmVoSmxybmFWOEFEUERteE9NTzRWeUFCTjlwd0h0aGU4WFVZOUw0cW1MQjIycEpmXzc3MlVMY2JDVWwtSU5PeU9DS0ZfVmZ4VkdlUXAzWlozdXJvT09nSkROWVYtV05tQ0lWLVlUcl9EYXJzcmRaaUlJZnB2a3RZc1hNU21KcWI1QXZITmNnMmdHWkp0N3VaRWwxTlp4RnE2TVJ1aVR1VmhralpveGMyTWhGRDhJT0ZXVHVEa3ZQd3hB?oc=5",
+   "fecha": "2026-12-25T18:37:48+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T19:05:20.271489+00:00"
+  },
+  {
+   "id": "93e1fb422bcf",
+   "titulo": "Los Bronces: INDH ofició a 8 servicios del Estado para cautelar DDHH de afectados",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbGtWSDVYVnJiYjFiWVk5bUNLMFZGNC1lcTVGckZncWtId0dnYms0LUVoeFpTTm5zVktnbzdFdm1jVVBoVFZtLWJQbThacHo4RVNOa2RxTFd6WnJvWjVjM2NkVlJSQ1p3b0NBakhQbXhWeEY5bmttUEp5bmVILWJrX1NlZ0dvV0p0RVhHX2Q1c0VxVEpLcTMwNVlOaExqTWphRlpOejV0N01ydGJ5RVZrTGo1bXpEXzA?oc=5",
+   "fecha": "2026-12-25T18:37:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T19:05:20.271489+00:00"
+  },
+  {
+   "id": "a96f5c0d4948",
+   "titulo": "Manganeso en el Mapocho baja 98% y reabre la 1.ª bocatoma",
+   "medio": "Portal Innova",
+   "dominio": "portalinnova.cl",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10UkZMcEZ2cDd1MnI3MGc2amV6ZlJVck91MndrSFc4RVBOemRlb0tlYW8yOGZTZHlxbG53X25ScXBQVGRfVDMxTnBQVFlabkExREtUZDFva0ZfT2VYNkNvRnpVTVpnYU1ORkNNS1JfaWtWQzh5TUZZ?oc=5",
+   "fecha": "2026-12-25T18:35:45+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T19:05:20.271489+00:00"
+  },
+  {
+   "id": "44c2d65d891c",
+   "titulo": "El otro Los Bronces y la confusión que abrió proyecto aprobado por Boric",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVFRjcUVfUXNqbzRpSi12XzJONFlieHduR0xNbE1JMHk2U3drYVdpTGdCWWF6bmtscjlveVMtNDdkaklkdW9kWnFqNnFaTUpDcUE4aURyOHdRYXM3N2VEWThXM3c2d1VUT090TTJqdmxnM0V5aUg2ZHNCSkdFeDdkdFh4S0VfSk5vSXUxT195V2Qzcm51YlNnY0RwelZQQVljNG1JMDNGelNteG84UTA4TzFEVmlNUmtBbnBKZEQzbks2c2hfeDhId2ExWm5NbzRYckFIcURDSQ?oc=5",
+   "fecha": "2026-12-22T14:50:16+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T19:05:20.271489+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
