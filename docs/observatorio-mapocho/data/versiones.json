@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T09:05:36.925245+00:00",
+ "actualizado": "2026-12-25T10:05:35.901436+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -608,6 +608,12 @@
    "huella": "98e52af4ac18614a5a097916449c37663b22c4e6daacfff7755a7317acb31a72",
    "original": "https://www.meganoticias.cl/nacional/539128-gobierno-descarta-riesgos-consumo-agua-potable-contaminacion-rio-mapocho-20-12-2026.html",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
+  },
+  "2f8ce40fbee6": {
+   "error": "HTTPError",
+   "fallos": 1,
+   "original": "https://elpais.com/chile/2026-12-25/el-rio-mapocho-un-mes-bajo-contaminacion-toxica-la-crisis-ambiental-que-golpea-a-santiago.html",
+   "revisado": "2026-12-25T10:05:35.901436+00:00"
   },
   "2f9adeb4e9a7": {
    "copias": 1,
@@ -1272,10 +1278,13 @@
    "revisado": "2026-12-24T22:13:51.791238+00:00"
   },
   "5e2ab4be2e3f": {
-   "copias": 1,
-   "huella": "d87500b863a1bccc380c486d80b09b5a9bfe667a97292268836eae9342b03fc9",
+   "cambios": [
+    "2026-12-25T10:05:35.901436+00:00"
+   ],
+   "copias": 2,
+   "huella": "7c51f850f7423d6a902531df73933214de08a2016c6b42d83b861a7be99e148c",
    "original": "https://www.politicaelectoral.com/es/chile/eventos/crisis-los-bronces-rio-mapocho-2026",
-   "revisado": "2026-12-25T06:05:34.913462+00:00"
+   "revisado": "2026-12-25T10:05:35.901436+00:00"
   },
   "5ebbef1f05d9": {
    "copias": 1,
@@ -2374,7 +2383,7 @@
    "copias": 1,
    "huella": "48b1011fc98e51b81d8f52044f31bb87781fa8f849d63b7c5915cc50b3bdc25e",
    "original": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/23/ni-las-sanciones-la-apuraron-21-anos-sin-resolver-el-drenaje-acido-de-anglo-american-en-los-bronces.shtml",
-   "revisado": "2026-12-25T06:05:34.913462+00:00"
+   "revisado": "2026-12-25T10:05:35.901436+00:00"
   },
   "af51e598c6fe": {
    "copias": 1,
@@ -2866,7 +2875,7 @@
    "copias": 1,
    "huella": "91245d4ad7a7357597986f3ac62f96b386a707392771f43a68bd687cd9c8e049",
    "original": "https://electromineria.cl/los-bronces-tranque-perez-caldera-a-un-metro-del-rebalse/",
-   "revisado": "2026-12-25T06:05:34.913462+00:00"
+   "revisado": "2026-12-25T10:05:35.901436+00:00"
   },
   "d19619f992bc": {
    "copias": 1,
