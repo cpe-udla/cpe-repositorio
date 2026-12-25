@@ -1,9 +1,9 @@
 {
- "ultima_verificacion": "2026-12-25T17:05:41.066195+00:00",
- "nuevos_en_esta_verificacion": 0,
- "detectados_ultima_hora": 0,
+ "ultima_verificacion": "2026-12-25T17:51:10.809781+00:00",
+ "nuevos_en_esta_verificacion": 2,
+ "detectados_ultima_hora": 2,
  "publicados_ultima_hora": 0,
- "total_items": 591,
+ "total_items": 593,
  "consultas": 25,
  "consultas_con_error": [],
  "cobertura": "completa",

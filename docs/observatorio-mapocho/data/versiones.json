@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:05:53.017429+00:00",
+ "actualizado": "2026-12-25T17:51:23.766407+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -12,6 +12,12 @@
    "huella": "ae86aa581a5b9fb504738985d42620552362a8f7af8dfbec5b627be34f054632",
    "original": "https://www.radioagricultura.cl/noticias/nacional/los-bronces-presenta-a-autoridades-plan-frente-a-contingencia-ambiental_20261220/",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
+  },
+  "0248f3c9741b": {
+   "copias": 1,
+   "huella": "43ee8522e40b0742954ec28cd52549af117d119287373208a7bfc9f1ee39cc5b",
+   "original": "https://www.radioagricultura.cl/noticias/nacional/experto-en-salud-apunta-al-gobierno-por-emergencia-del-mapocho-el-manejo-comunicacional-ha-sido-bastante-deficiente_20261222/",
+   "revisado": "2026-12-25T17:51:23.766407+00:00"
   },
   "025a20712f4b": {
    "copias": 1,
@@ -3510,6 +3516,12 @@
    "huella": "fed989a08aef1ef6f34a8c32aff9a0400bb58a856e7e980e81b935e39d59e706",
    "original": "https://www.latercera.com/tendencias/noticia/cuales-son-los-7-metales-que-contaminaron-el-rio-mapocho/",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
+  },
+  "fbf873241a3f": {
+   "copias": 1,
+   "huella": "0bd47860cb0be83c545bce16c2f7f7599d32a9426fb250513c5d471cab65ad47",
+   "original": "https://www.diariousach.cl/el-dano-invisible-de-la-contaminacion-al-mapocho-que-riesgo-corren-las",
+   "revisado": "2026-12-25T17:51:23.766407+00:00"
   },
   "fc15b99409ab": {
    "copias": 1,

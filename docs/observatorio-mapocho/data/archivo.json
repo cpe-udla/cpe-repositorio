@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:05:41.066195+00:00",
+ "actualizado": "2026-12-25T17:51:10.809781+00:00",
  "items": [
   {
    "id": "c528658096a9",
@@ -2034,6 +2034,19 @@
    "visto": "2026-12-24T21:02:53.521506+00:00"
   },
   {
+   "id": "fbf873241a3f",
+   "titulo": "El daño invisible de la contaminación al Mapocho: ¿Qué riesgo corren las napas subterráneas?",
+   "medio": "Diario Usach",
+   "dominio": "diariousach.cl",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVHVKdkMzeTZkbHNwZFNOTVhzdjh0aXZwYk5RVzNLSHpFRVRDOVJtZktDbVpqVDk3X3MxX0ZvYTV2TTA0QWpaWDRha082VnhCSk5ZLVhaUzkwS01hZFRNTjVMdllDNV95RGtmUlZoZVVrNmxiU2JHQU9EdHMxNWd2alRCdWljckZ1QTRhR09jOHB0aXo2aHN3cnU2ZThXUQ?oc=5",
+   "fecha": "2026-12-23T15:54:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T17:51:10.809781+00:00"
+  },
+  {
    "id": "7f5504068289",
    "titulo": "CDE demanda a Anglo American por derrames en Los Bronces",
    "medio": "Diario Constitucional",
@@ -3731,6 +3744,20 @@
     "politicas"
    ],
    "visto": "2026-12-25T08:05:23.009463+00:00"
+  },
+  {
+   "id": "0248f3c9741b",
+   "titulo": "Experto en salud apunta al Gobierno por emergencia del Mapocho: “El manejo comunicacional ha sido bastante deficiente”",
+   "medio": "Radio Agricultura",
+   "dominio": "radioagricultura.cl",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQ3pVMGhESzFwa2hfb2VrdTc2cWk4NDNjb2I3eGZtNWdhX0Zhd2NYLUo1Q1Ftd2ZNOVZDSmpua2w4alpubllKOFRqeE9PNEJycUpfd2xfMUIyMDB5TEg5ckFPZ05GZHlfbHgzNWs0Wk50TDZWZkx5Y2tEQ2pUODg1YWJ1OUNEUXRSZzh3QmtYVUZjLThmUzNUVWtQcmZtcWh2SWVtUm40OXc4NVhJQ3ctbXVyU2k0YV9TSDQzQUtUNW96SU5CYlJUVVp4REx4YXZBbFAtRi1XQWJnc1F2VVp2UGUxQzg4MFBNVjZYVVZmN3hQM1FrRkYyVU5HMW9Db3U5MkJERFl3?oc=5",
+   "fecha": "2026-12-22T12:44:38+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T17:51:10.809781+00:00"
   },
   {
    "id": "c44bcc7d145c",
