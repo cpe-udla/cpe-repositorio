@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-25T0505",
+ "generado": "2026-12-25T08:05:23.009463+00:00",
+ "total": 2,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 2
+ },
+ "por_eje": {
+  "extractivismo": 1,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "e0fb3385d9f9",
+   "titulo": "¿Qué hortalizas podemos comer? Lo que dice la evidencia científica tras la contaminación del Mapocho",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNHMyNVVSRXc2QUtMVkJRdGN0WWZMbS1lZHc3b0M0emZtMVVrT04yS3pINnVyX0ZvTlZlWVpkUWt6MXUwR1ZEX0Z5bWt1OHJDRVBtUldKcE02dWJjOUNFUW16bGJRN2N3dTZBNi1Db3ZjUWdjV0FPS091TFN4UTFNOWI3X21qRk53WFI4ZXRfeDRGRFFSZ0E2SFlwaGlkZklKeFJYS3JsSlRyMVlVMnVtTnRqWXRuV1R3OG1kcHNZMjVxQmJMc1V5SDl6TXPSAdIBQVVfeXFMTUpBWGpSdnNmeUs4c05HdXVpckFrcjVmYkluMEtfVHRieHdvN1d3b2Y0UC11MnQ2WW5Pb2w3VFhVZ045T0lwNXlZWm1ZYXBQMng2YkNoV2FaeUptam44eEluaXZ6ZTF0WnlRbkR0WU5ubzgzYmVHMGNMRTdWTVMzSGhqRkNKNV9NcVp6bC01cTRyLVJhaGpnVlg5TmduRVV5WkQzcHFCQVhYanVOVjBEWkdiSGVGU2p3UnFUX0VIUkJlYjhyLXdHVE4zMFNuVW4yTGJn?oc=5",
+   "fecha": "2026-12-24T21:12:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-25T08:05:23.009463+00:00"
+  },
+  {
+   "id": "511fa62e80b2",
+   "titulo": "Cámara Minera advierte que el río Mapocho demorará \"un par de décadas en volver a la normalidad\"",
+   "medio": "24horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXhQdXZjb2Y1QXlxbFk0VkJvS0RuX0M2TmxRVkYweE1OWGZCdnVBRTZPTmtxQnJJUDJEZWVSc1ZvVmhsaEVOWmVQdkNNU0RxamxZVy1lNTY0S1VDelZkMHVFNFJCZEdYTzV6dU16WG1SdDBISFdyU2hhVUY3VzF1WDQ1RDdmbWFyQTRz0gGQAUFVX3lxTE82enNUeEp3SlY0TXlvdGwxMzF0dDRaY1A5c2MwUzZJaXVJSjVkeHJPZ3luZkhjWU5hS1hIX0dSQXNPRWkyYVhmdmpNTFZBSjl4Ym0tSzNVRm5nelVxWi03OUJxRVRpeHFZajBsV1dSWHFFeTV6eGQ5SnJreDhobUgteDZvSm1yeEd1LTl6OE9Jeg?oc=5",
+   "fecha": "2026-12-22T13:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T08:05:23.009463+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
