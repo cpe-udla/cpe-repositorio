@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-25T1905",
+ "generado": "2026-12-25T22:05:25.617398+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 4
+ },
+ "por_eje": {
+  "vulnerabilidad": 1,
+  "extractivismo": 2,
+  "politicas": 2
+ },
+ "items": [
+  {
+   "id": "76357c24ca12",
+   "titulo": "Crisis del río Mapocho: advierten riesgo de mortandad masiva de peces y malformaciones en aves",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUDEtVzQ4aVpHZTlfenpVNTlBOGxQN003QS1SSmwwMV9ReDZvdlVrYmVqTlFDNUdhWVlaRjhGcWRYRU5ETWQtYUJ3OUJnSzBqbzFSMnV1VGdZZ0JjQ1dOT3VtalZsQUdjYkNjMWp0ckhRUDJIb2xQRk1FWE1NeHVsRmJMblRjd2p1dTgxWk5LR3JSV0hxQUZIWmk0M01TaVNael9QTjg1ME03b01nSVBIYmpUWTFxQlJVZHNrX3E1TlliMFg5ZzdrNklJWC1Ja1NyUWdZU3dSRTNVQUtlSE5aX1owc0dXbjREY205ampjdG5EdmdMT0FEZkZPTy14cVNicUZ3b0ppcw?oc=5",
+   "fecha": "2026-12-25T20:46:57+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T22:05:25.617398+00:00"
+  },
+  {
+   "id": "973bcbba6003",
+   "titulo": "Gobierno de Chile informa que ya no hay descargas tóxicas en mina de Anglo American al río Mapocho",
+   "medio": "Los Angeles Times",
+   "dominio": "latimes.com",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSGtBdlhHd0pDUXVuRmpacnFwS1l0dzFTUTdNa1pQSFRNNXc2TmdvX3EweW5ERkxUR2hYTFFFN1FoVFR5WjEwamJXQmxJd3IzV1BpZHd3UnVkSzlvcnBWTlp0d3k1bmZoVkZVeFJwOUstMy05dTNmQWVoVmx2YVZQSzBGZVpKN3U3R2xyUzRyM2VxMzlHekVKWjI5WWRMcmFFNlNCc0dzYUt1cjU1bHdJZkVwbHdjRUpjcjQ2UHlOcmpXSWNnclZOV3pKZXduWUI5SXVtaEpYLUNYQk10YlZQclVuMGd3ZkJIbktLem9Qem9NUy13Wjdr?oc=5",
+   "fecha": "2026-12-25T17:56:07+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T22:05:25.617398+00:00"
+  },
+  {
+   "id": "2fa241be9716",
+   "titulo": "Gobierno se presenta ante el Senado por descargas en Los Bronces y advierte nuevas exigencias a Anglo American",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZ2FENUtIQjFvN2wxRnk3OGVkZDNKVlktMndKSW9jdm1veVZFOE03a2xiTjVFTUlPTnB0Y1pSYWtILWRLOVhCSUxBdDFFbHhnVnRuZkM0TTA0TWY2SURuYS1NUnZfcnJsTFJkRmpqYVNpRWdteWZhV2FKdkh2cUw4UUd3TzZmMjhOOUd2ajNhdlhBTE9oT1RBaUVUWlRwbEtncTNkbjI0WEdnRjJDNHdhWGJKbjRtb0xDV0NPVmVsLUtBeTF6QjlZV2hhX0JEQ1llbFVFVW5oTkh1Y2tsSU9aQ1Q3b0NKQko0dkHSAYsCQVVfeXFMT1lxNG9XVURPRjBDU1V0amNFRXFteWlTd1J4ZkRHOHVqLXVYTnkzcnhUY3FJcHJwVTlXYV9ZNmJ3TktZNHN2RGlxSU9oTm5QQ2ZVYzZsc1hiSnV3M0pOREc3bExCcHl6T2pkZHQ1ZHItekZJN2J2UGVjM3Vxb1NNelp1MzNqSlc5QWtoU1JRMmhTcWx0MGpBeGd2VWtXUG1keVFNR2RnR1RLSUVnUTUtcmxtUnhTYWxIVFBZTDhrQ0FVRGVwODFHdWxXX2lCNlFJMlRlR2lFYmp2ZjlFbF9tdUNRODFTQTFZYlQtTHRHMGtvT3FwMHVyOXhGaGV1WHRIVzZTTUllQkpnYllB?oc=5",
+   "fecha": "2026-12-22T19:13:33+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T22:05:25.617398+00:00"
+  },
+  {
+   "id": "74b9f8dc6505",
+   "titulo": "Mapocho: SISS confirma calidad del agua y persiste alerta",
+   "medio": "Radio Ancoa",
+   "dominio": "radioancoa.cl",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZGQ4UldrUF9keElYTE9maFozdHZQYnFVX0p1QmFJRzMxUHMyWlRub2xEUFR2MTUyRU9mWFBOeHYzVWI4UlhHY2NxSjUxT3lmQ0cwb2draUtvbjZXdVJOQ3M3dW43OXh5ZEFRT09Lc1VRb19xdmFiUS1vWXZxV0IwZDQxVXlWUjMtV0VZa0Fla1BGeTVBb1J4LUtBeDhNdkdtb2dB?oc=5",
+   "fecha": "2026-12-22T15:15:10+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-25T22:05:25.617398+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
