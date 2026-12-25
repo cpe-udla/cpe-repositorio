@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-25T22:05:25.617398+00:00",
+ "actualizado": "2026-12-25T23:03:52.236074+00:00",
  "items": [
+  {
+   "id": "d1092c1202e4",
+   "titulo": "Anglo American y el desastre de Los Bronces: una crisis de seguridad pública",
+   "medio": "- CIPER Chile",
+   "dominio": "ciperchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUThIejlicHpzMnR1WXp3REJ4UGdlMHJnSTZIcF93Z05BRm5jRE4xZlFTOFpBWEdJTENlXzcxMFdQUW56M2NxOUFuTFpwY1Z5U09yMk4wWWlqX011UmxPUUFzdDlaNGRTOUJia19WWTdPZzBQYlVTeTVoNkhUdFl6eFBrN2Rsc25KeFY5RXo5aEVEbEFQYkZaZ3dFZGUwSk9jV3M3RGpiZzl5Y3VtRGp1cndEaw?oc=5",
+   "fecha": "2026-12-25T22:35:05+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T23:03:52.236074+00:00"
+  },
   {
    "id": "554096680897",
    "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
@@ -37,6 +50,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-25T21:05:33.219848+00:00"
+  },
+  {
+   "id": "d2015c7077fd",
+   "titulo": "Los Bronces: Gobierno anuncia primeras pruebas de succión en Pérez Caldera y cita a presidenta interina de Anglo American en Chile",
+   "medio": "Diario Financiero",
+   "dominio": "df.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZXRYVnVLZWNhTTNJaWFadjdqcWlmQXZ1QU9Hay1rWFUta3VWbFh5Z00xdmZQdTNBMmQxUjU5UE9POHBvamk5bGhMUmpiTnlDdW9JYWhfVGp4V3VLUnF1OVhBT1ZRdWljTFFaSzE2MkUtdnh6ZXdPU2FYMWt4cDRKSEUzMUNHUTdfLWppMm94TzVWUEJvT2NMQ1hsUWg1LVJJcXhjT2JwbEVZNGc?oc=5",
+   "fecha": "2026-12-25T19:40:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T23:03:52.236074+00:00"
   },
   {
    "id": "27dfeb5b6420",
@@ -1963,6 +1990,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "2bd4098e4835",
+   "titulo": "Parquemet anunció el cierre de recintos como medida preventiva por contaminación en el río Mapocho",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNREhnaHdud3Q5SzJvdUxJSVg2V3ZYUHRqejBSX3JzeWNHT2hTV2s0eURPYTlyeWxpb05DSWZ4N3VxYkFUMlkxdzVmS1d3eWxhR0Vyc01lZ2lGRVlsVlU0NmwzcFFNVTFIdnJrUW1xb0IzVU44THREclpaamdmcVJDTkFfS2Z4djJxY2dNVXNwN3lMT2VpaC1GOXppX0Y1cnBYd0E3UVNB?oc=5",
+   "fecha": "2026-12-23T20:11:11+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T23:03:52.236074+00:00"
+  },
+  {
    "id": "6ac21266b0e7",
    "titulo": "Sernageomin suspende operación de minera Los Bronces por incumplimiento de las medidas de seguridad",
    "medio": "The Clinic",
@@ -2794,6 +2834,17 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "370105fabf46",
+   "titulo": "Río Mapocho: tres vías de responsabilidad y un mismo hilo",
+   "medio": "Diario Constitucional",
+   "dominio": "diarioconstitucional.cl",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLUdCSUVhRTI4bEpwcjQ3S2hkWFhNZGprX2NfUFV6dno5MFNqdElqVkRUREMyaVdPMXVlTzhEWDJVZ2R3clNwUmM0STNzdmtnZG5IdGFKenNRWHJhZW9UbUwxazJBY1E1dGNsc0JDZURFUHNuZmVMS0EyZlFIOUNxU0JyNnNUX1AyRnlQV1MwVTJ4RjllVng1OTQtczl1aHAxbVY3eFFpRmoybVliLWkxNQ?oc=5",
+   "fecha": "2026-12-23T04:32:10+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-25T23:03:52.236074+00:00"
+  },
+  {
    "id": "ffca19214c76",
    "titulo": "Del río Mapocho al mar: urge vigilar nuestra costa",
    "medio": "Diario Constitucional",
@@ -2975,6 +3026,17 @@
     "politicas"
    ],
    "visto": "2026-12-25T16:05:19.229573+00:00"
+  },
+  {
+   "id": "cc807a105d1a",
+   "titulo": "Mueren cisnes, patos y peces en laguna del Club de Golf Los Leones tras contaminación del Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOcDBmeUZGTk1kZWU1ZGItVFk0VVRUVVFoWFd5cWluSmhBNHJmU3ZXdEE2aUdjaV9kRWtWOEE3cGw4QTF0YW9CaXlYc0JMUmFWVkFKSDdTckVKdUxNWFZVQTRQRDVjVjVQSnhoNXExajlSVS1xTHNQWEFLeDZvd1d0bWhSQnRjUE16VlRqemU4Sk9nZFB1Rm9WbHFlN21Cb01aNHdFd05SUEFXVEUzVXJ2dko1eDBqa290eHBKX0k0dVZuTmx5SlFPaC15a3Bnd2NHYW52QzFTRDRDTGM0TmY4UHpJT1hBMmcxenpmbjgwOENRYmZsS01xTnBfMHM3YnJDTnJUZW9yczFaUDQ?oc=5",
+   "fecha": "2026-12-22T22:03:39+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-25T23:03:52.236074+00:00"
   },
   {
    "id": "a516c8331238",
