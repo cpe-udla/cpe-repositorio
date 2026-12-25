@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-25T1105",
+ "generado": "2026-12-25T14:05:24.613313+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "extractivismo": 1,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "a97ceee7a2b2",
+   "titulo": "Estudio detecta altos niveles de manganeso y otros metales en el río Maipo tras derrames de Los Bronces",
+   "medio": "Chilevisión",
+   "dominio": "chilevision.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMTFHOENLM2lEZ2Rtbll2T1JzU2QwYjlnd3F4OEtzT3huMzFLRkdvNUNPMWZlaG9WTG50Q1lzY3hvN3lyY0NYbDVQWjZRczUwQUpQNHZ1ajZMWU55LWZ5Z04ySWdVY2xNZEU3ajR5dlczMl9mZVlrVFBrbnZNQXBla3ZEQmsyREVxekVfYlFaNVZhamZ2TjN3YTk3Q2NuT3pmSlZFVjFNV0FKM1NzdmQ3c1NIRTVSSEsyczk5QkhLRkIzUlNkSWl3ZHhfRmVIb3JUcklqdFg5Zy1hSE9yU3pycjlBcw?oc=5",
+   "fecha": "2026-12-25T13:52:09+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T14:05:24.613313+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
