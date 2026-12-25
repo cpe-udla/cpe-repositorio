@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T15:05:22.610040+00:00",
+ "actualizado": "2026-12-25T16:05:19.229573+00:00",
  "items": [
   {
    "id": "c528658096a9",
@@ -68,6 +68,21 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-25T14:05:24.613313+00:00"
+  },
+  {
+   "id": "8e151549e257",
+   "titulo": "Contaminación del Mapocho: Ministro de Minería confirma apertura de bocatoma y subsecretario habla de compensación a agricultores",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPOGp0bTFDX0lQelNXWDdXRGRCREVTam9TX1dpM2lZbFpkNmpJSWgteTVmelRFVHd6WmlIYXBtcjJtYlhnbUp2VlctZHd1ZU1Bc29VZk1obUN2Qi1qeDQwamFXM2ZTRzh4dThBX1d6dEtHaW1xVmhQRWJWc21UeDRjMDR4eDYtd3g5S3BOazgzSEdIaWFOWEw0cUJTdjBFZGJybDdUX0dZSUVubnduUGF2cllONm90RVdDOXlnRjRkY2FMc0tPTkEtbFNKRHFmU0RpWjVuUzV1Z2xxMHgtMzNHQtIB5gFBVV95cUxPcmZZWEFWNk5BdDB3dmthVGd4SG9aUElobGNiak01M0dScDVGZU9lOU9jaXgyTTFSQTh1aXpxUlh3a202RWRGbE9GNldLQWF4WWY4cHc2ckoydWRWc3dKai1uMW9hUVoxMVYzQTNVd29ONVVCNm9lRUdaeE5nUmpLZDJwMlQwQUF0TmdQOHZkdnJxSnU4czZwRXpJT0hPU3lxTGtSQzFiS0s4dV9BbVlORzhMN0ZwMkxNX1lkN1h0dE1tUW9sZ29KOFNsOE5rd3owRnkxd1hwWDNCQWUwZW5uLUtNWHlvdw?oc=5",
+   "fecha": "2026-12-25T13:42:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T16:05:19.229573+00:00"
   },
   {
    "id": "73c7a4a61e86",
@@ -390,6 +405,19 @@
     "politicas"
    ],
    "visto": "2026-12-24T22:05:34.073818+00:00"
+  },
+  {
+   "id": "528ae44c1656",
+   "titulo": "“Nuestras plantas utilizan aguas subterráneas, distintas del río Mapocho”: Benedictino descarta contaminación de sus aguas embotelladas tras derrames de Los Bronces",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUE5rNEZWZUlPbmxzX3BoWTl3UVdEZU40SnBUaHd2UExITFJ4YTg2VEdwYk5ZVTBMWmtaTEtSeFdhb3dfOVl5RFVaOVgyZnJoU1V1ZXI1WlZVaDN4WmM5eHNxOUNwalV0WWJvcWZ3SV9IeVQzSWhkc2tOMXdiV2lHNEcxZkQ2eDM3czg1VXJlcHBaRFctS1hLN05Jdk9vUklCQWFQYWdtNGw1R0VNZ2tKNWlodk9tcmdOajJhcjBMWjlIUUJ6SjdnTHNGY0hpZVdlS1k0OHNpalhwODRQcFVuazBuVXU4YmJuU2VWaWJqOUlEOEZkQzVkUExzSk9Oc09GT3NELVp5cHlNRnctakVkNUR4b3JUYzNXb1M5NzNaQUduNXM?oc=5",
+   "fecha": "2026-12-24T18:50:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T16:05:19.229573+00:00"
   },
   {
    "id": "52eaa16aa793",
@@ -1825,6 +1853,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "70e5d3bc60e5",
+   "titulo": "De la minera a los ríos: revisa el mapa interactivo de la crisis ambiental en el Mapocho en la RM",
+   "medio": "Chilevisión",
+   "dominio": "chilevision.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQXpFU3hfektCXzNxQkZRZVNMRWFRUE9ZaC1Ld0w1dVpuaUpyOTB3OWlmSWhRd1luUC1jamVyVWF1NU9NMXVOeUF0a2loY0MwM1pPWS1uXzNNS0wycDRBdnBUVjJBZ3pMVUwtVl9KeGpUaGV3T3MyRzlhT01iOXQ0X01DVFdPMEE4anpmdmduZVNhV0FIVFo3TmRHampaZ214RDBUZ21neTZkRTFrVWd4dkRLSEZvU1ZpU0JxdXhtM1ZqbnJza0JOQTZGUUpibW92cC1CYzdmN3MzUQ?oc=5",
+   "fecha": "2026-12-23T19:32:11+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T16:05:19.229573+00:00"
+  },
+  {
    "id": "122303e6e8c6",
    "titulo": "Golpe a Anglo American: Gobierno ordena la clausura de Los Bronces tras cuatro derrames al río Mapocho",
    "medio": "Ex-ante",
@@ -2750,6 +2791,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "951cf58ff942",
+   "titulo": "CHILE: Emergencia ambiental en el Río Mapocho - Sitrep N°1",
+   "medio": "Naciones Unidas en Chile",
+   "dominio": "chile.un.org",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQdmxrVzFhazNvOEZreVRkend0M2NXVVZwWmVBTWZVTTA4dnU3N3F4ZzBLRXY3eVgwVktHODhhd1Z0aFg4aDhJcXgwSlVFWlEwb1ljTTZvc3Rvb1NVOEhiU2pZXzAzdXcxZTBweDBvczd2NnhOMzRjVFRRUWw1N2pOLW45OUlubHNlOWplNURQcFNPMVZYR2xkejZRdjA?oc=5",
+   "fecha": "2026-12-22T22:04:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-25T16:05:19.229573+00:00"
   },
   {
    "id": "a516c8331238",
@@ -5095,6 +5149,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T21:00:30.610744+00:00"
+  },
+  {
+   "id": "7e27ef2099d7",
+   "titulo": "¿Qué daños genera el manganeso en la salud? Los riesgos tras contaminación del río Mapocho",
+   "medio": "El Repuertero",
+   "dominio": "elrepuertero.cl",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOS12cjBpOHUtRmpzQk1MWHRYUGpDUXpRa3FfallwUG45QlNQZktGNjBNVUVxaXprVEJsWDNDZ3E2ZHJnbzdXc0VHV3U2YjFtVjVBSHJ0UUFDS0ViVkJnTDduZ1VzVU1JbGNMYWx4bzMwTnRDcC0wUm43Y3M0RzktODZaTnJCTDRqd3R3R3p4SlZKb3RqTFluT1loc3dsRDR5dDhQaXlzNjVHWlRIVjJzYnIwZFhPaktCYlMyNEpTRHRtX1R3ekpV?oc=5",
+   "fecha": "2026-12-21T14:06:18+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T16:05:19.229573+00:00"
   },
   {
    "id": "6b2d75d5f8fa",
