@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T17:51:23.766407+00:00",
+ "actualizado": "2026-12-25T18:05:37.730781+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -1815,10 +1815,13 @@
    "revisado": "2026-12-24T22:13:51.791238+00:00"
   },
   "807434d2ea88": {
-   "copias": 1,
-   "huella": "cfe5075d1928d9370569f65f7a60c7a2f7f38ef82d38afd3a83cd78369a7c38a",
+   "cambios": [
+    "2026-12-25T18:05:37.730781+00:00"
+   ],
+   "copias": 2,
+   "huella": "ef2a7a9970e3ab1fd20d92a4cb952434c208fc82f81d689347dbe8530e0caa47",
    "original": "https://www.latercera.com/nacional/noticia/rio-mapocho-proponen-usar-aguas-del-maipo-y-laguna-del-parque-la-familia-para-mitigar-contaminacion/",
-   "revisado": "2026-12-25T15:05:35.048817+00:00"
+   "revisado": "2026-12-25T18:05:37.730781+00:00"
   },
   "80b437a150de": {
    "copias": 1,
@@ -2162,6 +2165,12 @@
    "original": "https://www.centralnoticia.cl/nacional/2026/12/22/mediciones-del-rio-mapocho/442056/",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
   },
+  "97ef3a1bf639": {
+   "copias": 1,
+   "huella": "097632845cf2ad0e79e12f1d4f0d418a57a028ad1df32667ab7ecd986bbb8192",
+   "original": "https://www.chicureohoy.cl/actualidad/contaminacion-del-mapocho-gobierno-pedira-extender-la-paralizacion/",
+   "revisado": "2026-12-25T18:05:37.730781+00:00"
+  },
   "985f02de146c": {
    "copias": 1,
    "huella": "7363bdf8c28b7d2641305c889665801770ee424778acc2e772e7bf1207c5d9a8",
@@ -2226,7 +2235,7 @@
    "copias": 1,
    "huella": "829b82cc1df99adbc28a07f7bc9beaf3d4aaee3d81ab615699409d740a2be489",
    "original": "https://www.redimin.cl/actualizacion-contingencia-en-los-bronces",
-   "revisado": "2026-12-25T15:05:35.048817+00:00"
+   "revisado": "2026-12-25T18:05:37.730781+00:00"
   },
   "9dcc0bacf820": {
    "copias": 1,
@@ -2820,7 +2829,7 @@
    "copias": 1,
    "huella": "e1c242924d98041ea033d7eee9cf1f3f1b0b3e78cb5a7e18633dd8d708bec788",
    "original": "https://www.chilevision.cl/noticias/nacional/gobierno-entrega-nuevo-balance-por-emergencia-en-el-rio-mapocho-tras-derrames-en-los-bronces/",
-   "revisado": "2026-12-25T15:05:35.048817+00:00"
+   "revisado": "2026-12-25T18:05:37.730781+00:00"
   },
   "c532c1e98f4c": {
    "copias": 1,
@@ -3170,7 +3179,7 @@
    "copias": 1,
    "huella": "1ea49ca3aaa3a2f025a592e210bab1df869f73f493fbe4768ce22af47b4e9182",
    "original": "https://www.meganoticias.cl/nacional/539450-es-seguro-consumir-hortalizas-derrames-los-bronces-achipia-megainvestiga-24-12-2026.html",
-   "revisado": "2026-12-25T15:05:35.048817+00:00"
+   "revisado": "2026-12-25T18:05:37.730781+00:00"
   },
   "e10fb3ecc3fa": {
    "copias": 1,
@@ -3356,7 +3365,7 @@
    "copias": 1,
    "huella": "ae01125f3dcfa82b2c03e7c9b0c3d0fe1b6203b3b822582fa45c1c5edf3b8974",
    "original": "https://www.radioagricultura.cl/noticias/nacional/contaminacion-del-mapocho-baja-manganeso_20261225/",
-   "revisado": "2026-12-25T15:05:35.048817+00:00"
+   "revisado": "2026-12-25T18:05:37.730781+00:00"
   },
   "f04abcef827c": {
    "copias": 1,
@@ -3516,6 +3525,12 @@
    "huella": "fed989a08aef1ef6f34a8c32aff9a0400bb58a856e7e980e81b935e39d59e706",
    "original": "https://www.latercera.com/tendencias/noticia/cuales-son-los-7-metales-que-contaminaron-el-rio-mapocho/",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
+  },
+  "fbbdfe2f359a": {
+   "error": "HTTPError",
+   "fallos": 1,
+   "original": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/plan-interno-de-anglo-american-estima-que-un-colapso-del-tranque-perez-caldera-llegaria%22%3EPlan%20interno%20de%20Anglo%20American%20estima%20que%20un%20colapso%20del%20tranque%20P%C3%A9rez%20Caldera%20llegar%C3%ADa%20a%20Santiago%20en%20dos%20a%20tres%20horas%3C/a%3E",
+   "revisado": "2026-12-25T18:05:37.730781+00:00"
   },
   "fbf873241a3f": {
    "copias": 1,

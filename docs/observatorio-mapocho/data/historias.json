@@ -1,6 +1,55 @@
 {
  "historias": [
   {
+   "id": "2026-12-25T1505",
+   "generado": "2026-12-25T18:05:24.530729+00:00",
+   "novedades": 2,
+   "slides": [
+    "historias/2026-12-25T1505/slide-1.jpg",
+    "historias/2026-12-25T1505/slide-2.jpg",
+    "historias/2026-12-25T1505/slide-3.jpg",
+    "historias/2026-12-25T1505/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Contaminación del Mapocho: Gobierno pedirá extender la paralización de Los Bronces y mantiene cerradas las demás bocatomas",
+     "medio": "Chicureo Hoy",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnR4VlkzMXdaekRheFFyVlFqYmpmTUZPUzNEX1djbUZ4aHQ2ZkxHRzUyeFZGVldqWTQ3T1NIZXFjZjc5V0dGZ0xNQWhQX2h3ODg5Yk04LVFCRDdGdGlIN00wMU41T2NzX0RMUnVxc0lRNk9YbndnWHp2cGEwLUtHSDVWWGoyOXFORmg5SmRSR05VSTA0MDZlRDhROC1oeC1sQVFkbDNfejM?oc=5"
+    },
+    {
+     "titulo": "Plan interno de Anglo American estima que un colapso del tranque Pérez Caldera llegaría a Santiago en dos a tres horas",
+     "medio": "Interferencia",
+     "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/plan-interno-de-anglo-american-estima-que-un-colapso-del-tranque-perez-caldera-llegaria%22%3EPlan%20interno%20de%20Anglo%20American%20estima%20que%20un%20colapso%20del%20tranque%20P%C3%A9rez%20Caldera%20llegar%C3%ADa%20a%20Santiago%20en%20dos%20a%20tres%20horas%3C/a%3E"
+    },
+    {
+     "titulo": "Gobierno entrega nuevo balance por emergencia en el río Mapocho tras derrames en Los Bronces",
+     "medio": "Chilevisión",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd0FYM3ZJOVgzbTJxNXloRklyVW5JNVotU0V6a3RoQ3JIME9FaHlOUUk2VU8yT3dPLUg3RGZEZm56R0ZzUmVSRktsYXo4eXUzYW11MHFRVWNJb3JwUWpvb3VUQUU4SmxSekFrYlFhSG9lYWFlWnh6SjVaY21adGNSeTR4bEppeEdxay14S3RkNUFOWVVJMHhCWkZ1eHhMU3ZFRWt4NlFEUDlIT2tBZ1MxNFZoUEI1aWlIQUxzeWJrT0JjckF2YVRvY0tZZzNmTTRsbTRiVQ?oc=5"
+    },
+    {
+     "titulo": "Actualización contingencia en Los Bronces",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyVFhONDdxQ0FMOTZwbEdTUDY1Zk9tbEZEbFJ4MzRrV204eFN6X00tLXZEYUhtdG8zeHFWNTFaUGxGOEUwSkYzLTZ3RTVzNU1qanFINC1rU1BVQjQtaVZHSU85SDNqUEtHaFludUV3SVgwdw?oc=5"
+    },
+    {
+     "titulo": "Contaminación del Mapocho: Gobierno reporta caída de 98% en niveles de manganeso y descarta nuevas descargas",
+     "medio": "Radio Agricultura",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1Q2S3JEUXFOc3FjYkRmSEk4UTc2OUh1UlZxVmZtVDV0cWZ4UER6Y0txU0lybDgzTGZmZXVzdThwS2dmQ1VtVUJ6TlB2WW9aSE1CLWhjcVNUQWxveTZJS3FOTzZrYzVIQWd5S3hvdjRwQjBiNDVzczZDUXhVX041RC1ZNS1ydmJqUlZjT3V2OTNQd3lPTjRSZmVlSk1XZU1Tc3c?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-25T1205",
    "generado": "2026-12-25T15:05:22.610040+00:00",
    "novedades": 8,

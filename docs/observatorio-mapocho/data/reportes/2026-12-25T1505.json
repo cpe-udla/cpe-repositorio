@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-25T1505",
+ "generado": "2026-12-25T18:05:24.530729+00:00",
+ "total": 2,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 2
+ },
+ "por_eje": {
+  "extractivismo": 2,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "97ef3a1bf639",
+   "titulo": "Contaminación del Mapocho: Gobierno pedirá extender la paralización de Los Bronces y mantiene cerradas las demás bocatomas",
+   "medio": "Chicureo Hoy",
+   "dominio": "chicureohoy.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnR4VlkzMXdaekRheFFyVlFqYmpmTUZPUzNEX1djbUZ4aHQ2ZkxHRzUyeFZGVldqWTQ3T1NIZXFjZjc5V0dGZ0xNQWhQX2h3ODg5Yk04LVFCRDdGdGlIN00wMU41T2NzX0RMUnVxc0lRNk9YbndnWHp2cGEwLUtHSDVWWGoyOXFORmg5SmRSR05VSTA0MDZlRDhROC1oeC1sQVFkbDNfejM?oc=5",
+   "fecha": "2026-12-25T18:01:13+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T18:05:24.530729+00:00"
+  },
+  {
+   "id": "fbbdfe2f359a",
+   "titulo": "Plan interno de Anglo American estima que un colapso del tranque Pérez Caldera llegaría a Santiago en dos a tres horas",
+   "medio": "Interferencia",
+   "dominio": "interferencia.cl",
+   "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/plan-interno-de-anglo-american-estima-que-un-colapso-del-tranque-perez-caldera-llegaria%22%3EPlan%20interno%20de%20Anglo%20American%20estima%20que%20un%20colapso%20del%20tranque%20P%C3%A9rez%20Caldera%20llegar%C3%ADa%20a%20Santiago%20en%20dos%20a%20tres%20horas%3C/a%3E",
+   "fecha": "2026-12-25T16:32:55+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T18:05:24.530729+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
