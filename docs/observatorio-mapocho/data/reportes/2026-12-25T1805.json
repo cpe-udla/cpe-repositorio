@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-25T1805",
+ "generado": "2026-12-25T21:05:33.219848+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "vulnerabilidad": 1,
+  "extractivismo": 1,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "554096680897",
+   "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcXdmNEVGWDd0RlhjYXNHMzFHLVl5Rko0QWs5NWRSQS1BQzg3UmhXa1JMTXZLTVRwbklXYklQNnUzM3YwU2gxNHoxTEo0N0FXcmVTWkZJVlBvcWZlQVdNVHdqYXIwaFVFN0Ywd3oxdFpWOU44MG51OE1uLWp6dlVxaHVvbHF3LUNLTHB1RmctanB4NzlNMzFJcVVjSXhFcFEwTFZ6REhhcWxIcW9VOF9Hd0d6NU9aQkZJNnhIRTBMZnlvSlQxalJfMjUxQVkyYkZqNDhtVEdjMlduME5OS3huZFdUQVJHNnF1?oc=5",
+   "fecha": "2026-12-25T20:54:09+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-25T21:05:33.219848+00:00"
+  },
+  {
+   "id": "d828eb281199",
+   "titulo": "Lechugas regadas con agua del Mapocho: qué dice Salud",
+   "medio": "Portal Red Salud",
+   "dominio": "portalredsalud.cl",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fNzdjQmJtVXJ4blRQWXdWVXlIODJyZGhGLS1YTTEtYzJqeXNydVo3dXFwQmMtLVZqUVRPTnlaUEh0YTA0Y3Zwc0FBWHNUVjhUZVV5Ump5MHoyM19RYkZiUXpxR3luX044TmlXVDVmcEZfbEVJT3R1M3pubG1sYzQ?oc=5",
+   "fecha": "2026-12-25T20:05:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T21:05:33.219848+00:00"
+  },
+  {
+   "id": "b334b9ce5ce5",
+   "titulo": "Gobierno pedirá extender paralización de Los Bronces y Mas advierte: “Anglo va a tener que pagar por lo que hizo”",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOSjN0ZUNaRmhXUjM0NTFnMnBqSVRoVi1tbHlrTjZFYVp4RFkwa1REQjAyczFFeHRTaEp1XzJnX210cV83b19JdnkxTWNSMlFaRUp5UnBsemE2SU81SFdlNTRSTWlmUmFHVll4RFQzZmkzSEVySHlVYm9CRU9nZTRkekNRR01xQkRZX1p3TEpWN2N5VURpaE9wY2dVdlNXbERZX2p1TFl2azhxalhLZ0ZfcDZRZ1BVeEFVdjVxOUtLYTFhVXEwMDhRV2dDU0lVQUxlRkVVU0pMS0llUFRpNC13ZDJZdl9nV2Q0OFNRM2FLYkVJVTFkSnc4aTBDNNIBnAJBVV95cUxOQzFmeUNIbzY4VEMtVjhaZ2JLQkZnVGVnb1lwblFaUkptc18yS1NEM3lvOFVPNUdDd0xUTXhlQXI4TklrZWxGa2lsdUpJUWZYbHFSR1RQbmJ3M3ZwQVN5RVBteXJzVHQwcjRGamgwNkV4ZmhHTEtNbTVMVUNNSm1vWE5sdGZreDJHbndOclpQemVCZmtVd1pHWWdNY0dQY0tHUjFaMkJVQnFxWWRsUkxYM2lKU0hQSkdaV01zaWRsbHcyMTJjdWFSbWdtTkdjXzBqNkZoOXFNX0hyYmVObUxPbzV6and0ZkZ6cmhzT3ZacEF6ZGFmZk9iR1B2d2FpRlh0aFBiUUJiSThtbzNXYWJFNTd6cXBlQ2hkUnBqdQ?oc=5",
+   "fecha": "2026-12-25T14:10:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T21:05:33.219848+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-25T1805",
+   "generado": "2026-12-25T21:05:33.219848+00:00",
+   "novedades": 6,
+   "slides": [
+    "historias/2026-12-25T1805/slide-1.jpg",
+    "historias/2026-12-25T1805/slide-2.jpg",
+    "historias/2026-12-25T1805/slide-3.jpg",
+    "historias/2026-12-25T1805/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcXdmNEVGWDd0RlhjYXNHMzFHLVl5Rko0QWs5NWRSQS1BQzg3UmhXa1JMTXZLTVRwbklXYklQNnUzM3YwU2gxNHoxTEo0N0FXcmVTWkZJVlBvcWZlQVdNVHdqYXIwaFVFN0Ywd3oxdFpWOU44MG51OE1uLWp6dlVxaHVvbHF3LUNLTHB1RmctanB4NzlNMzFJcVVjSXhFcFEwTFZ6REhhcWxIcW9VOF9Hd0d6NU9aQkZJNnhIRTBMZnlvSlQxalJfMjUxQVkyYkZqNDhtVEdjMlduME5OS3huZFdUQVJHNnF1?oc=5"
+    },
+    {
+     "titulo": "Lechugas regadas con agua del Mapocho: qué dice Salud",
+     "medio": "Portal Red Salud",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fNzdjQmJtVXJ4blRQWXdWVXlIODJyZGhGLS1YTTEtYzJqeXNydVo3dXFwQmMtLVZqUVRPTnlaUEh0YTA0Y3Zwc0FBWHNUVjhUZVV5Ump5MHoyM19RYkZiUXpxR3luX044TmlXVDVmcEZfbEVJT3R1M3pubG1sYzQ?oc=5"
+    },
+    {
+     "titulo": "Metales pesados y acidez extrema en el río Mapocho: académicos UCHILE alertan riesgos severos para la fauna y la cadena alimentaria",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcFBEWUMzdlN2dWcwVEx4VnNXTVZ2MmN1bnZCUEppbjJTTzZ3aGp5Wng5bk5NcFlwU280SllIR1N2SnV0cFN1TVE2eFJ6bTZhZnBIZS1Fejl3R19CbFFXTXE5WXBmRFp3VzZQOUlFNEtCOFNPNmhxTlZpUGw3YlZfQ1FSMkdRRWdPUF9MQTRoRVZ3dE5ReWlBSWFqTF9FbkljNG9NQ2pKcUtOX2ZVUzA0SGpkUUQ2Q3BqYnVtTWg4bXlaS0pGVFhzSi1YS3ZZWUVPRXhlelNGLW9nM3J3QlBxa1JtN0E3bzBkenNEQU9VSWJ5by0yWFVJS3dn?oc=5"
+    },
+    {
+     "titulo": "Agricultura identifica a 36 productores que deberán eliminar 18 hectáreas de lechugas tras derrame en el Mapocho",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOFJNd3RRTmxXNjhkc1dkNDNnX2ZhOGpZR1NuRUExTkxobmVoSmxybmFWOEFEUERteE9NTzRWeUFCTjlwd0h0aGU4WFVZOUw0cW1MQjIycEpmXzc3MlVMY2JDVWwtSU5PeU9DS0ZfVmZ4VkdlUXAzWlozdXJvT09nSkROWVYtV05tQ0lWLVlUcl9EYXJzcmRaaUlJZnB2a3RZc1hNU21KcWI1QXZITmNnMmdHWkp0N3VaRWwxTlp4RnE2TVJ1aVR1VmhralpveGMyTWhGRDhJT0ZXVHVEa3ZQd3hB?oc=5"
+    },
+    {
+     "titulo": "Los Bronces: INDH ofició a 8 servicios del Estado para cautelar DDHH de afectados",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbGtWSDVYVnJiYjFiWVk5bUNLMFZGNC1lcTVGckZncWtId0dnYms0LUVoeFpTTm5zVktnbzdFdm1jVVBoVFZtLWJQbThacHo4RVNOa2RxTFd6WnJvWjVjM2NkVlJSQ1p3b0NBakhQbXhWeEY5bmttUEp5bmVILWJrX1NlZ0dvV0p0RVhHX2Q1c0VxVEpLcTMwNVlOaExqTWphRlpOejV0N01ydGJ5RVZrTGo1bXpEXzA?oc=5"
+    },
+    {
+     "titulo": "Manganeso en el Mapocho baja 98% y reabre la 1.ª bocatoma",
+     "medio": "Portal Innova",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10UkZMcEZ2cDd1MnI3MGc2amV6ZlJVck91MndrSFc4RVBOemRlb0tlYW8yOGZTZHlxbG53X25ScXBQVGRfVDMxTnBQVFlabkExREtUZDFva0ZfT2VYNkNvRnpVTVpnYU1ORkNNS1JfaWtWQzh5TUZZ?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Extractivism",
+    "revista": "Climate and Development (2026)",
+    "url": "../publicaciones.html#pub-7-extractivism",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-25T1505",
    "generado": "2026-12-25T18:05:24.530729+00:00",
    "novedades": 2,
