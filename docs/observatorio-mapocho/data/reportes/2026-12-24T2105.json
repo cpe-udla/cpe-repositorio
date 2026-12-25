@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-24T2105",
+ "generado": "2026-12-25T00:05:23.572781+00:00",
+ "total": 9,
+ "inicial": false,
+ "por_tipo": {
+  "Comunicado oficial": 2,
+  "Noticia": 6,
+  "Universidad": 1
+ },
+ "por_eje": {
+  "extractivismo": 7,
+  "politicas": 5,
+  "vulnerabilidad": 2
+ },
+ "items": [
+  {
+   "id": "32d335f04729",
+   "titulo": "Tribunal decreta de oficio medidas cautelares tras vertimientos de minera Los Bronces",
+   "medio": "Tribunal Ambiental |",
+   "dominio": "tribunalambiental.cl",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGFibW5NOWpXN2N2dmMwU19NWHNXdGI5b2lWeElWc0dzYU5fV2RjY01CNHJoazFHTDNDaFlpbDdZbHFWT0NVcG9IZEo3NHNvMWoxcmJTcE1RdEVVbm1UMTdaYkFBeWhQNzdKLUphVjBtQkgzVUVnQ1ZPQ0hIdUg3djlpeXpYV2FTRkdyTVFoTlExMldVRFY1Rng2dUhRdmFRTHMzODBRajVLd1V3dnBUcFJLRDVHdw?oc=5",
+   "fecha": "2026-12-24T23:18:15+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T00:05:23.572781+00:00"
+  },
+  {
+   "id": "560625b13f27",
+   "titulo": "activa respuesta para proteger a personas en situación de calle ante emergencia en el río Mapocho - Ministerio de Desarrollo Social y Familia",
+   "medio": "Ministerio de Desarrollo Social y Familia",
+   "dominio": "midesof.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMzl3MXR6QWhjZG5nUkp5bVA2OWtyb0VVQkljRzZYeHFrZzJmR2Q0X1E2ZUhXd1RiUG5CMlRpc28wd09qaktyaGdUMkg3RHJTVmNVdVhwV1dxU0JDUno0RkJITlJwV1ZtOWdCNVdjRVFEUGtUUlI0VnVBclpGSHlPVXUzS29OcG0tUURiZ1FEeFRXdTB1N2F5NTZNcE8weGc5RjB5RXd6YXJKSW8weGNJWEcyNEg4ZXc1ZTJaYXZCdno1SlhDOEFnT3dBUWx4enZrLVM3dEg4aXlnWlFqeG8zZGJRV2FTMHdQVzFFUENFc3VScGMxM19BVVZmSQ?oc=5",
+   "fecha": "2026-12-24T23:08:39+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-25T00:05:23.572781+00:00"
+  },
+  {
+   "id": "1f6d5180940e",
+   "titulo": "¿Puede afectar tu salud? Seis dudas que deja el manganeso en el río Mapocho",
+   "medio": "Mestizos Magazine",
+   "dominio": "mestizos.cl",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQUXBIXzRyTlF2NFJycG5ZakxFY0xqcGU0OGp4ZVhZSjE2RWFvbXRvRHl0dk5qTnhjaEtvVTN4SENSMjlISU9zOFE1R04ybUFrWHlBbzVmNklXMzQ5SDBuOUo4ZzBBSWVSNHA1bWEzclc0Z0wtWXI3YkM5YndpaEZtYW92VnNvMHU5MXV1ZFBHYWhQOTlsTmdMNFFQV0JpTWo0MmZCcDFqMG10MUlFeHZTOTdmY0tPWVdnQ2JsTnRGSUN5WjQ5dXRVU2w3c9IB0wFBVV95cUxQcEh6d0FWMEZQX2FvLTRWdkx1UFhUakxDY2lfUnNOZEhQVm81QWRKVjFKUXVFajBoWDBpWVdZYU4weWNHa0tWTWVtYy1YWEhadFdYdFQ1UC1UQWRzcHR6ZTVJVzYzWGRxTE5PS0RzUHozRF9ENU95QWNjdzZ0QlFYMHlrWjg3cFFyZUlmb0puRjdGaUFPdTBnWmxISDVSZ1JMY3phVDNFX0xDNE5GOVQ3UVdNeHlJWHVQOXNGaUlxRzVoMnBwSVpiU0VxVjllQXctOUUw?oc=5",
+   "fecha": "2026-12-24T21:33:49+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T00:05:23.572781+00:00"
+  },
+  {
+   "id": "52eaa16aa793",
+   "titulo": "Revés para Anglo American: Tribunal dicta cautelares ante riesgo de daño irreparable al Mapocho",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOGQzQm1YczJzbnVkaUNxZkFRbGkzeFgweWY3VjRfQl9rSWNmWFRtX25QRy1GMVpkSHE5OTk1LXlSd3hUU082MTVMVFRqb093LVlaNU5xN2JWd0d5VXZDZDFNQy1LNzFZY3BIaUdYYnBUSWtmNHhjZTlTTWpfdi1mR2R2bDlPTG5ldFNNYjBhSGYxUGRKcWJXWVp5X29tdkJPRHZIU3ViTEVPX0ltTlMwMTBjdmNwaGdsYkEwNWRtYUxJeUhGMDhVRlUtT2Z3Z2M2M0gzbXpFOWM2aHNfSnBuRw?oc=5",
+   "fecha": "2026-12-24T18:45:52+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T00:05:23.572781+00:00"
+  },
+  {
+   "id": "f47a30b417cc",
+   "titulo": "Tras declarar como imputado por contaminación del Mapocho: CEO de Anglo American abandona Chile y Fiscalía retuvo su celular",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZVdxR1l4YzFpQThXRjY5TlBUWFpaTzE0WEVRV2hfU3pEZkZxSHpRaEZJcmEwWklna3BKdlJEMXRfVUZQZnM0Mzdwakx4Tk1xMXVwNmdGQVV1RXRMdTZVMVVDUldqUlBGXzZnVURMXzVuR3M1X3hhQmRYSk5CcjJDYnZnSWxNa3JhNmFDekpXVk9YcFBpX19NdjVJTXQ2eW1oVk1heHowYXB3WWRXaUxTTWxiQ3R0emlYVjFTRUdSVmNuQVNUX01hRnphSkZ1ekFpV3BFdEczQXRwNkwtQ1dVa3VfVXo3aXdlOXd4d2J1Sm5Idw?oc=5",
+   "fecha": "2026-12-24T13:42:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T00:05:23.572781+00:00"
+  },
+  {
+   "id": "7c9cfd1c75bc",
+   "titulo": "Río Mapocho: la ciencia frente a la contaminación, sus efectos en el ambiente y los desafíos de la recuperación",
+   "medio": "Facultad de Ciencias Químicas y Farmacéuticas",
+   "dominio": "quimica.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVzdPZjhHdzloaGZaVk5IM0RiajMzQ0lUY19UcFpQTFhuTTgtTEw1NFZzYjVIejVxRTBsZ2JjNDVaem8taE12SlI2dElsMTRPSWQ0TWxDMEdnV195U0dOcVE3YldZVzdza0QyWC0zYldKdm9oRzJUX2xla2t0d3lQVTM3X0RuYkRaRk5OcVBpRmRmMU5OZE5YZWlPMFpoU0h1akJPbXVyOThxMzMzVVlwcC11cw?oc=5",
+   "fecha": "2026-12-24T13:35:09+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-25T00:05:23.572781+00:00"
+  },
+  {
+   "id": "46f1fde0d7c4",
+   "titulo": "Los delitos y multas que arriesgan los ejecutivos y Anglo American por el daño ambiental al río Mapocho",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ1BjRWplcDFSSmdVemRhYm1Wa3hITEo2czMwc2FGckRrTk56REtBaF9YbEwtbzFFUU8xUm9WLTd5RkRrU09ONGplSUNtNjNPdkk4TF9yZDZxNW5RUlNBSDRFVHc1cFdvY1Y2dkdaY2ZycHFqcHBaTTE3V1pvcXFrcGo4MHBJcnR3cmtOc0NvUGtVZmt4Q1BSaVRkaHlpUTN6N0NibjFxMEN6Mndzai16TnpSODFmWE9VVEd2MmdOQ3lfcFd4dlJHamdYOXhSalZjYzdxT1ZiQ29XUmZRMkptTtIBggJBVV95cUxQb1B5NGVEeE5EU1FLSEdWRUpVelNIazlyeWVtNklHM3VDQmhNVU5hZ1hxLTFMaXp3TlZfZUcwc2g4emlQbHM3WVZZT25hREpqYjhOWm8tendYSW4xZEdQazc5ZXV4YVZfMnllSWZjanRXOEY0N0FGdm40T0tPZlFpaWRjTC1NUXdXRFJUanZKS0lncGFHQ1hHNHlLVG9DUXVDVTIyeXRXM0xWa29ZZklZTEk5UmFLOVNWYmt6c2lFblZUUTBLaUlPQWlveWlWYjBmMXdfbkRJN3VZb3hGa09hVTNjT244blhEREUyN2JPLW8zbF9ob29lZEVwZGtmaF9Ea3c?oc=5",
+   "fecha": "2026-12-23T23:44:36+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T00:05:23.572781+00:00"
+  },
+  {
+   "id": "41d40b89f8f8",
+   "titulo": "Anglo American: costos de “mantención y producción” bajaron en US$42,5 millones y SMA acusa falta de mantenimiento en Los Bronces",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdm02ZENkVG9kWlBCZTlPc2lzTjUyRklnMVJnSTZsNHAtdlVIVWlkRnNhcHlGWjV1WmhwMEVwVlJ3dlAyWl85TWxHZnllbWhQUUU0cHdISVBieUcyazZpRkxXbFBNV3ZWRWdfZlBUVEEySEZGTEVqN0NVdlVuMlhXMWctdFBSamtxdUVieFJmZm9aSE5LZU5JZXRZWW1fQzBfWmRtaF9UeWFhWFI0WWVmaEdUYURhczJJUGFuYTdqVWZDTTlnbzRYaVotRWNWMVRmam9UVQ?oc=5",
+   "fecha": "2026-12-22T22:26:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T00:05:23.572781+00:00"
+  },
+  {
+   "id": "03f7245e843e",
+   "titulo": "Nuevo registro evidencia la magnitud de la contaminación en el río Mapocho tras reiterados derrames desde Los Bronces",
+   "medio": "laconexion.cl",
+   "dominio": "laconexion.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbzdfYkZrSmdablRiVlZtYlhwX0FfelVJaFFqSHZ6U0hZSXkyaUtjb3R6RzBIdzZvRm92VzNRTmNMZ05jREFkZF9WVmlSNVlWOE1YMjZyNDhXSWdWUEE5WVJzN3J4ekpfMUhzbzJmZGxuQmpRZFdsVmtZMlpEdUJ6bkk2aHNWYXBNLWR6QkVsbHFIMEUzUTRueEdQSG9SaEpjWW10QnZTVkFMOENwdTE4NFFHcjk4VmRsZ2JBSGs3dWNEc09ma0sxY042WG9abFlKQjE5cVhGdw?oc=5",
+   "fecha": "2026-12-20T04:41:57+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T00:05:23.572781+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

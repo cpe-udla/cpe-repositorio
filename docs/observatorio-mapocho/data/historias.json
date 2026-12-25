@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-24T2105",
+   "generado": "2026-12-25T00:05:23.572781+00:00",
+   "novedades": 7,
+   "slides": [
+    "historias/2026-12-24T2105/slide-1.jpg",
+    "historias/2026-12-24T2105/slide-2.jpg",
+    "historias/2026-12-24T2105/slide-3.jpg",
+    "historias/2026-12-24T2105/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Tribunal decreta de oficio medidas cautelares tras vertimientos de minera Los Bronces",
+     "medio": "Tribunal Ambiental |",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGFibW5NOWpXN2N2dmMwU19NWHNXdGI5b2lWeElWc0dzYU5fV2RjY01CNHJoazFHTDNDaFlpbDdZbHFWT0NVcG9IZEo3NHNvMWoxcmJTcE1RdEVVbm1UMTdaYkFBeWhQNzdKLUphVjBtQkgzVUVnQ1ZPQ0hIdUg3djlpeXpYV2FTRkdyTVFoTlExMldVRFY1Rng2dUhRdmFRTHMzODBRajVLd1V3dnBUcFJLRDVHdw?oc=5"
+    },
+    {
+     "titulo": "activa respuesta para proteger a personas en situación de calle ante emergencia en el río Mapocho - Ministerio de Desarrollo Social y Familia",
+     "medio": "Ministerio de Desarrollo Social y Familia",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMzl3MXR6QWhjZG5nUkp5bVA2OWtyb0VVQkljRzZYeHFrZzJmR2Q0X1E2ZUhXd1RiUG5CMlRpc28wd09qaktyaGdUMkg3RHJTVmNVdVhwV1dxU0JDUno0RkJITlJwV1ZtOWdCNVdjRVFEUGtUUlI0VnVBclpGSHlPVXUzS29OcG0tUURiZ1FEeFRXdTB1N2F5NTZNcE8weGc5RjB5RXd6YXJKSW8weGNJWEcyNEg4ZXc1ZTJaYXZCdno1SlhDOEFnT3dBUWx4enZrLVM3dEg4aXlnWlFqeG8zZGJRV2FTMHdQVzFFUENFc3VScGMxM19BVVZmSQ?oc=5"
+    },
+    {
+     "titulo": "El Mapocho nos está avisando",
+     "medio": "noticiaslosrios.cl",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xaWVOaHR5aHNfZVBiQXFRZVEtQTNpSXBLOGpieExFUTZtVEF5T081NXpOclNhT3ZSMjdZdS1QX1cyMGRtVUhlU2xQVkh2RGRPZ3hyOVN5bnVyWHdfR3hVNXppNHdLMVRRcWc5eXo2Mkc0TzFKbHVZSlU0WQ?oc=5"
+    },
+    {
+     "titulo": "Emergencia en el Mapocho: ¿Cómo aseguramos la inocuidad del agua y los alimentos?",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOX1Q2R0RCb1paMjAycE1zNnE1bTNfTmVQSm9CZ01DakJVRnlPWl9qX3Ezb3pwck5kZUlQOUN1R0luMkZyZDRtMFFob1oyS0pJRTNRa0RmU3M5YllsdUZ6RmhSTE56cm5IbTFtR3NqTC0tZGlsd1pkRV9peFRYUVNGMHI0dWF6NkVYRzBOR05FVklOQlRrX3JSRmJFOFBrZ1At?oc=5"
+    },
+    {
+     "titulo": "Antes de la crisis del Mapocho, cortes de luz ya habían provocado derrames ácidos en Los Bronces",
+     "medio": "Interferencia",
+     "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/antes-de-la-crisis-del-mapocho-cortes-de-luz-ya-habian-provocado-derrames-acidos-en-los%22%3EAntes%20de%20la%20crisis%20del%20Mapocho%2C%20cortes%20de%20luz%20ya%20hab%C3%ADan%20provocado%20derrames%20%C3%A1cidos%20en%20Los%20Bronces%3C/a%3E"
+    },
+    {
+     "titulo": "Ministro de Minería actualizó situación en Los Bronces: relaves del tranque Pérez Caldera siguen sin ser bombeados",
+     "medio": "Chilevisión",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWWtpS0lySWVxUDgzRjNxYVg0bTZqS2I1amhVcUlESkYtNG5GQ0Vxbk9nSm1idzNtcmJJUUlwVTNkdWFzMFB3YkR1ZHB3ZjZpRjNRM25FdThzM3cwSFZ0MjdULXAwMUZBSXd6QzlDMldFYlc1MjFDYW1UTE04azAyVzVnaHJUSjNsaUMwdVpmZ1B5cS14UGJPbnprYzdDWXdPdGNmQVo4SGlRdVhrNXVEZ0h6RnowRHJpQXBIdW5aQTJIOW9jRXNGZUJIWG1oN0N0T21iVVViaDlaa0p6UFVRTGRaeHE5S083OWIxV1EtR2U?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Bargaining the dark side? Fragmented extractivist governance under hybrid political arrangements",
+    "revista": "Journal of Economic Geography (2025)",
+    "url": "../publicaciones.html#pub-19-bargaining-the-dark-side-fragmented-extr",
+    "externo": "https://doi.org/10.1093/jeg/lbaf036"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-24T1818",
    "generado": "2026-12-24T21:18:18.848480+00:00",
    "novedades": 4,
