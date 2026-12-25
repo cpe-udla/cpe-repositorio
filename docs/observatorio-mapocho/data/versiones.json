@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T00:05:37.549851+00:00",
+ "actualizado": "2026-12-25T01:05:36.082643+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -667,6 +667,12 @@
    "original": "https://eldesconcierto.cl/medio-ambiente/los-bronces-anglo-american-sigue-vertiendo-contaminacion-al-rio-mapocho-48-horas-del-incidente-n5465078",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
   },
+  "3620cf480881": {
+   "copias": 1,
+   "huella": "8ff0b07307a304d92d8cce5324383ac5e2dd05818110155d09073a3bfa2c2096",
+   "original": "https://noticias.unab.cl/mega-academica-unab-aborda-la-emergencia-por-contaminacion-del-rio-mapocho/",
+   "revisado": "2026-12-25T01:05:36.082643+00:00"
+  },
   "36c5d751c57d": {
    "error": "ValueError",
    "fallos": 1,
@@ -1206,6 +1212,12 @@
    "huella": "026e4d921f68f09da59506551501549bca88c84c933429f48da6bf4f1d0c1cb5",
    "original": "https://www.elmostrador.cl/noticias/pais/2026/12/20/anglo-american-no-logra-frenar-la-contaminacion-del-mapocho-y-ahora-ofrece-disculpas/",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
+  },
+  "5b6c08e4fa85": {
+   "copias": 1,
+   "huella": "5da642cc96fbdd4ce8f8634e86da47016166451672b1e3aff722adabb25e837c",
+   "original": "https://www.redimin.cl/los-bronces-sigue-sin-poder-extraer-soluciones-del-tranque-perez-caldera-gobierno-mantiene-clausura-pese-a-avances-operacionales",
+   "revisado": "2026-12-25T01:05:36.082643+00:00"
   },
   "5c824b136a74": {
    "copias": 1,
