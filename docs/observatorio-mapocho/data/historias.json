@@ -1,6 +1,50 @@
 {
  "historias": [
   {
+   "id": "2026-12-25T0305",
+   "generado": "2026-12-25T06:05:22.938987+00:00",
+   "novedades": 1,
+   "slides": [
+    "historias/2026-12-25T0305/slide-1.jpg",
+    "historias/2026-12-25T0305/slide-2.jpg",
+    "historias/2026-12-25T0305/slide-3.jpg",
+    "historias/2026-12-25T0305/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Contaminación de Los Bronces llegó al río Maipo en la Región de Valparaíso: análisis confirman manganeso sobre la norma en todos los puntos de muestreo",
+     "medio": "SoyChile.cl",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb0g0OVRxSXNPaGdjT3Npd210Ulp3OTBhdGV4QjV6cmhwalFKWTFIRUQxMjlULXV3SFlIU0xLT3NfX2xycVl0NlFDSXQ5QzBpWnBNRHJtem1Id1h3OGNfd0dWYnI0ZHpwTlU2N25QTnNFaDk0MEhQUU9WT3FtTWxQQU9EQV9EZVZlczhZWEt2Ylo4N2d6OWtfSVZ2OXA?oc=5"
+    },
+    {
+     "titulo": "Los Bronces sigue sin poder extraer soluciones del tranque Pérez Caldera: Gobierno mantiene clausura pese a avances operacionales",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVXIzR0hrOThOZWVsS2JYYWZ2bkxCSHJQUi1hUEpMaC1yMC1SR0h3ZTJIeDZKMXZJbVF4NHdOQkhIXzhjVk1FRXQ3ZkRXRU1qRHNMdWZyenBsazYzTmpONEdZY1FISXhzUlVJMWhraGJpSTNLUG9IZzdOS2wyV0N2Q0twN3BUUHBfNHNycjQwZ1BCcHdScmdZS2RMemQ5T1BKWXhrU185dHVqT0Z3QWhaZ2hUOTFWdFlwRVlhbTgxWkcyWlU3cnFBTFdQZnFyMllNMnU1MzNIVGJSb0VCUW83ZVFhNFduZw?oc=5"
+    },
+    {
+     "titulo": "MEGA | Académica UNAB aborda la emergencia por contaminación del río Mapocho",
+     "medio": "Noticias UNAB",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWpXSXRMV0RvSzl6Y3RWa0x4UHkzZ05UemFTaUxWNWJLQXY5YV83ZnVuTldkYnB2Y01uLUMydjJHb011dzF5QW5ubWIzVWV0T0ZqV3FES3dSN2FRdXJscW9BN3BsTnVoYVlSMjNuVExwNE1GUFNRUWxwblgxejUyd0FKaFdyd0pncUlBMDJEYllWczlzLXJ4OEJBSXpIUHFBWGc?oc=5"
+    },
+    {
+     "titulo": "Tribunal decreta de oficio medidas cautelares tras vertimientos de minera Los Bronces",
+     "medio": "Tribunal Ambiental |",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGFibW5NOWpXN2N2dmMwU19NWHNXdGI5b2lWeElWc0dzYU5fV2RjY01CNHJoazFHTDNDaFlpbDdZbHFWT0NVcG9IZEo3NHNvMWoxcmJTcE1RdEVVbm1UMTdaYkFBeWhQNzdKLUphVjBtQkgzVUVnQ1ZPQ0hIdUg3djlpeXpYV2FTRkdyTVFoTlExMldVRFY1Rng2dUhRdmFRTHMzODBRajVLd1V3dnBUcFJLRDVHdw?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Extractivism",
+    "revista": "Climate and Development (2026)",
+    "url": "../publicaciones.html#pub-7-extractivism",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-25T0005",
    "generado": "2026-12-25T03:05:21.913936+00:00",
    "novedades": 1,
