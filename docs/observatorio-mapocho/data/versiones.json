@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T06:05:34.913462+00:00",
+ "actualizado": "2026-12-25T07:05:44.784809+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -191,7 +191,7 @@
    "copias": 1,
    "huella": "6c6cfdac201433ee2d1898f4fcbe1145d6dbc7745133948b904947e075cf926b",
    "original": "https://radiopaulina.cl/2026/12/23/los-bronces-gobierno-fiscalia-posibles-delitos-tranque-perez-caldera/",
-   "revisado": "2026-12-25T02:05:37.744710+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "0d1bcb68ec7c": {
    "copias": 1,
@@ -471,7 +471,7 @@
    "copias": 1,
    "huella": "d3400e3e61b216bb20c0cb055f80c3ea1d955df29a6f38051b633ee25194598a",
    "original": "https://www.mestizos.cl/actualidad-animal/2026/12/24/puede-afectar-tu-salud-seis-dudas-que-deja-el-manganeso-en-el-rio-mapocho.html",
-   "revisado": "2026-12-25T03:14:45.920496+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "1f8f43a1a704": {
    "copias": 1,
@@ -649,9 +649,11 @@
   },
   "32d335f04729": {
    "copias": 1,
+   "error": "HTTPError",
+   "fallos": 1,
    "huella": "d729ba2879a85a97dd8c6fef64a832aa302ec5ce04a60d72fbb9f3c9638e20a6",
    "original": "https://tribunalambiental.cl/tribunal-decreta-de-oficio-medidas-cautelares-tras-vertimientos-de-minera-los-bronces/",
-   "revisado": "2026-12-25T03:14:45.920496+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "33505f78bee0": {
    "copias": 1,
@@ -925,7 +927,7 @@
    "copias": 1,
    "huella": "9421a4d9eed3292c6026a0a0ef423e50c6a9f8eb831fb63c0878f8a68accfdee",
    "original": "https://www.latercera.com/nacional/noticia/los-delitos-y-multas-que-arriesgan-los-ejecutivos-y-anglo-american-por-el-dano-ambiental-al-rio-mapocho/",
-   "revisado": "2026-12-25T03:14:45.920496+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "477ec4d6382b": {
    "copias": 1,
@@ -955,7 +957,7 @@
    "copias": 1,
    "huella": "718ef5ebc484f9fda2b24bef961f3c5dc189ed7b15d50bce7c8f4a7d246e745a",
    "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/23/alcaldes-de-comunas-afectadas-por-contaminacion-del-mapocho-definiran-plan-de-contingencia-conjunto.shtml",
-   "revisado": "2026-12-25T02:05:37.744710+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "4b5e77b88bdd": {
    "copias": 1,
@@ -1105,7 +1107,7 @@
    "copias": 1,
    "huella": "06d5c0c079bd8267f651edc83ae580db0763882eb7af59e83e81321863632376",
    "original": "https://www.elmostrador.cl/noticias/pais/2026/12/24/reves-para-anglo-american-tribunal-dicta-cautelares-ante-riesgo-de-dano-irreparable-al-mapocho/",
-   "revisado": "2026-12-25T03:14:45.920496+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "538a0481a003": {
    "copias": 1,
@@ -1147,7 +1149,7 @@
    "copias": 1,
    "huella": "ff702577009ce927729062869e1b3762553022a97c7f45a37f4254085a8b78f2",
    "original": "https://www.midesof.gob.cl/ministerio-de-desarrollo-social-y-familia-activa-respuesta-para-proteger-a-personas-en-situacion-de-calle-ante-emergencia-en-el-rio-mapocho/",
-   "revisado": "2026-12-25T03:14:45.920496+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "56a6cf595819": {
    "copias": 1,
@@ -1617,7 +1619,7 @@
    "copias": 1,
    "huella": "7777cffbd5e94c034c91d39460254685284077d70c426be010bfc475d63dfaa6",
    "original": "https://www.elmostrador.cl/efecto-placebo/2026/12/24/contaminacion-del-mapocho-efectos-en-la-salud-humana/",
-   "revisado": "2026-12-25T04:05:35.033240+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "77a842b15d2d": {
    "copias": 1,
@@ -1659,7 +1661,7 @@
    "copias": 1,
    "huella": "f52a5029c41bf2ad133d3c3edd4466e8beec275ff0f460c48ccd157caae0f8e7",
    "original": "https://www.adnradio.cl/2026/12/24/jorge-canals-advierte-que-reparacion-del-rio-mapocho-por-derrame-de-los-bronces-va-a-tomar-decadas/",
-   "revisado": "2026-12-25T03:14:45.920496+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "7b542d70856f": {
    "copias": 1,
@@ -1695,7 +1697,7 @@
    "copias": 1,
    "huella": "bfa9e4fea404457ba591f842cdacdba5a43c2ae7504af057bbbf994e0e5fee99",
    "original": "https://quimica.uchile.cl/noticias/248900/rio-mapocho-la-ciencia-frente-a-la-contaminacion-sus-efectos-y-desafios",
-   "revisado": "2026-12-25T03:14:45.920496+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "7cc213498968": {
    "copias": 1,
@@ -2454,7 +2456,7 @@
    "copias": 1,
    "huella": "a31ec62f3d78da1faba8c06baee4303617930ae8e63be8a9944c1d3cdd828b98",
    "original": "https://www.t13.cl/noticia/nacional/los-metales-encontraron-medicion-agua-del-rio-mapocho-23-12-2026",
-   "revisado": "2026-12-25T03:05:34.253134+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "b79ac0a74cbb": {
    "copias": 1,
@@ -2580,7 +2582,7 @@
    "copias": 1,
    "huella": "92a668ce0d0d7ed227c9684a35f5e487cdec2cf8eb233f73996fc327c792de31",
    "original": "https://www.latercera.com/nacional/noticia/municipalidad-de-santiago-anuncia-cierre-preventivo-del-parque-los-reyes-por-contaminacion-del-rio-mapocho/",
-   "revisado": "2026-12-25T04:05:35.033240+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "bf46fccd2313": {
    "error": "HTTPError",
@@ -3024,7 +3026,7 @@
    "copias": 1,
    "huella": "35c5a5627c53cc997ac8b5bd8a06523571590e07974901afbe7d219812989e20",
    "original": "https://www.ciperchile.cl/2026/12/23/s-bronces-revisar-los-supuestos-no-solo-las-multas/",
-   "revisado": "2026-12-25T03:05:34.253134+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "e0099a3f0734": {
    "copias": 1,
@@ -3270,7 +3272,7 @@
    "copias": 1,
    "huella": "d6fa83937013d668f8b48b2026c6324e6a05eb80b6721de9e88ceb95adf39c66",
    "original": "https://laderasur.com/articulo/la-respuesta-de-la-sociedad-civil-ante-la-contaminacion-del-mapocho-organizaciones-levantan-sus-voces-y-llaman-a-sumarse/",
-   "revisado": "2026-12-25T02:05:37.744710+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "f36e1949ac22": {
    "copias": 1,
@@ -3294,7 +3296,7 @@
    "copias": 1,
    "huella": "fcff1f10f357ad396a88ed87813e2b2f4e32424826eda7815a6be8ca566566a9",
    "original": "https://www.theclinic.cl/2026/12/24/tras-declarar-como-imputado-por-contaminacion-del-mapocho-ceo-de-anglo-american-abandona-chile-y-fiscalia-retuvo-su-celular/",
-   "revisado": "2026-12-25T03:14:45.920496+00:00"
+   "revisado": "2026-12-25T07:05:44.784809+00:00"
   },
   "f56284d564f1": {
    "copias": 1,
