@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-25T2005",
+ "generado": "2026-12-25T23:05:23.178123+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {},
+ "items": [
+  {
+   "id": "47bd852165ae",
+   "titulo": "Mapocho: SISS confirma calidad del agua y persiste alerta",
+   "medio": "Canal VTV Los Andes",
+   "dominio": "diariovtv.cl",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVk5hYWM5WjQzX2VleWVNa1dIdU9EdkNub0p6NXRPNnlWNFV2S2VaV3c4cEg2SlBoUE9neE9NZzlGVHpOdURoU09ncjMyZjZJV090VTlPa0FJSzdlRU80VEV5UHVSR2h1UFl6Y0xwQTZWajVCVWNYc3FMNDVlVDJnWUx4cnlCOGdldDRxQjFYRUxrRkplOXU1aE5IZ3RSOS1JLVE?oc=5",
+   "fecha": "2026-12-22T15:15:10+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-25T23:05:23.178123+00:00"
+  }
+ ],
+ "lecturas_cpe": [],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
