@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T14:05:36.993558+00:00",
+ "actualizado": "2026-12-25T15:05:35.048817+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -1790,6 +1790,12 @@
    "original": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sernageomin-entrego-plazo-para-frenar-vertimientos-y-reparar-bombas-en/2026-12-19/202551.html",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
   },
+  "807434d2ea88": {
+   "copias": 1,
+   "huella": "cfe5075d1928d9370569f65f7a60c7a2f7f38ef82d38afd3a83cd78369a7c38a",
+   "original": "https://www.latercera.com/nacional/noticia/rio-mapocho-proponen-usar-aguas-del-maipo-y-laguna-del-parque-la-familia-para-mitigar-contaminacion/",
+   "revisado": "2026-12-25T15:05:35.048817+00:00"
+  },
   "80b437a150de": {
    "copias": 1,
    "huella": "f454c07a36ece4488881cd0578a5260f94d09df583e7bb1ef8b18362e2abe00f",
@@ -2182,6 +2188,12 @@
    "original": "https://www.adnradio.cl/2026/12/17/sma-formula-cargos-contra-los-bronces-por-descargas-al-estero-san-francisco-advierte-posibles-delitos-ambientales/",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
   },
+  "9d8c5cea7676": {
+   "copias": 1,
+   "huella": "829b82cc1df99adbc28a07f7bc9beaf3d4aaee3d81ab615699409d740a2be489",
+   "original": "https://www.redimin.cl/actualizacion-contingencia-en-los-bronces",
+   "revisado": "2026-12-25T15:05:35.048817+00:00"
+  },
   "9dcc0bacf820": {
    "copias": 1,
    "huella": "66e3c9b1642f09b34555c11c0641b2af1dc359cfb0860786236e23c288cad526",
@@ -2475,6 +2487,12 @@
    "original": "https://www.ex-ante.cl/negocios/los-bronces-contaminacion-rio-mapocho/",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
   },
+  "b415c83fb536": {
+   "copias": 1,
+   "huella": "056b4b505e7cffbd243c16ed3814db5b9f6d31cf5d797c0abca70b25c253b1ae",
+   "original": "https://www.ex-ante.cl/nacional/desbordes-ofensiva-contra-anglo-american/",
+   "revisado": "2026-12-25T15:05:35.048817+00:00"
+  },
   "b507b6312299": {
    "copias": 1,
    "huella": "d7fd6a5dd51fb6a819e92decf1d574ce7a289cfcb08d07a499f63af305d7d649",
@@ -2762,6 +2780,12 @@
    "huella": "a1fa250899177d18fccac2dad38688596279b6760562aa0ae5c348ab54ff011f",
    "original": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/22/acusan-ecocidio-por-desastre-ambiental-en-rio-mapocho-por-derrames-de-los-bronces.shtml",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
+  },
+  "c528658096a9": {
+   "copias": 1,
+   "huella": "e1c242924d98041ea033d7eee9cf1f3f1b0b3e78cb5a7e18633dd8d708bec788",
+   "original": "https://www.chilevision.cl/noticias/nacional/gobierno-entrega-nuevo-balance-por-emergencia-en-el-rio-mapocho-tras-derrames-en-los-bronces/",
+   "revisado": "2026-12-25T15:05:35.048817+00:00"
   },
   "c532c1e98f4c": {
    "copias": 1,
@@ -3113,7 +3137,7 @@
    "copias": 1,
    "huella": "1ea49ca3aaa3a2f025a592e210bab1df869f73f493fbe4768ce22af47b4e9182",
    "original": "https://www.meganoticias.cl/nacional/539450-es-seguro-consumir-hortalizas-derrames-los-bronces-achipia-megainvestiga-24-12-2026.html",
-   "revisado": "2026-12-25T11:05:44.218946+00:00"
+   "revisado": "2026-12-25T15:05:35.048817+00:00"
   },
   "e10fb3ecc3fa": {
    "copias": 1,
@@ -3294,6 +3318,12 @@
    "huella": "da8ff94ac0f704950a9e9318f272ec19b36e92c184d0b282b920c4825f51a016",
    "original": "https://www.latercera.com/nacional/noticia/tranque-perez-caldera-y-su-eventual-impacto-en-el-rio-mapocho-ministro-mas-afirma-que-no-hay-riesgo-de-derrames/",
    "revisado": "2026-12-25T12:05:39.126019+00:00"
+  },
+  "f00137283681": {
+   "copias": 1,
+   "huella": "ae01125f3dcfa82b2c03e7c9b0c3d0fe1b6203b3b822582fa45c1c5edf3b8974",
+   "original": "https://www.radioagricultura.cl/noticias/nacional/contaminacion-del-mapocho-baja-manganeso_20261225/",
+   "revisado": "2026-12-25T15:05:35.048817+00:00"
   },
   "f04abcef827c": {
    "copias": 1,
