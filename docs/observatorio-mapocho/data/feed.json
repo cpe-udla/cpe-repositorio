@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T04:05:22.952295+00:00",
+ "actualizado": "2026-12-25T05:05:23.437061+00:00",
  "items": [
   {
    "id": "a27341258ad1",
@@ -1006,6 +1006,20 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "d9a4b7c5acff",
+   "titulo": "Emergencia en el Mapocho: el millonario castigo que enfrenta Anglo American y el peligro de nuevo derrame",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQWItOVhFczlhb1FvM3kxSlVVbEZzd2I2T25NVFktTGRERV8yZzItc1RWSDBtLXFZV2ZNRVViU19uX2J5enJvejBHSkw2czFvNGdZaVVuWmNfcExiVDIzQXU1UURra2RmT21QbjZpZEdVdkhqZnNaOFV4azNaX2xyd0xudlpnUGZ2S1BGcUJ4WXhJVGF5a0tFYXFQUEJEQ19pWWF0TGI3dVA0R1E3ZjFtY3BMR2N0c3Vra0daUjBJLWxQTUtDcldQNDZSMXlyOVNjOEJkRklqV0xJVlBJbGotZUpn?oc=5",
+   "fecha": "2026-12-24T11:27:20+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T05:05:23.437061+00:00"
   },
   {
    "id": "b9fac25d5179",
@@ -5031,6 +5045,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "d3a3943539f9",
+   "titulo": "Los Bronces informa que detuvo las descargas al estero San Francisco",
+   "medio": "AdPrensa",
+   "dominio": "adprensa.cl",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkF0RHBUY2ZOVDlHbV9QajRhQTN6UExGRWxQdkNOdHhkeXpzbTRmSnhYeHdGZ2RQWE9iTktuOUJQWjRXMlIxSmJmRXp4Q0J4UDZfMW5JRW9uUTU4M2d2T2Z0M3Q1dzFtMm5DaUNwNjhReFJudjdqZWRMeWItVzhIb1FMQ1NSZ2hRaVhXNy1PRjRSaXc?oc=5",
+   "fecha": "2026-12-21T13:08:46+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T05:05:23.437061+00:00"
+  },
+  {
    "id": "5f144af3bc11",
    "titulo": "Contaminación del río Mapocho: las nueve medidas anunciadas por el Gobierno para enfrentar la emergencia ambiental",
    "medio": "ADN Radio",
@@ -6078,6 +6105,20 @@
     "politicas"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "5ec23f02d527",
+   "titulo": "Subsecretaria de Salud descarta contaminación del agua potable tras derrame en el Mapocho",
+   "medio": "https://estapasando.cl/",
+   "dominio": "estapasando.cl",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWUlNXzRDcThfajUyRTdQX0ZJLXpJV21YbV9ZYnI0bXFldGtKcEFsaW9PY1A1T1FMbEdxWi1aa1ByVnNhekN3TVN1T00tYW45a1dpMkFLQ29DU1VMSHB2RWtXcDlUVHdMTHg5WVZQV0szaVpYeEk2bkluMDRfSWw1bExvc3RuVFFWd0pBSWF6Z2FkM2RCX25ETEtoVDF5UmpNdFpWZjg0bWwxLUFqb0tDdVV2MmlQdjlMLVI0ekFBMA?oc=5",
+   "fecha": "2026-12-20T12:31:31+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T05:05:23.437061+00:00"
   },
   {
    "id": "392ff929056d",

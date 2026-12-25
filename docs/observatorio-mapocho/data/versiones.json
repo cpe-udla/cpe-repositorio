@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T04:05:35.033240+00:00",
+ "actualizado": "2026-12-25T05:05:36.964325+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -679,7 +679,7 @@
    "copias": 1,
    "huella": "8ff0b07307a304d92d8cce5324383ac5e2dd05818110155d09073a3bfa2c2096",
    "original": "https://noticias.unab.cl/mega-academica-unab-aborda-la-emergencia-por-contaminacion-del-rio-mapocho/",
-   "revisado": "2026-12-25T01:05:36.082643+00:00"
+   "revisado": "2026-12-25T05:05:36.964325+00:00"
   },
   "36c5d751c57d": {
    "error": "ValueError",
@@ -1243,7 +1243,7 @@
    "copias": 1,
    "huella": "5da642cc96fbdd4ce8f8634e86da47016166451672b1e3aff722adabb25e837c",
    "original": "https://www.redimin.cl/los-bronces-sigue-sin-poder-extraer-soluciones-del-tranque-perez-caldera-gobierno-mantiene-clausura-pese-a-avances-operacionales",
-   "revisado": "2026-12-25T01:05:36.082643+00:00"
+   "revisado": "2026-12-25T05:05:36.964325+00:00"
   },
   "5c824b136a74": {
    "copias": 1,
@@ -1274,6 +1274,12 @@
    "huella": "d6476ad05f93f0f1702cc3868e7073fff32a2527a3c0f091277e6fb7c3fce23a",
    "original": "https://www.latercera.com/nacional/noticia/colmed-sugiere-preferir-verduras-congeladas-ante-falta-de-datos-concluyentes-por-agua-contaminada-en-el-rio-mapocho/",
    "revisado": "2026-12-25T02:05:37.744710+00:00"
+  },
+  "5ec23f02d527": {
+   "error": "URLError",
+   "fallos": 1,
+   "original": "https://estapasando.cl/politica/subsecretaria-de-salud-descarta-contaminacion-del-agua-potable-tras-derrame-en-el-mapocho/",
+   "revisado": "2026-12-25T05:05:36.964325+00:00"
   },
   "5f144af3bc11": {
    "copias": 1,
@@ -2892,6 +2898,12 @@
    "original": "https://radio.uchile.cl/2026/12/21/gobierno-en-alerta-por-impacto-economico-tras-paralizacion-de-los-bronces-cifran-perdidas-por-80-millones-de-dolares/",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
   },
+  "d3a3943539f9": {
+   "error": "URLError",
+   "fallos": 1,
+   "original": "https://adprensa.cl/los-bronces-informa-que-detuvo-las-descargas-al-estero-san-francisco/",
+   "revisado": "2026-12-25T05:05:36.964325+00:00"
+  },
   "d4b01d439682": {
    "copias": 1,
    "huella": "b2dd6972acfe0d3ee085fc93d5534a502d980782c7c4b232ece9d35adf18468b",
@@ -2927,6 +2939,12 @@
    "huella": "005bbd7a7aa3b6c15575d629b89cc2bc442c37028fbf518266c70096b488f965",
    "original": "https://www.clarin.com/mundo/escala-chile-crisis-derrame-toxico-rio-mapocho-gobierno-denuncia-ejecutivos-anglo-american_0_hvs5Dil2nL.html",
    "revisado": "2026-12-24T22:13:51.791238+00:00"
+  },
+  "d9a4b7c5acff": {
+   "copias": 1,
+   "huella": "b24db41de8636c2f0c8fde0eeee058036bbd2a462732816b60ad070696f7b171",
+   "original": "https://eldesconcierto.cl/medio-ambiente/emergencia-el-mapocho-el-millonario-castigo-que-enfrenta-anglo-american-y-el-peligro-nuevo-derrame-n5465207",
+   "revisado": "2026-12-25T05:05:36.964325+00:00"
   },
   "d9aa0525b918": {
    "copias": 1,

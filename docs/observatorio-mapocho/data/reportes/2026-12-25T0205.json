@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-25T0205",
+ "generado": "2026-12-25T05:05:23.437061+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "extractivismo": 3,
+  "politicas": 1,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "d9a4b7c5acff",
+   "titulo": "Emergencia en el Mapocho: el millonario castigo que enfrenta Anglo American y el peligro de nuevo derrame",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQWItOVhFczlhb1FvM3kxSlVVbEZzd2I2T25NVFktTGRERV8yZzItc1RWSDBtLXFZV2ZNRVViU19uX2J5enJvejBHSkw2czFvNGdZaVVuWmNfcExiVDIzQXU1UURra2RmT21QbjZpZEdVdkhqZnNaOFV4azNaX2xyd0xudlpnUGZ2S1BGcUJ4WXhJVGF5a0tFYXFQUEJEQ19pWWF0TGI3dVA0R1E3ZjFtY3BMR2N0c3Vra0daUjBJLWxQTUtDcldQNDZSMXlyOVNjOEJkRklqV0xJVlBJbGotZUpn?oc=5",
+   "fecha": "2026-12-24T11:27:20+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-25T05:05:23.437061+00:00"
+  },
+  {
+   "id": "d3a3943539f9",
+   "titulo": "Los Bronces informa que detuvo las descargas al estero San Francisco",
+   "medio": "AdPrensa",
+   "dominio": "adprensa.cl",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQkF0RHBUY2ZOVDlHbV9QajRhQTN6UExGRWxQdkNOdHhkeXpzbTRmSnhYeHdGZ2RQWE9iTktuOUJQWjRXMlIxSmJmRXp4Q0J4UDZfMW5JRW9uUTU4M2d2T2Z0M3Q1dzFtMm5DaUNwNjhReFJudjdqZWRMeWItVzhIb1FMQ1NSZ2hRaVhXNy1PRjRSaXc?oc=5",
+   "fecha": "2026-12-21T13:08:46+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-25T05:05:23.437061+00:00"
+  },
+  {
+   "id": "5ec23f02d527",
+   "titulo": "Subsecretaria de Salud descarta contaminación del agua potable tras derrame en el Mapocho",
+   "medio": "https://estapasando.cl/",
+   "dominio": "estapasando.cl",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWUlNXzRDcThfajUyRTdQX0ZJLXpJV21YbV9ZYnI0bXFldGtKcEFsaW9PY1A1T1FMbEdxWi1aa1ByVnNhekN3TVN1T00tYW45a1dpMkFLQ29DU1VMSHB2RWtXcDlUVHdMTHg5WVZQV0szaVpYeEk2bkluMDRfSWw1bExvc3RuVFFWd0pBSWF6Z2FkM2RCX25ETEtoVDF5UmpNdFpWZjg0bWwxLUFqb0tDdVV2MmlQdjlMLVI0ekFBMA?oc=5",
+   "fecha": "2026-12-20T12:31:31+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T05:05:23.437061+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
