@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-25T0105",
+ "generado": "2026-12-25T04:05:22.952295+00:00",
+ "total": 2,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 2
+ },
+ "por_eje": {
+  "vulnerabilidad": 1,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "77960b3b461f",
+   "titulo": "Contaminación del Mapocho: efectos en la salud humana",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHU4dC1VQ3hPNFJjV3VZYVladGVCa2d1ck9LOENfSDdfelk5Ukp5M0h0NHBERkw5QVNUdlhjRmxtUHMzSzZUOExzYVlsTXl1OHlvenVxMEt3aUJna0xkTDFlSmJreHN6SEl5U1JzNTJhYWxhWEVNYzVKQWVQaDV0eG8wa19LbGY2MUpvbUR3WkZJMGVOVnVPUUh6blExNldFQU1MLUQ4akcwZw?oc=5",
+   "fecha": "2026-12-24T21:06:24+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T04:05:22.952295+00:00"
+  },
+  {
+   "id": "bf145167da94",
+   "titulo": "Municipalidad de Santiago anuncia cierre preventivo del Parque Los Reyes por contaminación del río Mapocho",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcmZvUTNZY3N1a3U0U2ZtWllSWFI5bW8yZk1vakw2X0ZrOW9EUG5aS2NEbnVfMHR3SV9OX29JRUNfUmhPMkF4WWhabWlDWmxuYkhxTk5UQzZDdzZBM1lhWnc3dUVLSGU3c2h3eTVNRUZHc3ZteGF6NnRhWDlFSnByajNxSmdkWnhZM0hWZWNfWnBuaUpQSXJJclZfYldyX0RFTDV1M1hXNlhoSFBUWnJWckxqNnFvOXVBdFJmN1RhOXVDclpLeGVydXN1Zl9TbmVJWEt4dEJONGw2OHE4dkc3Y1pxUELSAYYCQVVfeXFMTUFNalgwcHJyZHd2OFBCZkV0SGtzbnBDWENfaXJWSmNWOHl3bjNncEpiZWRuVlBhOGpMLWU0a3Z6S3VvVHFycnYzMkpEb2ZaNHkzQndWN19JVEZPQlVqUHdFNlB1Y3FuMktjMFQ2d1AxeE0wdnZCdXBiOEtvTnpydFpMOFh3VmUtZV9pZ1g1ZVRPWmI3bFZRRXVzWE9BVEZBYVR3MGN3NVdUWTVXRjNFZ21HVzNOR1VFMjJ0TGJZR3I4UFBtZnctSU1NUzZVVlBGTjVTODhXbFp1WkRBR2FndlNZd2FOOEdkY094X2xiRk56WkZoeDNfODFZcUJIWXZFNGliSnJhdw?oc=5",
+   "fecha": "2026-12-24T16:36:21+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-25T04:05:22.952295+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

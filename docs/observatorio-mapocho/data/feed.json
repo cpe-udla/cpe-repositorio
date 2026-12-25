@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T03:14:33.629277+00:00",
+ "actualizado": "2026-12-25T04:05:22.952295+00:00",
  "items": [
   {
    "id": "a27341258ad1",
@@ -161,6 +161,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-25T02:05:22.935931+00:00"
+  },
+  {
+   "id": "77960b3b461f",
+   "titulo": "Contaminación del Mapocho: efectos en la salud humana",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQaHU4dC1VQ3hPNFJjV3VZYVladGVCa2d1ck9LOENfSDdfelk5Ukp5M0h0NHBERkw5QVNUdlhjRmxtUHMzSzZUOExzYVlsTXl1OHlvenVxMEt3aUJna0xkTDFlSmJreHN6SEl5U1JzNTJhYWxhWEVNYzVKQWVQaDV0eG8wa19LbGY2MUpvbUR3WkZJMGVOVnVPUUh6blExNldFQU1MLUQ4akcwZw?oc=5",
+   "fecha": "2026-12-24T21:06:24+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-25T04:05:22.952295+00:00"
   },
   {
    "id": "cc7d7a1b0e90",
@@ -487,6 +500,19 @@
    "tipo": "Universidad",
    "ejes": [],
    "visto": "2026-12-24T23:05:39.485127+00:00"
+  },
+  {
+   "id": "bf145167da94",
+   "titulo": "Municipalidad de Santiago anuncia cierre preventivo del Parque Los Reyes por contaminación del río Mapocho",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcmZvUTNZY3N1a3U0U2ZtWllSWFI5bW8yZk1vakw2X0ZrOW9EUG5aS2NEbnVfMHR3SV9OX29JRUNfUmhPMkF4WWhabWlDWmxuYkhxTk5UQzZDdzZBM1lhWnc3dUVLSGU3c2h3eTVNRUZHc3ZteGF6NnRhWDlFSnByajNxSmdkWnhZM0hWZWNfWnBuaUpQSXJJclZfYldyX0RFTDV1M1hXNlhoSFBUWnJWckxqNnFvOXVBdFJmN1RhOXVDclpLeGVydXN1Zl9TbmVJWEt4dEJONGw2OHE4dkc3Y1pxUELSAYYCQVVfeXFMTUFNalgwcHJyZHd2OFBCZkV0SGtzbnBDWENfaXJWSmNWOHl3bjNncEpiZWRuVlBhOGpMLWU0a3Z6S3VvVHFycnYzMkpEb2ZaNHkzQndWN19JVEZPQlVqUHdFNlB1Y3FuMktjMFQ2d1AxeE0wdnZCdXBiOEtvTnpydFpMOFh3VmUtZV9pZ1g1ZVRPWmI3bFZRRXVzWE9BVEZBYVR3MGN3NVdUWTVXRjNFZ21HVzNOR1VFMjJ0TGJZR3I4UFBtZnctSU1NUzZVVlBGTjVTODhXbFp1WkRBR2FndlNZd2FOOEdkY094X2xiRk56WkZoeDNfODFZcUJIWXZFNGliSnJhdw?oc=5",
+   "fecha": "2026-12-24T16:36:21+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-25T04:05:22.952295+00:00"
   },
   {
    "id": "832183aeb6a0",
@@ -7192,7 +7218,13 @@
    "ejes": [
     "extractivismo"
    ],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
+   "visto": "2026-12-24T13:28:37.971808+00:00",
+   "versiones": [
+    {
+     "titulo": "Los Bronces: los rostros tras la crisis de Anglo American",
+     "visto": "2026-12-25T04:05:22.952295+00:00"
+    }
+   ]
   },
   {
    "id": "56f94685b547",

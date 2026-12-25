@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T03:14:45.920496+00:00",
+ "actualizado": "2026-12-25T04:05:35.033240+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -1605,6 +1605,12 @@
    "original": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/24/renuncian-los-seis-expertos-del-consejo-de-sostenibilidad-de-anglo-american-por-caso-los-bronces.shtml",
    "revisado": "2026-12-25T02:05:37.744710+00:00"
   },
+  "77960b3b461f": {
+   "copias": 1,
+   "huella": "7777cffbd5e94c034c91d39460254685284077d70c426be010bfc475d63dfaa6",
+   "original": "https://www.elmostrador.cl/efecto-placebo/2026/12/24/contaminacion-del-mapocho-efectos-en-la-salud-humana/",
+   "revisado": "2026-12-25T04:05:35.033240+00:00"
+  },
   "77a842b15d2d": {
    "copias": 1,
    "huella": "db73c4031e69c78e92aafd91b68bacad1d5ef26aa686cfbc1871ffbf99af2746",
@@ -2561,6 +2567,12 @@
    "huella": "15a40cef03f101716ff7ef823c751b145a4f9e8c9c26809ca4eee0bf8e1ae4d9",
    "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/24/tras-contaminacion-en-el-rio-mapocho-gobierno-ordena-acelerar-proyectos-ante-posibles-deshielos.shtml",
    "revisado": "2026-12-25T02:05:37.744710+00:00"
+  },
+  "bf145167da94": {
+   "copias": 1,
+   "huella": "92a668ce0d0d7ed227c9684a35f5e487cdec2cf8eb233f73996fc327c792de31",
+   "original": "https://www.latercera.com/nacional/noticia/municipalidad-de-santiago-anuncia-cierre-preventivo-del-parque-los-reyes-por-contaminacion-del-rio-mapocho/",
+   "revisado": "2026-12-25T04:05:35.033240+00:00"
   },
   "bf46fccd2313": {
    "error": "HTTPError",
