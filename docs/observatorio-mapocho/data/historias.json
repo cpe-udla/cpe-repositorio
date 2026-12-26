@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-26T1205",
+   "generado": "2026-12-26T15:05:24.706113+00:00",
+   "novedades": 11,
+   "slides": [
+    "historias/2026-12-26T1205/slide-1.jpg",
+    "historias/2026-12-26T1205/slide-2.jpg",
+    "historias/2026-12-26T1205/slide-3.jpg",
+    "historias/2026-12-26T1205/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Río Mapocho: baja el manganeso y liberan venta de lechugas",
+     "medio": "El Diario Santiago",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQb2tVTnBQMEJVMlJTck1yVmtCdHJ3Z1hZS1d0OTdRcmdIanh1SEI1RjYwVUdtT3QwRHh1VGx0R0JsOEp6bEdQYVVfdkJSWkJ0Z1RidVpBTVBqYnREUU1QQ2RhYzEtUHZKTDVmckk3VW1pbV9lWHhGN01BOFU3bkZIbVRUTWNvVlc1dkNnS09OYjVSYkE?oc=5"
+    },
+    {
+     "titulo": "Vaciamiento del tranque Pérez Caldera: Mas informa que está al 87% y comienzan las primeras pruebas",
+     "medio": "Central Noticia",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRDVBTDloNkVaVHlLbnhqd2JsdWQwbG9yMHFLM3JVemRJNFBUNlc1SXliTGJyeHVEaXZRWmJpR205VUdyWnNEb1J5QlhQVnFtcUhROVc5eTVxc0JDS3IyWWJZU3BiQ2F1VERFV1BubFVyZDRkRlNlX28wOWFKdFNna3E4dDk3QWNQSk1FTkJyMGhSdHNabDlDQU1CUQ?oc=5"
+    },
+    {
+     "titulo": "Contaminación del Mapocho: gobierno destaca baja de manganeso, libera venta de lechugas y condiciona operación de Los Bronces",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZ0xFOXplX1pjVlVGaHMtQTFPVjhwRzRuUWJzZW5NMzZWMTJQcHhFNHpCMFpEQXVUUmZ1Sno4d3kyRDFPWXhEaFlXamt2ZGpCNjh2VzYxajdGbmhMTTJ0MWtWTFZiSVBGYzBNTEtFY21XVWdIYlE5SFkzNzl5VnBhTFB5MHFGQTRjbld5MHJVQk1iZm5XY3dzQVQ0LVZSbl9nd2tFeFI0bnh4b0I1TnUzWksycFdpeW53c05tVG01WFBCRUFaQ3l1alJWUEVpeEp1cUFFU2ZJVFB5bDlsQnFrS2tZUUlRUVJwQ2lqdWE0Uk91NU1nSlI5c2E3SQ?oc=5"
+    },
+    {
+     "titulo": "Al 87% de su capacidad y con soluciones ácidas acumuladas: qué está pasando con el tranque Pérez Caldera",
+     "medio": "ADN Radio",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcGVZc3ViUjhrN3c4M21wX1dqdVhFckNGSjVBeGZZRzZwYWllNTRIMVhpc1Mwa3FLdGkxNWNyZXpWWGlGdk40MVVvajRVNDhuZUI3dWxRVWt5MDF5bkwwYU8xWnJEZXlzWThNMVN6dUFyWUpsMlBrN01GQ0Q5RG8xMTZwYTBPc1QzM0hGTlpZS2pXcU9EWk1TclBiRHYxUEhZNWdRS1dsN2cxSHE3SHhTRWJqT3ZVQS13OWZIdGFKU3FOXzdTLUlubFRMOU41WXFwY055YdIB6AFBVV95cUxQWGJjal9BQy1fSmpieG1JMG5CMjM0bXJtM0NkSW9HaVlhWmtCaDFJOC1UUExCM3pzbXZCZ0hCazFqZ1lOLWZFc0ZhR1d1Uk9NdUhJQUZQOHZtdnFSMzBiV1JwQmJnRVgwckZkd2NWWFRUOTRrOGVyTlNBSDZqQnIyRmtNVmVWZG4xTWk5RjBseWJyVG01U0h3Q21YTVRnVmxiVlZ5eTNXa0Q4VXBnSDBOeFZLSzNKdm5wRFNndFpNNkV2eHpPOVM4MmZLSWFtWG1DWHdndzlTUDExVHJIWHRRUkg2NTBKc05Y?oc=5"
+    },
+    {
+     "titulo": "\"No vamos a hipotecar nuestra autoridad\": Mas anuncia fin de restricción a lechugas y refuerza fiscalización sobre Los Bronces",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTGoyWVVOSi0yaEZjRlJyMXZValgzY1RBTHN4SUJnWERQYk1aSk4wWk1weDJTMG1PaWJYU2Y0VXF5S2JIalhRZG93Yy1aX0NnNHRzak52ajlSdmM3c0RXeEJlUF9XZldoSlROMnRZUkxzb1B5VUkzcS1GNXJDVUU5a1VOZnZHMmhFeUVuWDRTdkdhUFJkMnl5YWxGV28zRmVSWVpTLVJ2ME41ZmlfMWxLMkdSV251eW4xZ19TeHNQS0FtZll3RDRvVVMwQ0RiMGdoWDAxWTlZbFB3WGZOYnY2ZS1Lamk2QUU2d0htRW13S2I?oc=5"
+    },
+    {
+     "titulo": "Acuerdo por US$ 5 mil millones entre Anglo American y Codelco queda en riesgo ante posible sanción a minera Los Bronces",
+     "medio": "- CIPER Chile",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOGZRU3k1c08zOVJ0N24yMUJzMFAxUWtEM0NhZHRDTmJ3RURkZEJQNVFXSkFvSmNFVW1jUW5DMjhLSW1RMGh2TFdhdElieVozWWpoenV4NFhQeGtyRXl3S00wZ2dnWnRNMHhGVmxPUWhGQVZ6TlpGeHhBZGxqdmhvQmtLenpud05DLXAxZTBHMnBmeFhJM2pjMGhUb2RlUFc2OGVWUENfazRnT0Y5bUNEMG5jTHVXNjVHTUxiSF9XN2NMZXNWbXF6VFJLYy1KNnJpbEE1eE9JTDY1bkNoMlVBc3QwN1EyU0E0SlZFSg?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "El capital en la era del Antropoceno. Una llamada a liberar la imaginación para cambiar el sistema",
+    "revista": "AIBR: Revista de Antropología Iberoamericana (2024)",
+    "url": "../publicaciones.html#pub-40-el-capital-en-la-era-del-antropoceno-una",
+    "externo": "https://doi.org/10.46661/rec.10326"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-26T0905",
    "generado": "2026-12-26T12:05:21.715702+00:00",
    "novedades": 0,
