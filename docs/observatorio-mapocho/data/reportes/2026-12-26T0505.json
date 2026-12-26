@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-26T0505",
+ "generado": "2026-12-26T08:05:23.516766+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "extractivismo": 1
+ },
+ "items": [
+  {
+   "id": "3d2769a242e9",
+   "titulo": "Mapocho contaminado: la amenaza que podría permanecer incluso después de detener las descargas",
+   "medio": "24horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONjFoNGlSSl9pRFMwR2tXZDFad1pncWhSYmtXSDMyeVFCbUwxTmQxYzZaWHJ4a3R2Q1V6RGNIM1YzZDRiN0ROdWd6Y0xqVVkwNi1jWS1GU2Vsc2ExVnV3c3dSUFdLdHZMYWlzZklQTDJzaFVReHVxM3RnU0pFb0piVkk0WWFMZnliWXfSAY8BQVVfeXFMTW9nejFENmRwNTlGQ2ZhdlJPWFZORHRrSDhzQmF2X3M4OXo1MjJxcnhHcG5KNlRsbHljUVluTjJrdG0tWEUtOGhRV3Q4TUR0WVVEU2JsWEc2eTdidW9VUW1vdHE4SF9jbEtwMGJhTVUyZXBFYmZacU9QRnd3QWQyc3lmRXBxR05jY1ExWGtEd1E?oc=5",
+   "fecha": "2026-12-23T14:15:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-26T08:05:23.516766+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
