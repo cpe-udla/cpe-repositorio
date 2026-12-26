@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T08:05:23.516766+00:00",
+ "actualizado": "2026-12-26T09:05:33.108779+00:00",
  "items": [
   {
    "id": "e040878ae11c",
@@ -699,6 +699,19 @@
    "visto": "2026-12-24T21:00:30.610744+00:00"
   },
   {
+   "id": "18b699e4965f",
+   "titulo": "Anglo American: Cierran mina en Chile por contaminación al río Mapocho",
+   "medio": "Diario Las Américas",
+   "dominio": "diariolasamericas.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNczZjYng3ZjZwQmR5MU9RWmNUaXlvTzBKUnNCZVpqUmVfdWVFQUIyeko5bUlvd01SZVh5MTJ1MEFjSU5BNEk4TkV1cHhxXzRheHNreG56Mk0tUnlWZU9fSlEyWF9TeGdkZFBWR1huZUZwWnRZa2llNzQydkpQUEZ2Vl9XZjFVWklCMjZUQms3NDBkWkJ1X1R5ZDBRTUk2aXhlMGZraUJwR2ZJcFBQVHRhU2hJcGYwekJtUjhsWtIBwgFBVV95cUxNeEQ2THpWUzJJb3I4RnNISVVRZElnU0xMMVhvUGMxNjk0WWRsZm5uT2o0NmxSclZaQmRvUm5WdlhYaVZxYnpMUUlQVXFxMkYyamh0dktiMVV4VzRBNW14YXlvZW0ydGlGRmlLTElWeGhEOHU2SUF1NDRwbV83UUFYeFh5WC1oSjlGUFBVZ2FEWUp1OTNaNjJkeFZuNWRTS3ZuWGRHdlB5bTk3OGJWWkdxaGpmU3dNUXAwaVJYZVBnRE9vQQ?oc=5",
+   "fecha": "2026-12-24T20:06:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-26T09:05:33.108779+00:00"
+  },
+  {
    "id": "fcdce7f8e414",
    "titulo": "Mapa interactivo muestra como se dispersa el manganeso en el río Mapocho por derrame de Los Bronces",
    "medio": "elciudadano.com",
@@ -1188,6 +1201,17 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T16:39:20.814939+00:00"
+  },
+  {
+   "id": "d7a7343cefb4",
+   "titulo": "El nuevo e inquietante vaticinio de Latife Soto tras “predecir” la contaminación del río Mapocho: “Lo vamos a pagar todos...”",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZjNlaS1iTzNITXFidks4OUNYYm5yTmhVUTlqQ21Eell1YzJLREVGS1pjeEJEUy1ta3htcDFXaXBTbkVZaGE0aFR5cjZJa3RpeTRoN21Makg1bmJzYWNGeDkzVUp3UDMxOUhnbWNwMWZqZEI5cjV2d0E3c21GWEp2YTlhY0hBMkt1WnhMZUROcVJBTUwtTXVwU1huNUZ3Zk1YMi1ESHBSanhoQ0p1REswcUZqMG1NYnZUSk1oZG9GNHRsTERoNkp0Znh5QUo1SV9rc3V3b3dOQkFERWptQkY1T1V5QlMxNE500gH8AUFVX3lxTE1sZkNvTFhYZHZ3ai1EQUNaVWdsVlliUnZva3g5T0s5RGRqWXJ3WDRiZndaLUhQVzREV2VseDNMYXUweEZHUV9MYzZHamoteWUzSnJKekZNNVJ5ZDhPYWN6Y1lTZVZlMXNnZHdLTi1KazRVU2VHdmVaWXBjMmZnWnN0T3VWWDB5OWNjWHR6ekZJVkg5VFpPQ3JTOE13anZpS05VVzhEYVBIa1Y0STR2ZW42bXczTHQxemVXZEdyWHhNSVpnMUpRb0pVd3hjbFBBM3kxS2dZUDV4ZTBBZVVJbUlCc1ZDc0hIeG5udEg0YVVzdmQ1cEdzRnJodUZzQg?oc=5",
+   "fecha": "2026-12-24T15:41:32+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-26T09:05:33.108779+00:00"
   },
   {
    "id": "819cd1c1ada5",
@@ -6050,6 +6074,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "5e37d9acd0db",
+   "titulo": "Bochorno del Gobierno: ministros enmudecen ante pregunta por derrames de Anglo American al Mapocho",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd3pIdTlJNW1iRUpGS05OaDhnaDUzbExkS0FQNXFXSXo0WW5KN2NSMFBwajE4b0phamhWN1MtZ3J5d0xtb1lHTzlBRlZRTHlIN01tYVlyYjRHcC12cWdGQlI2VVdyZy1LZWZIN1BiVkl5OTN4bTRJUElNOXdMSEo1dWFqZGhVSExpS1ktd3NUSHVhUXljSXVCVnhPbmhNTlZiU0lGNnI2LTlIMHkxQ3pCdjhpVGtQR01yTnNiMzVvYUFCcXJLMEpSTXduT0NLbVdwZF9KM2NxYmN1TVVTN2RfWVc0dUI?oc=5",
+   "fecha": "2026-12-21T11:54:14+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T09:05:33.108779+00:00"
   },
   {
    "id": "6beffc36a2e3",
