@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-26T0905",
+   "generado": "2026-12-26T12:05:21.715702+00:00",
+   "novedades": 0,
+   "slides": [
+    "historias/2026-12-26T0905/slide-1.jpg",
+    "historias/2026-12-26T0905/slide-2.jpg",
+    "historias/2026-12-26T0905/slide-3.jpg",
+    "historias/2026-12-26T0905/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Gobierno asegura que no hay derrames nuevos en el río Mapocho y que pedirá extender paralización de Los Bronces",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV3Z2SDg5bzBBak1GQjdEYUZpSVoxX3RobGl2TXdESVlkMHdPcEJHSFBzaXpRX3RudjR2ZXJEX21BZzJTcDVQbFJ2bWxVQ09oVWJLVWpybEk3YWV6R3htNHNSUXdzZ2N1emJ5N0ZIWHlwdjRYZ0ZPa1o1bFl5Z3p6ZUEtQTBZZEQ4VHUyWkV0UnZRemozMS1CQ0psdDkxMEVuRi1GVE1PWTFCSnJvczVLRkZkUnVhTjJheFVUSm5YMzZiVVE1TGxyTFdqNlMzbTdRUVlBSi0wV3RaQ0Z0Ny1CdjZiYkZvNDE4U1Jn0gGMAkFVX3lxTE5aekdYLVcwR1d1MHlhSzdROTJPZ19tdUk4SkY3SmNyZjdSdXlSNTkxdVNFM1NDemR3dGRncFp6eXZtSS0zMC1oSHk3dERDR1RCb1hPYTJVS0M2azYxNWZpcW96d0gxeUZYdzBWdVp0YVBodkd5QzN6bWRuenRDUHJrcTZnY0RMZDRZbDNzUTVUbEZidWotc3BueXZzX3ZoOS00ZEZXNmlTbUlsTzdhVkJ2VGlxWXg0NU5kS3RCcVg4dmhQVzVsQWVudVY5Z3ZWMmhnUkhjMFN6dlMwTDdNaGlSRkJld21OcmwtZVVLVHhqU2U1Y1dlNVJMTGpUWFdrNUpDa3p1TXZDY09McmI?oc=5"
+    },
+    {
+     "titulo": "Gobernador Claudio Orrego advierte riesgo de catástrofe por tranque Pérez-Caldera de mina Los Bronces. Acusó que el Gobierno lo excluyó de temas relevantes",
+     "medio": "https://tropicalisima.cl/",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOVnlWaC1mZHRfdTFDU1F4T0hhTFdSTTFCYUdNU1JLcGEzYlo2R25JdDJhdXNiUElxclZaeDYwX0dmakxzOGxvSDFPVnFBUjVoTzBTUXNYRTY2NjB0MlYyZEIyblRtZW1jNGlxNHd6YURTZUJVNHkxQWotWXl6bFNaV0pGSndHNFh3N0Y3Zlg3ZDVJWDExVi1NQWhFWm1aSXpJcmlvS3BqVWxBRHJseFN0Q19BWklBcDgtWl9nOGZaQzJvRktkclJQY2d6bW9Ca0pkejZYQ3VzZi1YeDYtVVIzRXZUQ1BpbmRZd09DbVdIZ3ZoWmxHX0Jibk92alFXeW8wWHdqLXRBN0hMU1U3YjBtQmZXaGpqWXBVUlNn?oc=5"
+    },
+    {
+     "titulo": "Guerra del Agua en Los Bronces: Anglo American y el río Mapocho",
+     "medio": "Urgente24",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVJvSW45d2tNQ29ZZmotYzhMTndWZlhCSmtkbkpneWNDQTdqckZKUG4tRXJEMnVMVlB5Z210VUFTeXBxWUNTS210NkxZY3Y4WGdBR0NZQmFiRzM2UUpfM2VKQVpCR1pkRXlOaXBpbk1TX3Fzak1qZ0M4SXdDd3JJWm1hR2RtWkVKNkVrS1Rtanc4R191Yjh4Ykw1eXFkMmFMSzdN0gGoAUFVX3lxTE5TME1tbEtpMklqRnFrUjZJYkRhZGRGWXVxd0pyWHlHTk5hVTk2NG5ZemlBR2xrd0FhNTl0N01RNEp2eXVJMU96cWo5TXNUbGdyNm1tV1lRMU8tZlFfUjdzLTlFNERIS0NMdW5YaFlZblRGdDl3X3pBbEZxQmdsUDlNZkpySEtjYWQ1Mnhid29JT1ZHNnJoTkhaMUFOR1NTUDc5LW9XWi1uZQ?oc=5"
+    },
+    {
+     "titulo": "La contaminación del río Mapocho enciende la indignación en Chile",
+     "medio": "EL PAÍS",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEJMeEtKTHBEeWdvQ0pXMk5UTVVKbUVnX1BXX25nakVKU2NlWUJXbHRMUFNJd3diZmpiUVU0eUh4T3M1ZFh0UFZGUDh2TUM2LUZoNWNrY0dSRy05Sm5IZnJLajVXcHIzMnp4U3BXS3RleHdBNk5IcFlRUU1nVnExSVpEUXo4dVNUVjFhTkNVbUZRMUJSVUpUN24zc0RDMUlnb3VaTjB5bk1xUdIBvgFBVV95cUxQdEFkc1FxOXdPQ1dKZGVqb0ZucVlJVXpjcXJVemZxakVodFBNcnVXazRXTVV4QXRNZXl5bDRfdHA4WHNQT1E3NnQ3N2MyV3hiM3BNcnFXbVgwc1FtbGJVZXg2aEFQZmFaT0xwVlNCT1hLeTg2b3UwTlc3V2FEQk9WM1RKcW5YalJ0SzNoSl9zNVV2bTVLanhrSTBxa1VGcUtGZmlBanBKdWJ3Y21TR3lBYnFKSk5HR0p3RVN5c1Z3?oc=5"
+    },
+    {
+     "titulo": "Crisis del Mapocho: Los riesgos que enfrenta nuestra salud y acciones para prevenirlas",
+     "medio": "AdPrensa",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUtWaTVjdk93NUdwanc1NnNFYzZmeWFnYnotWGkzZEdSbGJKQVM5aDdQTS1LU0hqY0dwaFFnYmhXUUlmQ3V3RDYxWXhxVGpkcU0zYXRWUGl1Q18zSUd4bGIxdkgzdkVCNHlCLVZHZ2pjemtxOUNPNmhfSHBXczBKa2NQejkwdTJxWDFFU1FzNTBZMUdqRnNOSG9HQ0F0UjhsVUZad1hEYTdBUQ?oc=5"
+    },
+    {
+     "titulo": "“Tenemos la certeza de que esta agua es segura para el riego”: Gobierno anuncia apertura de las 19 bocatomas del río Mapocho",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQzl0LUlHM3I2LXBfV25vbk1mQ05OdWhXbXh0YzcweU5xR1Y4U1Z3T1ltRW5lM0s3MDNnZERmQ3ByUU9GYU4zSTdwZ3ptYmlDaHR0eVhtUlVlR0VoOGN4elg3bWNqdkhZZ0M4eEtnWDJLM2ZPWDR5eVQ0bERBaWxHMzNSc2dYc01USUVxYWxaRlEzdVM2MmhaZU13bzBsaWRyQ1dPUlYyYnZKZGMwYlhYQWxRSXF1ZE51SUY2VDdhdzNEVDZZd0dTUEF5RXJQUzY4M0Z5YmFobGRZZlUwaEs1R05KWThENGRIRWdibllRdDRIUGvSAZQCQVVfeXFMUHZ0SnZsekdGdEVCb2pfd250SnpoSEdFMzlxUTE4X3AxMjBOZ0VqQmJSVVphU0pqRldnUlRpX0x6ZnFYenFfMk9jLTVKTXNTWlZ3YmxpQnFpR1JVcHdIdEJDSlVBQ0dQdlVReDhPY0IzNjY3NFFNSnZjMnBUNXkwVURoNEF2MkR0Y2RqdC12V0lSY2pWVjFwQjgwck1LeUMzc2hQS19jVzVmX0xZdGRUdUNkQnBwMUlMZnN3LXhoV01Wd3RXbmxubE40SXB6aXpuX1lZT3NWdFlfU3J0OEp0dXFBZUZfMmxUZWV2TmxjMlFzVFNJOXgwMDRyMFVFbkpCX1ZtQlR6Wl9oN1FjZm91UUNrSzky?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Green (ing) extractivisms: Chile's mining evolution and adaptation to the global energy transition",
+    "revista": "The Extractive Industries and Society (2025)",
+    "url": "../publicaciones.html#pub-25-green-ing-extractivisms-chile-s-mining-e",
+    "externo": "https://doi.org/10.1016/j.exis.2025.101618"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-26T0605",
    "generado": "2026-12-26T09:05:33.108779+00:00",
    "novedades": 0,
