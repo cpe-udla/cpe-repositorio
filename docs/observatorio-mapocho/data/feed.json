@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T00:05:32.610140+00:00",
+ "actualizado": "2026-12-26T01:05:21.401482+00:00",
  "items": [
   {
    "id": "fcf9e01428d9",
@@ -347,6 +347,20 @@
     "politicas"
    ],
    "visto": "2026-12-25T12:05:27.993038+00:00"
+  },
+  {
+   "id": "3c59f2789162",
+   "titulo": "Gobierno del Presidente Kast cierra mina Los Bronces de Anglo American",
+   "medio": "Araucanía Diario",
+   "dominio": "araucaniadiario.cl",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYVA0eWdCU2tqLWdjOW1DRmdSWHl6LUdMZFlVemhIcGdOX3Q2Q1pwWU54M3lFWVg4QklLZEV1T2ZhaV9pNmFFU1FfYUxaV2JSb3RuOFdhWi1YUEtlcWdEbEtSNU9qbDY1SE0tWUxxbzZaZXBhZ21ETkw3a29sUk4wZVpSNHdpbE54el84eEU2NkttX0ctdkRsSUY2b2Z4NjRPN1h6ZDdkOEVIQndVUUZzR1Rva9IBqwFBVV95cUxOTTFFRmd6VGJwNTRiZjlWRm4yVm9KNzZMMHFTT1hYOUpkM19CeDNrZUdHamNsS2Q1X21QMENDclJldDllR0c5aXFfUHhFdURyYm9kQzhOMjJaSXZfMHh5NVlVUFROWmtLMjNGYUpqRDNDWUN4WUR4cE11QWxxRU5YQ25rM0xjWDZfQThaVENhd3dPdl9UYkJ0UG03SURSWkNsY3h0Q0c1YjhMS0k?oc=5",
+   "fecha": "2026-12-25T11:24:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T01:05:21.401482+00:00"
   },
   {
    "id": "2f8ce40fbee6",
@@ -2155,6 +2169,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "29ed5aee3f97",
+   "titulo": "Veterinario de El Monte detalla especies afectadas por contaminación del Mapocho: \"Estaban muertos\"",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQX3BIU1BianZTLXVLeHkzajRhaWt0bEJrRTZCWExma2l1VksxX2loaTRCQVozUXNMcmotYVZGU3R1cnlUZXBIcVEwSWR5d0lPVVRLMW11eDZBR1g3M3QxTWtJbk1ndW1pZDBGR0JyUHZwZzBKTHJVVUpwOHpkTWlrVVJtMVpNRUVfRGNnZ2duMS14bzVkRXhJSzh3NE10X2wwTUN1QTFwMU1GREJoeTBFWG1GNkNneWRZcGNoSkktOEw0aENsWEkxRVU3clZ1MXFsQkhpdE5OaHl2YmliSFU2SVBaZExJV0djVmFBM3d4MjU3Q0taWEpPQnRreFRsblFPXzFDUkZR?oc=5",
+   "fecha": "2026-12-23T19:02:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-26T01:05:21.401482+00:00"
   },
   {
    "id": "da81fd823d9d",
