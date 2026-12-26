@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T13:05:52.366690+00:00",
+ "actualizado": "2026-12-26T14:05:35.637583+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -2526,11 +2526,23 @@
    "original": "https://www.t13.cl/noticia/politica/gobierno-se-reune-naciones-unidas-para-coordinar-asistencia-tecnica-mapocho-24-12-2026",
    "revisado": "2026-12-26T13:05:52.366690+00:00"
   },
+  "a2193a2a2eac": {
+   "copias": 1,
+   "huella": "ed5fdb11aa9ceac323c7c94c4ab251bcab98085ff5b6c97a7242496c60047588",
+   "original": "https://www.latercera.com/nacional/noticia/minsal-autoriza-reanudar-venta-de-lechugas-tras-contaminacion-del-rio-mapocho-y-mantiene-restriccion-en-un-predio/",
+   "revisado": "2026-12-26T14:05:35.637583+00:00"
+  },
   "a27341258ad1": {
    "error": "ValueError",
    "fallos": 2,
    "original": "https://www.soychile.cl/valparaiso/sociedad/2026/12/25/977423/los-bronces-rio-mapocho-maipo.html",
    "revisado": "2026-12-26T04:05:36.720080+00:00"
+  },
+  "a36052b0f620": {
+   "copias": 1,
+   "huella": "369be2aff7dd4fb555eff9442df510e15d0e9a3ab607b9479f2d15196e017f4f",
+   "original": "https://radio.uchile.cl/2026/12/26/no-vamos-a-hipotecar-nuestra-autoridad-mas-anuncia-fin-de-restriccion-a-lechugas-y-refuerza-fiscalizacion-sobre-los-bronces/",
+   "revisado": "2026-12-26T14:05:35.637583+00:00"
   },
   "a3c05fe693f8": {
    "cambios": [
@@ -2674,6 +2686,12 @@
    "huella": "de977a868a59401fd1df874f83b0dcb3e5c690ac35bbdb269523ba010ccbedd8",
    "original": "https://www.pudahuel.cl/noticias/2026/12/se-puede-consumir-verduras-y-agua-de-la-llave-los-riesgos-del-manganeso-en-la-salud-tras-crisis-en-el-mapocho/",
    "revisado": "2026-12-25T23:05:35.980969+00:00"
+  },
+  "ad673f4f941b": {
+   "copias": 1,
+   "huella": "591685d086d0ccefcca79f806ea7a4feef93e92f1c970ede8c964c13617e97bb",
+   "original": "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho/",
+   "revisado": "2026-12-26T14:05:35.637583+00:00"
   },
   "adaabbff6ec7": {
    "copias": 1,
@@ -2905,6 +2923,12 @@
    "original": "https://electromineria.cl/anglo-american-detiene-descargas-estero-san-francisco/",
    "revisado": "2026-12-25T23:05:35.980969+00:00"
   },
+  "bb1e8b6e9bbf": {
+   "copias": 1,
+   "huella": "a970247f773b908829d042360d610bc384717a5040ecf3a6f6070dd3c04ca771",
+   "original": "https://puranoticia.pnt.cl/nacional/segundo-tribunal-ambiental-inspecciona-mina-los-bronces-por-descargas-a",
+   "revisado": "2026-12-26T14:05:35.637583+00:00"
+  },
   "bb60a85e134c": {
    "copias": 1,
    "huella": "f6e512edfd6c25901d05e79bb87215336a49c4649b20adb3f5f98b124bd76019",
@@ -2988,6 +3012,12 @@
    "huella": "e1a8039b253979e4f89572e834538489240ad372196965d03d197d8b17527c1c",
    "original": "https://www.cnnchile.com/pais/los-bronces-sma-formula-tres-cargos-contra-anglo-american-por-descargas-al-estero-san-francisco-que-habrian-provocado-dano-ambiental/",
    "revisado": "2026-12-26T00:05:45.300681+00:00"
+  },
+  "c03e241c7bf1": {
+   "copias": 1,
+   "huella": "8888ad5333d720a38df8f5d45dad979f7702aa9a0dbd4710367dfb9cd345d7f3",
+   "original": "https://chilecultura.gob.cl/en/activities/35557/festicrin-cerro-navia-festival-de-musica-para-la-infancia-jornada-4-parque/",
+   "revisado": "2026-12-26T14:05:35.637583+00:00"
   },
   "c06b59c492f1": {
    "copias": 1,
@@ -3572,6 +3602,12 @@
    "original": "https://www.latercera.com/pulso/noticia/mas-le-dijo-al-ceo-de-anglo-american-que-se-perdio-la-confianza-en-la-compania-y-habla-de-un-primer-acuerdo-de-reparacion-para-los-agricultores/",
    "revisado": "2026-12-26T09:05:46.560268+00:00"
   },
+  "e81e561ecf1a": {
+   "copias": 1,
+   "huella": "85682a4835015a35b4e96192eb4503e94f135b1ec1602be243f03150e7f1a2d9",
+   "original": "https://www.t13.cl/noticia/ex-ante/nacional/los-bronces-las-advertencias-del-permiso-ambiental-2007-complican-anglo-america-21-12-2026",
+   "revisado": "2026-12-26T14:05:35.637583+00:00"
+  },
   "e84d301e4968": {
    "copias": 1,
    "huella": "52998faf6dbe7467a18985e0e7746b39776a3e26de4b96c6b3715c85e64a85c8",
@@ -3589,6 +3625,12 @@
    "huella": "216ff48506d34c20580f0a1293dd2392c67d91a70fb9599262893943b4bec80a",
    "original": "https://www.dw.com/es/chile-cierra-la-mina-los-bronces-hasta-que-cumpla-medidas-de-seguridad/a-80290111",
    "revisado": "2026-12-25T22:05:39.307806+00:00"
+  },
+  "e971e5795b60": {
+   "copias": 1,
+   "huella": "b5cf4b41cbd039f2d862cad9c99e44e0f5a6773ba772130a88d7a2a19dac5fa6",
+   "original": "https://www.adnradio.cl/2026/12/26/gobierno-explica-reapertura-de-bocatomas-del-mapocho-afirma-que-niveles-de-metales-regresaron-a-rangos-historicos/",
+   "revisado": "2026-12-26T14:05:35.637583+00:00"
   },
   "e984dcc2363f": {
    "error": "URLError",
@@ -3718,6 +3760,12 @@
    "original": "https://www.latercera.com/pulso/noticia/anglo-american-descarta-riesgo-de-rebalse-en-tranques-de-relaves-de-los-bronces-y-otras-dos-instalaciones/",
    "revisado": "2026-12-25T23:04:05.650919+00:00"
   },
+  "f2330efecbad": {
+   "error": "ValueError",
+   "fallos": 1,
+   "original": "https://www.ciperchile.cl/2026/12/26/acuerdo-por-us-5-mil-millones-entre-anglo-american-y-codelco-queda-en-riesgo-ante-posible-sancion-a-minera-los-bronces/",
+   "revisado": "2026-12-26T14:05:35.637583+00:00"
+  },
   "f25a65b668e8": {
    "copias": 1,
    "huella": "aa68c2a0f8a8e8c3ecfecf9436c1674bcb49858e1027cfd0a54aabd406799631",
@@ -3801,6 +3849,12 @@
    "huella": "454b64e088bcf2544eb2a05ded341fdd3adf9f804f676657ebf48eb290d6867d",
    "original": "https://radio.uchile.cl/2026/12/26/gobierno-reabre-bocatomas-del-mapocho-pero-mantiene-restriccion-de-venta-de-lechugas/",
    "revisado": "2026-12-26T13:05:52.366690+00:00"
+  },
+  "f9234ee5b507": {
+   "copias": 1,
+   "huella": "ec760f165435cf6e3f86c1d286f4326711508af48992c7d6246c7d4c1a66b0fc",
+   "original": "https://www.adnradio.cl/2026/12/24/ministro-mas-descarta-derrame-en-tranque-perez-caldera-y-califica-de-ilegal-su-uso-por-parte-de-anglo-american/",
+   "revisado": "2026-12-26T14:05:35.637583+00:00"
   },
   "f926f1ef816b": {
    "copias": 1,

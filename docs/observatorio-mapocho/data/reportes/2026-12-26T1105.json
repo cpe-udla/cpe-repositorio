@@ -1,0 +1,170 @@
+{
+ "id": "2026-12-26T1105",
+ "generado": "2026-12-26T14:05:23.197930+00:00",
+ "total": 9,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 8,
+  "Comunicado oficial": 1
+ },
+ "por_eje": {
+  "extractivismo": 7,
+  "politicas": 6,
+  "vulnerabilidad": 2
+ },
+ "items": [
+  {
+   "id": "a36052b0f620",
+   "titulo": "\"No vamos a hipotecar nuestra autoridad\": Mas anuncia fin de restricción a lechugas y refuerza fiscalización sobre Los Bronces",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTGoyWVVOSi0yaEZjRlJyMXZValgzY1RBTHN4SUJnWERQYk1aSk4wWk1weDJTMG1PaWJYU2Y0VXF5S2JIalhRZG93Yy1aX0NnNHRzak52ajlSdmM3c0RXeEJlUF9XZldoSlROMnRZUkxzb1B5VUkzcS1GNXJDVUU5a1VOZnZHMmhFeUVuWDRTdkdhUFJkMnl5YWxGV28zRmVSWVpTLVJ2ME41ZmlfMWxLMkdSV251eW4xZ19TeHNQS0FtZll3RDRvVVMwQ0RiMGdoWDAxWTlZbFB3WGZOYnY2ZS1Lamk2QUU2d0htRW13S2I?oc=5",
+   "fecha": "2026-12-26T13:41:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T14:05:23.197930+00:00"
+  },
+  {
+   "id": "f2330efecbad",
+   "titulo": "Acuerdo por US$ 5 mil millones entre Anglo American y Codelco queda en riesgo ante posible sanción a minera Los Bronces",
+   "medio": "- CIPER Chile",
+   "dominio": "ciperchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPOGZRU3k1c08zOVJ0N24yMUJzMFAxUWtEM0NhZHRDTmJ3RURkZEJQNVFXSkFvSmNFVW1jUW5DMjhLSW1RMGh2TFdhdElieVozWWpoenV4NFhQeGtyRXl3S00wZ2dnWnRNMHhGVmxPUWhGQVZ6TlpGeHhBZGxqdmhvQmtLenpud05DLXAxZTBHMnBmeFhJM2pjMGhUb2RlUFc2OGVWUENfazRnT0Y5bUNEMG5jTHVXNjVHTUxiSF9XN2NMZXNWbXF6VFJLYy1KNnJpbEE1eE9JTDY1bkNoMlVBc3QwN1EyU0E0SlZFSg?oc=5",
+   "fecha": "2026-12-26T13:29:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-26T14:05:23.197930+00:00"
+  },
+  {
+   "id": "a2193a2a2eac",
+   "titulo": "Minsal autoriza reanudar venta de lechugas tras contaminación del río Mapocho y mantiene restricción en un predio",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVDI1ejlyVHNWeGJKVmlBMTA4SnV0U1RCQ3FMYXc3Z2tqdVE2cDFLdGRKMUZMX1dYbDF6dGZSQmNEU1E3bWlYLU5BOGw2S1FaVGdCUDVYbjI3UGxYREZ4VGxEam9nVG0xMmUyb0NFQkZzN0ktWTJOWFZkMG0za0NtWUxzZmlOdnFraWFSWmtMNXdCd19zQVMxaVF1Ukw0c1BWVWYzWjFLOHREbHVBOGxBWTE4V0c1Tkp6UjlwN2lOQTFuemxVeHpIYTBaN1FFSWhwdTZlMEdqNy1oTkdqb08yOGJuMEZZQmsybmlfV2VR0gGPAkFVX3lxTE5EZEZoeWRIanNLbmlhTUtGcWpyYjBEenk1dkNWZG41VjloaEUwYlFCNUdwbTduZFZxZXRFZUJockRqeTBIVFZQSkh1RFF5dEt4aTNYTzhNMVNIR254MkxMMG1CRHdleXdBc0x6M3VoM1p0RlVVeW9nUDNXeWppS01sNi03Yzl3bjREcmNiT2hZby03bUNPY0N2N0JGbzdEVlpETXB3dm9nT1lFRmh1czU4aXRhTjhRZDN2TElGTnVLZkI3YVkzc1hkcF9pRlloZ0NzNERlY1NnMHpnaTR2ZVhEM1JfY2w4R2lBWHpGRlNRV0pTTmVZSm94MGJWMk1VeUI2bEg5OTRBajNUcDdEaEU?oc=5",
+   "fecha": "2026-12-26T13:29:13+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-26T14:05:23.197930+00:00"
+  },
+  {
+   "id": "e971e5795b60",
+   "titulo": "Gobierno explica reapertura de bocatomas del Mapocho: afirma que niveles de metales regresaron a rangos históricos",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNeVhENEV4VzVPazlFRHB4SG5URFFpVV9ITFlhLTVzRElDd21WcW5Dak85YjFiRjc2dVBVSGRBSXg1RGY0d2I0NDBLakVIMkFjeS1MNFQ2UFVhc3BYdlNEdDlKeVFMUmE2WHRqV3o3eGx2UkwxREJqNXVIRWVodHl2c0NLa2NTU1NjdUMtYWlTQWRWTWxPdHBKNEtZSGRHYjd3T2NQTFFIVi1qTzBuYmVId005YnBGMmRkQUJQdXNJOEQ5dzM5Rm1KWVRaaW54c3RLYmcyWjVvUUNiYV9LRjhpdEFzONIB9wFBVV95cUxQVWZvSkhCNUVHZC0wWjRRWGNGMEFrbFMzVGFpOEc5QUxORnp4cHN5U0szZHF6aFd4VXhITGlIaXFQS2llTVdwRmhSRjJrSE1mWE9sM2pQVkFhMGJObkFWTllrWEJIdm1jTG9UWVE3cms0UE1PSk5yQmtnVzF0R3FlbTNUQjZ3b2JSQkxJUWxUNmEzVkhidk5IUF91NzROSmZqb3JjYko1cWFybm5fTkRiRldjV1dWdVJRTlB3ZUV3al9WRjJpMzZZbGhHYmZONExHOHNyMGFiMnRVWG55a2JNZGF2eHFRaWN1SXdiTWROTncxQm9abHdR?oc=5",
+   "fecha": "2026-12-26T13:29:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T14:05:23.197930+00:00"
+  },
+  {
+   "id": "ad673f4f941b",
+   "titulo": "Gobierno informa disminución de manganeso en río Mapocho: \"Anglo American va a tener que reparar todos los daños que ha hecho\"",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMWV5Nlp1eFhfSU5wRkgzWlloZnJrN3NFNURYOURvb2tqSXVXNnN5M3c2SVhJZXlTQW9vbUtHWEw3UHQ1TjJLcEZVSUF0dVVVXzdPcnVBdVdrQWJUcGwzaUxXUGRiNnEwUmV2Vncwc0NpTkJnaEw4RGFGbHRNZ01USVZfcDJzdTJ6TE1qenNpaWgzT1Njc3lfY09GcVZHdW9heHpyakZ5dEFXd3J2OTZ3NFdBVU9wX3RDdEZ3Tmowai0ybDUzcjZYRFMxS0tOcUJOQmNyZTg3OVBTU0g2akViejh1Vmp0S0RTaWw5NnI0alJOZw?oc=5",
+   "fecha": "2026-12-26T13:11:46+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T14:05:23.197930+00:00"
+  },
+  {
+   "id": "c03e241c7bf1",
+   "titulo": "FESTICRIN Cerro Navia Festival de Música para la Infancia / Jornada 4 / Parque Mapocho Río",
+   "medio": "chilecultura.gob.cl",
+   "dominio": "chilecultura.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS0lmdW01SmxpdGFTdWo4QmdRQjA3eFFuRmtmQ3dJc3lRN3RMM0NjbHNTS1hBTXpTWTI3d25sdGdXXzRhckRla2lTc3ZBd3FXQ0FIaXZFcHc0c3Rabzl3Wk1kLUxxajNUYWt1Uk1jbDNaSTIxN0Y3bDF3cW1velV3QlctcW1QVC0xNEtxQl9HdlhTOG4zS1VxeUFJekFKRlUxS1VhWXpZb1NtWExmTlNoalFtRHkwVW5DT1pQQ2JkSzM?oc=5",
+   "fecha": "2026-12-26T10:49:31+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-26T14:05:23.197930+00:00"
+  },
+  {
+   "id": "f9234ee5b507",
+   "titulo": "Ministro Mas descarta derrame en tranque Pérez Caldera y califica de “ilegal” su uso por parte de Anglo American",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSmpPMlhDeGp3S0JVYTU5al83amYzN3RoN0dubTV3bUpEWWxQWnZaaXBQYWtiN3EzYWRRVUYwNzl6d1hpM2YwVDNZQ3JKY3ZpZGUwYVZIUzVjUzNVeUsxRnFqTkxtX3kydWdqWDBWWlFXenA0MEJzMlRXcVltdlVXeWJkc1d1amVMVDc2b3FVWXB2Tzg2RmZyWUxWZWVHUGIxZFpPdFQ1a0k3UndveVF6dGxqOGpyOG80N3VWQnk2ZkpsaHFZX0Q2MmJnNUhkYVBBSVV3UXdWVURTRzZHSU5J0gHzAUFVX3lxTE1sdEk5NEw0X1dmN242S1FGLWtKWjUyWVlMYWlfTnRYOWNNWTRwWU94bklyOTNxbGEzVUt1dEpJNzhUVWdSM3l4dDVaRFZlaG9SMXg1Yk8yOVNkMkR4WjJ2bGlGTG5MZmFtT1N1blh5WE11N08xeVZhOEdJbkxEaE5yZVIyZ0gtemgtWTJORG9GajBiMVM0b1pIWDhlblM5TElCcXliUlo5YTk3ODhjV2FsMUtQck5lRFIydVI4bTZBUE9WX1E4UXRnSEZ3ZmgxeVNkcGZLUW84UW5fRFhqWG1OQWVHeWk4WXVob1ltNFhVVC1Zcw?oc=5",
+   "fecha": "2026-12-24T16:39:36+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T14:05:23.197930+00:00"
+  },
+  {
+   "id": "bb1e8b6e9bbf",
+   "titulo": "Segundo Tribunal Ambiental inspecciona mina Los Bronces por descargas a estero",
+   "medio": "Puranoticia",
+   "dominio": "puranoticia.pnt.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQUs3LWVqdzBpOXNMbHp2YXBremRvdEN6UFFzQUhlWHhNOXZGY2ltejU4aHRfSWxqdEFQSDV4NDhqa09lb0c0d1c2bmtrYXF3Yk9jSmZ1TjdCcWljZk5acVdQYkZhQWhfQ00yUE9vMlY3d0syMVY0SWxjT0pHMFpwdkg5dG00WUdyY05tUVJ3b1A0bTQ1RFhwYzNoX3J2SUtiWWdWLUgxNkplWGc?oc=5",
+   "fecha": "2026-12-24T11:44:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T14:05:23.197930+00:00"
+  },
+  {
+   "id": "e81e561ecf1a",
+   "titulo": "Los Bronces: Las advertencias del permiso ambiental de 2007 que complican a Anglo American",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcF8tT2h4TkNrSzRLMmRVZzAwaWJaSUlfSmx1Y2RhcUI2dHM3ZFhSRjJNRVVRRkNsTkhxQTY3c2poQmZDUV9pUUxFMnNwOUdBY1ZvbW0tYmhiZFRKdHFQTGhSdUczb3FxREFDNkh4S3hlb0dseHNTakFGZkVtajlBZGVjei1MQnJlRXA0cHZwVTItOW1DMDB3U2l1aFFRQ1Zfa3drWmI2RVJoSmRLMlhtbW50QjBwMVlrU0llejB1SzVWMEFUZ1ZYVmpjSzQ4aXM?oc=5",
+   "fecha": "2026-12-21T19:27:38+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-26T14:05:23.197930+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
