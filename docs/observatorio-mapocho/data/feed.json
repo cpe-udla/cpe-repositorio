@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T03:10:56.599524+00:00",
+ "actualizado": "2026-12-26T04:05:24.813753+00:00",
  "items": [
   {
    "id": "a3c05fe693f8",
@@ -228,6 +228,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-25T18:05:24.530729+00:00"
+  },
+  {
+   "id": "78f8dd415b4a",
+   "titulo": "Estudio detecta altos niveles de manganeso y otros metales en el río Maipo tras derrames de Los Bronces",
+   "medio": "https://tropicalisima.cl/",
+   "dominio": "tropicalisima.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVktZVzA2VHpVeHVOZ2NTR0tKUmw4dm1CQ2tXZ2VVa0pjZ2lvRU1HQ1I0eXp6NEZyaThSR0p0SUtjbmZyaDBRMjlzSVBRcXZJNlIwRU94MVNteGFpb20tWmNNMHBSNlhRWGtIZ0ZsdWJ2dTIxS2FGTFZoM09yOWZTTlBKYU9XV1V4ZERyYWFwOC1NZnhGWl9udHpSXzNqSzFCMjVPSkRmd0Q3SkJzenlnUF9IcnNaQnJBTlVSUUJZcmg4TEFwaGg5cVI3ZGxkcHpXZHNrcjdBYw?oc=5",
+   "fecha": "2026-12-25T15:45:06+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-26T04:05:24.813753+00:00"
   },
   {
    "id": "c528658096a9",
@@ -1613,6 +1627,19 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T16:03:39.818195+00:00"
+  },
+  {
+   "id": "b230e3e85223",
+   "titulo": "CHILE: Emergencia ambiental en el Río Mapocho - Sitrep N°2",
+   "medio": "Naciones Unidas en Chile",
+   "dominio": "chile.un.org",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbmptOC1xMktqa2JxMmItOFFYVmZ0WEI4a1Bub1FKZTk0YU9mVW5SRE1ocUlvdkF5Wkx5eHJlc01hSHl0MlZhdmFUaFItZ19RUExNRVZNRWE1ZzlIWUdraGFkVVA4ZWU1ODhJdzVYa3ZkbHVRczRuaGZUNDdDcWJGdGdvb2JrLVhndkp0RmZiMTctRUJUUU5OVWFyU0s?oc=5",
+   "fecha": "2026-12-24T08:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-26T04:05:24.813753+00:00"
   },
   {
    "id": "a7793a68ebf9",

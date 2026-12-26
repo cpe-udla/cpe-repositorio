@@ -1,15 +1,11 @@
 {
- "ultima_verificacion": "2026-12-26T03:10:56.599524+00:00",
- "nuevos_en_esta_verificacion": 3,
- "detectados_ultima_hora": 3,
- "publicados_ultima_hora": 1,
- "total_items": 624,
+ "ultima_verificacion": "2026-12-26T04:05:24.813753+00:00",
+ "nuevos_en_esta_verificacion": 2,
+ "detectados_ultima_hora": 5,
+ "publicados_ultima_hora": 0,
+ "total_items": 626,
  "consultas": 25,
- "consultas_con_error": [
-  "Mapocho site:minsal.cl: HTTPError",
-  "Mapocho site:mop.gob.cl: HTTPError",
-  "\"Pérez Caldera\" Los Bronces: HTTPError"
- ],
- "cobertura": "parcial",
+ "consultas_con_error": [],
+ "cobertura": "completa",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
 }
