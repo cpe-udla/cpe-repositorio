@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T22:05:46.776552+00:00",
+ "actualizado": "2026-12-26T23:05:28.272965+00:00",
  "items": [
   {
    "id": "f3c69f4f83a0",
@@ -4412,6 +4412,19 @@
    ]
   },
   {
+   "id": "32365e820adc",
+   "titulo": "Chile: Greenpeace exige cerrar mina Los Bronces ante contaminación del río Mapocho",
+   "medio": "teleSUR",
+   "dominio": "telesurtv.net",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWJ5a1ZmemxpaUQyWU14dkFxTlRQNktxbDN0cC11b1ZwS1cxSWZnSlg4WlBHaHliTU5MaWc3ZWxjUjFZdFBKcWlNUnM3UXJLbE1HallXWVA2ZE1IQXZsdDVQUEU2Ni1XUmhXOURyaTFESHE3UmNfODNlMUowbkxMVmNrN0Vjd2kxUGZ4WUg1NEFSUjg?oc=5",
+   "fecha": "2026-12-22T19:27:03+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-26T23:05:28.272965+00:00"
+  },
+  {
    "id": "2fa241be9716",
    "titulo": "Gobierno se presenta ante el Senado por descargas en Los Bronces y advierte nuevas exigencias a Anglo American",
    "medio": "La Tercera",
@@ -5824,6 +5837,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "8db8eb9bf8e2",
+   "titulo": "Chile busca contener la emergencia medioambiental tras históricos derrames de una mina en el río Mapocho",
+   "medio": "CNN en Español",
+   "dominio": "cnnespanol.cnn.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWXpsZk9RX1dUTFVaTENTTWltb0VRbnpHWFZ5LTVERzRYZ1R1b0VYWXVqbmFPQmQwUjVrdGFWbVhoT2tvbHZWekpEeEk2UnRJbDdvckJMQW1xQ0ZES3pvdGk0bTRDblROeFpvNF9RVUVSRURNYlo5QnE0eXhkRUdxSDlPb2ltY3RaM211ZzRJMS1MSHU2T25N?oc=5",
+   "fecha": "2026-12-21T21:28:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-26T23:05:28.272965+00:00"
+  },
+  {
    "id": "05db70a494ce",
    "titulo": "Chile declaró alerta sanitaria por la contaminación del río Mapocho y Kast exigió sanciones a Anglo American",
    "medio": "La Voz del Interior",
@@ -6424,6 +6450,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "8f15437d402f",
+   "titulo": "Las alertas que antecedieron al tercer derrame de Los Bronces y la arremetida de los alcaldes oficialistas",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT3hEWlRNZ1VzRU5oay1waGlZTnYtTDloM2Y2VjZNdV9hOHFsRUNiSV93U3l3cG9IaUpNV0w0Mnh5SFlKdGV0d3B0VTJ3eWFtNkNYMzBUNnpSVElwdmNQZmhhWU1SdHFLVmVnLWJ1RmRTRlpJTDFZSEgyLVdpNTVKRGEzSmFQUHV5cFJnSUJ1XzdydnFBc21nWTZHUFlnWlh3dlNUSTFiai1Pci1lWkRic1lZOEdUZTJUWk9iOEZNQ0F1VElQZ1FOSnZ5N2ZvWUFGZlZFOWw4NFBxNlpvRGRHclRwWnDSAYYCQVVfeXFMTy1qaGRhc3R1ejBSN3V6WER3ZjVidGVzNTE2MFVubTMxZ2ZRRWd2bWcxM0locU5lMXZ2TDJWOFlSeU5XeVBJR25oekYwaWxaZGtMN3ExeDZRSWZCOW4wQnZKQTlvc3AwR24zeGdRWU9IVzJ1Qk1HWUNqelZwMW1uZmV4TVEwdVJHOWRHVHpjVEVGX1RBMWg3ZkRlNl9UcHdIWFlyUVIwVm5yVjVuMnB3bmU4WllJbU45czBRLWRscHRQXzVOYlZ2b0NPem5Md3M2T0pPdkxONFU1ajBPanRubkcxYkFqSGttc2FEU1hvS0Zxcml1UTU1dFVOLWgtWm1EaXVPbGN0Zw?oc=5",
+   "fecha": "2026-12-21T16:31:33+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-26T23:05:28.272965+00:00"
   },
   {
    "id": "08014cb70dba",
