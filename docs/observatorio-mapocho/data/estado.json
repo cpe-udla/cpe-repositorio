@@ -1,11 +1,13 @@
 {
- "ultima_verificacion": "2026-12-26T10:05:25.185936+00:00",
- "nuevos_en_esta_verificacion": 2,
- "detectados_ultima_hora": 5,
+ "ultima_verificacion": "2026-12-26T10:19:58.907793+00:00",
+ "nuevos_en_esta_verificacion": 1,
+ "detectados_ultima_hora": 3,
  "publicados_ultima_hora": 0,
- "total_items": 639,
+ "total_items": 640,
  "consultas": 25,
- "consultas_con_error": [],
- "cobertura": "completa",
+ "consultas_con_error": [
+  "Mapocho contaminación: HTTPError"
+ ],
+ "cobertura": "parcial",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
 }
