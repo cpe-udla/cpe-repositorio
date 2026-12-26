@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-26T1805",
+   "generado": "2026-12-26T21:05:41.356326+00:00",
+   "novedades": 9,
+   "slides": [
+    "historias/2026-12-26T1805/slide-1.jpg",
+    "historias/2026-12-26T1805/slide-2.jpg",
+    "historias/2026-12-26T1805/slide-3.jpg",
+    "historias/2026-12-26T1805/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Del Plan de Búsqueda a la emergencia del Mapocho: las controversias que marcaron el 2026 en derechos humanos",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPelMzY1d5cGJCYnMyTVR0bzl1dGhYbUx6U1JydklsZEl5VEd3azh2VFNtZHE4d2RXTVR3bl9xX1lsRmsydmlrdVEzSTVkTGwzTllEOVByS1U2U3lRdHFFZXFfbnNHeGxSMjF1WHh1dlpOMVJyQ0l3VkhoV1Znck9ESldnV0JJZkJtV3h4UFY0dEFQSUJhTC1PY3N1NkhrOGktckExMVhZS0tTcFRFUHpjb0ZKTXhkZmE0WEVra29EWlZFc0NNZVF6VTlYM0dWNWprRjZGVk5SQlRyYTg?oc=5"
+    },
+    {
+     "titulo": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWDUzRnRvbU12UmNTWndzbjlTN0ZyVXM3aHB2cWJPU2cyYVpiQ1RpeFBjQTJCOWEwQmJDODJnSFBvSWllLXA0bmJoai1CREN1MmxOTGdtcl9BdjBHNVRsbFBkaUdqcjBuMzNtVlk2QXlIMjJMQXJZSFhaWll0LUwxdFR4dFgyU0J1OHp4MkRxTUZDcnFHbDRKYUo0MEhLR2ZlMDhaWGlsdFBQYl90Y21FdFU2M3NCNnVSTEVKNm4zTVgzT1pnTGFDOGp6TXc4UQ?oc=5"
+    },
+    {
+     "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUpYaDFkN3RIYjQwcG9vV1dnZ2Y4V1FYZXVuaFpUMExsNDlfV0pGVVBqc1BjaGlmOGhFU2Q5RHBTSXg2QVEySGhvQW8ycmh5cFJWVG93czRwYjNLWUZSSDRpbV96TTlRbkRya1ZsSUJrSVMza1NVUUliR3B0ZTNnTkoyVmgyQlduZVNJdXNOcGQ1cEZXLUxqVFVaQ2VjaXJBNGxBUU9jVmlxdktmUkNmWFpn?oc=5"
+    },
+    {
+     "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
+     "medio": "El Mostrador",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUXNVbXB4czR4RFRielY2T2xsdUtWandWam1oZDdvZU90c2lISzdTdmZvSHI2REk1WmxGX0ZyTDNSRjZCYUxpaVN1Z0Rhbk1tT3I0RWd2T1ZmeUVUQk9UTmpmcUtNYkVxaTNGZHVBajNoZXV1OVhLQmJETHR2SnhjVUZtLXl5dUZfT19OSkhwQndyR3pFVTVWMmRubE84d0V4c1huMElQRmZ4TE92aUlLOUwxcVdDbWdncWV1OVdCaWN4eExTWVk1OXJxYlVRRDdGazk5bFY5MGdUN21rVGxSYm5hTQ?oc=5"
+    },
+    {
+     "titulo": "Ministro Mas inspecciona pruebas de succión de solución ácida en tranque Pérez Caldera de Los Bronces",
+     "medio": "Chilevisión",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNajRRQzFNVFBCTW40aWJ6QUpxdVRGYjBCSTlyWkwyMTA0VktTN3E2N2F2QXh3X25uOHF1QmQwTjBkUG02OUhYQ1lYTUN4d2lkaEMzMGI3WVphMnQ4ZHlvcW9nU2lRTHI3OUpzTnI1QXg1dGt6dlhwRXM1LXZKWTJhVFpfODFwUVNaS2tYZk5XVGtDU3pkcG5TYzNiVUc4bnFxRFRzUDBhUTJReERDVExTNzhWdHZMbkh0d1U5TVdDWDd1c0dDS1ozYm1MNzNuYkcxeXgxRzlWYjVKWk9rYVZRdQ?oc=5"
+    },
+    {
+     "titulo": "Chile reabrió las 19 bocatomas del río Mapocho tras el derrame minero de Anglo American",
+     "medio": "Mendoza Today",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT3llYWNNRlZ0ZWtqVkpUanFteG9kQ3lzcTg4bzdJZWN4TjdrWERQTWs1REdudU04Sy1YY2ttc0NCTmhEWHpoQ3VPTF9tZVhlMk53LWlETjQ4UmFCT3VDN3VwX21GZDFmVWgtWHJoSUFUb2tGSVNMUFBGeXZ5eWw4M3E3Y1BtYUpVWFVFSHNNRXJZUFZKWWloWnZLaTlBZDAyWTNBS2lDY1FyMmpZQ21uZkUyNWllQ0p0M1dxOTJRNk9ZN19rY1ItY2xkUTLSAbwBQVVfeXFMT3M3M0wtZUpWZEdXYUIzaXh3cmZiWkliVG85eWtVQVQwTFJIaXRhSmZtM3pZS21XWUFPM2x1cVpKMW1qQVdUT2d0ekJBZkNEdFVmNUwzd3p6TDlmZ0JoQ1B5dDNkQnhKZ0o5S1JLeVNFQzZFWmdvZVB6ejhxVG5kSUxjakZYa1VQLTlxVHdmWHpLd1FKNldTeEJSREx4d01oTnpPN21pUlVIV3dkUW1YVE9YYTQtQTdRLWpNZzY?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "politicas",
+    "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+    "revista": "Revista de Arquitectura (2026)",
+    "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+    "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-26T1505",
    "generado": "2026-12-26T18:05:25.018198+00:00",
    "novedades": 13,
