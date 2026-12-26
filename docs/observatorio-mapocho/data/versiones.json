@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T20:05:38.014781+00:00",
+ "actualizado": "2026-12-26T20:59:04.533244+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -36,6 +36,12 @@
    "huella": "d35d3cb4ec1c3de6e7306b1fb92f18f875a39837e0bf40831daac335c52d4395",
    "original": "https://www.redimin.cl/gobierno-descarta-riesgo-inmediato-de-derrames-desde-el-tranque-perez-caldera-que-alcanzo-el-97-de-su-capacidad-durante-la-crisis-de-los-bronces",
    "revisado": "2026-12-26T13:05:52.366690+00:00"
+  },
+  "03a172d318a8": {
+   "copias": 1,
+   "huella": "0b987aff3e2e74d7d4eb4fa562f38f385a87113133cb2820cd2b4ed221a91e91",
+   "original": "https://radio.uchile.cl/2026/12/26/sna-alerta-por-perdidas-agricolas-pese-a-reapertura-de-bocatomas-del-mapocho/",
+   "revisado": "2026-12-26T20:59:04.533244+00:00"
   },
   "03f7245e843e": {
    "copias": 1,
@@ -467,6 +473,12 @@
    "fallos": 2,
    "original": "https://www.chilevision.cl/programas/contigo-en-la-manana/alerta/desde-problemas-de-memoria-hasta-alteraciones-motoras-los-riesgos-del-manganeso-presente-en-el-rio-mapocho/",
    "revisado": "2026-12-25T23:05:35.980969+00:00"
+  },
+  "18d9dc7bf018": {
+   "copias": 1,
+   "huella": "937815253a08c5a0e5d397189fc1dacfb1d935f8094e087c3fe0f141612192bf",
+   "original": "https://www.biobiochile.cl/noticias/opinion/tu-voz/2026/12/23/la-otra-contaminacion-del-mapocho-que-ocurre-semanalmente.shtml",
+   "revisado": "2026-12-26T20:59:04.533244+00:00"
   },
   "19c7023ab7d9": {
    "copias": 1,
@@ -2220,11 +2232,23 @@
    "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/que-escenario-podria-generar-cortes-de-agua-en-la-rm-ante-emergencia-ambiental-en-los-bronces.shtml",
    "revisado": "2026-12-25T23:04:05.650919+00:00"
   },
+  "86886cbbe2d9": {
+   "copias": 1,
+   "huella": "83e584d0ce0d412737823bbb57b8cef42daa622924a44269b44a1e24778108ce",
+   "original": "https://radio.uchile.cl/2026/12/26/del-plan-de-busqueda-a-la-emergencia-del-mapocho-las-controversias-que-marcaron-el-2026-en-derechos-humanos/",
+   "revisado": "2026-12-26T20:59:04.533244+00:00"
+  },
   "86f8c30273de": {
    "copias": 1,
    "huella": "e9c05b525781d994942f84cb10d47fddb1b758ce952c52a991fc2eb84a128053",
    "original": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/alerta-sanitaria-y-paralizacion-de-los-bronces-por-10-dias-tras-nuevo/2026-12-19/125036.html",
    "revisado": "2026-12-26T00:05:45.300681+00:00"
+  },
+  "872a72c425e1": {
+   "copias": 1,
+   "huella": "c265f1617476d9d30a802eb58f23c43afba8b6ba361ce32c359e041150bd2a08",
+   "original": "https://www.portalminero.com/contaminacion-del-rio-mapocho-por-que-las-plantas-de-agua-potable-no-estan-preparadas-para-eliminar-el-exceso-de-manganeso",
+   "revisado": "2026-12-26T20:59:04.533244+00:00"
   },
   "87c84aee99a9": {
    "copias": 1,
@@ -2696,7 +2720,7 @@
    "copias": 2,
    "huella": "65f29649d41ac8cb3e45e91efa9f2f5b71b4c5441968e5caf66755f4a303927a",
    "original": "https://www.latercera.com/nacional/noticia/minsal-autoriza-reanudar-venta-de-lechugas-tras-contaminacion-del-rio-mapocho-y-mantiene-restriccion-en-un-predio/",
-   "revisado": "2026-12-26T17:08:37.756071+00:00"
+   "revisado": "2026-12-26T20:59:04.533244+00:00"
   },
   "a27341258ad1": {
    "error": "ValueError",
@@ -2708,7 +2732,7 @@
    "copias": 1,
    "huella": "369be2aff7dd4fb555eff9442df510e15d0e9a3ab607b9479f2d15196e017f4f",
    "original": "https://radio.uchile.cl/2026/12/26/no-vamos-a-hipotecar-nuestra-autoridad-mas-anuncia-fin-de-restriccion-a-lechugas-y-refuerza-fiscalizacion-sobre-los-bronces/",
-   "revisado": "2026-12-26T17:08:37.756071+00:00"
+   "revisado": "2026-12-26T20:59:04.533244+00:00"
   },
   "a3c05fe693f8": {
    "cambios": [
@@ -2877,7 +2901,7 @@
    "copias": 1,
    "huella": "591685d086d0ccefcca79f806ea7a4feef93e92f1c970ede8c964c13617e97bb",
    "original": "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho/",
-   "revisado": "2026-12-26T17:08:37.756071+00:00"
+   "revisado": "2026-12-26T20:59:04.533244+00:00"
   },
   "adaabbff6ec7": {
    "copias": 1,
@@ -2988,6 +3012,12 @@
    "huella": "056b4b505e7cffbd243c16ed3814db5b9f6d31cf5d797c0abca70b25c253b1ae",
    "original": "https://www.ex-ante.cl/nacional/desbordes-ofensiva-contra-anglo-american/",
    "revisado": "2026-12-26T15:05:37.523579+00:00"
+  },
+  "b44ec9f2f92b": {
+   "copias": 1,
+   "huella": "1343b71456ba86aadee90684d2399e4761362f0b8c1aff8271843ba63a420790",
+   "original": "https://enfoquedigital.cl/emergencia-agricola-y-tercer-sumario-sanitario-contra-los-bronces-por-derrame-en-mapocho/",
+   "revisado": "2026-12-26T20:59:04.533244+00:00"
   },
   "b507b6312299": {
    "copias": 1,
@@ -3209,7 +3239,7 @@
    "copias": 1,
    "huella": "8888ad5333d720a38df8f5d45dad979f7702aa9a0dbd4710367dfb9cd345d7f3",
    "original": "https://chilecultura.gob.cl/en/activities/35557/festicrin-cerro-navia-festival-de-musica-para-la-infancia-jornada-4-parque/",
-   "revisado": "2026-12-26T17:08:37.756071+00:00"
+   "revisado": "2026-12-26T20:59:04.533244+00:00"
   },
   "c06b59c492f1": {
    "copias": 1,
@@ -3876,7 +3906,7 @@
    "copias": 1,
    "huella": "b5cf4b41cbd039f2d862cad9c99e44e0f5a6773ba772130a88d7a2a19dac5fa6",
    "original": "https://www.adnradio.cl/2026/12/26/gobierno-explica-reapertura-de-bocatomas-del-mapocho-afirma-que-niveles-de-metales-regresaron-a-rangos-historicos/",
-   "revisado": "2026-12-26T17:08:37.756071+00:00"
+   "revisado": "2026-12-26T20:59:04.533244+00:00"
   },
   "e984dcc2363f": {
    "error": "URLError",
@@ -4083,6 +4113,12 @@
    "huella": "c06b3cd984312331e8a5e026c2b73a4ec45b9b16f9ed7071a1d6af906c1f0faf",
    "original": "https://portalredsalud.cl/2026/12/24/alerta-sanitaria-mapocho-cronologia-recomendaciones/",
    "revisado": "2026-12-26T13:05:52.366690+00:00"
+  },
+  "f5e61a99aaad": {
+   "copias": 1,
+   "huella": "2fe507234145982cc17677bdf47737ea88e977f864c5f333eca03aa8f47c7e68",
+   "original": "https://radio.uchile.cl/2026/12/26/expresidente-boric-propone-a-kast-paquete-de-medidas-frente-a-la-crisis-ambiental-del-rio-mapocho/",
+   "revisado": "2026-12-26T20:59:04.533244+00:00"
   },
   "f65660d9180f": {
    "copias": 1,
