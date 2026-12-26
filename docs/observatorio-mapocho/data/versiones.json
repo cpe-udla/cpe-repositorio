@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T05:05:48.089450+00:00",
+ "actualizado": "2026-12-26T06:05:45.136247+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -1190,7 +1190,7 @@
    "copias": 1,
    "huella": "3c2c17596ff2a1505a3e8bb0198edb675990e1e50f2d506736804d0e3f4ff2ea",
    "original": "https://radio.uchile.cl/2026/12/22/anglo-american-insiste-en-que-las-descargas-al-rio-san-francisco-cesaron-el-domingo/",
-   "revisado": "2026-12-25T06:05:34.913462+00:00"
+   "revisado": "2026-12-26T06:05:45.136247+00:00"
   },
   "511fa62e80b2": {
    "copias": 1,
@@ -2086,6 +2086,12 @@
    "huella": "c21117d11452d1fe6f2ff7e46b4ead4b407970703fe37ce88c21f1a30306b626",
    "original": "https://www.ex-ante.cl/nacional/los-bronces-hallazgosl-tribunal-ambiental/",
    "revisado": "2026-12-26T05:05:48.089450+00:00"
+  },
+  "88ca91a8841e": {
+   "copias": 1,
+   "huella": "e66cf2135045c0c96d33329943de00bf05acf1b2a1c8025b092b802b1857b717",
+   "original": "https://es.euronews.com/2026/12/25/chile-frena-vertido-toxico-rio-mapocho-lleva-anglo-american-ante-justicia-tras-mes-derrame",
+   "revisado": "2026-12-26T06:05:45.136247+00:00"
   },
   "8974a792f7d1": {
    "copias": 1,
@@ -3393,6 +3399,12 @@
    "original": "https://www.adnradio.cl/2026/12/24/contaminacion-del-mapocho-advierten-sobre-los-riesgos-para-la-salud-ocular-y-las-senales-que-no-debes-ignorar/",
    "revisado": "2026-12-26T05:05:48.089450+00:00"
   },
+  "e040878ae11c": {
+   "copias": 1,
+   "huella": "aa28d2a2be095ba621c62978a7100c0b4f9bf3eb0f9b22cb20dda1db21058720",
+   "original": "https://tropicalisima.cl/2026/12/26/gobernador-claudio-orrego-advierte-riesgo-de-catastrofe-por-tranque-perez-caldera-de-mina-los-bronces-acuso-que-el-gobierno-lo-excluyo-de-temas-relevantes/",
+   "revisado": "2026-12-26T06:05:45.136247+00:00"
+  },
   "e08104404977": {
    "copias": 1,
    "huella": "1273b69b6a3b5807983ee190a57f39872dbe74eb7b7e37e9a6a770b58ec9cb70",
@@ -3658,6 +3670,12 @@
    "huella": "30603e77d19d171637c9173cab8c130a9ab31ffcd6f45bf52b19b692b3b05225",
    "original": "https://derecho.uchile.cl/comunicaciones/crisis-ambiental-en-el-rio-mapocho",
    "revisado": "2026-12-26T05:05:48.089450+00:00"
+  },
+  "f3b34ac313b5": {
+   "copias": 1,
+   "huella": "b2f3d6df8a3a3f7bcdaff2cf8e42d4e46f493c0351da8ad10fadb954e6fb9102",
+   "original": "https://urgente24.com/termoscopio/guerra-del-agua-los-bronces-anglo-american-y-el-rio-mapocho-n639257",
+   "revisado": "2026-12-26T06:05:45.136247+00:00"
   },
   "f464f233f6c3": {
    "error": "HTTPError",

@@ -1,6 +1,55 @@
 {
  "historias": [
   {
+   "id": "2026-12-26T0305",
+   "generado": "2026-12-26T06:05:30.512836+00:00",
+   "novedades": 2,
+   "slides": [
+    "historias/2026-12-26T0305/slide-1.jpg",
+    "historias/2026-12-26T0305/slide-2.jpg",
+    "historias/2026-12-26T0305/slide-3.jpg",
+    "historias/2026-12-26T0305/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Gobernador Claudio Orrego advierte riesgo de catástrofe por tranque Pérez-Caldera de mina Los Bronces. Acusó que el Gobierno lo excluyó de temas relevantes",
+     "medio": "https://tropicalisima.cl/",
+     "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOVnlWaC1mZHRfdTFDU1F4T0hhTFdSTTFCYUdNU1JLcGEzYlo2R25JdDJhdXNiUElxclZaeDYwX0dmakxzOGxvSDFPVnFBUjVoTzBTUXNYRTY2NjB0MlYyZEIyblRtZW1jNGlxNHd6YURTZUJVNHkxQWotWXl6bFNaV0pGSndHNFh3N0Y3Zlg3ZDVJWDExVi1NQWhFWm1aSXpJcmlvS3BqVWxBRHJseFN0Q19BWklBcDgtWl9nOGZaQzJvRktkclJQY2d6bW9Ca0pkejZYQ3VzZi1YeDYtVVIzRXZUQ1BpbmRZd09DbVdIZ3ZoWmxHX0Jibk92alFXeW8wWHdqLXRBN0hMU1U3YjBtQmZXaGpqWXBVUlNn?oc=5"
+    },
+    {
+     "titulo": "Guerra del Agua en Los Bronces: Anglo American y el río Mapocho",
+     "medio": "Urgente24",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYVJvSW45d2tNQ29ZZmotYzhMTndWZlhCSmtkbkpneWNDQTdqckZKUG4tRXJEMnVMVlB5Z210VUFTeXBxWUNTS210NkxZY3Y4WGdBR0NZQmFiRzM2UUpfM2VKQVpCR1pkRXlOaXBpbk1TX3Fzak1qZ0M4SXdDd3JJWm1hR2RtWkVKNkVrS1Rtanc4R191Yjh4Ykw1eXFkMmFMSzdN0gGoAUFVX3lxTE5TME1tbEtpMklqRnFrUjZJYkRhZGRGWXVxd0pyWHlHTk5hVTk2NG5ZemlBR2xrd0FhNTl0N01RNEp2eXVJMU96cWo5TXNUbGdyNm1tV1lRMU8tZlFfUjdzLTlFNERIS0NMdW5YaFlZblRGdDl3X3pBbEZxQmdsUDlNZkpySEtjYWQ1Mnhid29JT1ZHNnJoTkhaMUFOR1NTUDc5LW9XWi1uZQ?oc=5"
+    },
+    {
+     "titulo": "La contaminación del río Mapocho enciende la indignación en Chile",
+     "medio": "EL PAÍS",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEJMeEtKTHBEeWdvQ0pXMk5UTVVKbUVnX1BXX25nakVKU2NlWUJXbHRMUFNJd3diZmpiUVU0eUh4T3M1ZFh0UFZGUDh2TUM2LUZoNWNrY0dSRy05Sm5IZnJLajVXcHIzMnp4U3BXS3RleHdBNk5IcFlRUU1nVnExSVpEUXo4dVNUVjFhTkNVbUZRMUJSVUpUN24zc0RDMUlnb3VaTjB5bk1xUdIBvgFBVV95cUxQdEFkc1FxOXdPQ1dKZGVqb0ZucVlJVXpjcXJVemZxakVodFBNcnVXazRXTVV4QXRNZXl5bDRfdHA4WHNQT1E3NnQ3N2MyV3hiM3BNcnFXbVgwc1FtbGJVZXg2aEFQZmFaT0xwVlNCT1hLeTg2b3UwTlc3V2FEQk9WM1RKcW5YalJ0SzNoSl9zNVV2bTVLanhrSTBxa1VGcUtGZmlBanBKdWJ3Y21TR3lBYnFKSk5HR0p3RVN5c1Z3?oc=5"
+    },
+    {
+     "titulo": "“Tenemos la certeza de que esta agua es segura para el riego”: Gobierno anuncia apertura de las 19 bocatomas del río Mapocho",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQzl0LUlHM3I2LXBfV25vbk1mQ05OdWhXbXh0YzcweU5xR1Y4U1Z3T1ltRW5lM0s3MDNnZERmQ3ByUU9GYU4zSTdwZ3ptYmlDaHR0eVhtUlVlR0VoOGN4elg3bWNqdkhZZ0M4eEtnWDJLM2ZPWDR5eVQ0bERBaWxHMzNSc2dYc01USUVxYWxaRlEzdVM2MmhaZU13bzBsaWRyQ1dPUlYyYnZKZGMwYlhYQWxRSXF1ZE51SUY2VDdhdzNEVDZZd0dTUEF5RXJQUzY4M0Z5YmFobGRZZlUwaEs1R05KWThENGRIRWdibllRdDRIUGvSAZQCQVVfeXFMUHZ0SnZsekdGdEVCb2pfd250SnpoSEdFMzlxUTE4X3AxMjBOZ0VqQmJSVVphU0pqRldnUlRpX0x6ZnFYenFfMk9jLTVKTXNTWlZ3YmxpQnFpR1JVcHdIdEJDSlVBQ0dQdlVReDhPY0IzNjY3NFFNSnZjMnBUNXkwVURoNEF2MkR0Y2RqdC12V0lSY2pWVjFwQjgwck1LeUMzc2hQS19jVzVmX0xZdGRUdUNkQnBwMUlMZnN3LXhoV01Wd3RXbmxubE40SXB6aXpuX1lZT3NWdFlfU3J0OEp0dXFBZUZfMmxUZWV2TmxjMlFzVFNJOXgwMDRyMFVFbkpCX1ZtQlR6Wl9oN1FjZm91UUNrSzky?oc=5"
+    },
+    {
+     "titulo": "Anuncian reaperturas de todas las bocatomas del rio Mapocho",
+     "medio": "Teletrece",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHBwRmZJMlQtaGgwWVRYY1lfLUJHSUtyeHJSWUFXbkloaHFDZVdHNG5kX2dNZVlTZEwyTmk3dXhPQzdWVjl1VDJwX2hOYUtlbVVRbWh0V21ndGVfTmh0UWtvLVJzZUpPMzcwU3JpdXpXVWY3OGthTXpYS1pGT1Foam9MVzYyb0ZpZmlRbHVUUm1rV0x5a054VEh4Y2NHNzhIVkxnblZR?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Extractivism",
+    "revista": "Climate and Development (2026)",
+    "url": "../publicaciones.html#pub-7-extractivism",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-26T0005",
    "generado": "2026-12-26T03:05:25.476280+00:00",
    "novedades": 2,
