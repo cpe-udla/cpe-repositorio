@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T03:07:59.110202+00:00",
+ "actualizado": "2026-12-26T03:11:14.000883+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -1258,6 +1258,12 @@
    "original": "https://www.latercera.com/pulso/noticia/los-bronces-detiene-descargas-al-rio-san-francisco/",
    "revisado": "2026-12-25T23:05:35.980969+00:00"
   },
+  "54770289fb89": {
+   "copias": 1,
+   "huella": "e19a4bc0e424aeb99bf6c3eb9c9173721e73c3e4fffbde68af4d2cf0d38b67d7",
+   "original": "https://www.cnnchile.com/pais/manalich-estado-catastrofe-contaminacion-rio-mapocho-anglo-american/",
+   "revisado": "2026-12-26T03:11:14.000883+00:00"
+  },
   "548b0d77e536": {
    "copias": 1,
    "huella": "d7a124547cad27667b48a96393de5093dd4b0314f39d2cd3683195a8587ea44f",
@@ -2454,6 +2460,12 @@
    "original": "https://www.soychile.cl/valparaiso/sociedad/2026/12/25/977423/los-bronces-rio-mapocho-maipo.html",
    "revisado": "2026-12-25T03:14:45.920496+00:00"
   },
+  "a3c05fe693f8": {
+   "copias": 1,
+   "huella": "328e996779aa44d755ed7d5d6cf0b6531062356d5a572199730e9c474cc8ea97",
+   "original": "https://elpais.com/chile/2026-12-26/la-contaminacion-del-rio-mapocho-enciende-la-indignacion-en-chile.html",
+   "revisado": "2026-12-26T03:11:14.000883+00:00"
+  },
   "a3cc8ca43594": {
    "copias": 1,
    "huella": "60da2e80048b97323f3b5f1f887709ae8b89cd8fc10cc2c3d69f57813c1e85b3",
@@ -2733,6 +2745,12 @@
    "huella": "936e906500b5753edf9676d5641663f3f2167a8d5a17e13fc79f3b814a52ffdc",
    "original": "https://portalredsalud.cl/2026/12/22/del-mapocho-al-cerebro-los-riesgos-invisibles-de-una-contaminacion-descontrolada/",
    "revisado": "2026-12-25T23:04:05.650919+00:00"
+  },
+  "b8ca894e9642": {
+   "copias": 1,
+   "huella": "d3cac0755118f88704e69ec5c34c2984c10aaff86afbfb28516ef0cd1d25720a",
+   "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/chomali-llama-a-no-acercarse-al-rio-mapocho-no-sabemos-cuales-son-los-efectos-no-es-un-paseo.shtml",
+   "revisado": "2026-12-26T03:11:14.000883+00:00"
   },
   "b8e264140a8c": {
    "copias": 1,

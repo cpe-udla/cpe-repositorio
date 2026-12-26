@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-26T03:05:25.476280+00:00",
+ "actualizado": "2026-12-26T03:10:56.599524+00:00",
  "items": [
+  {
+   "id": "a3c05fe693f8",
+   "titulo": "La contaminación del río Mapocho enciende la indignación en Chile",
+   "medio": "EL PAÍS",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMEJMeEtKTHBEeWdvQ0pXMk5UTVVKbUVnX1BXX25nakVKU2NlWUJXbHRMUFNJd3diZmpiUVU0eUh4T3M1ZFh0UFZGUDh2TUM2LUZoNWNrY0dSRy05Sm5IZnJLajVXcHIzMnp4U3BXS3RleHdBNk5IcFlRUU1nVnExSVpEUXo4dVNUVjFhTkNVbUZRMUJSVUpUN24zc0RDMUlnb3VaTjB5bk1xUdIBvgFBVV95cUxQdEFkc1FxOXdPQ1dKZGVqb0ZucVlJVXpjcXJVemZxakVodFBNcnVXazRXTVV4QXRNZXl5bDRfdHA4WHNQT1E3NnQ3N2MyV3hiM3BNcnFXbVgwc1FtbGJVZXg2aEFQZmFaT0xwVlNCT1hLeTg2b3UwTlc3V2FEQk9WM1RKcW5YalJ0SzNoSl9zNVV2bTVLanhrSTBxa1VGcUtGZmlBanBKdWJ3Y21TR3lBYnFKSk5HR0p3RVN5c1Z3?oc=5",
+   "fecha": "2026-12-26T02:30:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-26T03:10:56.599524+00:00"
+  },
   {
    "id": "82802a3a1849",
    "titulo": "“Tenemos la certeza de que esta agua es segura para el riego”: Gobierno anuncia apertura de las 19 bocatomas del río Mapocho",
@@ -3608,6 +3619,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "54770289fb89",
+   "titulo": "Mañalich pide decretar estado de catástrofe por contaminación del río Mapocho: “La empresa ha fallado en lo que debía hacer”",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONEY5WE9rb3R4b0NSTjlnUzlYNHhqaFZqZXVibS1ZbTk3Q0s2X0xZNHlHaGFfLVFnRzVyazNvb1p1cGwwbHdFRmhRSG5UVS1fYzNQaVNxd2ItZU9BM3YzMER2VjRTTG0yemlpVUZiOEgwTGFMYjdqcUd1anhJVVpHbmJPMVh1STRXZkttbElxcGxiOGlEZklTMl9vRFZVdW8?oc=5",
+   "fecha": "2026-12-22T16:44:14+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-26T03:10:56.599524+00:00"
+  },
+  {
    "id": "4f97dafc8267",
    "titulo": "Contaminación en el río Mapocho: las tensiones internas del gobierno por el manejo de la crisis",
    "medio": "La Tercera",
@@ -3741,6 +3765,17 @@
     "politicas"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "b8ca894e9642",
+   "titulo": "Chomali llama a no acercarse al río Mapocho: \"No sabemos cuáles son los efectos... no es un paseo\"",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQRFR6N0tDZER6azE2OFZqWTE5LVQ5NUIyR21fVmpuT055bTV6THY5dHFoY0dzSG9lV3VNQ2M3TEJPYTZkSVFsaExpWlpoWUM2djJ2dFE2SW41alJtLU9zZks5RlEwS3NacmJQMUdUR2xMekFETlJITE56Y21VZUdlTFFHdVM0ekpvVHV5aDJBQk43cHhHY3h0cktobWhYa1Y3SmdYWWExb1owVlpvRnJ3TmJHSi15TjdDci1ZeUlHZXdrME5CSkxWZ1k2NEpKRFREdkpMV0ZkanFpeUNkNXNJSi15YWdNZDJraGRIWVhxaGx0N0RPcDgtQmJid1puZVFQTXNJY0VR?oc=5",
+   "fecha": "2026-12-22T15:42:56+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-26T03:10:56.599524+00:00"
   },
   {
    "id": "f59eb7014a92",
