@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-26T0205",
+ "generado": "2026-12-26T05:05:35.863696+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {},
+ "items": [
+  {
+   "id": "2c21dd93fd78",
+   "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual explotación de tierras raras en Ñuble",
+   "medio": "La Discusión",
+   "dominio": "ladiscusion.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWExLMGFIVklZZnJTeGVIZzlDVTd0bk95V2FGWmQwZUFJYVE2VmhuY1Z4LTZ0UUMta0stdnJrMkEtMFQxaTFiUkJIaXlObWhTM3R3bV9JWGVRSTA2bk9OYnlmNU5ST2lpVUpCY0FCNHRJM0NJUC1OUm9IaGNNWkhzZFpRbFRWODlsVVdIMkJjT3pLY2xJbmtscno0a05JUXlVejI1NWlUcm5qTUlEQjNLbHVWeEo3UTRnSC12MHpGWHRKZw?oc=5",
+   "fecha": "2026-12-25T22:30:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-26T05:05:35.863696+00:00"
+  }
+ ],
+ "lecturas_cpe": [],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
