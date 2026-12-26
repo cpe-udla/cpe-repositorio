@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T02:05:34.142962+00:00",
+ "actualizado": "2026-12-26T03:07:59.110202+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -429,7 +429,7 @@
    "copias": 1,
    "huella": "c7d107259dc78234359008bdd2adb686c10af9cec139e94854a2d091494caed0",
    "original": "https://www.theclinic.cl/2026/12/24/tribunal-ambiental-ordena-nuevas-medidas-cautelares-a-anglo-american-por-contaminacion-al-rio-mapocho/",
-   "revisado": "2026-12-26T00:05:45.300681+00:00"
+   "revisado": "2026-12-26T03:07:59.110202+00:00"
   },
   "1aa85d7fef81": {
    "copias": 1,
@@ -1090,7 +1090,7 @@
    "copias": 1,
    "huella": "3cfee4000f7202f6584985d1d7472b045f2a298bdf4b7d99440b812586ae23bc",
    "original": "https://www.cnnchile.com/pais/emergencia-en-el-rio-mapocho-gobierno-identifica-a-33-personas-en-situacion-de-calle-y-activa-plan-de-apoyo/",
-   "revisado": "2026-12-26T00:05:45.300681+00:00"
+   "revisado": "2026-12-26T03:07:59.110202+00:00"
   },
   "4e61c347faa0": {
    "copias": 1,
@@ -2153,7 +2153,7 @@
    "copias": 1,
    "huella": "e64d4ac03cb9fd5eca91bfc8cbf299ede0a553f8ec4d74f9a6043f4415907b91",
    "original": "https://www.24horas.cl/actualidad/nacional/kast-medidas-contaminacion-agua-mapocho",
-   "revisado": "2026-12-25T02:05:37.744710+00:00"
+   "revisado": "2026-12-26T03:07:59.110202+00:00"
   },
   "90642dc1e1af": {
    "copias": 1,
@@ -3748,9 +3748,11 @@
   },
   "fcf9e01428d9": {
    "copias": 1,
+   "error": "URLError",
+   "fallos": 1,
    "huella": "c626d66ea507c3d63a737c4942d06654a330d6d72aadb848dd396d3f9f74aa66",
    "original": "https://www.nuevopoder.cl/los-bronces-gobierno-anuncia-pruebas-de-extraccion-de-aguas-de-tranque-perez-caldera/",
-   "revisado": "2026-12-26T00:05:45.300681+00:00"
+   "revisado": "2026-12-26T03:07:59.110202+00:00"
   },
   "fd0fe4224e8e": {
    "copias": 1,
@@ -3780,7 +3782,7 @@
    "copias": 1,
    "huella": "eb41402fb1b4e241f41170a8e82ba5aca697ef14d029993f135a9251e9fdc426",
    "original": "https://www.diarioconstitucional.cl/cartas-al-director/del-rio-mapocho-al-mar-urge-vigilar-nuestra-costa",
-   "revisado": "2026-12-25T03:05:34.253134+00:00"
+   "revisado": "2026-12-26T03:07:59.110202+00:00"
   },
   "ffda553eb357": {
    "copias": 1,
