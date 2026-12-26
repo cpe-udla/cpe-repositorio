@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T06:05:45.136247+00:00",
+ "actualizado": "2026-12-26T07:05:33.402413+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -431,7 +431,7 @@
    "copias": 1,
    "huella": "c7d107259dc78234359008bdd2adb686c10af9cec139e94854a2d091494caed0",
    "original": "https://www.theclinic.cl/2026/12/24/tribunal-ambiental-ordena-nuevas-medidas-cautelares-a-anglo-american-por-contaminacion-al-rio-mapocho/",
-   "revisado": "2026-12-26T03:07:59.110202+00:00"
+   "revisado": "2026-12-26T07:05:33.402413+00:00"
   },
   "1aa85d7fef81": {
    "copias": 1,
@@ -1098,7 +1098,7 @@
    "copias": 1,
    "huella": "3cfee4000f7202f6584985d1d7472b045f2a298bdf4b7d99440b812586ae23bc",
    "original": "https://www.cnnchile.com/pais/emergencia-en-el-rio-mapocho-gobierno-identifica-a-33-personas-en-situacion-de-calle-y-activa-plan-de-apoyo/",
-   "revisado": "2026-12-26T03:07:59.110202+00:00"
+   "revisado": "2026-12-26T07:05:33.402413+00:00"
   },
   "4e61c347faa0": {
    "copias": 1,
@@ -1197,6 +1197,12 @@
    "huella": "245917872adff29c846bd333225f0dee4b98e7c8e58af750554ce09b86277624",
    "original": "https://www.24horas.cl/actualidad/nacional/camara-mineria-rio-mapocho-contaminacion",
    "revisado": "2026-12-25T08:05:35.687477+00:00"
+  },
+  "51c6137dd787": {
+   "copias": 1,
+   "huella": "12e76814f8414a6c9685653ab752dca86955af73a36529d4f6b15045d0454494",
+   "original": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/24/gobierno-de-kast-pide-asistencia-a-la-onu-para-afrontar-crisis-del-mapocho-desatada-por-anglo-american.shtml",
+   "revisado": "2026-12-26T07:05:33.402413+00:00"
   },
   "51cb9a83f9fb": {
    "copias": 1,
@@ -2484,9 +2490,11 @@
   },
   "a3c05fe693f8": {
    "copias": 1,
+   "error": "HTTPError",
+   "fallos": 1,
    "huella": "328e996779aa44d755ed7d5d6cf0b6531062356d5a572199730e9c474cc8ea97",
    "original": "https://elpais.com/chile/2026-12-26/la-contaminacion-del-rio-mapocho-enciende-la-indignacion-en-chile.html",
-   "revisado": "2026-12-26T03:11:14.000883+00:00"
+   "revisado": "2026-12-26T07:05:33.402413+00:00"
   },
   "a3cc8ca43594": {
    "copias": 1,
@@ -3495,6 +3503,12 @@
    "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/20/es-un-agua-segura-salud-descarta-contaminacion-del-agua-potable-en-rm-tras-derrame-en-rio-mapocho.shtml",
    "revisado": "2026-12-25T23:05:35.980969+00:00"
   },
+  "e507bcf08e54": {
+   "copias": 1,
+   "huella": "ad1483ff7d01eaf529766cecd3eff501fdd610dbc32200df6c18c105c762af18",
+   "original": "https://www.cnnchile.com/pais/contaminacion-del-rio-mapocho-ministro-mas-no-descarta-nuevos-derrames-ni-restricciones-al-suministro-de-agua-si-es-que-llegara-a-existir-un-peak-de-calor/",
+   "revisado": "2026-12-26T07:05:33.402413+00:00"
+  },
   "e7f23c6e51b5": {
    "copias": 1,
    "huella": "dfe04c28f41c8f2cb3acb47e8274676330bf75a9ec04a4a965790560b3c043e5",
@@ -3770,6 +3784,12 @@
    "original": "https://www.latercera.com/tendencias/noticia/cuales-son-los-7-metales-que-contaminaron-el-rio-mapocho/",
    "revisado": "2026-12-25T23:05:35.980969+00:00"
   },
+  "fbaedb0a9045": {
+   "copias": 1,
+   "huella": "d65fa92ecf490680a92a4fadb1dee437f7b5e647226e02c2226553626e6fa8d0",
+   "original": "https://adprensa.cl/crisis-del-mapocho-los-riesgos-que-enfrenta-nuestra-salud-y-acciones-para-prevenirlas/",
+   "revisado": "2026-12-26T07:05:33.402413+00:00"
+  },
   "fbbdfe2f359a": {
    "error": "HTTPError",
    "fallos": 1,
@@ -3808,11 +3828,9 @@
   },
   "fcf9e01428d9": {
    "copias": 1,
-   "error": "URLError",
-   "fallos": 1,
    "huella": "c626d66ea507c3d63a737c4942d06654a330d6d72aadb848dd396d3f9f74aa66",
    "original": "https://www.nuevopoder.cl/los-bronces-gobierno-anuncia-pruebas-de-extraccion-de-aguas-de-tranque-perez-caldera/",
-   "revisado": "2026-12-26T03:07:59.110202+00:00"
+   "revisado": "2026-12-26T07:05:33.402413+00:00"
   },
   "fd0fe4224e8e": {
    "copias": 1,
