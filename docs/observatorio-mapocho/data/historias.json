@@ -1,6 +1,55 @@
 {
  "historias": [
   {
+   "id": "2026-12-25T2105",
+   "generado": "2026-12-26T00:05:32.610140+00:00",
+   "novedades": 2,
+   "slides": [
+    "historias/2026-12-25T2105/slide-1.jpg",
+    "historias/2026-12-25T2105/slide-2.jpg",
+    "historias/2026-12-25T2105/slide-3.jpg",
+    "historias/2026-12-25T2105/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Los Bronces: Gobierno anuncia pruebas de extracción de aguas de tranque Pérez-Caldera",
+     "medio": "Nuevo Poder",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbUxid2l0cThXbHlmY0hZQ1E1Y1ZlWUtDYk41WnAtbXFyZFg1QlZuUkNXeUYxWWg5SjNINjY3N2diV0hwd3RkbDNLRFdjWldsQ3FCWUFCQnhNZDhHbHJhcjZGeXdKZFNNZmhYa0ZyOEdMcFYyNDdzSXRBWGxqako2NFRoRTJYTHBZWGluaXpWSDB3cDdWUXZkRllqN0lPUWhSN0tMOHoyVTJqd0J5S3hJMg?oc=5"
+    },
+    {
+     "titulo": "Anglo American y el desastre de Los Bronces: una crisis de seguridad pública",
+     "medio": "- CIPER Chile",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUThIejlicHpzMnR1WXp3REJ4UGdlMHJnSTZIcF93Z05BRm5jRE4xZlFTOFpBWEdJTENlXzcxMFdQUW56M2NxOUFuTFpwY1Z5U09yMk4wWWlqX011UmxPUUFzdDlaNGRTOUJia19WWTdPZzBQYlVTeTVoNkhUdFl6eFBrN2Rsc25KeFY5RXo5aEVEbEFQYkZaZ3dFZGUwSk9jV3M3RGpiZzl5Y3VtRGp1cndEaw?oc=5"
+    },
+    {
+     "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcXdmNEVGWDd0RlhjYXNHMzFHLVl5Rko0QWs5NWRSQS1BQzg3UmhXa1JMTXZLTVRwbklXYklQNnUzM3YwU2gxNHoxTEo0N0FXcmVTWkZJVlBvcWZlQVdNVHdqYXIwaFVFN0Ywd3oxdFpWOU44MG51OE1uLWp6dlVxaHVvbHF3LUNLTHB1RmctanB4NzlNMzFJcVVjSXhFcFEwTFZ6REhhcWxIcW9VOF9Hd0d6NU9aQkZJNnhIRTBMZnlvSlQxalJfMjUxQVkyYkZqNDhtVEdjMlduME5OS3huZFdUQVJHNnF1?oc=5"
+    },
+    {
+     "titulo": "Emergencia en el río Mapocho: Gobierno identifica a 33 personas en situación de calle y activa plan de apoyo",
+     "medio": "CNN Chile",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWVTLVRkU2RsaExKWGxXSUlEMThZTC0wXzIwU0pUNUdrcnhGd2pJSU5ILTh0LWlyaWN3Snpxb0NHSkFwV3RBZmJNUG5ZOVNNRkdTN3JmMWdOZC1QaFhmc2VZVzBBU3oxdkoxMWhRNTJVNHZuQmwtak9iYi1RSEo2QjNFbmY4eUdQWGVXYkpEMWF3cnY5NXF2NEFqTGNRTUwzQUNoajFLNzR1S3VlRmRLNW90OTk4a3VFcnpCVDc2MXZySWdMNVRxbnRYWVY0b3psMVpUUw?oc=5"
+    },
+    {
+     "titulo": "Crisis del río Mapocho: advierten riesgo de mortandad masiva de peces y malformaciones en aves",
+     "medio": "BioBioChile",
+     "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOUDEtVzQ4aVpHZTlfenpVNTlBOGxQN003QS1SSmwwMV9ReDZvdlVrYmVqTlFDNUdhWVlaRjhGcWRYRU5ETWQtYUJ3OUJnSzBqbzFSMnV1VGdZZ0JjQ1dOT3VtalZsQUdjYkNjMWp0ckhRUDJIb2xQRk1FWE1NeHVsRmJMblRjd2p1dTgxWk5LR3JSV0hxQUZIWmk0M01TaVNael9QTjg1ME03b01nSVBIYmpUWTFxQlJVZHNrX3E1TlliMFg5ZzdrNklJWC1Ja1NyUWdZU3dSRTNVQUtlSE5aX1owc0dXbjREY205ampjdG5EdmdMT0FEZkZPTy14cVNicUZ3b0ppcw?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Bargaining the dark side? Fragmented extractivist governance under hybrid political arrangements",
+    "revista": "Journal of Economic Geography (2025)",
+    "url": "../publicaciones.html#pub-19-bargaining-the-dark-side-fragmented-extr",
+    "externo": "https://doi.org/10.1093/jeg/lbaf036"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-25T1805",
    "generado": "2026-12-25T21:05:33.219848+00:00",
    "novedades": 6,

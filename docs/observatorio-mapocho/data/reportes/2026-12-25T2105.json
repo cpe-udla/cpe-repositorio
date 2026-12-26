@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-25T2105",
+ "generado": "2026-12-26T00:05:32.610140+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "extractivismo": 2,
+  "politicas": 3
+ },
+ "items": [
+  {
+   "id": "fcf9e01428d9",
+   "titulo": "Los Bronces: Gobierno anuncia pruebas de extracción de aguas de tranque Pérez-Caldera",
+   "medio": "Nuevo Poder",
+   "dominio": "nuevopoder.cl",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbUxid2l0cThXbHlmY0hZQ1E1Y1ZlWUtDYk41WnAtbXFyZFg1QlZuUkNXeUYxWWg5SjNINjY3N2diV0hwd3RkbDNLRFdjWldsQ3FCWUFCQnhNZDhHbHJhcjZGeXdKZFNNZmhYa0ZyOEdMcFYyNDdzSXRBWGxqako2NFRoRTJYTHBZWGluaXpWSDB3cDdWUXZkRllqN0lPUWhSN0tMOHoyVTJqd0J5S3hJMg?oc=5",
+   "fecha": "2026-12-25T23:20:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T00:05:32.610140+00:00"
+  },
+  {
+   "id": "4da3feeac9f4",
+   "titulo": "Emergencia en el río Mapocho: Gobierno identifica a 33 personas en situación de calle y activa plan de apoyo",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWVTLVRkU2RsaExKWGxXSUlEMThZTC0wXzIwU0pUNUdrcnhGd2pJSU5ILTh0LWlyaWN3Snpxb0NHSkFwV3RBZmJNUG5ZOVNNRkdTN3JmMWdOZC1QaFhmc2VZVzBBU3oxdkoxMWhRNTJVNHZuQmwtak9iYi1RSEo2QjNFbmY4eUdQWGVXYkpEMWF3cnY5NXF2NEFqTGNRTUwzQUNoajFLNzR1S3VlRmRLNW90OTk4a3VFcnpCVDc2MXZySWdMNVRxbnRYWVY0b3psMVpUUw?oc=5",
+   "fecha": "2026-12-25T20:48:07+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-26T00:05:32.610140+00:00"
+  },
+  {
+   "id": "19fa1a1788ac",
+   "titulo": "Tribunal Ambiental ordena nuevas medidas cautelares a Anglo American por contaminación al río Mapocho",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaGdILWx1T1ZjX3B6YTdHZ2FIYkZ5dTdnaWlGc1I0d3ZPUzcyR0pMMmZxY05ZcHYwWFhpSEtwSnV5d2J6VjF6OG5KTFNoOTBEbEhTb2lDd0ZvWFMtMjZobDlIaEZmd0pQVnh2Wk9LR0RJeWtPOGhlZlRYYzNjVktNVEhDRkhqbnNrMFdqRmZVQXR1Wi1HOVFJcERZaHFaWUlRTnlhV1JFSGtOQUZWQW5DMXRRNnh4RWlIYWRqLVNUSmUwWGREUjRlYVB1LUt5QTJsd0g0WQ?oc=5",
+   "fecha": "2026-12-24T19:52:01+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T00:05:32.610140+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

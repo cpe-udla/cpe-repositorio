@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-25T23:05:23.178123+00:00",
+ "actualizado": "2026-12-26T00:05:32.610140+00:00",
  "items": [
+  {
+   "id": "fcf9e01428d9",
+   "titulo": "Los Bronces: Gobierno anuncia pruebas de extracción de aguas de tranque Pérez-Caldera",
+   "medio": "Nuevo Poder",
+   "dominio": "nuevopoder.cl",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbUxid2l0cThXbHlmY0hZQ1E1Y1ZlWUtDYk41WnAtbXFyZFg1QlZuUkNXeUYxWWg5SjNINjY3N2diV0hwd3RkbDNLRFdjWldsQ3FCWUFCQnhNZDhHbHJhcjZGeXdKZFNNZmhYa0ZyOEdMcFYyNDdzSXRBWGxqako2NFRoRTJYTHBZWGluaXpWSDB3cDdWUXZkRllqN0lPUWhSN0tMOHoyVTJqd0J5S3hJMg?oc=5",
+   "fecha": "2026-12-25T23:20:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T00:05:32.610140+00:00"
+  },
   {
    "id": "d1092c1202e4",
    "titulo": "Anglo American y el desastre de Los Bronces: una crisis de seguridad pública",
@@ -24,6 +38,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-25T21:05:33.219848+00:00"
+  },
+  {
+   "id": "4da3feeac9f4",
+   "titulo": "Emergencia en el río Mapocho: Gobierno identifica a 33 personas en situación de calle y activa plan de apoyo",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZWVTLVRkU2RsaExKWGxXSUlEMThZTC0wXzIwU0pUNUdrcnhGd2pJSU5ILTh0LWlyaWN3Snpxb0NHSkFwV3RBZmJNUG5ZOVNNRkdTN3JmMWdOZC1QaFhmc2VZVzBBU3oxdkoxMWhRNTJVNHZuQmwtak9iYi1RSEo2QjNFbmY4eUdQWGVXYkpEMWF3cnY5NXF2NEFqTGNRTUwzQUNoajFLNzR1S3VlRmRLNW90OTk4a3VFcnpCVDc2MXZySWdMNVRxbnRYWVY0b3psMVpUUw?oc=5",
+   "fecha": "2026-12-25T20:48:07+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-26T00:05:32.610140+00:00"
   },
   {
    "id": "76357c24ca12",
@@ -553,6 +580,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T22:05:34.073818+00:00"
+  },
+  {
+   "id": "19fa1a1788ac",
+   "titulo": "Tribunal Ambiental ordena nuevas medidas cautelares a Anglo American por contaminación al río Mapocho",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaGdILWx1T1ZjX3B6YTdHZ2FIYkZ5dTdnaWlGc1I0d3ZPUzcyR0pMMmZxY05ZcHYwWFhpSEtwSnV5d2J6VjF6OG5KTFNoOTBEbEhTb2lDd0ZvWFMtMjZobDlIaEZmd0pQVnh2Wk9LR0RJeWtPOGhlZlRYYzNjVktNVEhDRkhqbnNrMFdqRmZVQXR1Wi1HOVFJcERZaHFaWUlRTnlhV1JFSGtOQUZWQW5DMXRRNnh4RWlIYWRqLVNUSmUwWGREUjRlYVB1LUt5QTJsd0g0WQ?oc=5",
+   "fecha": "2026-12-24T19:52:01+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T00:05:32.610140+00:00"
   },
   {
    "id": "f3732e567b99",
