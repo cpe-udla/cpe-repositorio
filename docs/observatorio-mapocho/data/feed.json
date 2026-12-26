@@ -1,6 +1,32 @@
 {
- "actualizado": "2026-12-26T18:05:25.018198+00:00",
+ "actualizado": "2026-12-26T19:05:31.303523+00:00",
  "items": [
+  {
+   "id": "32aa81fce883",
+   "titulo": "Bocatomas del Mapocho: SNA alerta que apertura llega “demasiado tarde” y reitera llamado a “información clara” del gobierno",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaGJMN0h0WmE3blM4eHEzNDVBYzdtSlNSa1U3YW1pT2xIcFpIQlhJRDBzTXE1S2l3MkRPZVVnQVZTamp0M2lrQlhHQjFudkhBRXc4Skxyb200aHJCblpuRGxvR2xuVWd1LXlWZWxGYkJCZEhJVjNJM0hLWDE1RVB2Y2t5SXZxSlRXdERFdTAyME54ajRLSTg0bVhGb014Nm9DbFQ1cW83UnJja1VVSzFJbmRBV3h2NHJUT2Qteng3cVhQQ0JkWlI5d0poamhRZ09QT0ZHdTRLc2ROQkpOUkl6ZHQ5TlpyWk9nU2ozbi1mSQ?oc=5",
+   "fecha": "2026-12-26T18:46:44+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-26T19:05:31.303523+00:00"
+  },
+  {
+   "id": "8f8b4a0809c9",
+   "titulo": "Anglo American afirma que el tranque Pérez-Caldera de Los Bronces resistiría un megaterremoto",
+   "medio": "Puranoticia",
+   "dominio": "puranoticia.pnt.cl",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHYzRVFFVVJBenV4ZENhUnQyR1ZMTzcxeFlnM0VUR2hGNkdUV1p4T2hSSDd5TVV6aE5ETU5yY25Na21PQlNoTzhjcXhhSHoxNEVzcnU1eFVtbXdsSmF3SHVQRHJsZTJ2ekZXTFlBQkJLaFVFZFZaeGZlQ3o0RkNhV2VrRjVTUzZPR2g1OU9ZUFVRMUpqMGZSeWt5NEowTnp6WUY0?oc=5",
+   "fecha": "2026-12-26T18:19:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-26T19:05:31.303523+00:00"
+  },
   {
    "id": "37f2ab8a6f2a",
    "titulo": "Los Bronces: Anglo American defiende la estabilidad del tranque Pérez Caldera en plena crisis del Mapocho",
@@ -13,6 +39,17 @@
     "extractivismo"
    ],
    "visto": "2026-12-26T18:05:25.018198+00:00"
+  },
+  {
+   "id": "e9707275713a",
+   "titulo": "Joven crea sitio web para identificar alimentos seguros tras contaminación del río Mapocho",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV0MzZFVsU3dwMkVhQldRWkZtWFl5VUNLLS1IOWkydDl1aHIxREVRTUVaZ1RocmJEN1BEWmxtaWJ1YnZtcU9NaTNIcmx1YWdfOGZkcVFhd0YxZVR2WEpDZ0RaQ3J3SzRSSGN6eU1yaFBaTWlyYjI2SEEtOHl0aFdvOTlvSGRLNi14NUVwRk9kZWtaZk9FQlllQjh2UjdJb2FlNmZ6NXRGTjg0RmNaVXpTaGdQcXI4Q3dNVUFwMTRpUTlVOVpkZ2tHbA?oc=5",
+   "fecha": "2026-12-26T16:34:45+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-26T19:05:31.303523+00:00"
   },
   {
    "id": "9b2c40ec7035",
@@ -195,7 +232,13 @@
    "ejes": [
     "extractivismo"
    ],
-   "visto": "2026-12-26T15:05:24.706113+00:00"
+   "visto": "2026-12-26T15:05:24.706113+00:00",
+   "versiones": [
+    {
+     "titulo": "Gobierno reporta baja de manganeso en el río Mapocho y levanta restricción para comercializar lechugas",
+     "visto": "2026-12-26T19:05:31.303523+00:00"
+    }
+   ]
   },
   {
    "id": "bac46afbfdcc",
@@ -1700,6 +1743,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T21:00:30.610744+00:00"
+  },
+  {
+   "id": "0684c2362a15",
+   "titulo": "Derrame minero en Chile: qué se sabe sobre el desastre del Mapocho",
+   "medio": "Política Argentina",
+   "dominio": "politicargentina.com",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa01fUVptWTBNNFpXWV9MY1U1eVZaOEQ3TEZYakFBUEhDejByZlFsc2JqMlBjbE8yb2ZSZkdFZmlRdG4tV3ptcjFhYUYzTVNybTEweXdPSllFNWdpMXRjYlFwSTd1b0x3WG5KY2tmRGlzTkNRYnM5QnFqS0JMeDJpV05ra3lKbW5BYkxyV3o2dndnSDdmTzROZGUxVUFJN28zREFHcmNTTzJ0eVhKd3ljSWZyVE5RS05zUThrNGlEWQ?oc=5",
+   "fecha": "2026-12-24T14:57:53+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-26T19:05:31.303523+00:00"
   },
   {
    "id": "0b48b41e2458",
@@ -3973,6 +4029,20 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "841ad34029de",
+   "titulo": "Mapocho: 68 organizaciones exigen máximas sanciones a Anglo y apuntan a la clausura de Los Bronces",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOTNSSmJvbUhhMlI5Z3ZoRWJQOEMwc1FwQVlfemVNUDFKcS1TR1czZ2lTbXp2bFdvYndOTC1qcUNLNTl4b3R1Vm9LSDA2UExYSlBlTU5FNTV2T2lmNmFXSjZ3ak9MWVhqWVJfYmVXY01Qdm84ZUdLTE9uczNDa0xlWWZCelhOWE1IYk45ODBRS1UxWl95bElub1A3UVF5VkFPcEJMdUgwLVBRclhxNzBkMEdtWWlkUHdIQzc2TUYybjVFV1V2YnRqYkpqaW5UeGFaYWZBaWh4LWttYndRNW45aFVTbi0?oc=5",
+   "fecha": "2026-12-22T20:52:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T19:05:31.303523+00:00"
+  },
+  {
    "id": "9945ea20fe15",
    "titulo": "Lo que hay que saber sobre los derrames tóxicos en el río Mapocho de Chile",
    "medio": "AP News",
@@ -5715,6 +5785,20 @@
     "politicas"
    ],
    "visto": "2026-12-24T13:39:30.388073+00:00"
+  },
+  {
+   "id": "dd0b4126998b",
+   "titulo": "Chile: José Antonio Kast calificó de \"máxima gravedad\" la contaminación del río Mapocho y pidió sancionar a la empresa Anglo American",
+   "medio": "Clarin.com",
+   "dominio": "clarin.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZElkSXRYTzVrR3A0X0MySzJ5NkZCM0l0S1BxSlJnUGRuV09kdXR3UW96dlE1SDNPdDZxTTRhV2ljd3FFSnBDR3BudV9BX1NqNEc4LV93TUVYUlREeUZvaXVicEFvVVVOSUowYWR0OVFJUnQ1Sm9kd3lWaHpkM3VPSmJmWEJIVzNjemFubHh4d0hyVURZZHVIWjBVYjdkXzV0T3p0cVFOVWY5QkJiS1lCd2xzVllaZXp2Qk9EMWh5SlJoWTVUSE4zdjhXeEcxb25reTFqSW9iRl9rcEUzRm9RaFRvSmpDODlNMzVJaWRkbXVWZw?oc=5",
+   "fecha": "2026-12-21T19:22:32+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T19:05:31.303523+00:00"
   },
   {
    "id": "67ebb80f3326",
