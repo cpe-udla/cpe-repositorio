@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-26T16:30:38.206944+00:00",
+ "actualizado": "2026-12-26T17:08:37.756071+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -2606,10 +2606,13 @@
    "revisado": "2026-12-26T16:30:38.206944+00:00"
   },
   "a2193a2a2eac": {
-   "copias": 1,
-   "huella": "ed5fdb11aa9ceac323c7c94c4ab251bcab98085ff5b6c97a7242496c60047588",
+   "cambios": [
+    "2026-12-26T17:08:37.756071+00:00"
+   ],
+   "copias": 2,
+   "huella": "65f29649d41ac8cb3e45e91efa9f2f5b71b4c5441968e5caf66755f4a303927a",
    "original": "https://www.latercera.com/nacional/noticia/minsal-autoriza-reanudar-venta-de-lechugas-tras-contaminacion-del-rio-mapocho-y-mantiene-restriccion-en-un-predio/",
-   "revisado": "2026-12-26T14:05:35.637583+00:00"
+   "revisado": "2026-12-26T17:08:37.756071+00:00"
   },
   "a27341258ad1": {
    "error": "ValueError",
@@ -2621,7 +2624,7 @@
    "copias": 1,
    "huella": "369be2aff7dd4fb555eff9442df510e15d0e9a3ab607b9479f2d15196e017f4f",
    "original": "https://radio.uchile.cl/2026/12/26/no-vamos-a-hipotecar-nuestra-autoridad-mas-anuncia-fin-de-restriccion-a-lechugas-y-refuerza-fiscalizacion-sobre-los-bronces/",
-   "revisado": "2026-12-26T14:05:35.637583+00:00"
+   "revisado": "2026-12-26T17:08:37.756071+00:00"
   },
   "a3c05fe693f8": {
    "cambios": [
@@ -2790,7 +2793,7 @@
    "copias": 1,
    "huella": "591685d086d0ccefcca79f806ea7a4feef93e92f1c970ede8c964c13617e97bb",
    "original": "https://www.theclinic.cl/2026/12/26/gobierno-informa-disminucion-de-manganeso-en-rio-mapocho-anglo-american-va-a-tener-que-reparar-todos-los-danos-que-ha-hecho/",
-   "revisado": "2026-12-26T14:05:35.637583+00:00"
+   "revisado": "2026-12-26T17:08:37.756071+00:00"
   },
   "adaabbff6ec7": {
    "copias": 1,
@@ -3122,7 +3125,7 @@
    "copias": 1,
    "huella": "8888ad5333d720a38df8f5d45dad979f7702aa9a0dbd4710367dfb9cd345d7f3",
    "original": "https://chilecultura.gob.cl/en/activities/35557/festicrin-cerro-navia-festival-de-musica-para-la-infancia-jornada-4-parque/",
-   "revisado": "2026-12-26T14:05:35.637583+00:00"
+   "revisado": "2026-12-26T17:08:37.756071+00:00"
   },
   "c06b59c492f1": {
    "copias": 1,
@@ -3765,7 +3768,7 @@
    "copias": 1,
    "huella": "b5cf4b41cbd039f2d862cad9c99e44e0f5a6773ba772130a88d7a2a19dac5fa6",
    "original": "https://www.adnradio.cl/2026/12/26/gobierno-explica-reapertura-de-bocatomas-del-mapocho-afirma-que-niveles-de-metales-regresaron-a-rangos-historicos/",
-   "revisado": "2026-12-26T14:05:35.637583+00:00"
+   "revisado": "2026-12-26T17:08:37.756071+00:00"
   },
   "e984dcc2363f": {
    "error": "URLError",
