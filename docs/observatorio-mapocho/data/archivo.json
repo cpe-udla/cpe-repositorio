@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-26T17:05:43.734830+00:00",
+ "actualizado": "2026-12-26T18:05:25.018198+00:00",
  "items": [
+  {
+   "id": "37f2ab8a6f2a",
+   "titulo": "Los Bronces: Anglo American defiende la estabilidad del tranque Pérez Caldera en plena crisis del Mapocho",
+   "medio": "Chicureo Hoy",
+   "dominio": "chicureohoy.cl",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVW9yRC1KMk5YMFl2TVhaUFpwVWMtN0NIWTBGbDl2V1FSOWxFaG1VazY1NXU4MTVuMXNXYnRBZHJTVHJpQTczRmJiX25mMl9UNTctSjRhY2tRcXN5bjRMaHJPNnQ3aW1PdzlEc1JCcUROczdaSkpQSFpsajBRNmk2OU90QlhRT2dYR0NxTEw0bkgzck5uaG54dGlndXFiUU9L?oc=5",
+   "fecha": "2026-12-26T17:46:43+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-26T18:05:25.018198+00:00"
+  },
   {
    "id": "9b2c40ec7035",
    "titulo": "Evaluaciones técnicas confirman estabilidad física del tranque Pérez Caldera de Los Bronces",
@@ -146,6 +159,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-26T16:05:30.799896+00:00"
+  },
+  {
+   "id": "12de25a44cd4",
+   "titulo": "Anglo American afirma que tranque Pérez Caldera está estable y que cumple los criterios de seguridad",
+   "medio": "Atacama Noticias",
+   "dominio": "atacamanoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQM3Z4RmotVy1VMVc1eEZ4UHFWbFFMdjFCVVVzaHFxeXZjZTFLV0xXeHg2UHNCVmRJS2xwR1FvVWZYWkNva3pSSnNKN3k3NlRmYUJEbVBmeEZxUkt2akkzbWZHYVRFWUQ0VmY4eWpCem05UkRYRTFodHFtZFQ4VDUybWMwSGZQS3RWZXJGMUt4T2Z4eGg3Q0RERk96MVJQbFRPVUZXc3Q4WGFpUUlsZmJBLW8xTXYxWnFPOXBnM1BnMUx4RjFCOEFZNHJOU25FZWxibFVHblYtWUh3d0E?oc=5",
+   "fecha": "2026-12-26T15:11:20+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-26T18:05:25.018198+00:00"
   },
   {
    "id": "9b4b54c3b456",
@@ -2069,7 +2095,13 @@
    "fecha": "2026-12-24T10:18:00+00:00",
    "tipo": "Noticia",
    "ejes": [],
-   "visto": "2026-12-24T13:28:37.971808+00:00"
+   "visto": "2026-12-24T13:28:37.971808+00:00",
+   "versiones": [
+    {
+     "titulo": "Tita Ureta reveló que estuvo a punto de bañarse con su hija en estero San Francisco",
+     "visto": "2026-12-26T18:05:25.018198+00:00"
+    }
+   ]
   },
   {
    "id": "baffca6d9545",
@@ -3531,6 +3563,21 @@
    "visto": "2026-12-24T21:00:30.610744+00:00"
   },
   {
+   "id": "94c6cd79bf24",
+   "titulo": "Emergencia sanitaria Mapocho: metales tóxicos en Santiago",
+   "medio": "Enfoque Digital TV",
+   "dominio": "enfoquedigital.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOENBWDJrbEFLanBPeE5wbGwtcmxwTXdhUmVWZ3A3WGFXWUNJQXNrNWFTcEU5UHFvQUk3X2FneUpSTkdqMXZpVlZiZXRtX1JKb01CNUV6dzZsTUVscU5WS3RlWV9SNkhhd050QW5oNUtSNkczeFNSZ19LU1lqQndiRjRWcHJXeWg5SlJBNHp5TjNralRvMDVfdEstdTJ5WlpTMG5rR0t4SkQ0UQ?oc=5",
+   "fecha": "2026-12-23T08:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-26T18:05:25.018198+00:00"
+  },
+  {
    "id": "b786cd408229",
    "titulo": "Los metales que encontraron en medición de agua del Río Mapocho",
    "medio": "Teletrece",
@@ -4780,6 +4827,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "f4e1400e25bc",
+   "titulo": "El río Mapocho se tiñe de verde y desata una crisis ambiental en Chile por los vertidos de una minera",
+   "medio": "Gizmodo en Español",
+   "dominio": "es.gizmodo.com",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOXzlTYXAyZ1I0b1o2Mi1iTVhnUmc4QjdsWjczUXRMRUd5NVpDMEp4ZjhyNVYwcTc5dE1XOUs5QktQRE03UDNnN0F6bFZ6MnZ3S21ZX1ZnTnFxVmtzSUsybFRIT1VBZDJRcDE2TDk2NlRtS2M0VWJSNTV6anE4UTNPNlEzZThCZWJWbXZScVZiOFF6NnZrQ0NpdjJHRkREbmd5dXpQelNEZ21qMllHYnFraHpRQm55WEFleXVDeGxYUjcxbGR6ckJlOXJmVHRjd3pP?oc=5",
+   "fecha": "2026-12-22T11:30:15+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-26T18:05:25.018198+00:00"
   },
   {
    "id": "bcd85c9c59d1",
@@ -6849,6 +6909,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "114221b9559e",
+   "titulo": "Kast convoca a reunión ministerial para este lunes ante emergencia ambiental en el río Mapocho",
+   "medio": "https://auroranoticias.cl/",
+   "dominio": "auroranoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPOVZqbEh5cE9aM2F2aXhkRGVMUTlzYlktRWtvNzZjMzBmbHBwUmlvTktVUWxBblp6SXZpb0o2T3lsOHRJaWZ1QzV1b0dhY2wzMklxT2ozMTNZQjVKc3JoMGN4NkkwOUZZMmNRY3pMMXhpSkdFcGdvZVpXTGZxcjBkMzRQZ0o3NjBYRWhzVTFwR0FHWnkwT3RFbFpaR0xRZ01qcGV5Ym15UjlYOGllOXlySGZjTUtWUnUzeWxxdUdvZjg0QnZrb3g1akkxOFg?oc=5",
+   "fecha": "2026-12-21T03:00:11+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-26T18:05:25.018198+00:00"
+  },
+  {
    "id": "3899b2f3d321",
    "titulo": "Alcalde de Talagante advierte pérdida total de siembras por contaminación del Mapocho: \"Es Chernóbil\"",
    "medio": "BioBioChile",
@@ -7009,6 +7082,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "25bc1bf452c2",
+   "titulo": "2DO. TRIBUNAL AMBIENTAL PARALIZÓ DURANTE 10 DÍAS FAENAS DE “LOS BRONCES”",
+   "medio": "Revista Minera Crisol",
+   "dominio": "revistacrisol.cl",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSzNoNGVKSnpyelBsUWdwRGQyYnB4VjZZN0tRWWxhRi00WFE4WkZlTVNiQ3NIdVpHejBYQ0Itdm5lYklNWXU5MnVPREN5WWRqN2RoOXB0aWtUOGNvUHlkaEtWN0UxMmxYTDRpX3FVb3lLUUJicDJFZV9XN0NhZ2g1VWFsNWZfQllubXc0aVlCYVhiTFpUUG84cTg4MA?oc=5",
+   "fecha": "2026-12-20T22:26:44+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-26T18:05:25.018198+00:00"
   },
   {
    "id": "56b8c0e03126",
