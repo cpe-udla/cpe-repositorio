@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T01:05:36.708633+00:00",
+ "actualizado": "2026-12-27T02:05:33.857154+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -71,7 +71,7 @@
    "copias": 1,
    "huella": "4c242d046a5e7f0f86d5e61c310d11fe2b9bea5396c7aa35e99891afa56ba33d",
    "original": "https://www.latercera.com/nacional/noticia/arzobispo-chomali-plantea-que-la-crisis-en-el-rio-mapocho-nos-exige-mirar-con-mucho-mas-detalle-el-modelo-economico/",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "04a2b9e0d406": {
    "copias": 1,
@@ -527,6 +527,12 @@
    "original": "https://www.theclinic.cl/2026/12/22/contaminacion-del-rio-mapocho-por-que-las-plantas-de-agua-potable-no-estan-preparadas-para-eliminar-el-exceso-de-manganeso/",
    "revisado": "2026-12-26T23:05:40.084249+00:00"
   },
+  "1b0a461bf71f": {
+   "copias": 1,
+   "huella": "c2b25948bd8df33a462cc4147576db4c8ee5090d222bec8cc4364b0fca54c18a",
+   "original": "https://www.meganoticias.cl/nacional/539541-gobierno-defiende-solicitud-asistencia-tecnica-onu-contaminacion-rio-mapocho-26-12-2026.html",
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
+  },
   "1c07a958e9da": {
    "error": "ValueError",
    "fallos": 3,
@@ -611,7 +617,7 @@
    "copias": 1,
    "huella": "95586d44d41f2db91ca81cdbbee2c2e6a7f794fe444273c73205b999cea8bbb2",
    "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/anglo-american-afirma-que-tranque-perez-caldera-esta-estable-y-que-cumple-los-criterios-de-seguridad.shtml",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "1ff99f34f0a9": {
    "copias": 1,
@@ -861,7 +867,7 @@
    "copias": 1,
    "huella": "3ec63683bfbc2270f79d120a7854bf8fcc5ea765478199870d40b54099021a62",
    "original": "https://www.latercera.com/pulso/noticia/bocatomas-del-mapocho-sna-alerta-que-apertura-llega-demasiado-tarde-y-reitera-llamado-a-informacion-claradel-gobierno/",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "32c2ae989285": {
    "error": "ValueError",
@@ -1881,6 +1887,12 @@
    "original": "https://www.labatalla.cl/hernan-calderon-advierte-sobre-riesgos-en-el-sector-agricola-de-maipu/",
    "revisado": "2026-12-27T00:56:59.996448+00:00"
   },
+  "6fce623440c3": {
+   "copias": 1,
+   "huella": "9211e638e46df8878a2c731dc712190abe4f824a94e219212c50f62863d165d7",
+   "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/26/crisis-del-mapocho-anglo-american-y-gobierno-acuerdan-trabajar-en-compensaciones-para-afectados.shtml",
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
+  },
   "707c0ec83d20": {
    "copias": 1,
    "huella": "2fb807d1323446dd0a19fb1cb5623fc0fee52fad122330cb5930ef567d0f2868",
@@ -2071,7 +2083,7 @@
    "copias": 1,
    "huella": "677dbb49e8645c6fbc2f760a52a3f1018297d232ad56e75a4ff7ad57e879a5c0",
    "original": "https://www.latercera.com/nacional/noticia/anglo-american-asegura-que-tranque-perez-caldera-de-los-bronces-mantiene-su-estabilidad-pese-a-acumulacion-de-liquido/",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "7860704b887e": {
    "copias": 1,
@@ -2376,7 +2388,7 @@
    "copias": 1,
    "huella": "47f5fc97639ff213a8bcf1e2554cb69aca1c3251c2cf0071072a1e83ce1daabe",
    "original": "https://www.ex-ante.cl/negocios/anglo-american-en-chile-crisis-los-bronces/",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "8974a792f7d1": {
    "copias": 1,
@@ -2478,7 +2490,7 @@
    "copias": 1,
    "huella": "3b6f957233396e5d4da4d2126ea4dd986927aabf823b359fd9133d51005aaf1c",
    "original": "https://puranoticia.pnt.cl/nacional/anglo-american-afirma-que-el-tranque-perez-caldera-de-los-bronces",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "90034b495444": {
    "copias": 1,
@@ -2562,6 +2574,12 @@
    "original": "https://www.latercera.com/nacional/noticia/decretar-alerta-sanitaria-y-compensaciones-las-secuelas-de-la-formulacion-de-cargos-de-la-sma-por-contaminacion-del-rio-mapocho/",
    "revisado": "2026-12-27T01:05:36.708633+00:00"
   },
+  "933f8065459d": {
+   "copias": 1,
+   "huella": "0eb8f50c583c789561041657aef9c13477ccbd7635961ab05f1a6255a5db6e13",
+   "original": "https://www.redimin.cl/los-bronces-comienzan-las-pruebas-de-bombeo-de-soluciones-acidas-en-perez-caldera",
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
+  },
   "938348caf0da": {
    "copias": 1,
    "huella": "29467cabfecf11c336a0c523a27256919f34f50012ecff79057af32abb616290",
@@ -2603,6 +2621,12 @@
    "huella": "32cd5d1cfd8323c37ab3486bad10dd5ea8bda17d8e149db4d4c4e31bfe85e879",
    "original": "https://chile.un.org/es/327978-chile-emergencia-ambiental-en-el-r%C3%ADo-mapocho-sitrep-n%C2%B01",
    "revisado": "2026-12-26T16:05:42.590813+00:00"
+  },
+  "952dd9589c44": {
+   "copias": 1,
+   "huella": "29f4818095957a7cf3ac72814c0f46ede63a00b7262436c0527ef45cda02212f",
+   "original": "https://www.latercera.com/editorial/noticia/responsabilidades-compartidas-en-contaminacion-del-mapocho/",
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "957af09f2c11": {
    "copias": 1,
@@ -2896,13 +2920,13 @@
    "copias": 1,
    "huella": "1c634ad98992ba1dfee6af3b09b896e2a82962a73421960aa53063d9b64b9440",
    "original": "https://www.pauta.cl/actualidad/2026/12/26/tranque-perez-caldera-sera-uno-de-los-focos-de-las-nuevas-diligencias-de-fiscalia-y-la-pdi-en-los-bronces.html",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "a6ae7e91352a": {
    "copias": 1,
    "huella": "db62707a941d86ac306a468a577ec36532afea501dd6c1574a4f24b8ae257b1c",
    "original": "https://radio.uchile.cl/2026/12/26/organizaciones-sociales-crean-observatorio-ciudadano-rio-mapocho-ante-contingencia-ambiental-por-derrames-de-anglo-american/",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "a703de4730a1": {
    "copias": 1,
@@ -3025,6 +3049,12 @@
    "huella": "642cba4e54ffd9613f8882334b3ae21af447658b81bfd9b4be17a1f0c4090736",
    "original": "https://www.meganoticias.cl/nacional/539291-denuncia-los-bronces-kast-boric-contraloria-mega-investiga-2025-22-12-2026.html",
    "revisado": "2026-12-27T00:56:59.996448+00:00"
+  },
+  "ae3c82941367": {
+   "copias": 1,
+   "huella": "76689681b9e04ec9b2241eb1159155e3f6478ca41440aa7db38bbb510f928d6f",
+   "original": "https://revistacrisol.cl/ejercito-de-chile-levanta-puesto-de-mando-para-agilizar-coordinacion-interministerial-y-toma-de-decisiones-en-los-bronces/",
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "aea13c505b39": {
    "copias": 1,
@@ -3468,7 +3498,7 @@
    "copias": 1,
    "huella": "d707e0dedb549e857eda3f5af6433b16f98367bce9a136c88cc50633ade6be1c",
    "original": "https://www.canal9.cl/episodios/2026/12/26/anglo-american-afirma-que-tranque-perez-caldera-esta-estable-y-que-cumple-los-criterios-de-seguridad",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "c528658096a9": {
    "copias": 1,
@@ -3698,7 +3728,7 @@
    "copias": 1,
    "huella": "22f30dada4fd99bc5a122eac7ddd42c11bb43b50ae1b1c4584d35d4e84d600af",
    "original": "https://www.theclinic.cl/2026/12/26/anglo-american-confirma-la-estabilidad-fisica-del-tranque-perez-caldera-aseguran-que-resistiria-terremoto-92/",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "d3a3943539f9": {
    "error": "ValueError",
@@ -4039,7 +4069,7 @@
    "copias": 1,
    "huella": "3426064e14b61953cf166347c6e652c8a524d3a187833257bec55f42d6493619",
    "original": "https://www.t13.cl/noticia/te-puede-servir/joven-crea-sitio-web-identificar-alimentos-seguros-contaminacion-del-mapocho26-12-2026",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "e971e5795b60": {
    "copias": 1,
@@ -4357,7 +4387,7 @@
    "copias": 1,
    "huella": "80e5b69ce493a0cc102874a8546c258ea21ca09d9a6d8dd93dd51215cf744e31",
    "original": "https://www.pauta.cl/actualidad/2026/12/26/anglo-american-entrega-nuevos-antecedentes-sobre-la-estabilidad-y-seguridad-del-tranque-perez-caldera.html",
-   "revisado": "2026-12-26T22:05:59.109982+00:00"
+   "revisado": "2026-12-27T02:05:33.857154+00:00"
   },
   "fa74e2697c58": {
    "copias": 1,
