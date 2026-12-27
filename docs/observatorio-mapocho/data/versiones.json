@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T11:05:33.002160+00:00",
+ "actualizado": "2026-12-27T12:05:34.132141+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -1711,6 +1711,12 @@
    "original": "https://www.elmostrador.cl/noticias/pais/2026/12/21/bochorno-del-gobierno-ministros-enmudecen-ante-pregunta-por-derrames-de-anglo-american-al-mapocho/",
    "revisado": "2026-12-27T09:05:53.836712+00:00"
   },
+  "5ea904e00c49": {
+   "copias": 1,
+   "huella": "cadeab7770579a12a595c4543789cec476ece879a9d5bbb87d82ca10e2e3b5b5",
+   "original": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B013_-seguimiento-del-riesgo-en-inocuidad-evento-Los-Bronces.pdf",
+   "revisado": "2026-12-27T12:05:34.132141+00:00"
+  },
   "5ebbef1f05d9": {
    "copias": 1,
    "huella": "d6476ad05f93f0f1702cc3868e7073fff32a2527a3c0f091277e6fb7c3fce23a",
@@ -2221,7 +2227,7 @@
    "copias": 1,
    "huella": "bfa9e4fea404457ba591f842cdacdba5a43c2ae7504af057bbbf994e0e5fee99",
    "original": "https://quimica.uchile.cl/noticias/248900/rio-mapocho-la-ciencia-frente-a-la-contaminacion-sus-efectos-y-desafios",
-   "revisado": "2026-12-26T11:05:36.287398+00:00"
+   "revisado": "2026-12-27T12:05:34.132141+00:00"
   },
   "7cc213498968": {
    "copias": 1,
@@ -4398,7 +4404,7 @@
    "copias": 1,
    "huella": "fcff1f10f357ad396a88ed87813e2b2f4e32424826eda7815a6be8ca566566a9",
    "original": "https://www.theclinic.cl/2026/12/24/tras-declarar-como-imputado-por-contaminacion-del-mapocho-ceo-de-anglo-american-abandona-chile-y-fiscalia-retuvo-su-celular/",
-   "revisado": "2026-12-26T11:05:36.287398+00:00"
+   "revisado": "2026-12-27T12:05:34.132141+00:00"
   },
   "f4e1400e25bc": {
    "error": "HTTPError",

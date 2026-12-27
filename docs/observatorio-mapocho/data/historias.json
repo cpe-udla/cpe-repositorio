@@ -1,6 +1,50 @@
 {
  "historias": [
   {
+   "id": "2026-12-27T0905",
+   "generado": "2026-12-27T12:05:21.455967+00:00",
+   "novedades": 1,
+   "slides": [
+    "historias/2026-12-27T0905/slide-1.jpg",
+    "historias/2026-12-27T0905/slide-2.jpg",
+    "historias/2026-12-27T0905/slide-3.jpg",
+    "historias/2026-12-27T0905/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Cuando Santiago se parece a Cuncumén: Los Bronces y las consecuencias de vivir sin información ambiental oportuna",
+     "medio": "El Desconcierto",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOalZJdElfXzk4M2lzVThxaURNQUV3aHZXMnNCRkF2bl9SMlJQWkQwRldZSjI0b0tlRVhJYnpoTGhjZ2ZOblVRVDU2amtUYXNaaHZXVkxSZ201bTgxelk1Ykk3TkVNLUxSVmJfN3NCeWlkWkJIcTdySGxzZV96enNpUm9WUmFoRXRBaXUwRkUxdm1UQV9DR0dCbEZQcVNtcDItVGpvcEdTNmo3VGNJMVZSVWdxdDM4RWNQX1FMYjdJd0xtWTlzNklZdktNcXVlWTBhbWhrQg?oc=5"
+    },
+    {
+     "titulo": "Un informe de 2024 en poder de Anglo American concluyó que el incendio de una subestación que abastece la planta donde comenzó la crisis “se pudo evitar”",
+     "medio": "Interferencia",
+     "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/un-informe-de-2024-en-poder-de-anglo-american-concluyo-que-el-incendio-de-una-subestacion%22%3EUn%20informe%20de%202024%20en%20poder%20de%20Anglo%20American%20concluy%C3%B3%20que%20el%20incendio%20de%20una%20subestaci%C3%B3n%20que%20abastece%20la%20planta%20donde%20comenz%C3%B3%20la%20crisis%20%E2%80%9Cse%20pudo%20evitar%E2%80%9D%3C/a%3E"
+    },
+    {
+     "titulo": "Claudio Orrego, gobernador de Santiago, por los tóxicos en el río Mapocho: “El dolor de todos es que nos contaminaron el alma de la ciudad”",
+     "medio": "EL PAÍS",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTVBXai0xRDFsYk1WMTVRVnNHQzlXM1NoWHdLUWtwT0N4czhkUVhQTEp2ZGJLOXdYZ1lsakQwS0JhU2tMbjJ1bUl5a2gzdkN6bnNkY2tZaUx2ODk5SGRwSThzaTVPVVNma2FHRWJYNFQ1cDdvX0ZVdUJiOHJzcXRlSktBSTB4UG9UYkVYMmRiT0EwZE04c3pTSWpTVGdOUjB4MHlDLXlyMlphUkNzREZ0NDJxcFhqeFBRV0liTFBydWgxVm82OGpkNWFXRUhOTEJxS0xDczRWdlQ5dzl5ZHlQaFBjMGdlaVhERlNlS2hfSVQwZjdNRFhrRE1CNU5jSldQWm5WU0NB0gGaAkFVX3lxTE5Gb181QVVpR0NPeE5pTlo5SmF4TzFtVlRGQzNOVjJvRVJLMzBiak1uRXhxVWtTOEpDZ0RNY1IwNFRnQ0hyV3gzektlWWxFV2pGVmJfaHZCV0lSMkZpRU1uaXNGNmFpRDlQNVpDYkNtOGR6SFZZV0Q2SXRGVGdtMGJEdUcxNFBWYW1SYlJwY0d0cXloTG1yVTV6ellaTUxlWFBJY1BhNWNBQWp0OE9TX0ZHTkNkT2ZTUE1DVjNsaHRBT3JEaWpxNkpWMUtFTXVVVm5wTWpZRUJmYUxoRkxnZXA5Sk1BVF8yaER4NlpyY2EyMzA4bl9GQnhhYm05ckJSMm95dHMxenVjTENuRVJ1bXQ2aGJmLTE0ckQ1UQ?oc=5"
+    },
+    {
+     "titulo": "Contaminación del Mapocho: Gobierno defiende solicitud de asistencia técnica a la ONU",
+     "medio": "Meganoticias",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMDZycXhnSjVvXzN4dUZTeG9qZmF2RDVTbUdUaklHNXZNVTU1dTA4OWkyZWFYanc1RVVocDFpSF9nVktHekpuQ3VyRjF3VFVCV0Q5ZktjNnFIeWVnYkh1c2NxU1Q1UENMamlKSU1ia3ptdjZPZm1wUnNrLW5IZERtY3dLNWNNazJFR2xTLW1LbGxlSUxLOUdXU1BpR0x1ZVpqb01ST1FjeUp1eUN1RmJXTl94dl9VdFVQWHFpSjE5emNId3hNeXd5YmdKNnJRem44SmfSAdcBQVVfeXFMTlZBUm5RNUJWUnQxOHJZLVluNFQ1OU9DQ3VTU3lhc2dBM0p3OTJCTk9jTE82VzN2OVQ5ZFE0SzlHQjdLUWhOaXA0SzRrUEpLOVlVUDN4czFoSUFoYUJ3WnpKRUt6VXFoc2xOQmxieGNZcS1XNDJIVzZwS0hERk9fRXB6b0c3S1RBVnhnaGFuOEJtdjN5NlE2MjhqVWJPWnpybjI3MWxPbE1yU2hpb1Y4SndhSVRCbW4wNk1vMmpoTGRlMWstTFJfVTk1SGlpMHU3UVEwZV85X2s?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Green (ing) extractivisms: Chile's mining evolution and adaptation to the global energy transition",
+    "revista": "The Extractive Industries and Society (2025)",
+    "url": "../publicaciones.html#pub-25-green-ing-extractivisms-chile-s-mining-e",
+    "externo": "https://doi.org/10.1016/j.exis.2025.101618"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-27T0605",
    "generado": "2026-12-27T09:05:41.113823+00:00",
    "novedades": 0,

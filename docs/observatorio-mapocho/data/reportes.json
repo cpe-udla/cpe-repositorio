@@ -1,6 +1,15 @@
 {
  "reportes": [
   {
+   "id": "2026-12-27T0905",
+   "generado": "2026-12-27T12:05:21.455967+00:00",
+   "total": 1,
+   "inicial": false,
+   "por_tipo": {
+    "Comunicado oficial": 1
+   }
+  },
+  {
    "id": "2026-12-27T0805",
    "generado": "2026-12-27T11:05:21.446245+00:00",
    "total": 1,

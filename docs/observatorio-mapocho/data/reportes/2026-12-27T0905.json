@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-27T0905",
+ "generado": "2026-12-27T12:05:21.455967+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Comunicado oficial": 1
+ },
+ "por_eje": {
+  "extractivismo": 1,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "5ea904e00c49",
+   "titulo": "Minuta Técnica N°13: seguimiento del riesgo en inocuidad, evento Los Bronces",
+   "medio": "Achipia",
+   "dominio": "achipia.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMW1PZ3FjandIeUlkSldUaVc2bWFyTzNfMWFmX3hleU9hSmpjemZWc0xfVXMyQ2JuR3JXM0RqdnZhSE5MVlFhWEJHWkRWd05FR1RVWjBaRm9tMG9zbTNjMVRnRzdPODBjQnBqUXV5QUU1OEwxWGF3QUJ1NmZrMUt0cWFzazhhYUhaaEZtRWZ5X0JPWkc2dWFFMFF3YmZIci1jWGJFNTI4R2pma05kNFJsdkxPeFF2QzVXWlZwOTRfcXMzcGNCQ2tMTDRVQlhMeHFxRkZRYg?oc=5",
+   "fecha": "2026-12-23T08:00:00+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T12:05:21.455967+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

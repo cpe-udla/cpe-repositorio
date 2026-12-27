@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T11:05:21.446245+00:00",
+ "actualizado": "2026-12-27T12:05:21.455967+00:00",
  "items": [
   {
    "id": "19a8c8fe465e",
@@ -4179,6 +4179,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-26T18:05:25.018198+00:00"
+  },
+  {
+   "id": "5ea904e00c49",
+   "titulo": "Minuta Técnica N°13: seguimiento del riesgo en inocuidad, evento Los Bronces",
+   "medio": "Achipia",
+   "dominio": "achipia.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMW1PZ3FjandIeUlkSldUaVc2bWFyTzNfMWFmX3hleU9hSmpjemZWc0xfVXMyQ2JuR3JXM0RqdnZhSE5MVlFhWEJHWkRWd05FR1RVWjBaRm9tMG9zbTNjMVRnRzdPODBjQnBqUXV5QUU1OEwxWGF3QUJ1NmZrMUt0cWFzazhhYUhaaEZtRWZ5X0JPWkc2dWFFMFF3YmZIci1jWGJFNTI4R2pma05kNFJsdkxPeFF2QzVXWlZwOTRfcXMzcGNCQ2tMTDRVQlhMeHFxRkZRYg?oc=5",
+   "fecha": "2026-12-23T08:00:00+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T12:05:21.455967+00:00"
   },
   {
    "id": "b786cd408229",
