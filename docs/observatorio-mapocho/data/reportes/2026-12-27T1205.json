@@ -1,0 +1,102 @@
+{
+ "id": "2026-12-27T1205",
+ "generado": "2026-12-27T15:05:20.046381+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 4
+ },
+ "por_eje": {
+  "extractivismo": 3,
+  "politicas": 1,
+  "vulnerabilidad": 3
+ },
+ "items": [
+  {
+   "id": "2cb4cc283267",
+   "titulo": "Crisis del Mapocho: Gobierno informa nueva caída en niveles de manganeso y asegura que disminuye riesgo de racionamiento",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXc3allfY3ExRGRFLUxzelliLTBqZU45NGhoZ0xRd2NtcERrcDE2Mi01Z2xqWFFmenBQTXkwTng0T1FRYmFabTlkRk9PZFZKMkMtTHF4WlF4ZTJ0MWM4MlZ0cmlFb0FNM2FTRmtMX2VoV1FqMWwtOTY1WDhqWkhFWURXMU85SWVyenlGTWlJbXMyazFTcG5yTVljNGhnNW5vbDY5bzhrbzJlRUtaa3NibVJvek9KZmFnZUVya3pzRjluWHByRW9yOWxlOE1ka3Q2QTc4VV9WdGRmMHZhY0dpZzdaN0xxMDdENDdV0gH_AUFVX3lxTFBVVFQyVkxPZS1SV0hSRGlySTJSTnpGNTloS0I2RG41M3Y0WFlpWHd5U1FURXM3UzNCSjQ4MzBTWUVlN09LbTlaLUhRZmUzRUNtMGprQ2l5RlZoOUJvbWNtcnNQcmk3SVZQcklIcEZ2R1phLUVVbUhhZ2duWGFuMXVoUXFKZXZ3TDIxY1pnb0gtUU1UczQ2ZWdja0pIcDAtOGYxdzgtOFVLaDJxbGFabEMzNFFNX09XbWc3MzhmalpRNElxenF1MWtId3B2a3ZadjRzaEg4RWRRZlZ0ZTBWMWVHSDJuS1ZTS1RxN0xXZ3BjNDl2YTlBSENBQXgxbEFVYw?oc=5",
+   "fecha": "2026-12-27T14:41:14+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T15:05:20.046381+00:00"
+  },
+  {
+   "id": "d57dc9b4bcf6",
+   "titulo": "Mapocho: baja la concentración de manganeso y cae el riesgo de racionamiento de agua",
+   "medio": "Nuevo Poder",
+   "dominio": "nuevopoder.cl",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPekVYRkRQQk5tMUxnUGtGbnFWQ182enFhUEhrWVg5UGw3SDQ3OHdSMFdaZ1ZTMVNWUTFaaTBXMEVyNFQwY3F4ckdDS2ZuLW50clJsSF9WZUNjNkhOR3FSeklycDdWR3hpT1pwT0tXMjQzeTdRZERFcHc0ajUyMlNNbVdvMmc0YnVnYUxoSHJZaklSSVQ3dGhKZzFOMzh3UDcyTGc0TzMzVHBuakN4b0ow?oc=5",
+   "fecha": "2026-12-27T13:50:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T15:05:20.046381+00:00"
+  },
+  {
+   "id": "ddfe6beb4141",
+   "titulo": "La salud animal ante la crisis del río Mapocho",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOWYxLWNCa3d5THNWRTJXclMtbmFBT01rbmtycjJPNlY0bnAyQVlsdmFLMS1MeVRobzJ2ZjBFRFZ6SkNmdWxZN3dKUzMwTEZxNWZpd0NNbGdlT0ZZYVFTUFhpMnprVXBtcHlPOGd6aEtFX05aTnV6Qm5BbEc3V0VWNUM4T180T3FRQ2UyM2VxcEdtcEotMk1hTlQ3alA1NkpqT1R1WjFDbVFnQQ?oc=5",
+   "fecha": "2026-12-26T03:48:09+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T15:05:20.046381+00:00"
+  },
+  {
+   "id": "47b1ee15acb1",
+   "titulo": "Anglo American reconoce que no mide sus descargas con metales a un afluente del Mapocho y que puede errar hasta 25%",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPd0tFY3k4ZFRfempURDh3eC1SQXpSOC1BaDRPVUlvYnVoQjBIbV9uQnVNaDBfU1JxN1JCQmx1c0gtRnVNTmR1RzN3T0VwbjI5VmdBUlVYOFA3ZzBnN1F6WktoWEdvcF9rWEFZdC0yaW82TzI1ZGZ5TXJBc0xjb3VQTEcwZTY1dVFuM2ZyOVRaM0FfbUlkT3A4V0UxYldLNEJGYUxjS1lOUGRSckRXVU5oNmNmLS1acUMxcFhSeVpfdGhkYlBKSWFmRGUyWGNyXzJFX0xBQlNPeWlzZnBOcDJKVGFONWpyUXc?oc=5",
+   "fecha": "2026-12-24T14:27:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T15:05:20.046381+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

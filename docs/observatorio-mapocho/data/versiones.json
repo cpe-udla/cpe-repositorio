@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T14:05:35.180270+00:00",
+ "actualizado": "2026-12-27T15:05:34.372260+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -839,6 +839,12 @@
    "original": "https://ciencias.uchile.cl/noticias/248838/ciencias-ante-la-alerta-sanitaria-por-contaminacion-rio-mapocho",
    "revisado": "2026-12-26T23:05:40.084249+00:00"
   },
+  "2cb4cc283267": {
+   "copias": 1,
+   "huella": "3e951e64ac54a884ede0f9ae7ed8812b779613001a1d658fe86f9c2f84bb2a77",
+   "original": "https://www.adnradio.cl/2026/12/27/crisis-del-mapocho-gobierno-informa-nueva-caida-en-niveles-de-manganeso-y-asegura-que-disminuye-riesgo-de-racionamiento/",
+   "revisado": "2026-12-27T15:05:34.372260+00:00"
+  },
   "2d4f1c042099": {
    "copias": 1,
    "huella": "70e1d76a6ad52229c70623ce47b4b9dd9ca37daa03e7f4163917414de9a70b90",
@@ -1302,6 +1308,12 @@
    "huella": "af2b8ea11f56f446c3eeec1fbb3d5d1362626650cbae309e2673c8a54de82d97",
    "original": "https://www.elmostrador.cl/noticias/2026/12/19/salud-decreta-alerta-sanitaria-en-la-region-metropolitana-por-vertimientos-de-minera-los-bronces/",
    "revisado": "2026-12-27T00:56:59.996448+00:00"
+  },
+  "47b1ee15acb1": {
+   "copias": 1,
+   "huella": "9ec08f93a7c40ee0cc1d48e0f5d3785cb8a0610270f4a2b3e3c36d95ca7209bf",
+   "original": "https://eldesconcierto.cl/medio-ambiente/anglo-american-reconoce-que-no-mide-sus-descargas-metales-un-afluente-del-mapocho-y-que-puede-errar-25-n5465213",
+   "revisado": "2026-12-27T15:05:34.372260+00:00"
   },
   "47bd852165ae": {
    "copias": 1,
@@ -3419,7 +3431,7 @@
    "copias": 1,
    "huella": "a970247f773b908829d042360d610bc384717a5040ecf3a6f6070dd3c04ca771",
    "original": "https://puranoticia.pnt.cl/nacional/segundo-tribunal-ambiental-inspecciona-mina-los-bronces-por-descargas-a",
-   "revisado": "2026-12-26T14:05:35.637583+00:00"
+   "revisado": "2026-12-27T15:05:34.372260+00:00"
   },
   "bb60a85e134c": {
    "copias": 1,
@@ -3885,6 +3897,12 @@
    "original": "https://enestrado.com/el-maximo-ejecutivo-de-anglo-american-declara-como-imputado-ante-la-fiscalia-por-el-derrame-de-los-bronces-en-el-mapocho/",
    "revisado": "2026-12-27T14:05:35.180270+00:00"
   },
+  "d57dc9b4bcf6": {
+   "copias": 1,
+   "huella": "3d3582c154f428c01443ef6c1466f51fac442fcc4edac740edbd2fbfc1287668",
+   "original": "https://www.nuevopoder.cl/mapocho-baja-la-concentracion-de-manganeso-y-cae-el-riesgo-de-racionamiento-de-agua/",
+   "revisado": "2026-12-27T15:05:34.372260+00:00"
+  },
   "d6263b9b9728": {
    "copias": 1,
    "huella": "4681f9b97b9edb0840690e1890790c1576ea215566f3b2a7893e758205e07aee",
@@ -4013,6 +4031,12 @@
    "huella": "ad8a5effbca0129a2d146eb83bf1906a3ac87313d1b1ab628865eacf23ff8e40",
    "original": "https://www.clarin.com/mundo/chile-jose-antonio-kast-califico-maxima-gravedad-contaminacion-rio-mapocho-pidio-sancionar-empresa-anglo-american_0_rgFF2XKyJG.html",
    "revisado": "2026-12-26T19:05:42.803794+00:00"
+  },
+  "ddfe6beb4141": {
+   "copias": 1,
+   "huella": "5a895b8c058205cacaf668c81b983d0ff1c78e0cc603bcc47e6895313a7a6fd7",
+   "original": "https://www.elmostrador.cl/agenda-pais/mascotas/2026/12/26/la-salud-animal-ante-la-crisis-del-rio-mapocho/",
+   "revisado": "2026-12-27T15:05:34.372260+00:00"
   },
   "de5c2fa0f9f8": {
    "copias": 1,
@@ -4186,7 +4210,7 @@
    "copias": 1,
    "huella": "85682a4835015a35b4e96192eb4503e94f135b1ec1602be243f03150e7f1a2d9",
    "original": "https://www.t13.cl/noticia/ex-ante/nacional/los-bronces-las-advertencias-del-permiso-ambiental-2007-complican-anglo-america-21-12-2026",
-   "revisado": "2026-12-26T14:05:35.637583+00:00"
+   "revisado": "2026-12-27T15:05:34.372260+00:00"
   },
   "e833e7511db3": {
    "copias": 1,
@@ -4372,9 +4396,9 @@
   },
   "f2330efecbad": {
    "error": "ValueError",
-   "fallos": 1,
+   "fallos": 2,
    "original": "https://www.ciperchile.cl/2026/12/26/acuerdo-por-us-5-mil-millones-entre-anglo-american-y-codelco-queda-en-riesgo-ante-posible-sancion-a-minera-los-bronces/",
-   "revisado": "2026-12-26T14:05:35.637583+00:00"
+   "revisado": "2026-12-27T15:05:34.372260+00:00"
   },
   "f25a65b668e8": {
    "copias": 1,
@@ -4494,7 +4518,7 @@
    "copias": 1,
    "huella": "ec760f165435cf6e3f86c1d286f4326711508af48992c7d6246c7d4c1a66b0fc",
    "original": "https://www.adnradio.cl/2026/12/24/ministro-mas-descarta-derrame-en-tranque-perez-caldera-y-califica-de-ilegal-su-uso-por-parte-de-anglo-american/",
-   "revisado": "2026-12-26T14:05:35.637583+00:00"
+   "revisado": "2026-12-27T15:05:34.372260+00:00"
   },
   "f926f1ef816b": {
    "copias": 1,
