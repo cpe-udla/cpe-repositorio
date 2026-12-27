@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T00:56:47.832400+00:00",
+ "actualizado": "2026-12-27T01:05:24.534237+00:00",
  "items": [
   {
    "id": "3d4f68b0ec47",
@@ -182,6 +182,17 @@
     "politicas"
    ],
    "visto": "2026-12-27T00:56:47.832400+00:00"
+  },
+  {
+   "id": "fbeeb86e6d0e",
+   "titulo": "Contaminación del Mapocho: la alerta que interpela a La Pampa",
+   "medio": "Impacto Castex",
+   "dominio": "impactocastex.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNzVTSEV4VkFtM2Z3UXFFOFFjeFZtdzluc1FFT3BxSm9kUTZfZ2QzVG9jaldRU21pOG1WQUVQeUloei1ELURYQ0REN0xFeS1PX045SVdwTXBfaXJieGFVWkc2dTVKWTk2Q081ZWRMUjVOS0ppOHZzNTBuMk9OcWl0ZGFqNE9zd1R3cDg3TENJSHk1OGhKTWhHTjV2c2lXbFgzaTlPWFktVQ?oc=5",
+   "fecha": "2026-12-26T18:30:02+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-27T01:05:24.534237+00:00"
   },
   {
    "id": "8f8b4a0809c9",
@@ -691,6 +702,17 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-26T03:10:56.599524+00:00"
+  },
+  {
+   "id": "776fd3a9e2b3",
+   "titulo": "Crisis ambiental del río Mapocho enciende alertas por eventual…",
+   "medio": "pulsoangelino.cl",
+   "dominio": "pulsoangelino.cl",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSXozZVFkQ29UZXJPVV9yeTF1S3Z1WXA0aFpWUUtRV1JmMVN6TUlRV2QzbVQtTWZMOGVMR3ZrWDBBRzI4SXdfbUVySHlwWHFVY2Z5Sm90TDZKYkM3VXgteVRzQTFwRnI2d0JnWlNtRkx3UXBYUThxU1dkWVNxaEZhUngzanVjc29WSmdfb1N3TDVzX3l0RDY2OWFubw?oc=5",
+   "fecha": "2026-12-26T01:30:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-27T01:05:24.534237+00:00"
   },
   {
    "id": "fbaedb0a9045",
@@ -3781,6 +3803,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "eb8f3b7648c1",
+   "titulo": "Chile: así se ve el derrame tóxico en el río Mapocho",
+   "medio": "MinutoUno",
+   "dominio": "minutouno.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSHNSenlkOUIxQlpTVktSMjRSY3g3SWk2ZThBNlpreUFkWUtqQ19LWVRsMVFPMHQ3V2lWN05USGlmVnVkNFJGc3ZqLXdRRkhvdnFUR0tFR05BYXcxRkxfNkZ1UjY4Q25yV0Vua2VhRS1qdzA5dzA2Tlpxa3lsLU5TaVdJWlctYWFxbjRIOGdkYnp4dUXSAZMBQVVfeXFMTkhzUnp5ZDlCMUJaU1ZLUjI0UmN4N0lpNmU4QTZaa3lBZFlLakNfS1lUbDFRTzB0N1dpVjdOVEhpZlZ1ZDRSRnN2ai13UUZIb3ZxVEdLRUdOQWF3MUZMXzZGdVI2OENucldFbmtlYUUtancwOXcwNk5acWt5bC1OU2lXSVpXLWFhcW40SDhnZGJ6eHVF?oc=5",
+   "fecha": "2026-12-23T12:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T01:05:24.534237+00:00"
+  },
+  {
    "id": "e3656bf8d357",
    "titulo": "Fiscalía cita a Duncan Wanblad como imputado por contaminación del Mapocho",
    "medio": "Reporte Minero",
@@ -4194,6 +4229,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "b871460887ad",
+   "titulo": "Crisis ambiental en Chile: derrame en la mina Los Bronces contaminan el río Mapocho y derivan en denuncias penales",
+   "medio": "Diario de Cuyo",
+   "dominio": "diariodecuyo.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVktqVXZLWnN3am8wOVgwOWNSSXZFdWFvT2ZZcEZGMjBtY3dPQmlGdmkwWTZmbS03bHJqcFNYdXQwT0lwNWpZdTd6UUJRV1NaVEdDc3NtTUI0ZU9OTU0yLUh6MjVmNHFUcm5XN0RQbkYtWXZMUTc3M2kyYnVsRkhaMjEwWWk0Tm84XzUtaENqOGtOeHRfUGZxTWdMcXpGaUVtdS03QTZ0ajZwR3ZxdlI0WWN5Qjlod29RMnU5cEo3eWVLZmxHcmpJRTI0QjdmNlNQWTRfOFRvaDlCQXB6Qy0yVGkzMm5KZw?oc=5",
+   "fecha": "2026-12-22T21:53:10+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T01:05:24.534237+00:00"
   },
   {
    "id": "1e7a3f223eea",
@@ -6223,6 +6271,20 @@
     "politicas"
    ],
    "visto": "2026-12-26T19:05:31.303523+00:00"
+  },
+  {
+   "id": "4741b021f6b9",
+   "titulo": "Anglo American Chile: sigue el vertido al Mapocho pese a la suspensión y Santiago declara alerta sanitaria",
+   "medio": "Merca2.es",
+   "dominio": "merca2.es",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR2VOd0x3cTR1SThqUmpkMUhQVy1xWUVPYUtibmdTSHAyUENLUTREc3IzbDdxMEJlQ1BpQm4ya09wT2QtRmZTSGFraVk3RUNLOS1aUXc1STBWZTUyOXBGeTJQSUQxMFU5T0JHUzA2XzgzXzhOWUxDZFVWOUM3VzN1VXgyUWtLa3V4dkE4Wg?oc=5",
+   "fecha": "2026-12-21T19:16:52+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T01:05:24.534237+00:00"
   },
   {
    "id": "67ebb80f3326",
