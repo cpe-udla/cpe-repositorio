@@ -1,6 +1,59 @@
 {
- "actualizado": "2026-12-27T13:05:20.332463+00:00",
+ "actualizado": "2026-12-27T14:05:22.269472+00:00",
  "items": [
+  {
+   "id": "1dca73613dcb",
+   "titulo": "Ministro Mas destaca descenso de manganeso en en el Mapocho",
+   "medio": "Radio Agricultura",
+   "dominio": "radioagricultura.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdURvRzBrNTNfcV8tN0RfSlBtM05DUGl5SEM2bGIzNllOR2xObVMteXc4SmZRVTRzdE5DcF94RlZxaVlCcG51SFlsNkcwOXRWSnlCc1c0LXRFUmZKSFlOdl80QU1oWjdmY0gyUGIyY09hMjEyaXd2Z0x4WkltUjlLZEdmUGtUWEJZQklVeFVTMGQzNU9RNFduVG1BcXNNWlpmTWkyN2pjdEtUb0RwdFltNHRGeEFRZGZfNDNV?oc=5",
+   "fecha": "2026-12-27T13:39:06+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T14:05:22.269472+00:00"
+  },
+  {
+   "id": "3aa79cfba1d6",
+   "titulo": "Gobierno anuncia disminución de los niveles de manganeso en el Mapocho: \"Tendría norma para ser procesada\"",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcW5kamtBNlNuSVR2d1ZiSkFKekVhTGdtckZ6aTdDSmctSGpOTWRlVXUyeUlTY1JPcmczLW5FWm5RWDU5dnB1SEhDdjd4OHNfM0duNk1FMHVTX3AtT2ZjcVdJR2REQjBOdjlsUlpZemxmeE1XNWxTajVGbFlsbWsybjBfanN2SXR2V3JId0VjQ2xHQzltQkNIUC1TLXZ4ZzlYU0ZsWlFLWE5Ub1Z5dmFtY0pwMVozMC10LXkzOWVtZ2s0N25B?oc=5",
+   "fecha": "2026-12-27T13:22:21+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T14:05:22.269472+00:00"
+  },
+  {
+   "id": "0fb0629308d9",
+   "titulo": "Los Bronces: Anglo American y Gobierno acuerdan equipo de trabajo para abordar compensaciones",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYU0ya3lGRENhSUZ4bDJxYkpOdU5Ma1ZrX05CTk1XdUIyYVJidTdWR1ZmMTAwaXJ3VF9zX21IRXV2N2RjR2xaOGRrSDk4RS1GdFg2TERSb1ZkdjZoMEtXbUtqTm1fVnBRRV9FdGEtNjBRZUFXRmtlRUhmV19uY3NNVTB0Y3BzVGgtOHNQQWlEejlwemVVRFhGeG5rZTZaU1BBLV91WVRZalpZMDIwaGR4VkMtSTMzV19DYUpqQlQ1bmFYNnpJdExN?oc=5",
+   "fecha": "2026-12-27T13:05:13+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T14:05:22.269472+00:00"
+  },
+  {
+   "id": "68060246bd7c",
+   "titulo": "Convocan a marchas ciudadanas en defensa del río Mapocho",
+   "medio": "El Periodista",
+   "dominio": "elperiodista.cl",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU2ZzZmZuMVV5czJZaXJfcjl5UnNPTGVNNUFjelNsZUdwWWRHbE45eDFqS2FYcVhrV2FXTmNGMG5abU9wV0tENFJsUGpRN2xDNkZWRjMwVXZraUtnSTVjdDlfS0xZMG83Q19KcHphdmNqRWlrUFVaS2RlWmMxWDcxazByNWY5QjVjNEpTcE1Fd0ZVa1ZCeGsxZQ?oc=5",
+   "fecha": "2026-12-27T10:54:42+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-27T14:05:22.269472+00:00"
+  },
   {
    "id": "19a8c8fe465e",
    "titulo": "Cuando Santiago se parece a Cuncumén: Los Bronces y las consecuencias de vivir sin información ambiental oportuna",
