@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T15:05:34.372260+00:00",
+ "actualizado": "2026-12-27T15:28:08.648885+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -1091,6 +1091,12 @@
    "original": "https://www.t13.cl/noticia/nacional/gobierno-anuncia-disminucion-niveles-manganeso-mapocho-tendria-norma-para-ser-p-27-12-2026",
    "revisado": "2026-12-27T14:05:35.180270+00:00"
   },
+  "3b32b0acf406": {
+   "copias": 1,
+   "huella": "f8ed4c4cea6f6e9a94efba17076e7c5459835142c3e559f7e57f867e1f86dc15",
+   "original": "https://www.latercera.com/nacional/noticia/manifestaciones-por-la-contaminacion-del-rio-mapocho-provocan-desvios-de-transito/",
+   "revisado": "2026-12-27T15:28:08.648885+00:00"
+  },
   "3b69cbf63d9a": {
    "copias": 1,
    "huella": "5dce85af7b33ab6763686743aa5921704afb2bacbae2a1fbeb3672818ce30afe",
@@ -1102,6 +1108,12 @@
    "huella": "2a16c8fda3caa9ba0a103c63f9c8fc8cf546cd6b209cdcaa143ff6f5b7fe26a7",
    "original": "https://www.radioactiva.cl/2026/12/estoy-preocupada-famosa-chilena-revelo-que-se-bano-en-estero-afectado-por-contaminacion-del-rio-mapocho/",
    "revisado": "2026-12-26T23:05:40.084249+00:00"
+  },
+  "3bd6b77f14e6": {
+   "copias": 1,
+   "huella": "02c20b142167979d4a21547956f091d967aa0f1ccf0ca32c81808a8bb123e275",
+   "original": "https://www.latercera.com/pulso/noticia/mas-evalua-revisar-acuerdo-entre-codelco-y-anglo-american-ante-posibles-sanciones-a-los-bronces/",
+   "revisado": "2026-12-27T15:28:08.648885+00:00"
   },
   "3c50b961c20d": {
    "copias": 1,
@@ -1647,6 +1659,12 @@
    "huella": "4c9c6757ea653c2e874d0df88922c61e50e5ad197fc4b512fb18e03b3ce83fe1",
    "original": "https://interferencia.cl/articulos/codelco-socia-de-los-bronces-se-sienta-hoy-en-la-mesa-de-expertos-que-asesorara-al",
    "revisado": "2026-12-27T00:56:59.996448+00:00"
+  },
+  "5980438aad71": {
+   "copias": 1,
+   "huella": "873d079c9bcc6b852d3748f3637d3945864b5c928d1d9b6da7459e219bab05b6",
+   "original": "https://www.fastcheck.cl/2026/12/21/gobierno-de-boric-si-aprobo-proyecto-los-bronces-integrado-en-2023-pero-no-proyecto-los-bronces-2007-que-provoco-el-derrame-en-el-rio-mapocho/",
+   "revisado": "2026-12-27T15:28:08.648885+00:00"
   },
   "59b065b52abc": {
    "copias": 1,
@@ -2417,6 +2435,12 @@
    "fallos": 3,
    "original": "https://es.marketscreener.com/noticias/anglo-american-detiene-los-vertidos-de-la-mina-los-bronces-al-estero-san-francisco-en-chile-ce7850d3db8df226",
    "revisado": "2026-12-27T00:06:07.192625+00:00"
+  },
+  "8557aba8175e": {
+   "copias": 1,
+   "huella": "46cf5e53f2b422a39d4234f76ad2870197f2f7ba0195c6526935bae495166b7b",
+   "original": "https://www.latercera.com/nacional/noticia/gobierno-ingresa-querella-por-lse-contra-anglo-american-y-acusa-a-la-minera-de-envenenar-las-aguas-del-rio-mapocho/",
+   "revisado": "2026-12-27T15:28:08.648885+00:00"
   },
   "85a0aefab703": {
    "copias": 1,
@@ -3287,7 +3311,7 @@
    "copias": 1,
    "huella": "056b4b505e7cffbd243c16ed3814db5b9f6d31cf5d797c0abca70b25c253b1ae",
    "original": "https://www.ex-ante.cl/nacional/desbordes-ofensiva-contra-anglo-american/",
-   "revisado": "2026-12-26T15:05:37.523579+00:00"
+   "revisado": "2026-12-27T15:28:08.648885+00:00"
   },
   "b44ec9f2f92b": {
    "copias": 1,
@@ -3485,7 +3509,7 @@
    "copias": 1,
    "huella": "92a668ce0d0d7ed227c9684a35f5e487cdec2cf8eb233f73996fc327c792de31",
    "original": "https://www.latercera.com/nacional/noticia/municipalidad-de-santiago-anuncia-cierre-preventivo-del-parque-los-reyes-por-contaminacion-del-rio-mapocho/",
-   "revisado": "2026-12-26T15:05:37.523579+00:00"
+   "revisado": "2026-12-27T15:28:08.648885+00:00"
   },
   "bf46fccd2313": {
    "error": "HTTPError",
@@ -4392,7 +4416,7 @@
    "copias": 1,
    "huella": "865f498064ce7f467d5934c8e4ddc0efe88f9439ab1f9698edaad3a4410e1d4b",
    "original": "https://puranoticia.pnt.cl/nacional/presidente-kast-encabeza-nuevo-comite-de-emergencia-por-contingencia",
-   "revisado": "2026-12-26T15:05:37.523579+00:00"
+   "revisado": "2026-12-27T15:28:08.648885+00:00"
   },
   "f2330efecbad": {
    "error": "ValueError",
