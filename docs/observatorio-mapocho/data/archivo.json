@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T07:24:47.388174+00:00",
+ "actualizado": "2026-12-27T08:05:21.873350+00:00",
  "items": [
   {
    "id": "914ece58b602",
@@ -5552,6 +5552,17 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "c91010b46a56",
+   "titulo": "Crisis ambiental en Chile: vertido minero contamina el río Mapocho",
+   "medio": "Dosya Haber",
+   "dominio": "dosyahaber.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNUZFS3FFX3pCdXN1TEN3a2VZdXMxOXQtWW1PLUZNRzVncVRVRUxqai1jbTNBNlEwWnprd2hEUktoV05kdk5rQTkydGRiN1daaU1Eak9nTl96YzZlNjh4Z0tTZVREd3VGT2IwZmwzdTdoWk81YVVBaDRzcWJBcG5OMlJLVl9EV3g3c2w2ZkNQdDFmV1VhTzRwQ1JtUGsyWGpEd2pudFBYb3NyX3BK?oc=5",
+   "fecha": "2026-12-22T09:49:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-27T08:05:21.873350+00:00"
+  },
+  {
    "id": "6d8d8840016e",
    "titulo": "Río Mapocho contaminado con manganeso",
    "medio": "La Tercera",
@@ -6104,6 +6115,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "270e87ad4ef2",
+   "titulo": "Contaminación del río Mapocho: SISS asegura que agua potable en Las Condes, Vitacura y Lo Barnechea es segura y cumple con los estándares",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcWVCajNoR1QyMWpXMC1kLXFfMWlJZ3NUZUpWdjJsNEdHbzVTRFRBZzhaLVNoZlZqeEVrLURQbzlJblREWVVfMXQ0TUJsbVI2LUhRZ1Vkb3hLNGZ4WTBCNV8wT2NINGtSbUFUTER6alZHQjhvQlZuOXVJWXJZTlM2TjVjQ1BCQmUzdzUwejUyNUFqbTZNbE1yNWJJMS14ZjYwYmlNaHVhaUwxTkhUVWswckVNSVl3WS1vNFhiNW9xQTQyU0lyREJWT3JzOWo2MlR6dVN0MmJPMEhmSFhhdWIzWlE5cUhHRHVlc1BKcjYyWncyYmxTVlRUMDF3?oc=5",
+   "fecha": "2026-12-21T21:54:51+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T08:05:21.873350+00:00"
   },
   {
    "id": "8bf322363a58",
