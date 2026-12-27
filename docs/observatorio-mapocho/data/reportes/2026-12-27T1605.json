@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-27T1605",
+ "generado": "2026-12-27T19:05:20.797012+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "extractivismo": 1
+ },
+ "items": [
+  {
+   "id": "71af947ae405",
+   "titulo": "En plena crisis del Mapocho: Anglo American logra frenar demanda por intoxicación con plomo en Zambia",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQLUJtd00wWU9zODdmTElXRmRMV01LdDdjbTUzNkV0VUktWVNkcVBMblFHOW9ibGh4a19GZjFzWVZqQWNMd0lvNGVpbnVGdHFDRjlvZ0txRU1LR045SW5TeXZ2a1VZSk9EN3NxdXppbnJQVEg5Rjd2czBDTTR1ZGVrNnFhUF9oWGFkaXBIa211M2poQ0dSdDZ2M0pkaXZzajBMMjByS2xSQ2Y2eDh6azBzRUtzMlhnc0c2Y2NaLWhmeDczUnlKZlpFakJQV2E2ZmptX0VmSjRqNWR3MkU0SlhwU3lHa3VwSkQ2Z2M2c1FVeko4bHpiOFRhTkZXOXhPUml2TTQzUm1jaDByU1Q4MUIw?oc=5",
+   "fecha": "2026-12-21T20:01:28+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T19:05:20.797012+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

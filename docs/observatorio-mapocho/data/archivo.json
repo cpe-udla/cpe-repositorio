@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T18:05:22.671094+00:00",
+ "actualizado": "2026-12-27T19:05:20.797012+00:00",
  "items": [
   {
    "id": "7dd90976d4c9",
@@ -38,7 +38,13 @@
    "fecha": "2026-12-27T15:09:44+00:00",
    "tipo": "Noticia",
    "ejes": [],
-   "visto": "2026-12-27T15:27:54.843157+00:00"
+   "visto": "2026-12-27T15:27:54.843157+00:00",
+   "versiones": [
+    {
+     "titulo": "Marcha por la contaminación del Mapocho convoca a 4 mil personas en Santiago: se mantienen desvíos en la Alameda",
+     "visto": "2026-12-27T19:05:20.797012+00:00"
+    }
+   ]
   },
   {
    "id": "2cb4cc283267",
@@ -1114,7 +1120,13 @@
    "fecha": "2026-12-25T20:54:09+00:00",
    "tipo": "Noticia",
    "ejes": [],
-   "visto": "2026-12-25T21:05:33.219848+00:00"
+   "visto": "2026-12-25T21:05:33.219848+00:00",
+   "versiones": [
+    {
+     "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habría condiciones para empezar a hablar de ecocidio”",
+     "visto": "2026-12-27T19:05:20.797012+00:00"
+    }
+   ]
   },
   {
    "id": "4da3feeac9f4",
@@ -6715,6 +6727,19 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "71af947ae405",
+   "titulo": "En plena crisis del Mapocho: Anglo American logra frenar demanda por intoxicación con plomo en Zambia",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQLUJtd00wWU9zODdmTElXRmRMV01LdDdjbTUzNkV0VUktWVNkcVBMblFHOW9ibGh4a19GZjFzWVZqQWNMd0lvNGVpbnVGdHFDRjlvZ0txRU1LR045SW5TeXZ2a1VZSk9EN3NxdXppbnJQVEg5Rjd2czBDTTR1ZGVrNnFhUF9oWGFkaXBIa211M2poQ0dSdDZ2M0pkaXZzajBMMjByS2xSQ2Y2eDh6azBzRUtzMlhnc0c2Y2NaLWhmeDczUnlKZlpFakJQV2E2ZmptX0VmSjRqNWR3MkU0SlhwU3lHa3VwSkQ2Z2M2c1FVeko4bHpiOFRhTkZXOXhPUml2TTQzUm1jaDByU1Q4MUIw?oc=5",
+   "fecha": "2026-12-21T20:01:28+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T19:05:20.797012+00:00"
   },
   {
    "id": "fa74e2697c58",

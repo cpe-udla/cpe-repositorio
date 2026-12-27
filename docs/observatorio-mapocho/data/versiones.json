@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T18:05:37.788899+00:00",
+ "actualizado": "2026-12-27T19:05:32.662778+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -17,7 +17,7 @@
    "copias": 1,
    "huella": "43ee8522e40b0742954ec28cd52549af117d119287373208a7bfc9f1ee39cc5b",
    "original": "https://www.radioagricultura.cl/noticias/nacional/experto-en-salud-apunta-al-gobierno-por-emergencia-del-mapocho-el-manejo-comunicacional-ha-sido-bastante-deficiente_20261222/",
-   "revisado": "2026-12-26T18:05:38.141045+00:00"
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "025a20712f4b": {
    "copias": 1,
@@ -354,9 +354,9 @@
   },
   "114221b9559e": {
    "error": "URLError",
-   "fallos": 1,
+   "fallos": 2,
    "original": "https://auroranoticias.cl/actualidad/kast-convoca-a-reunion-ministerial-para-este-lunes-ante-emergencia-ambiental-en-el-rio-mapocho/",
-   "revisado": "2026-12-26T18:05:38.141045+00:00"
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "11737a750d9f": {
    "copias": 1,
@@ -754,7 +754,7 @@
    "copias": 1,
    "huella": "6dc781a86f5312b25afea96917394ed24969bd266318c13a49ea3ef29fe7b13d",
    "original": "https://revistacrisol.cl/2do-tribunal-ambiental-paralizo-durante-10-dias-faenas-de-los-bronces/",
-   "revisado": "2026-12-26T18:05:38.141045+00:00"
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "25fa085d3764": {
    "copias": 1,
@@ -1008,9 +1008,9 @@
   },
   "37f2ab8a6f2a": {
    "error": "URLError",
-   "fallos": 1,
+   "fallos": 2,
    "original": "https://www.chicureohoy.cl/actualidad/crisis-en-los-bronces-anglo-american-defiende-la-estabilidad/",
-   "revisado": "2026-12-26T18:05:38.141045+00:00"
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "3859329471c3": {
    "copias": 1,
@@ -1099,10 +1099,13 @@
    "revisado": "2026-12-27T18:05:37.788899+00:00"
   },
   "3b32b0acf406": {
-   "copias": 1,
-   "huella": "f8ed4c4cea6f6e9a94efba17076e7c5459835142c3e559f7e57f867e1f86dc15",
+   "cambios": [
+    "2026-12-27T19:05:32.662778+00:00"
+   ],
+   "copias": 2,
+   "huella": "5587d6056ca288972495535df232300c7e01d355525467abd196fc4fce33a949",
    "original": "https://www.latercera.com/nacional/noticia/manifestaciones-por-la-contaminacion-del-rio-mapocho-provocan-desvios-de-transito/",
-   "revisado": "2026-12-27T15:28:08.648885+00:00"
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "3b69cbf63d9a": {
    "copias": 1,
@@ -1117,10 +1120,13 @@
    "revisado": "2026-12-26T23:05:40.084249+00:00"
   },
   "3bd6b77f14e6": {
-   "copias": 1,
-   "huella": "02c20b142167979d4a21547956f091d967aa0f1ccf0ca32c81808a8bb123e275",
+   "cambios": [
+    "2026-12-27T19:05:32.662778+00:00"
+   ],
+   "copias": 2,
+   "huella": "4f2df8f95d2e0e6c99ccf14fcb0dfdee6c03422e5e9e3317e36fbb7b8316bc13",
    "original": "https://www.latercera.com/pulso/noticia/mas-evalua-revisar-acuerdo-entre-codelco-y-anglo-american-ante-posibles-sanciones-a-los-bronces/",
-   "revisado": "2026-12-27T15:28:08.648885+00:00"
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "3c50b961c20d": {
    "copias": 1,
@@ -1552,7 +1558,7 @@
    "copias": 1,
    "huella": "06d5c0c079bd8267f651edc83ae580db0763882eb7af59e83e81321863632376",
    "original": "https://www.elmostrador.cl/noticias/pais/2026/12/24/reves-para-anglo-american-tribunal-dicta-cautelares-ante-riesgo-de-dano-irreparable-al-mapocho/",
-   "revisado": "2026-12-26T18:05:38.141045+00:00"
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "538a0481a003": {
    "copias": 1,
@@ -2054,6 +2060,12 @@
    "huella": "b69b7d469c431d3011b8acb907256f4a2a6221a91299a180cbf1cd42dad9b904",
    "original": "https://eldesconcierto.cl/medio-ambiente/crece-el-descontento-ciudadano-contaminacion-del-mapocho-llamados-manifestaciones-y-cacerolazos-n5465108",
    "revisado": "2026-12-27T03:05:35.414750+00:00"
+  },
+  "71af947ae405": {
+   "copias": 1,
+   "huella": "af53bdbe0970a813e83203295331f61b696f546a81268925682da8b20576bb4a",
+   "original": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/21/en-plena-crisis-del-mapocho-anglo-american-logra-frenar-demanda-por-intoxicacion-con-plomo-en-zambia.shtml",
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "71cd3573d7fd": {
    "copias": 1,
@@ -2786,7 +2798,7 @@
    "copias": 1,
    "huella": "4ea89e09d2f3e37fbffef8fa88fcb3acbbb609af5317d9b0a94ccaa6e6fbe368",
    "original": "https://enfoquedigital.cl/emergencia-sanitaria-en-el-rio-mapocho-por-vertidos-toxicos-de-mina-los-bronces/",
-   "revisado": "2026-12-26T18:05:38.141045+00:00"
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "951cf58ff942": {
    "copias": 1,
@@ -4536,9 +4548,9 @@
   },
   "f4e1400e25bc": {
    "error": "HTTPError",
-   "fallos": 1,
+   "fallos": 2,
    "original": "https://es.gizmodo.com/el-rio-mapocho-se-tine-de-verde-y-desata-una-crisis-ambiental-en-chile-por-los-vertidos-de-una-minera-2000279109",
-   "revisado": "2026-12-26T18:05:38.141045+00:00"
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "f56284d564f1": {
    "copias": 1,
@@ -4663,9 +4675,9 @@
   },
   "fbbdfe2f359a": {
    "error": "HTTPError",
-   "fallos": 2,
+   "fallos": 3,
    "original": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/plan-interno-de-anglo-american-estima-que-un-colapso-del-tranque-perez-caldera-llegaria%22%3EPlan%20interno%20de%20Anglo%20American%20estima%20que%20un%20colapso%20del%20tranque%20P%C3%A9rez%20Caldera%20llegar%C3%ADa%20a%20Santiago%20en%20dos%20a%20tres%20horas%3C/a%3E",
-   "revisado": "2026-12-26T18:05:38.141045+00:00"
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "fbeeb86e6d0e": {
    "copias": 1,
@@ -4677,7 +4689,7 @@
    "copias": 1,
    "huella": "0bd47860cb0be83c545bce16c2f7f7599d32a9426fb250513c5d471cab65ad47",
    "original": "https://www.diariousach.cl/el-dano-invisible-de-la-contaminacion-al-mapocho-que-riesgo-corren-las",
-   "revisado": "2026-12-26T18:05:38.141045+00:00"
+   "revisado": "2026-12-27T19:05:32.662778+00:00"
   },
   "fc15b99409ab": {
    "copias": 1,
