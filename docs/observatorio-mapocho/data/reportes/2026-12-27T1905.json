@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-27T1905",
+ "generado": "2026-12-27T22:05:21.924813+00:00",
+ "total": 8,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 8
+ },
+ "por_eje": {
+  "extractivismo": 6,
+  "politicas": 3
+ },
+ "items": [
+  {
+   "id": "f6c0a954dcda",
+   "titulo": "Gobierno instaló puesto de mando en Los Bronces y descartó nuevos vertimientos tras sobrevuelo",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTUxtQ0NwN3h5OGtjcTZ5a01tSUlfVzlKcUpQeHdrV0dvTlE2dGpvZ2dGUm8yWndHZWZHRENCS3QyckFpY3F3N1VEY0FWY2N0X3dHZUgtdWN0VFFqQjdmWDQ3RTQxRjJ5ckxnQTk3MklzRWliNTZ5Wkp0REtuQ1EtMzNPcW5hZU9CSG5hbVZ0Q3I5QTFnOTNBa2NWb1FfOTlHSW1EU0p3YzN4bDFtTDFfSnMySlhFbDI4ZS1aRGkxN1Z3YU5ib1BpZl9GajlpSVM5eXZWRW5vSENxMDVQT3NJRmd0U1p5bmpiLTdwT2xR0gGMAUFVX3lxTE1qVkU1U3FUeXI0dnd4Vlo0UjR2NXZfdkR5LWE2UVM0VUhrN25fTzhUQXJLOTRSbXFjTlN4R1RpS1NIQUM2OG5NckdncjJZUEh0NzhadjgzdTFpVDFfYnhyYU9tNEdEcGJxV2d2Q1lITF8yeTZlT0Z1VGQ5WV9FaHJEUTZBcnR6bHJDN09z?oc=5",
+   "fecha": "2026-12-27T21:52:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T22:05:21.924813+00:00"
+  },
+  {
+   "id": "ace4890e9a04",
+   "titulo": "Contaminación del río Mapocho: cerca de 4 mil personas marcharon en Santiago",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQk94QzQ2S05UWEctbzNXb1FueDVKWTVoSnVIaHB5Z3JzV2JoNHhVTUV2ZUx0TU1rTEJpSWpCZkxrRFZkNFc1SmVaYklWSUlxWGtqam9DQkZJN2xFRmVLM2g1b2h2NldBcVVoWE9jeEREM0RRRVBVRjNvOWt3eWpIaXZhWnBTemlLOGNPNXFvc0s1ZC1SR1BoTWlCcGtaVnNDbjVwOUt4X1NvN0hMaGd6SkppUDVEdHM?oc=5",
+   "fecha": "2026-12-27T21:48:42+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-27T22:05:21.924813+00:00"
+  },
+  {
+   "id": "682a31439a47",
+   "titulo": "Los Bronces: Mas confirma inicio del bombeo en tranque Pérez Caldera, que está al 87% de su capacidad",
+   "medio": "Radio Pauta 100.5",
+   "dominio": "pauta.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdHVMRWlGckJzRVlIOFc0ZFNFaDlTaU9jSmtLQlVIOWk3Z0Q3dlBHbklTWUE0NFR4QWtKWnFlQjlOc0x3VXp0Z0VvekczQlNaRUVhaE5MemkxUmd0Qmotd1hXcnBLUmZyekxZMUVxMWJHWDJYUHJhVmJGSEtNMmRtbGwzVXJ1SUFmVzF1QWE2NGdaNmktMHp0LVZFeEZGdXhPT3Q3RGIwRkpna09sSFA3ejVodXNUNjJJaVd5ZUNSTW4ybEdScUxrb1lVaklXUE1Vd09QUDlOdHpEWTZMZF9R?oc=5",
+   "fecha": "2026-12-27T21:25:13+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T22:05:21.924813+00:00"
+  },
+  {
+   "id": "308e2ae5ee12",
+   "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS3ZrM1BnTkJ6bE5GYjZiQUR3cTZnczRQcG93al9sVlpieXJwS1VpYlZ3ampjSkQ5aW4xb0N2TWJ3WnFhWjUtbUVnT3dvSVdrRzBqcnFSeXAtWlFDNU8zaUlxS0VpQ1Rwek5WYV9URjZnSk5oNm9OXzJFbnNzYVVFd2VkMEFnLVluWW16N3UtVVRvSml0R0tITE9oOVR3cHl6Mkw0RnllajRvSGJHMVJ4NUN5MjNqUWFhRjJjY3FyUFRPR3FDYzR2Y0tjbFd2cG5sTDJLTlJNWWlMUUNKVXdBTlE4TlrSAYYCQVVfeXFMT0FoaTQ0UkRPRGk5cWpOQU5HTERNUW02N05Nbms1MlhNUENZRU9NVHkwUmU2TUo0LV9Oc0ZuWms0ME51X1VvWU54ZFA0SmRjWENqOGRiVFA2TE5fS2FtMFo0QWliUDhTdzJfcHIxVjNQMGlsR0k2SDNUaFF0ZFppRGVTRmdvaUZRWW1tOXRqdzZDQl95Y1BoSW4tT3BxeTB6OUVpajNadW5TTnpUYThhSVg5RGI1OUtUVkZQSkNVenU1bUVPR19oYXRub0V4eFdtc0p5YnM3RkdJWGhaRXgyRjh0V3NjdFZXQ3ZtYmhoRFc2Qzd1RTJHaXJJZ2ptVmI3TnUyaXUtdw?oc=5",
+   "fecha": "2026-12-27T21:19:54+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T22:05:21.924813+00:00"
+  },
+  {
+   "id": "23bbcec26b2d",
+   "titulo": "Crisis ambiental escala a crisis de confianza: el eventual cambio de gabinete de Kast en plena emergencia del Mapocho",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYnVaaEh3enlPT0pnZ3VNWmVObzRyMTg4c2ZHS3FjUzlNYkt4czNjbVpuMTY0VmJsUU9oMS1HemRNS3lRS3BVRjJ4ZWhCc3NiODJoZ01DeUl4TllQX2UyLXBBN1lrMWxxeUtWa0lqZTU0T3BBakZlMHlfUWxzQmw0WkstSW5BMG5sVk9maVFGZ2xzeWxKMVFla280VXBURFhkVElJME1wdDFIemhNRFVjRjBacnFUWnJPWmRxVVlrSjdDUElFNXIzdUgxZFhvckhzUWQ4OHJuVkloYkd4UHlQTHhmdk8wMDQ?oc=5",
+   "fecha": "2026-12-27T21:19:38+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-27T22:05:21.924813+00:00"
+  },
+  {
+   "id": "a3d2fe06c352",
+   "titulo": "Los Bronces: comienza bombeo del tranque Pérez Caldera y vaciado podría tardar 70 días",
+   "medio": "Nuevo Poder",
+   "dominio": "nuevopoder.cl",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbHoxTEJfU3BDSWs4MWVOS0Y2RXNPNThHYUQ3ZWNNSTNwdzUzQ0xoOU45QTNoSHNkNkdxeGQwNGs3SlN1SnRqMTVULWNHMlBXSU9kQnFyWVF3RHhpSlNZWmliTERBVHl0MVZnMGFFb29yWDhtb0F0b2xfalRMUjF1MHdQSllJWW1mNHVUdjhCekhITmJjOUE4UXJxSDJIbzVBUEZWazFjc2NLMm91TE1vMGpR?oc=5",
+   "fecha": "2026-12-27T19:51:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T22:05:21.924813+00:00"
+  },
+  {
+   "id": "cd3c0d0abc64",
+   "titulo": "Anglo American confirman estabilidad física del tranque Pérez Caldera",
+   "medio": "Radio Agricultura",
+   "dominio": "radioagricultura.cl",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWV2amxobHY0alVMbmsyUTlWeG1Yazh4dWhHRkpZTy0ySnMxMFlvd003Y2h5R2RhU0tZNVBPd2dtS1dxNmdwNFBKbGJJSEVOM2JjQ2xRQmd1a3UxLVhQUFo1TF8tR3VfTHJobHJHX1BWZXExU0cySkpqaldVRDlEQXlVMVpJSUcxZE9LNnZ5NGx3RlVtRHB6cFZMekQwR0F2dmd3U0M3ZnFGdEtJMEhpNzh0UloyZjBlRF8zWkRTcFRENEFSLTJhZA?oc=5",
+   "fecha": "2026-12-26T18:06:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T22:05:21.924813+00:00"
+  },
+  {
+   "id": "95c75622ee38",
+   "titulo": "Derrame de Los Bronces: manifestantes llegan al Minvu en protesta contra el Gobierno y Anglo American",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNRUhTcGMxMFdJejA4cVYtOGt2Zmd2VE0ydEpmXzRtVm0wWEloNnlWcVh3MG8tcGhCR04xdVRkUjVxeTNrWVRxSDM2c3JpY1d4SjlpVE9IZW9ZR01URnkySmpzWnljNEgtSnBWVEo2WE1BNHFzTzZtcy0yNjZzdDZzMUdHblh6bVcxbnFUcmQxOV80dUhDR1JqbHRuODFYdEpjRkJfUTJ1Ni0tMFNsRFNjOFJKeGl0NkcwUlhxdDJPUkYyYl8wMnFkdzA5djMzMmRnVjl5NDhDa2d1VkxEa0FkWjdqOFYxWU05SXE1V0dVMW93UU1uVi13dDFTVGpwNFZKZDhoN1BneHNDQ1pyQlJjOQ?oc=5",
+   "fecha": "2026-12-21T15:15:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T22:05:21.924813+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
