@@ -1,0 +1,115 @@
+{
+ "id": "2026-12-27T0605",
+ "generado": "2026-12-27T09:05:41.113823+00:00",
+ "total": 5,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 5
+ },
+ "por_eje": {
+  "extractivismo": 4,
+  "politicas": 5
+ },
+ "items": [
+  {
+   "id": "f57909688920",
+   "titulo": "Anglo American contradice a la SMA e insiste con que los derrames al Mapocho terminaron el domingo",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQWkV2SXNWMkFGSTVFZ1N1bWdhS08ycWxXYWRjaExyenZkMi1Pb1RxX01LMXZ2cDJiaDlVeGdNRUhjSUxDbVFVN25zNl9sVjFtMnNlcFZLUnMyWU5hNnVic25OU1lNbjB4S0VMMGFNX01VcHNjVWR6ZlZvaDEtUkVBR0tPWlUzZzhIaDBVRzF0VF9lRHdKV21JZWttelBOSk50MGlGWkM3elgxeWRCX3JjYWRzU1hpLVMybWFNcVVVcnNMVE1ETFdJODZKQUdCOWRzenJJNWxWQ184VWZWRlNQaW14Nk5odlFTZWs5QWd1UzhsUS1BU052OU1tZHc5c1REcC1TbGxnZHdLZm5C?oc=5",
+   "fecha": "2026-12-22T16:30:36+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T09:05:41.113823+00:00"
+  },
+  {
+   "id": "09a5783289a2",
+   "titulo": "Gobierno desmiente a Anglo American: \"Hasta anoche tarde seguía flujo de descarga\" al Mapocho",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU0ZTdG5zQVMtMlhOVzlKNTh4STBrYWpWTkFLT1VjdzNDMncwcFhPN3Y3U2E5VUFPZ0VJdHBUNnZBUDFNZm4zdVozNXJkdjNQczRPUE01eXNpLWQ5SDhDWDlRRlpCU0k5Q2M5MVczMUx5THR1NjdrLTVuVkRmV0pSU3ZUQ0xvOHhyUGYxVGlNQUg3SlM2TXJ1a0lDZHNkd3VTdk9GZzNqRlpRV2w3Vkphc2VORzRnRktJbDFsN0U0THl0cTlrWG8xaW9VOA?oc=5",
+   "fecha": "2026-12-22T14:18:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T09:05:41.113823+00:00"
+  },
+  {
+   "id": "6be015f6f39a",
+   "titulo": "'Culparon al deshielo y ocultaron la rotura': CDE acusa en sede penal a ejecutivos de Anglo American por contaminación del Mapocho",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPRUxZOUQ5R0FCdGY5U3pVVnBTbjRZQUp6T19telBTdWR0U1Jzd3RXZEpsdFNCa3pubTRwXzhYY1ExcWxJZHhTVGt1aGxXNmxVNUdjLVl5d2NSTUhGb3BZb3RMV2JBMWlkUWp4MWE0NGRRdGg5Zm5TZzMxb1ZWYU1iMTFlTkVrbndjYS0wUUJHcEZyVGpaTzUwV3FQVW9selNwaGRUaERfVFdBT2h6elByOEw1Skt4b0NrNUZ4NXBNbHg2bHVoWGtkZkhucjRGTUhubUxr0gHYAUFVX3lxTE9fV0pDcTZjY3BnVW5fTUNfTHRMOTdqVFRkbzhmSnFBZTZOdVc0RFZrTWFSLVVxMl9KR3JOTkxRMkZ1bWdONE5xYkNjZHJNcC1FOWpLN3hUM3QxTEZNS3RzRG1yZUlvMDBDWGVEalhJYUM3T1N2bER4aE5EQUE1a2tyZUNmNUNVQzBKZklDaUFXOEJnNDNEUXFISkJ5OC1kVVlaZnFHemtmRVYyRmNTNDlsODAyVERrcEZPVVQwSmpXQ242MGtDaUVZWk9acXd5LTAyUVIwSnB4MQ?oc=5",
+   "fecha": "2026-12-22T11:18:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T09:05:41.113823+00:00"
+  },
+  {
+   "id": "d6d00371fd37",
+   "titulo": "Crisis del Mapocho: Mas reconoce que emergencia no está contenida y advierte posibles cortes de agua",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMUYzamNlZHlaNW1vTGV1ZUpPRkU3RGpqMk1tb2JzOVkyWVdFSzJ0RmJ0YUplOWlnSkxsWTY1QmhKdnk4ZlY1VlhDQzg4OEdLVlM1OEtFdGtfVkpWeXg5dUl6LXd0YVM1RnZ1ZjJaQ2JhWlJCbmZ3M194cUVyaVJ1V0ptOEp4TlJPMERhcHY1WTk3a05XRm5mblpHYmVkOW81dmlTVEVtQkFtLWV6RnNCT3hxMnJadlJPLW0ycThTSDNRckFobzRLRDJvUzBRSmwwcHpncWVRb194b3ZIUzdxM1VodDJDZ2M?oc=5",
+   "fecha": "2026-12-22T01:01:05+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-27T09:05:41.113823+00:00"
+  },
+  {
+   "id": "8c01a3a508de",
+   "titulo": "Crisis de Anglo American: Gobierno exige responsabilidades y minera arriesga cierre de Los Bronces",
+   "medio": "Diario Tiempo21",
+   "dominio": "tiempo21.cl",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORDN2aFZnOE93N3JhWlpVMHp4aTFmNUVBTU1KcVFlbVZnOUVBT3dNWEFTaFRZVnRJOWF0WGxiQV9MQWpyTEh5ZnNrZTFYd1RDaXhwRnZGWi16aGtyN1lHUUgyZW94djdPaGFIMi1HYXRCblBvZVAwWGZiODRYVzlocnJhNTNQWldvN1JvNFlMM0hXdDMzS093aEJSZ3Rab0M4OXRJenNHMm1pQnBEMldSMG1CRGVjbndLZ1UxSXZyYw?oc=5",
+   "fecha": "2026-12-21T13:35:48+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T09:05:41.113823+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
