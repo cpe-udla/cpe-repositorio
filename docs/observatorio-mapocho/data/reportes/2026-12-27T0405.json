@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-27T0405",
+ "generado": "2026-12-27T07:05:22.155470+00:00",
+ "total": 2,
+ "inicial": false,
+ "por_tipo": {
+  "Comunicado oficial": 1,
+  "Noticia": 1
+ },
+ "por_eje": {
+  "extractivismo": 1,
+  "politicas": 2
+ },
+ "items": [
+  {
+   "id": "299fe4988d6b",
+   "titulo": "Ministro Mas confirma cumplimiento de dos importantes hitos para contener la emergencia en Los Bronces",
+   "medio": "Ministerio de Minería",
+   "dominio": "minmineria.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQzFGakszOXFrWHdMZGRDN1ZCenBNVXJ6SnRzMkJmN1JtV1QzRzBydmx6YkhydGxfOGU5dk1jR2xydTRlN29EaVhKd1dvSnM0U0JjRE5MSS1DOEF3NFoyTURuSWUtN3BKMGNwZTZJY2JIQWxVZFhrSHdvSTBsT2NRVjQyRVZrMDNyc3FEOHFJSW9WS3BEQzJxRWJtdTVXMXlhQ2c5Tmp6YUV6YnJsQVZRdXJURm1vdThQbE0xMHB4Wnc0eVhoejFfTWl3VWNValUyQVo3OW0yLTQ?oc=5",
+   "fecha": "2026-12-26T21:58:08+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T07:05:22.155470+00:00"
+  },
+  {
+   "id": "36e248388a55",
+   "titulo": "Masiva protesta en Valparaíso en rechazo a contaminación de río Mapocho: Carabineros dispersó marcha",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOHFzUHU1SlhMNEhzYXdTLVVjajZBTGw1TXlJdW5nSjE1UXV1dE5zeEppakpjRkhVb2xGXzR3dWhNZlFDM09UZjdfTEoyYXVmNnF0Ynl2ekctSXo4SDl0bVZyeUE1S3NSbHdXak1VOEVzRjduNGJIRFdfRFBPcDdDVk9Sc3dGWTQ2MkFLLWVPWGdjc2NKdFVMZm44aFBvSjl0S0JwNERXRzNOaVpycW51Sndmemk1bDcyelljR2ZFUHpDdnFlY2QyWXc1aEFZeERBa0NFTk42d3BWeW1WQWVSRWJmNk5GcUM0QUNlRE9aR1VKQ25sMzF0dlhCcXRQa2ctZE9iOFd0VnFzbEJoWllkMlpR?oc=5",
+   "fecha": "2026-12-22T23:58:44+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-27T07:05:22.155470+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

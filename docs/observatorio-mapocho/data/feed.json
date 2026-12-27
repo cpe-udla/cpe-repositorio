@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27T06:05:26.051597+00:00",
+ "actualizado": "2026-12-27T07:05:22.155470+00:00",
  "items": [
   {
    "id": "914ece58b602",
@@ -91,6 +91,20 @@
     "politicas"
    ],
    "visto": "2026-12-27T03:05:22.440635+00:00"
+  },
+  {
+   "id": "299fe4988d6b",
+   "titulo": "Ministro Mas confirma cumplimiento de dos importantes hitos para contener la emergencia en Los Bronces",
+   "medio": "Ministerio de Minería",
+   "dominio": "minmineria.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPQzFGakszOXFrWHdMZGRDN1ZCenBNVXJ6SnRzMkJmN1JtV1QzRzBydmx6YkhydGxfOGU5dk1jR2xydTRlN29EaVhKd1dvSnM0U0JjRE5MSS1DOEF3NFoyTURuSWUtN3BKMGNwZTZJY2JIQWxVZFhrSHdvSTBsT2NRVjQyRVZrMDNyc3FEOHFJSW9WS3BEQzJxRWJtdTVXMXlhQ2c5Tmp6YUV6YnJsQVZRdXJURm1vdThQbE0xMHB4Wnc0eVhoejFfTWl3VWNValUyQVo3OW0yLTQ?oc=5",
+   "fecha": "2026-12-26T21:58:08+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T07:05:22.155470+00:00"
   },
   {
    "id": "f3c69f4f83a0",
@@ -4199,6 +4213,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T21:00:30.610744+00:00"
+  },
+  {
+   "id": "36e248388a55",
+   "titulo": "Masiva protesta en Valparaíso en rechazo a contaminación de río Mapocho: Carabineros dispersó marcha",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOHFzUHU1SlhMNEhzYXdTLVVjajZBTGw1TXlJdW5nSjE1UXV1dE5zeEppakpjRkhVb2xGXzR3dWhNZlFDM09UZjdfTEoyYXVmNnF0Ynl2ekctSXo4SDl0bVZyeUE1S3NSbHdXak1VOEVzRjduNGJIRFdfRFBPcDdDVk9Sc3dGWTQ2MkFLLWVPWGdjc2NKdFVMZm44aFBvSjl0S0JwNERXRzNOaVpycW51Sndmemk1bDcyelljR2ZFUHpDdnFlY2QyWXc1aEFZeERBa0NFTk42d3BWeW1WQWVSRWJmNk5GcUM0QUNlRE9aR1VKQ25sMzF0dlhCcXRQa2ctZE9iOFd0VnFzbEJoWllkMlpR?oc=5",
+   "fecha": "2026-12-22T23:58:44+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-27T07:05:22.155470+00:00"
   },
   {
    "id": "e84d301e4968",
