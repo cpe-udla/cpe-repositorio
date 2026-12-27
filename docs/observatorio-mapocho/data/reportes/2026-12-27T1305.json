@@ -1,0 +1,103 @@
+{
+ "id": "2026-12-27T1305",
+ "generado": "2026-12-27T16:05:25.346802+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 4
+ },
+ "por_eje": {
+  "extractivismo": 4,
+  "politicas": 3,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "3a53260243ce",
+   "titulo": "Ecocidio: Anglo American y Kast son responsables del crimen socioambiental en la cuenca del río Mapocho",
+   "medio": "La Izquierda Diario",
+   "dominio": "laizquierdadiario.com",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYi12SmlLR2J2UFgyZm5udm93Ul9ITUR2RUFRc1Q2Nld2c0hSaGpBYm9jM2hrV1ROTHpQLTRhbktRMk9OQ1N4OFNQenIyVGdzd29KNGJ4TEx5TFFGa1RMM055TUFHRmo0OXg3bF8tNnhFNGsxUWJvd3pYMWVVektQYmptWjZaU3k2UktTVFA4c1JEZFlEYld2eWdad3NuR29PRmZENVdjejE4Q2kxWXBNMjdraUYzS1BNZlZjZG1fVlpOdlBWQzNz0gHPAUFVX3lxTFA3bnRiUkQ3eldUVFZsWjdvZjNqTjFVWDFMMWJ3SGowV1FvTFJ1Y3IwWlEySVI2YWJCZE1id0FNeVV3b0wtNncxWE9vanRrZmM1Q0w4ODdPRTN0NzVrZXF2ZmJnSHRjNnA4OUI2VGZvUlRkc0lEY0h6dHNieGVjYk5qV09jMUhtSC1uRHhkcmdhTDBEUDdnVUdqVVM1bzlaQ3kwTG42WkJuRFV0ZEVJQUhDQWtXdmhiMWVhdHhZb2dTd2VlOHJOVk56TWRoRTlzbw?oc=5",
+   "fecha": "2026-12-23T22:47:53+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T16:05:25.346802+00:00"
+  },
+  {
+   "id": "b722dff71d07",
+   "titulo": "CEO global de Anglo American declara como imputado por desastre en Los Bronces: la diligencia se extiende ante la Fiscalía Oriente",
+   "medio": "Radio Contacto 90.7 FM",
+   "dominio": "radiocontacto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQzRkYU43UG5CQ1NoeEg1ZkZCQkkySHVzNnl5N2lhNkxWTkd2ZjZ5S21KSURSOFBtNjdwZWpybEhQUmdsLWUwdzlSc3RzYWtlRC1ON21HQ2tOM1RFdTB2eE5rNlFsVkRoY1hoM1ZjbFo2U3VQSmxhc3FsMEdBelBxSHJXRVBnbHJ3aGtaTnduWUxmWjEzZnFNTkZpUk95ZG5QNlA2OFdpekczS2J0TFhsSV9TaW5LbVJEZHYzQk03ckt0bk1DaG1qTURmSXplb1MxVllNYlc4TURBSF85RHFaN2F6MXU1dGhhQndYdDduaExZTjFZbkQyS19B?oc=5",
+   "fecha": "2026-12-23T13:40:14+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T16:05:25.346802+00:00"
+  },
+  {
+   "id": "5e8e6b0ac5b0",
+   "titulo": "Anglo American presenta a autoridades el plan de trabajo para resolver la contingencia en Los Bronces",
+   "medio": "Diario Estrategia",
+   "dominio": "diarioestrategia.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcXJ5dm9VRmlCWmx2dHdfbDNMb0tkUmszckZvS3dUMnhQSkRldUpSTThRYm10eVR4dnNnQXFYZnh4NDZIOWptQVVKZThybmdaOUI0SjJrRE84dGpMV2hnRi1JeWFQdXlHNEhGdGkxcGhNbGM5WmhtN2VIWUJJOHdLU3k4Yl9aNTY3cUpOTzNiQldjVmJyOEg3cGlMOGZnSkx6RVE4NXNEUTVqYXBTcm9BbkhsSUJrWFExdjA4TTZ0Y0NNWjFlR1A4RV84VW9sSFE0Ykw0RGhn?oc=5",
+   "fecha": "2026-12-21T12:59:24+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T16:05:25.346802+00:00"
+  },
+  {
+   "id": "ae16f2e6a9ea",
+   "titulo": "Los Bronces: gobierno refuerza monitoreo del río Maipo y descarta riesgos en consumo de agua potable en San Antonio",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONFkzejlDRU9od3JuUGhNS1c1U2V3M1FYQzh2VVctRmtIaHVORkdoRG9JS0JzWUZwLTkwYjlXajdIdUo5eTlxYjNmUDNfUXVMMlF1al94R083cm9qbDkzblIwaURRWG1Mc05JY3VsSXlBR3A1clhURWVDbXZPM29iNEExZHZpYnVZejZidkNoV05jbDU3TXhTRzVQUU1VS2tjcnpuR2dOZFd5QzJlRWNnYXNxVzd5WkFobUJCMEhMeWVoWkJxaU1TbG9LakkwNlhPcmh0d3hyX1hSVjFySGVGckp3QlZuZ9IBhwJBVV95cUxQSFktVVNyZVRqZmRYMEdvUldDdmo1UklkNEs4S3BTemxrSFBIekxJcEUwUlhrQmQ4NGZJV3I1ZFcyTENoVTQ0LS1TZ09aUERvdGpwZFJVXzdVZXAzdGhsRWh6aEhucWsxVTE3eXZaazVJRWhzTnc0ZVUzS2w0LTZQUTVSNEIyamtmUHpsNGx0c2h2T1ZBQnVXUnhoTGdoSnNOUnVKbTdmZk5oUi1IbEpNWGw0ZDZkWFhPWDVFRXU2Rm9ESU5XQTYtdFVMX3RZdUE3YWdZcjlWM2Y4cEFtSGU3OWtJaVRoclVlREQ0dDhPRXFNd1ZfTElnVHNSVVc0QlFDaWp2MVFqSQ?oc=5",
+   "fecha": "2026-12-20T20:07:52+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T16:05:25.346802+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
