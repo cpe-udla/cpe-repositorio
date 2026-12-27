@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-27T0205",
+ "generado": "2026-12-27T05:05:39.570244+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "extractivismo": 2
+ },
+ "items": [
+  {
+   "id": "82ee1203e947",
+   "titulo": "Anglo American aseguró \"estabilidad física\" del tranque Pérez Caldera tras evaluaciones técnicas",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOEc1R2xKY1JHZjJ3bHBBY0VCNThBYThvMHpwSW1LeVN2dVA2U0NhSDNBbWJzQ01KV3JrOWRyUmxRZVlzNkY5bEpWSlAwNGtCSVpGZzNsdVNmSkJka1lySW56R1JpSENWbFN0cFZLQWc3c1NyYlVYS1dDekJOdVdyNjl4RVZvTmtFX1B3ZENucDNYbWdGV3BWZFBzRnFWZVFLUzlVS29ZWjNFTng4MXdKOVM1cFhTeHVzS3E2amNkQUpmOENDc0RIcU1KLU9CQV9acWhKV3RMbTZ3NDlXQTA5Y0JlTG5DZ29adUhISDdZb23SAYwBQVVfeXFMUHhqV05lVTQ5LXNmempfU09BMnNUeEJnNGdEY1VKSTRTeWZQN01xNW5jbk9McGFsYWl2VHN3Vml0N2swUDk5bEJVcmRLR2ItYjR5X285T1RKUXJ0Wnk1LXBHUVE2LXpqQ2dNakZwR3lwZFdKblFTUGVjWmNuS0FqLW1vTWROMVpPdlZSUG4?oc=5",
+   "fecha": "2026-12-26T18:14:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T05:05:39.570244+00:00"
+  },
+  {
+   "id": "37e1e1cbe8da",
+   "titulo": "Contaminación del Mapocho obligó a cerrar preventivamente un sector del Parque Los Reyes",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQN3pySmpfdWY4cjA5R2RUUjN1LVBQSzlpRGdlTm1BY2xZUU1wSDdvRTBKQXQwcFl0SVJFTnpfQXhGM3hjQldsbDZtdUZ3dDdsNkVzNF9WLXlONmNZcW1oZ0tGbDZQWEdOc1VaY3U2UVJlMW1tTUtXb01maVI1THoyc3N2c2hnV3gxMHFDQXNiR2xCMmN3OHBmdXdwRzhRTVdxaFA1Q21zU0lJUUF6alN6aURtc0g2Nm9KaUxKOVlUMGp1RTN2MmpRWnJGeWxUN2pSZkNqSFdvQV9RVm0tNkcxSURyUzNFTGFXWEd1b2hYaXBZNWNacGfSAYwBQVVfeXFMUGktWG5hczFsVkJ5RGQyckZxR3N6Z1dkeDhUN3dCOWJNSUtYYXNVSG9tM29BaTc4RDB0LWgyM1ZRVVVQekxfTEtkTHU5Wkphd1lIS0dYSHpMbks2SUJidWxtTkZQV2VacXZKekY5WVE0VUF2V3ozTDhBSnpMdUhDc2RQbXl5akJCRmstS1g?oc=5",
+   "fecha": "2026-12-24T21:57:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-27T05:05:39.570244+00:00"
+  },
+  {
+   "id": "3a4197c36057",
+   "titulo": "Anglo American calculó “al ojo” sus derrames en el río Mapocho",
+   "medio": "estapasando.cl",
+   "dominio": "estapasando.cl",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUnoxQzVEOGYycWxxM3c1WjRoNmZrc1hIUm5PeVdaN2RlYkNZVHg2TlpzQUdvbnNzZlM1N1FIVWh2YUxPS2Z6TUN5b0RhbWsxeFFxNGlxa2pQMktmVnY2Y0JoRUF4MnIxclBXWG4tVHJmRVUtZXo3b3B0cUlwVWMwUTZCcHM2NV80U0tiVUdkaFlaRGd6N2w0Uw?oc=5",
+   "fecha": "2026-12-24T17:13:48+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T05:05:39.570244+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
