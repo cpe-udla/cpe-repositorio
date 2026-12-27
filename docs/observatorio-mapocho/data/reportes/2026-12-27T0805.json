@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-27T0805",
+ "generado": "2026-12-27T11:05:21.446245+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "extractivismo": 1
+ },
+ "items": [
+  {
+   "id": "19a8c8fe465e",
+   "titulo": "Cuando Santiago se parece a Cuncumén: Los Bronces y las consecuencias de vivir sin información ambiental oportuna",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOalZJdElfXzk4M2lzVThxaURNQUV3aHZXMnNCRkF2bl9SMlJQWkQwRldZSjI0b0tlRVhJYnpoTGhjZ2ZOblVRVDU2amtUYXNaaHZXVkxSZ201bTgxelk1Ykk3TkVNLUxSVmJfN3NCeWlkWkJIcTdySGxzZV96enNpUm9WUmFoRXRBaXUwRkUxdm1UQV9DR0dCbEZQcVNtcDItVGpvcEdTNmo3VGNJMVZSVWdxdDM4RWNQX1FMYjdJd0xtWTlzNklZdktNcXVlWTBhbWhrQg?oc=5",
+   "fecha": "2026-12-27T10:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T11:05:21.446245+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
