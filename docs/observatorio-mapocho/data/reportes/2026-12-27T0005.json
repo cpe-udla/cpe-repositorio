@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-27T0005",
+ "generado": "2026-12-27T03:05:22.440635+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "politicas": 2,
+  "extractivismo": 1,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "914ece58b602",
+   "titulo": "Claudio Orrego, gobernador de Santiago, por los tóxicos en el río Mapocho: “El dolor de todos es que nos contaminaron el alma de la ciudad”",
+   "medio": "EL PAÍS",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTVBXai0xRDFsYk1WMTVRVnNHQzlXM1NoWHdLUWtwT0N4czhkUVhQTEp2ZGJLOXdYZ1lsakQwS0JhU2tMbjJ1bUl5a2gzdkN6bnNkY2tZaUx2ODk5SGRwSThzaTVPVVNma2FHRWJYNFQ1cDdvX0ZVdUJiOHJzcXRlSktBSTB4UG9UYkVYMmRiT0EwZE04c3pTSWpTVGdOUjB4MHlDLXlyMlphUkNzREZ0NDJxcFhqeFBRV0liTFBydWgxVm82OGpkNWFXRUhOTEJxS0xDczRWdlQ5dzl5ZHlQaFBjMGdlaVhERlNlS2hfSVQwZjdNRFhrRE1CNU5jSldQWm5WU0NB0gGaAkFVX3lxTE5Gb181QVVpR0NPeE5pTlo5SmF4TzFtVlRGQzNOVjJvRVJLMzBiak1uRXhxVWtTOEpDZ0RNY1IwNFRnQ0hyV3gzektlWWxFV2pGVmJfaHZCV0lSMkZpRU1uaXNGNmFpRDlQNVpDYkNtOGR6SFZZV0Q2SXRGVGdtMGJEdUcxNFBWYW1SYlJwY0d0cXloTG1yVTV6ellaTUxlWFBJY1BhNWNBQWp0OE9TX0ZHTkNkT2ZTUE1DVjNsaHRBT3JEaWpxNkpWMUtFTXVVVm5wTWpZRUJmYUxoRkxnZXA5Sk1BVF8yaER4NlpyY2EyMzA4bl9GQnhhYm05ckJSMm95dHMxenVjTENuRVJ1bXQ2aGJmLTE0ckQ1UQ?oc=5",
+   "fecha": "2026-12-27T02:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-27T03:05:22.440635+00:00"
+  },
+  {
+   "id": "d6263b9b9728",
+   "titulo": "Boric ofrece colaboración a Kast por crisis del Mapocho y plantea nuevas exigencias a Anglo American",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPMmxnR3dsVWoxNGtiUTBscl9vSG9tdk5oSmxycXloR2JMS1pKS2FYbTdORHdkeWViWU5zZFN3V0JPLTZDTHNrZzVaek9veVV4Zm4tTXhOTjRxdjVsbndMMTliZ2FOYWR6UE4waEpaSjlZdW92SnZJZlQ0RU1iVVEtblZUcHZPbGs2MG5Ba0hVSnZCNUxTcm5FRGlTR1ZwRUNzWUtuelhvNl9IeHJ5YWhOS2Y0THJ6Wk56RkxsR2dFM2QxT1FqaS1mYjdDVXpMeTZkZDFtVTJLSlpwOFlmakhWOGNIeWVxVnBUWXhYQXZ4LXpIQjAzSF9GY2NaN25Wd3ZqamRUcHkyUm5qZGhYTHNuYw?oc=5",
+   "fecha": "2026-12-26T22:03:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T03:05:22.440635+00:00"
+  },
+  {
+   "id": "1fc487962be3",
+   "titulo": "Contaminación del Mapocho: Identifican a 36 agricultores que deberán eliminar 18 hectáreas de lechugas",
+   "medio": "TVN",
+   "dominio": "tvn.cl",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOaHFHSjhpUnQtUng0c1JZRzc0dm53cHpITkF2aDJQbGh3Q2RrS0xVSlIyRng1aWJzaGg1OHJ5MGZuUTBXLXNRcnB0cWZ2bXFFZFljUlF0VGJCMUFWTnJ5d19RUkhaX1dvanFQbGlIaHhsVThxR2tTVkM5X1VteEN5N3lWOG16MUctU3ZkcjdfZ2tzemc1LVpLR0xGV2pkUnpZalFxUGN30gGrAUFVX3lxTE9iOW1aTWxGWWN6bWVLVTdwYmxTUlFKOTJ4RVhsWktBODI4TEJPYlNsa3V0Y3VqTmxOaU8wVGhRRE5wbnFNWnVNaWdjV1BsbjRrWDhUamEtZkprd1BxUWVfbGljVlFUWGt1VXZQZmlyTm9SSGFZdFNFb1JjdU1EbmRVcFF4Y1hQX3pqNGxkUU5HRlhjaDVreV9nWEx4QS1QYTJhTE1vNGZFTXpOZw?oc=5",
+   "fecha": "2026-12-25T16:29:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T03:05:22.440635+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

@@ -1,6 +1,55 @@
 {
  "historias": [
   {
+   "id": "2026-12-27T0005",
+   "generado": "2026-12-27T03:05:22.440635+00:00",
+   "novedades": 5,
+   "slides": [
+    "historias/2026-12-27T0005/slide-1.jpg",
+    "historias/2026-12-27T0005/slide-2.jpg",
+    "historias/2026-12-27T0005/slide-3.jpg",
+    "historias/2026-12-27T0005/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Claudio Orrego, gobernador de Santiago, por los tóxicos en el río Mapocho: “El dolor de todos es que nos contaminaron el alma de la ciudad”",
+     "medio": "EL PAÍS",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTVBXai0xRDFsYk1WMTVRVnNHQzlXM1NoWHdLUWtwT0N4czhkUVhQTEp2ZGJLOXdYZ1lsakQwS0JhU2tMbjJ1bUl5a2gzdkN6bnNkY2tZaUx2ODk5SGRwSThzaTVPVVNma2FHRWJYNFQ1cDdvX0ZVdUJiOHJzcXRlSktBSTB4UG9UYkVYMmRiT0EwZE04c3pTSWpTVGdOUjB4MHlDLXlyMlphUkNzREZ0NDJxcFhqeFBRV0liTFBydWgxVm82OGpkNWFXRUhOTEJxS0xDczRWdlQ5dzl5ZHlQaFBjMGdlaVhERlNlS2hfSVQwZjdNRFhrRE1CNU5jSldQWm5WU0NB0gGaAkFVX3lxTE5Gb181QVVpR0NPeE5pTlo5SmF4TzFtVlRGQzNOVjJvRVJLMzBiak1uRXhxVWtTOEpDZ0RNY1IwNFRnQ0hyV3gzektlWWxFV2pGVmJfaHZCV0lSMkZpRU1uaXNGNmFpRDlQNVpDYkNtOGR6SFZZV0Q2SXRGVGdtMGJEdUcxNFBWYW1SYlJwY0d0cXloTG1yVTV6ellaTUxlWFBJY1BhNWNBQWp0OE9TX0ZHTkNkT2ZTUE1DVjNsaHRBT3JEaWpxNkpWMUtFTXVVVm5wTWpZRUJmYUxoRkxnZXA5Sk1BVF8yaER4NlpyY2EyMzA4bl9GQnhhYm05ckJSMm95dHMxenVjTENuRVJ1bXQ2aGJmLTE0ckQ1UQ?oc=5"
+    },
+    {
+     "titulo": "Contaminación del Mapocho: Gobierno defiende solicitud de asistencia técnica a la ONU",
+     "medio": "Meganoticias",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMDZycXhnSjVvXzN4dUZTeG9qZmF2RDVTbUdUaklHNXZNVTU1dTA4OWkyZWFYanc1RVVocDFpSF9nVktHekpuQ3VyRjF3VFVCV0Q5ZktjNnFIeWVnYkh1c2NxU1Q1UENMamlKSU1ia3ptdjZPZm1wUnNrLW5IZERtY3dLNWNNazJFR2xTLW1LbGxlSUxLOUdXU1BpR0x1ZVpqb01ST1FjeUp1eUN1RmJXTl94dl9VdFVQWHFpSjE5emNId3hNeXd5YmdKNnJRem44SmfSAdcBQVVfeXFMTlZBUm5RNUJWUnQxOHJZLVluNFQ1OU9DQ3VTU3lhc2dBM0p3OTJCTk9jTE82VzN2OVQ5ZFE0SzlHQjdLUWhOaXA0SzRrUEpLOVlVUDN4czFoSUFoYUJ3WnpKRUt6VXFoc2xOQmxieGNZcS1XNDJIVzZwS0hERk9fRXB6b0c3S1RBVnhnaGFuOEJtdjN5NlE2MjhqVWJPWnpybjI3MWxPbE1yU2hpb1Y4SndhSVRCbW4wNk1vMmpoTGRlMWstTFJfVTk1SGlpMHU3UVEwZV85X2s?oc=5"
+    },
+    {
+     "titulo": "Los Bronces: comienzan las pruebas de bombeo de soluciones ácidas en Pérez Caldera",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZU80cEpZSW9RYTFYbFNpSTVBOUVGNUd4dVZGSTFrTGJ5OWphVUVJR0IybUN4T0QwNVQwS1RfMFExeVhoR1dqemRrdUJfMlN5eDJuWTNZMVNhZ0c5TWoyUUhxWkFYamNnUHdoXzdKaVJwMFFiWjhnYkZ3d1pBUVJTWHlTZlBkTnFVTFllcllMUkdya0dhdWZFNW5XRlZ6ekVscEEyTTAzOA?oc=5"
+    },
+    {
+     "titulo": "Crisis del Mapocho: Anglo American y Gobierno acuerdan trabajar en compensaciones para afectados",
+     "medio": "BioBioChile",
+     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPaXNiVHlTanVNVDJuaDdMLWVhc0VxVmtwQ2tFZnBWYU9lQjRmRUp4UmVINVpKeWVCbmZ4U3huWnNPeXRmTW5IbGtaMHlYZ08zRDVKblpZbFdxdDBVWWxUNVh4N2s4eTI4eG5TbDRwQ1NpU0ozYXVteExHWVBUZDdDMGRFUWgtVTJORWw4aThPdTBIVUs4SUZXTHRBQTVZSU5IQUcyVVpLX3VacXNHX1hOREF3RU5SMDRpNnl2VDZlSzRjTnM1cm41bkpGLUNiV3Y2eDM5WmF1aWMyRHpLQkJHSDExdnJuLUVkXzZ3dmk2U0NPQnNCWVJLd19kalhYUU1UemtqTWxjdHJIZw?oc=5"
+    },
+    {
+     "titulo": "Responsabilidades compartidas en contaminación del Mapocho",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3o0UHcteUNkRWY0QWV2eHBVOGU1X0ZGczRlVF9ITEpYNmZ1eFpjNU5ZSHRpZVZhR2xFVU9aZDNpdjhQLUs0WFYzd1FKZks3QVh5V2NuUjZSLTJWR2ZpWk5pbWU5OS0ySjd2di01aVExYUZIZXh6Mi1qOFhWMVZ2S1k2cEdXb1UxTzE1QVUyaThLTWdRSm9qTEZOZHRRQUpac2VSM3JR0gHHAUFVX3lxTE15Tk83bE1pUHNjb3FZMHFYVFdIelE5MXRiMVl1WktUcWdXYVlJQkg3cnpPSVUyNjJmRm56bER1X1hiWFRqLVBBNW9iUDBzQk51LUJDRFpWRW4zeUtyeUJZNVFSRzlJRHotd0R1d3phY2R1VWI2a3ljOTQ0aEhWT2hYRDJibFFLOXgxS2ZOaFJ0NnNIQzM2Y0hLdk9CZzdlbjBYWFZXeHMxYzc3c1lqXzVVY01xaUltMGNQZF9xSl9TMmhTRDE3MVE?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "politicas",
+    "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+    "revista": "Revista de Arquitectura (2026)",
+    "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+    "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-26T2105",
    "generado": "2026-12-27T00:05:24.100712+00:00",
    "novedades": 1,
