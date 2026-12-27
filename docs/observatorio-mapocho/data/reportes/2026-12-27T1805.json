@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-27T1805",
+ "generado": "2026-12-27T21:05:24.470836+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "extractivismo": 1,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "78a7f101fc1a",
+   "titulo": "Ministro Mas tras sobrevolar mina Los Bronces: 'Verificamos que está sin actividad'",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWlVJRURuVGRsNTJvUVNnaGxDOFpSREtETGo0aktMTHFjbm5UT0lQa0RTM0lsZU1vcjZid2VreTNtQ0k2UDdsRzJZdDhqcEJkc3RNYVNpMGRmT3RWT2w3dDFMNEFPMXA3amlyUkFVVUdyYUZsSlZJUU1teFU0ZEFpbHpjdXJzbjItXzA4azNqN0ZwY1ZYd0VlTlB2NnpxYzZOTXBOdjE0NDl1dUl6bWhyRmxuUHV6VlR5SFhWbTdzdTl0enljakhpZzllQXFyX2ZCcVhPNmxOZ9IB3AFBVV95cUxOdERzLUZQX2VySW5Ub2ZvUXVIaDByOUdMd1FpR09uMkpIdEJSX1dFd0F1UXBNNkEtU1U3WkxMTjVLS09ITmhpc3kxU3ZQOGdJZk9lUHFCSzBqZkJ3UjVsQlNwMm0xTkZja3F6REY5clo4d2dtQmwxbVZWdlhoT2pFeFh5cVNybmplMG8wY3NuVEFDMlZzcWduT2lEVFZJUzdubjdYYmRXMEhya193b3AxVGw0WkNuUWRheVpmanZ2VmkyR0VablJBclB3ZEpGYzZZVlpXNWJMX0ZDRkFi?oc=5",
+   "fecha": "2026-12-27T20:13:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T21:05:24.470836+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

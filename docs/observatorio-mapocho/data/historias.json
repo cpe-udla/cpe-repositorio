@@ -1,6 +1,55 @@
 {
  "historias": [
   {
+   "id": "2026-12-27T1805",
+   "generado": "2026-12-27T21:05:24.470836+00:00",
+   "novedades": 2,
+   "slides": [
+    "historias/2026-12-27T1805/slide-1.jpg",
+    "historias/2026-12-27T1805/slide-2.jpg",
+    "historias/2026-12-27T1805/slide-3.jpg",
+    "historias/2026-12-27T1805/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Ministro Mas tras sobrevolar mina Los Bronces: 'Verificamos que está sin actividad'",
+     "medio": "Meganoticias",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWlVJRURuVGRsNTJvUVNnaGxDOFpSREtETGo0aktMTHFjbm5UT0lQa0RTM0lsZU1vcjZid2VreTNtQ0k2UDdsRzJZdDhqcEJkc3RNYVNpMGRmT3RWT2w3dDFMNEFPMXA3amlyUkFVVUdyYUZsSlZJUU1teFU0ZEFpbHpjdXJzbjItXzA4azNqN0ZwY1ZYd0VlTlB2NnpxYzZOTXBOdjE0NDl1dUl6bWhyRmxuUHV6VlR5SFhWbTdzdTl0enljakhpZzllQXFyX2ZCcVhPNmxOZ9IB3AFBVV95cUxOdERzLUZQX2VySW5Ub2ZvUXVIaDByOUdMd1FpR09uMkpIdEJSX1dFd0F1UXBNNkEtU1U3WkxMTjVLS09ITmhpc3kxU3ZQOGdJZk9lUHFCSzBqZkJ3UjVsQlNwMm0xTkZja3F6REY5clo4d2dtQmwxbVZWdlhoT2pFeFh5cVNybmplMG8wY3NuVEFDMlZzcWduT2lEVFZJUzdubjdYYmRXMEhya193b3AxVGw0WkNuUWRheVpmanZ2VmkyR0VablJBclB3ZEpGYzZZVlpXNWJMX0ZDRkFi?oc=5"
+    },
+    {
+     "titulo": "Los Bronces descargó al estero San Francisco una solución que seguía ácida tras disolver cobre",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObVk1ZnF5NHJYTU03RDc4cVppLWtXSG5wMjZKUTBjUmJRMUYzM0NJNlBlTC12VS1KeWhuX0FGSzBoaTNIYlY3QmNDbENsTDl2RnJpblBpMndRQlA0al9ENjhWS0dXZG5KSFFqdzlsQmlpRVVHUjZMLXRWUjBKc2RZeHlIUGU1dEtDM1hCNlFzSVFtQ1lwYkpIclNpRkNJSjBVdE9VQlRPOGRPc3JLZ0R5WEQyY1R0OFUw?oc=5"
+    },
+    {
+     "titulo": "Manganeso en el Mapocho cae un 22% y disminuye el riesgo de racionamiento de agua en Santiago",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUTAzQ3ZKQU03Z2NMVEZfRWplcmtqT09VQXF6ZndsQmQ2R2taY3ZmR1h5TWcyNGtGdWJ5SHVNV3lGUmM5QWktalp1SHhxRGJ6dlF2Y3ZrSVNFX1JBMHQtRmVXLTZENU8xMGlfVlJyMGg1MlpiRzlfNTRfMEQxb0FzTnV3blkxcVhRLUtGZmh6anhhT29relRoZlhtbTg2UTRGWXMtQjJFRXpsakFtSnVHaENXeHozdw?oc=5"
+    },
+    {
+     "titulo": "Mas evalúa “revisar” acuerdo entre Codelco y Anglo American ante posibles sanciones a Los Bronces por contaminación en río Mapocho",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVU4tNEpFbTJVQm42MDFTbEZLaXlENXhHY2pCZXE5a1VvbjNYSVFjOGc1bGpxRVRvcWlfaVdHWkNsem9Hcy1QZDc1b2hnZUktc1Y1SUdhWjg1emQ4Sm9LM1Z5N0YzYjVYZWNBQjVISlZzd3J4WW5MWGk3SGszR3p2bUx5S0F3Y3hrT3U2UG5OUVFTdm1wU2wwN1lkYVpCaXNkUHZLOXlHNERBNDkydnlxd3VtT0pEdGR5bzJVYmRmUjQxcDBtUENqU2Q4WHZTYWZWNUE?oc=5"
+    },
+    {
+     "titulo": "Manifestaciones por la contaminación del río Mapocho provocan desvíos de tránsito",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQXdmWlMzT0F2U2NBbkw0bGFqNV90YmtnMWZtanV6dnVQVWhKSnJQRWEtdHdDX1ZkRWpfcTRoWlZ5eU5EOTBKQkJJM1hUX20zNUpLbFBsaUpPQWZRbUh3VjdpalhMb2xqYnNELUdQVHR3RERaQnBTYTBYeHJwVEJ3VFdoMlFmbGNiNnIwT1k2b0tiaDZBVEtNdVJMWWloenJuQms0RHhtSE84SC1SWWZJN0tjTXhhY2tYQUhyWlZzeUEwVDjSAeQBQVVfeXFMTTFzNVl6VnVaQ1I5OGdaZTZYZTR4dXhFdWYzb1hMOHBxdDAxT24ydjBTaXluRE9RbnNIVW5RQS1zd2RHWVR4eDRGYkExS1JwZ3psaXdoTURRWjQ3MWFzcWxEQlFSR1FpcS1jUTN0S1VSYXFBVk1mZ3FyYnF4bW9YNHVrWnRWamJLWmt0aXBYYURQTGxWWWotandiRTNUNWZDejB6Wi1zVDE5andINEdnaGxseExCUWtoajhGZVp2REF6RlhVSHEtN0Q2SEJoT0FTaUNCOGJJV05Tb2UxNlUwMlFwTXRT?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Extractivism",
+    "revista": "Climate and Development (2026)",
+    "url": "../publicaciones.html#pub-7-extractivism",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-27T1505",
    "generado": "2026-12-27T18:05:22.671094+00:00",
    "novedades": 3,
