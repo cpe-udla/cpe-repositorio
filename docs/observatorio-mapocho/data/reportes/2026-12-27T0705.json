@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-27T0705",
+ "generado": "2026-12-27T10:05:35.645710+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 4
+ },
+ "por_eje": {
+  "extractivismo": 4,
+  "politicas": 1,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "0545b14cfd6d",
+   "titulo": "Un informe de 2024 en poder de Anglo American concluyó que el incendio de una subestación que abastece la planta donde comenzó la crisis “se pudo evitar”",
+   "medio": "Interferencia",
+   "dominio": "interferencia.cl",
+   "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/un-informe-de-2024-en-poder-de-anglo-american-concluyo-que-el-incendio-de-una-subestacion%22%3EUn%20informe%20de%202024%20en%20poder%20de%20Anglo%20American%20concluy%C3%B3%20que%20el%20incendio%20de%20una%20subestaci%C3%B3n%20que%20abastece%20la%20planta%20donde%20comenz%C3%B3%20la%20crisis%20%E2%80%9Cse%20pudo%20evitar%E2%80%9D%3C/a%3E",
+   "fecha": "2026-12-27T09:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T10:05:35.645710+00:00"
+  },
+  {
+   "id": "a8fdd4262aa8",
+   "titulo": "Tras declarar como imputado por contaminación al Mapocho: el CEO de Anglo American habría salido de Chile",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBRWmVUOUVmc1A0UWl4RGs0aTViMmZNWjJldkFQYVFna1pnZlRSUElnVXhMNHN3UkQxLTFmZV9ObDhnQQ?oc=5",
+   "fecha": "2026-12-24T12:38:37+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T10:05:35.645710+00:00"
+  },
+  {
+   "id": "4e05d75d95f6",
+   "titulo": "Crisis ambiental en Santiago: contaminación del río Mapocho por minera genera protestas, alerta sanitaria y emergencia agrícola",
+   "medio": "El Mundo CR",
+   "dominio": "elmundo.cr",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMnNON2tpZERCQ0RBSWVITEc1ZnVhbDc2V1dhd3hWZHg0RXZTYnd4Q1pBT0xLNy1IQlBLMDQ1RWhia3RiZGJtbGJiQVN5MEE0Tk9Sc2xWN2s5cDhTeE4yMVJNQUFvd20xSjBoRHIwMEM1Sm1OQmN2XzRjLTUzSjA4VUNvMkhTYVhPRG1rcjJxdmFuUmZ3MGJsNGlqWG1qZmx5bFZaaWtpV3liQy1kVXlpRlZEVkl6ckdPdU1kakJkYW93V3NKbmxreF93RHRYQ3pYcmlRV2YzYUFwNllwTGxMNEJZWHd2UQ?oc=5",
+   "fecha": "2026-12-22T05:57:36+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T10:05:35.645710+00:00"
+  },
+  {
+   "id": "e31540376506",
+   "titulo": "Anglo American dice detuvo nuevo episodio de descargas a río cerca de capital chilena",
+   "medio": "El Nuevo Herald",
+   "dominio": "elnuevoherald.com",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSUxWSWVnaE5GR0duVVh3YldTZW9MVWFVMWx3dl8ySVJYLWNNemVKRnJDclZVSXNKa3BVYUl2azJUaXpSSGptSFpJRWJoNnZ4d0t3aS0zVzdaXzhuNzlQcTNVUjQzaDZ0d1hXVF91OWtmLVFTQlowZnFacE5pN1NjSA?oc=5",
+   "fecha": "2026-12-21T16:26:07+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T10:05:35.645710+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
