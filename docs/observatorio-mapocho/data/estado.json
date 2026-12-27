@@ -1,13 +1,11 @@
 {
- "ultima_verificacion": "2026-12-27T00:05:24.100712+00:00",
- "nuevos_en_esta_verificacion": 0,
- "detectados_ultima_hora": 3,
+ "ultima_verificacion": "2026-12-27T00:56:47.832400+00:00",
+ "nuevos_en_esta_verificacion": 7,
+ "detectados_ultima_hora": 7,
  "publicados_ultima_hora": 0,
- "total_items": 718,
+ "total_items": 725,
  "consultas": 25,
- "consultas_con_error": [
-  "Sernageomin: TimeoutError"
- ],
- "cobertura": "parcial",
+ "consultas_con_error": [],
+ "cobertura": "completa",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
 }

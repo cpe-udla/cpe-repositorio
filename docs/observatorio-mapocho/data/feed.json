@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-27T00:05:24.100712+00:00",
+ "actualizado": "2026-12-27T00:56:47.832400+00:00",
  "items": [
+  {
+   "id": "3d4f68b0ec47",
+   "titulo": "Protesta frente a La Moneda por contaminación del río Mapocho: manifestantes exigen cierre de bocatomas",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbThPaXdxWk54OHJkcWU4VjRpS1NJNkxPanNicE1YZ0RBZFROSGpad3gxODBfQ2oxdWlBeGswU3ZhOVRsOVlCS0NiVGo5WjU5amZvOHo3Wm5xc3l4T2dST3dkME9Rd3NsbG1ZT25qRGlNeFhJLS1yVUV1ZkpkYVFLUlNFd3N1UElwd2FZcWxMMHVjR2VPclIyUUNlU2p1a2JxSU8tM0dTRjdjNlI0MUJleXB2cUpLV1lYOTVhUFFPSHFhUnFPQ2g5WnVQSVZDdlpfbU9UcdIB6AFBVV95cUxQZVB1dWw2ZWcySVNOWHpZaVNwajdaZFdwYnh1alRiVXdMdXdkeTBYTDdGWUIxWUZrSEpSUWlMb0VKZkZLMWR0ekNDT1FUMUF3Qm50bGJ0V245aEQ4UGdDVUVfQi1KalRTX1IyYmxKd3RsOG51Y0RMdkY5NEwtb09aR09IMzNRRFZMbE1KZlh0RjNScnRHSUpSTWxhVmgzb0piV0dkUlRrcmVzZVdlS09jLTExVDlCQ05Xb2ZHcWY5WHctV1ppVG13QzhSYTBaRmIwM2Z0dWZYY01SRmRBMHdndE9qdjFFUUU2?oc=5",
+   "fecha": "2026-12-26T22:53:51+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-27T00:56:47.832400+00:00"
+  },
   {
    "id": "f3c69f4f83a0",
    "titulo": "Extienden hasta el 15 de enero la paralización de la faena Los Bronces tras contaminación en Río Mapocho",
@@ -118,6 +131,19 @@
    "visto": "2026-12-26T21:05:41.356326+00:00"
   },
   {
+   "id": "e833e7511db3",
+   "titulo": "Anglo American asegura que tranque Pérez Caldera se mantiene estable pese a acumular 620 mil metros cúbicos de líquido",
+   "medio": "El Periodista",
+   "dominio": "elperiodista.cl",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOazBDaUxqZnlqTF9wQlhjQWR1cklHQ29hb0FsVFBnUmwyOXdhbW85SDdlWUlDLWtLS3ZOOEo1amRrSDJLNUlhbl8zT1hPY3d5d0NVa3FOM0NXU0J6eEVQTENVZDBSMkJpOUM4SzAxQkFuVWFRbEg0LWdyTTVwLTk5YnRuSUU0cDBaLW9pRFctNkZ6UVA3TzBvRHh6TVFNVWEtZ2xzMF8zS2FCMUpIZ0NMQmhUWXVtbXpyQjRTNGtGRkZEUTJiNE9tUUZOVGdHN3hmR0tqNVp6a2dPTi0zRUNGejlrLXVkTmZwYTFj?oc=5",
+   "fecha": "2026-12-26T18:53:03+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T00:56:47.832400+00:00"
+  },
+  {
    "id": "32aa81fce883",
    "titulo": "Bocatomas del Mapocho: SNA alerta que apertura llega “demasiado tarde” y reitera llamado a “información clara” del gobierno",
    "medio": "La Tercera",
@@ -142,6 +168,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-26T22:05:46.776552+00:00"
+  },
+  {
+   "id": "e22413382ef6",
+   "titulo": "Anglo American: seguridad de Pérez Caldera y cuestionamientos SMA",
+   "medio": "DUPLOS.CL",
+   "dominio": "duplos.cl",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOEpfeTlIcjMxQXB1bXRkbkxWQU1ZaVdyRl9yRkhIS05WMlBHMVVGZTV5UE0tem5vZ2tBZmJ0eEZDSmZac1ROSlZzdG1LcDBSOFN1WnlEY3pLQ0VVMXF3UThLcWQxSWNVSUFLaFd0SUoxdm5hd25KWjBGV3lSY3c0T0ZBZk9IdU1fay1PaEVVb3lfT25XYjdVYjN4S0lsYWRjZm1LMXgyd1J1R08zQ2hkNEtwejBwakdXbGluR0FoVFpkZC1kck9uNEN3?oc=5",
+   "fecha": "2026-12-26T18:35:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-27T00:56:47.832400+00:00"
   },
   {
    "id": "8f8b4a0809c9",
@@ -572,6 +612,19 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-26T14:05:23.197930+00:00"
+  },
+  {
+   "id": "52a65bd11a0b",
+   "titulo": "En el centro de las disputas: breve historia de Los Bronces",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT1pYa2N6VWU5dnpFaGZ4Wmk4VVhIMHY2M0NXUmxFa3pIc3JUdks3WUdUZzVEN1RoRWlDbEZBd1djdkpjSU5RbUdSTlVCS09xR29CTW52QjluZllFUk9DUkxaRi1kdjB5cnNRRjc4bnNzZ2k1aEI4azR2RVVuM3F4SnR6M05Kd1VvcTJsMlQ2Mk5MWTMyOXZDSnBsZkc4bmN3?oc=5",
+   "fecha": "2026-12-26T10:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T00:56:47.832400+00:00"
   },
   {
    "id": "4e88457a4c55",
@@ -2895,6 +2948,19 @@
    "visto": "2026-12-24T21:00:30.610744+00:00"
   },
   {
+   "id": "1446f87231a0",
+   "titulo": "El CEO de Anglo American declara como imputado por el vertido tóxico en el río Mapocho de Chile",
+   "medio": "AP News",
+   "dominio": "apnews.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZHlwTWlOanlYS0FXdDBtUlRibVZac0tDcTJzYmFNd21fb0wyZzNZNE9XNmRRU0RHLTdTbTlqcHdQMlBPS3V2azVYazBla01YU0JZNXVibW0xX1VIdWlJeDZrZDBVdE5IbnFPN2E4bW05cHhoQUZoZG03M3VBS3IyYjA3OUZDUmoyemp1VFpqcm1xY0xJWjdFQ1ZCWmVPa05yYlRvSkJkdmdzYkZHeTExOXoyb2laZmpIQmhsandKUllQSC1jMzFEeQ?oc=5",
+   "fecha": "2026-12-23T20:38:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T00:56:47.832400+00:00"
+  },
+  {
    "id": "87c84aee99a9",
    "titulo": "Gobierno informa clausura de mina Los Bronces tras incumplimiento de medidas de seguridad impuestas",
    "medio": "Chilevisión",
@@ -4366,6 +4432,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "ae27296f75f5",
+   "titulo": "'Todavía no obtenemos respuesta': denunciante que alertó en 2025 por contaminación en Mapocho apunta a gobiernos de Boric y Kast",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSTkzNUxFTGRqTXp1aGZkdkhua2dpUXVRRFV2cWxSUmVrUmtwcHpaT2ladHp0X1cyc01pR3RPNWpBVDFWZGwyeUlWVzRnTTdHLWNPOC1kQ2lUUEdYZEQwNU5OSnlQRmdGalpLQXU1b09xR0lYV1BEaU1CQ21WQnA1RU85N3JYbjJVQUY1UnZaYWhqaGV0N2Q1cUY0TFJUSWNfcmEtclFBMjltbEhRSV9YLVByWVpFaUZXcWZFUk5mOW3SAcYBQVVfeXFMTmhnbE5PVmZQcmo5YmNwYzZUV0xsQUpNN2Y3ZVZOWnpzNGpudXJ4cnRERW9mYm52NDRtWWdQSERFVGZJUmtxVkd6UWlZQmFOc3pfVnpBLWwwYXZPTG05N2NvSVhqU3hhUGdVeU5xOTlIYlNyX2VpdTJXd1J1dDdId2U4RWVJVThSUEhWaEN5eWRsZTFzbnZ2TjFQSlhzOU1QZnlCSnRna2wyUWFMSWY2MnN6TDQ0NFFQNUxoWGFQZ1VBYjBPd2JB?oc=5",
+   "fecha": "2026-12-22T19:58:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-27T00:56:47.832400+00:00"
   },
   {
    "id": "6c175a798356",
@@ -8283,6 +8362,19 @@
      "visto": "2026-12-25T02:05:22.935931+00:00"
     }
    ]
+  },
+  {
+   "id": "430c9e28a0da",
+   "titulo": "¿Qué está pasando en el río Mapocho? Cronología y consecuencias de la crisis por contaminación minera",
+   "medio": "El Rancahuaso",
+   "dominio": "elrancahuaso.cl",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaUFnRUtROHhwRXdTa0R2SnZPNHVwWW9uRHM2ZE0xRTVPSGdleUpfZ0VGdlo3alN0TXJiai13TkM1c2J6OVF6ekVmMUEwRk9oOVdRRTNOWkNOZU1abVVwMkVRckxzM1RnVFhpUEVmTUd6MnFxN1pNeHlHZXFSWmlobmMxbmtMQUxWZjQ1M0N3ZGx6U2dEU05qdlduc1h1U1ZNSEo2RDNNUmF1WjFTTWdyQ2phSTBCWnFUVmdLMXl4RDRyd2phM2Y0?oc=5",
+   "fecha": "2026-12-20T01:17:27+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T00:56:47.832400+00:00"
   },
   {
    "id": "1e8f1ff27a35",
