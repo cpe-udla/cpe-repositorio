@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-27T1005",
+ "generado": "2026-12-27T13:05:20.332463+00:00",
+ "total": 2,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 2
+ },
+ "por_eje": {
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "d1477825c15c",
+   "titulo": "Del río Mapocho al mar: urge vigilar nuestra costa",
+   "medio": "Resumen.cl",
+   "dominio": "resumen.cl",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaXl5Y09BcWU1REZVc3YxYkhwN0dwaU1tWXBXekNIczhQXzFRblBmbDFDQVBtZFpCY2FWbkliUW1EczlTLThpMWtqa04wNUllbUMxTGliQVBHTDVsMVpmSTdJVEhRTUZsV0hscVlqa3VaY2cyU0J4ZzZsblcwb05JazdXOEs?oc=5",
+   "fecha": "2026-12-26T09:00:30+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-27T13:05:20.332463+00:00"
+  },
+  {
+   "id": "ce8b740cf3fe",
+   "titulo": "Tita Ureta y Martín Cárcamo alzan la voz en Vértigo por emergencia ambiental en el río Mapocho - m360.cl",
+   "medio": "m360.cl",
+   "dominio": "m360.cl",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSEZhbUJHN3NUMjJMRng5SGllR0hCUllQNmZ5cXhOeTFVQ2tuVGlWVkd5RFBVamdMS3p5c010eFBOXzVscmhycVF2eEdYVzZLaVp4UTFLTWJvSFRvX1FQWDVsM2FzMzFTLWluejZyUDBhdzhTOFVDU0VteUdmWVRjblJvTdIBgwFBVV95cUxPSEZhbUJHN3NUMjJMRng5SGllR0hCUllQNmZ5cXhOeTFVQ2tuVGlWVkd5RFBVamdMS3p5c010eFBOXzVscmhycVF2eEdYVzZLaVp4UTFLTWJvSFRvX1FQWDVsM2FzMzFTLWluejZyUDBhdzhTOFVDU0VteUdmWVRjblJvTQ?oc=5",
+   "fecha": "2026-12-24T13:11:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-27T13:05:20.332463+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
