@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-27T1505",
+   "generado": "2026-12-27T18:05:22.671094+00:00",
+   "novedades": 3,
+   "slides": [
+    "historias/2026-12-27T1505/slide-1.jpg",
+    "historias/2026-12-27T1505/slide-2.jpg",
+    "historias/2026-12-27T1505/slide-3.jpg",
+    "historias/2026-12-27T1505/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Manganeso en el Mapocho cae un 22% y disminuye el riesgo de racionamiento de agua en Santiago",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUTAzQ3ZKQU03Z2NMVEZfRWplcmtqT09VQXF6ZndsQmQ2R2taY3ZmR1h5TWcyNGtGdWJ5SHVNV3lGUmM5QWktalp1SHhxRGJ6dlF2Y3ZrSVNFX1JBMHQtRmVXLTZENU8xMGlfVlJyMGg1MlpiRzlfNTRfMEQxb0FzTnV3blkxcVhRLUtGZmh6anhhT29relRoZlhtbTg2UTRGWXMtQjJFRXpsakFtSnVHaENXeHozdw?oc=5"
+    },
+    {
+     "titulo": "Mas evalúa “revisar” acuerdo entre Codelco y Anglo American ante posibles sanciones a Los Bronces por contaminación en río Mapocho",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVU4tNEpFbTJVQm42MDFTbEZLaXlENXhHY2pCZXE5a1VvbjNYSVFjOGc1bGpxRVRvcWlfaVdHWkNsem9Hcy1QZDc1b2hnZUktc1Y1SUdhWjg1emQ4Sm9LM1Z5N0YzYjVYZWNBQjVISlZzd3J4WW5MWGk3SGszR3p2bUx5S0F3Y3hrT3U2UG5OUVFTdm1wU2wwN1lkYVpCaXNkUHZLOXlHNERBNDkydnlxd3VtT0pEdGR5bzJVYmRmUjQxcDBtUENqU2Q4WHZTYWZWNUE?oc=5"
+    },
+    {
+     "titulo": "Manifestaciones por la contaminación del río Mapocho provocan desvíos de tránsito",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQXdmWlMzT0F2U2NBbkw0bGFqNV90YmtnMWZtanV6dnVQVWhKSnJQRWEtdHdDX1ZkRWpfcTRoWlZ5eU5EOTBKQkJJM1hUX20zNUpLbFBsaUpPQWZRbUh3VjdpalhMb2xqYnNELUdQVHR3RERaQnBTYTBYeHJwVEJ3VFdoMlFmbGNiNnIwT1k2b0tiaDZBVEtNdVJMWWloenJuQms0RHhtSE84SC1SWWZJN0tjTXhhY2tYQUhyWlZzeUEwVDjSAeQBQVVfeXFMTTFzNVl6VnVaQ1I5OGdaZTZYZTR4dXhFdWYzb1hMOHBxdDAxT24ydjBTaXluRE9RbnNIVW5RQS1zd2RHWVR4eDRGYkExS1JwZ3psaXdoTURRWjQ3MWFzcWxEQlFSR1FpcS1jUTN0S1VSYXFBVk1mZ3FyYnF4bW9YNHVrWnRWamJLWmt0aXBYYURQTGxWWWotandiRTNUNWZDejB6Wi1zVDE5andINEdnaGxseExCUWtoajhGZVp2REF6RlhVSHEtN0Q2SEJoT0FTaUNCOGJJV05Tb2UxNlUwMlFwTXRT?oc=5"
+    },
+    {
+     "titulo": "Crisis del Mapocho: Gobierno informa nueva caída en niveles de manganeso y asegura que disminuye riesgo de racionamiento",
+     "medio": "ADN Radio",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaXc3allfY3ExRGRFLUxzelliLTBqZU45NGhoZ0xRd2NtcERrcDE2Mi01Z2xqWFFmenBQTXkwTng0T1FRYmFabTlkRk9PZFZKMkMtTHF4WlF4ZTJ0MWM4MlZ0cmlFb0FNM2FTRmtMX2VoV1FqMWwtOTY1WDhqWkhFWURXMU85SWVyenlGTWlJbXMyazFTcG5yTVljNGhnNW5vbDY5bzhrbzJlRUtaa3NibVJvek9KZmFnZUVya3pzRjluWHByRW9yOWxlOE1ka3Q2QTc4VV9WdGRmMHZhY0dpZzdaN0xxMDdENDdV0gH_AUFVX3lxTFBVVFQyVkxPZS1SV0hSRGlySTJSTnpGNTloS0I2RG41M3Y0WFlpWHd5U1FURXM3UzNCSjQ4MzBTWUVlN09LbTlaLUhRZmUzRUNtMGprQ2l5RlZoOUJvbWNtcnNQcmk3SVZQcklIcEZ2R1phLUVVbUhhZ2duWGFuMXVoUXFKZXZ3TDIxY1pnb0gtUU1UczQ2ZWdja0pIcDAtOGYxdzgtOFVLaDJxbGFabEMzNFFNX09XbWc3MzhmalpRNElxenF1MWtId3B2a3ZadjRzaEg4RWRRZlZ0ZTBWMWVHSDJuS1ZTS1RxN0xXZ3BjNDl2YTlBSENBQXgxbEFVYw?oc=5"
+    },
+    {
+     "titulo": "Mapocho: baja la concentración de manganeso y cae el riesgo de racionamiento de agua",
+     "medio": "Nuevo Poder",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPekVYRkRQQk5tMUxnUGtGbnFWQ182enFhUEhrWVg5UGw3SDQ3OHdSMFdaZ1ZTMVNWUTFaaTBXMEVyNFQwY3F4ckdDS2ZuLW50clJsSF9WZUNjNkhOR3FSeklycDdWR3hpT1pwT0tXMjQzeTdRZERFcHc0ajUyMlNNbVdvMmc0YnVnYUxoSHJZaklSSVQ3dGhKZzFOMzh3UDcyTGc0TzMzVHBuakN4b0ow?oc=5"
+    },
+    {
+     "titulo": "Ministro Mas destaca descenso de manganeso en en el Mapocho",
+     "medio": "Radio Agricultura",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdURvRzBrNTNfcV8tN0RfSlBtM05DUGl5SEM2bGIzNllOR2xObVMteXc4SmZRVTRzdE5DcF94RlZxaVlCcG51SFlsNkcwOXRWSnlCc1c0LXRFUmZKSFlOdl80QU1oWjdmY0gyUGIyY09hMjEyaXd2Z0x4WkltUjlLZEdmUGtUWEJZQklVeFVTMGQzNU9RNFduVG1BcXNNWlpmTWkyN2pjdEtUb0RwdFltNHRGeEFRZGZfNDNV?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-27T1205",
    "generado": "2026-12-27T15:05:20.046381+00:00",
    "novedades": 5,

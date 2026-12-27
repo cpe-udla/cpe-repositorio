@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-27T1505",
+ "generado": "2026-12-27T18:05:22.671094+00:00",
+ "total": 5,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 5
+ },
+ "por_eje": {
+  "extractivismo": 4,
+  "vulnerabilidad": 2,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "7dd90976d4c9",
+   "titulo": "Manganeso en el Mapocho cae un 22% y disminuye el riesgo de racionamiento de agua en Santiago",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUTAzQ3ZKQU03Z2NMVEZfRWplcmtqT09VQXF6ZndsQmQ2R2taY3ZmR1h5TWcyNGtGdWJ5SHVNV3lGUmM5QWktalp1SHhxRGJ6dlF2Y3ZrSVNFX1JBMHQtRmVXLTZENU8xMGlfVlJyMGg1MlpiRzlfNTRfMEQxb0FzTnV3blkxcVhRLUtGZmh6anhhT29relRoZlhtbTg2UTRGWXMtQjJFRXpsakFtSnVHaENXeHozdw?oc=5",
+   "fecha": "2026-12-27T17:29:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T18:05:22.671094+00:00"
+  },
+  {
+   "id": "d999bdef1a56",
+   "titulo": "Marcelo Mena y riesgos por tranque Pérez Caldera: “Sería aún más severo que las remociones en San Carlos de Apoquindo”",
+   "medio": "24horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT0JZRjMyd08waEhFczZaaUhPOXBFM0hsb0lTS2IwWDJLZm00X3E5UTU1c1pzWmN2aEMtNzJyNnhTM3NQeVZsZGNTVnBnUkVoVTh1WEJMUFdmNVVURFp1ZXJEejlkSHptaG1BbEUydHJaY2FUenBkLXNXNTdzTGl4ejRFZWRhc1hsUjVPUzFzQVowRzRsQy0tQ2UwbW5ZSFJNWTNHUmZwa216UUtRSDhTbmp1bGZxMG9RYkFFanMzUkxzZW9GZGZrVWRHLTdmSklw?oc=5",
+   "fecha": "2026-12-24T21:02:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-27T18:05:22.671094+00:00"
+  },
+  {
+   "id": "bed72f8e4aa9",
+   "titulo": "No solo el Mapocho: hackeo a Anglo American expone episodio de rebalse de más de 400.000 litros de agua contaminada en Colina",
+   "medio": "Reportea",
+   "dominio": "reportea.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTmdGaTcxUEhYc0hlck16YlRGZFpFTklYQU9WNlM2eTc4M0JCbk9tX1pSMWExMTJKdV9OUmVvZVhXLWx3eVVndFo4VXdjWUxuZ05ZSG15U2ZubWdJN2tmQUFZQkZyREQtbzFQTk9fTGs3R0cwYkNxYzR5Y3dTMjlFS2tpX0FHT1dpU0lzdFNwbER3cTBUaGc0bXVjcmtWTzFFZ0l3dXRncEtEZl9hZFVZaFFqdzR6bWlZcGdDampkb0lPZnVyeEZ5Z29DRm90VE5lTFBlbTlMUHlhQUJvN3JSVkJGdktqMFNmaDBKbQ?oc=5",
+   "fecha": "2026-12-24T19:38:21+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T18:05:22.671094+00:00"
+  },
+  {
+   "id": "adaf2fa6fdbc",
+   "titulo": "Sernageomin explica por qué Los Bronces seguirá clausurada pese a detener descarga de soluciones",
+   "medio": "UCV radio",
+   "dominio": "ucvradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ19TNGdYbmg0T21LbmRvcHBaWVBjUGRvMVNHUnVXTVY1bjVjUEluRXVKQndVSkVfX2VWMTJFdndRaFVOLUtSV2NoN2s1a0JoSEpmLUVkNk9hQmZCZm1va2p4bUJQOG1FeUlodm5IMXFFT2tmZldybURJbnlNa0NQd0FDaUg5R1hEbjZKaEdNZllmQmJaalhDWmZ5c3VBV183czF4S1Z4YUp0WmhJNDZzMmNuX3V5Sjc4aDdDWXhwQQ?oc=5",
+   "fecha": "2026-12-24T01:57:31+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-27T18:05:22.671094+00:00"
+  },
+  {
+   "id": "73ce01962f9f",
+   "titulo": "Emergencia del río Mapocho: advierten riesgos de consumir agua con metales pesados y efectos en la salud mental",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMlhsMnZXMXBEWE9mUEs5WDJucXFWS2VZUm1mYVpOX1FMZFF1aUhaTmU5bHdTQ25LNGZYRDEyMDdrN0RlUFFYR1F4Z2VnRmd0Qms5cXJiVElwZEVpX2h6alZ1TDNHU2xrc0RjME9JVUpXaFZnZ2hSTHQ1WG9KZ0NHZ1poZzRHSmZsTU9iRXFiRGFjbGVfYTE1aHpONnlTbHk3djA5WXJtQjJTOW5GeXZJNjQ5Yl9uX3dTYU5VVXp2QWpocG5PdjFsblN2R0xVa0VhZnA1enJrTVdQa25GdXkw0gHzAUFVX3lxTE8wZDJSU1FIZk5DSUY5azhzMENzUTVZNHFzakhacENNSG9uLUNsY19VdGl2TjdEcjhzcE9hcUx3YmxGQVYwQ1BnS254MW9SaTFKMnBFWXEzcnZVTFhiU1dMVU9uZUNzY3hXVXF5TzJkRjQ2eEJnVnllOGk4Nnp5YVdUMkQ1SG9KT2hHbW1nX3Q5VHpTMVFWbjhkRFFnMURjdmJPX29uSjR0VDFTT3EtekYtUjdZM2JkSWJ1T0Ria0Y1Q1R5emFWWWNVQjhLUmwyUHA3enAzZTJrZnVyZm9QV2VBdk1uZG91OEVJYk1xYlAwQ2R6aw?oc=5",
+   "fecha": "2026-12-21T17:56:22+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-27T18:05:22.671094+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
