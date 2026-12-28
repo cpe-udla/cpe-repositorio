@@ -1,6 +1,68 @@
 {
- "actualizado": "2026-12-28T00:05:20.570870+00:00",
+ "actualizado": "2026-12-28T01:05:23.005288+00:00",
  "items": [
+  {
+   "id": "69692975cc6d",
+   "titulo": "Crisis del Mapocho: inician bombeo en tranque Pérez Caldera",
+   "medio": "El Reporte Diario",
+   "dominio": "reportediario.cl",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHpTOWRQMXh3MVRhV0RDQUxzbW9La29LMGFCdDZnN25rSWdqX05sSEhFTEdualB1RHVjX0p6OGNXU3JyWW1HWmhzeVZsRXJhcElaUl9FZE90eHdJVC1aNjVhQ3R4UnpqbUdoallUQmpmaFZiNG5Za2tlcS16cm1mMnh3QXZfNzdyY1JGaHJZUFFEWkpVUjVEVWhQNm51LU1iajVZem14RjRUY2Z4LUhVd05wdTA?oc=5",
+   "fecha": "2026-12-28T00:46:45+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T01:05:23.005288+00:00"
+  },
+  {
+   "id": "fd8feaf4fcd9",
+   "titulo": "Los Bronces: comienza bombeo en Pérez Caldera y extracción podría tardar 70 días",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQXg2QTBjVFVjYmtUbmsxMDB3QTMza3pKRWFiTFE0dWVxRTN0NGhJQVU0a3AycFpfOFladzRaVkhDV2hsRzVwSm5qekFKeVFBNTRhdG9td1BYS0VpMDZwNnZ4TWVRa0pjN3ZMRjZYT2h0ekR0bnBJTTgxVE5UWXZXaEw2WmxDRzlzc1V2TTF1NFhZQ1daX3N5WkRLNkZVWjJwZVBlN21YMy1RbUhmWjBJOUxKRWxyOFpZMzJmZFc2elJDbDJlS1VleGlHUHg?oc=5",
+   "fecha": "2026-12-28T00:31:37+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T01:05:23.005288+00:00"
+  },
+  {
+   "id": "15fd83f3344c",
+   "titulo": "Contaminación del Mapocho, información pública y deber de diligencia a la luz de las lecciones del 27F",
+   "medio": "Diario Constitucional",
+   "dominio": "diarioconstitucional.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUU40OHpJQlMwZF8zMFNHSGZsQ1hYcmVOS1NSWDE1TjFVeHNNQVlKQ0dUWmlKV2U1dVZjVE5lNUh3dkZxY0luelhXZlFRcmxhSDRKeDdJM2JLN0tYdFAyNV92Wk1IbzYtSng4emw4VUhtWUlpcUY3V1VXbVhzbGxncVdHMXpjalR3UXBBb0hSUkNpblp6eS1PLU50RjdQRjZ6MEFNVElvZkxrajBoY3VYOV9tMkpqcTQtNHF6SGNqanhyOEdmYkZRTzBuT2Zzb1pJUmh3UWYwV3cxdWYxcElKQ0NVV3lsX0U?oc=5",
+   "fecha": "2026-12-28T00:22:30+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T01:05:23.005288+00:00"
+  },
+  {
+   "id": "f1703750b036",
+   "titulo": "Los Bronces inicia bombeo permanente de líquido acumulado en tranque Pérez Caldera",
+   "medio": "https://auroranoticias.cl/",
+   "dominio": "auroranoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNXzRLY0VNbWpkdFl4TmhkemJfVjlJNW1vc0Z1S0V2WGtYRmtXWkVRS1N4QUJMbzNpaU5qMnRhWTF4dnRBVV94OXNaemN5ck01X19ZR2E3MnpObjdBREN6QlRmcGViSUxZWmRFZ0R1S2pFXzdZdFVaMDdHelFRLW5NWWxqMEh3NHhmNkpEQm1CM2RyWnIyTDBpbUd1WUR2TEd0N3lrbTMyWWdGd3ZUTF9kSEFHLUtmcEJLMEc1Ng?oc=5",
+   "fecha": "2026-12-28T00:08:09+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T01:05:23.005288+00:00"
+  },
+  {
+   "id": "09f583237296",
+   "titulo": "Cadem: 92% evalúa mal la gestión de Anglo American por crisis del Mapocho y 76% acusa tardanza del gobierno",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbHcxOWRoM1pHVjN2N0JqWV9FZW1PcjBja1V1Ui1pd1h2aDRnbGRLNlZPVlpwTlVmWFBWZk1ESkVZUV8waE1jRXpGX0llamlUckM2UXdDUEFHR1FsRjliUHh0LXIyeG01THVOckFMcHpYc3ZvS1J6cktQMENIUlRCWmRQRUR6Q2xVMXp6ME5Na0MtZjN1VC01UFJRZUN1TWtMNGdHbGw1aWljaTR4VkdZUU5JWXpDY05GZVh2VHEwYnJsZWJNTmI0VWhHMldzQzg0UzFKa2JmZ0xEVk1STE9fQi1n0gGDAkFVX3lxTE41XzhjeElTYm9JZFBkTHJSRkstLXYzYlhHR3hhdWV4X3VmR0ViYWo2Rk9NYWJ3MHBNMnI2MFVfNXpJU1lWT0VXTzF3RjVRZ1ItLURtSHVwanFjSHhIaEZ2cXh2R2EtcHJKT2ZvZ3JYZzdBZTVNVkV2SUc4ZU85Y3JlcUJROGdNaUVTajN3NnJaUUowaTctNlhTam5qcjFuR1Bob1UyZ0tjOUtVX1g5WEppYkJYc3p2STlUbGlXUGp2cmFNU29EN0FTa1dyZnNBNnVMT1VZWjJqMzU5Ui1oNThDVEo4UTFlOWdRdVZXV3A0djBib0tEVk1MdGx2amFZQkdOYXM?oc=5",
+   "fecha": "2026-12-27T23:34:37+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T01:05:23.005288+00:00"
+  },
   {
    "id": "517602cab39e",
    "titulo": "Inicia el bombeo de residuos en el tranque Pérez Caldera tras derrames en Los Bronces",
@@ -133,6 +195,20 @@
     "politicas"
    ],
    "visto": "2026-12-27T21:05:24.470836+00:00"
+  },
+  {
+   "id": "221922243825",
+   "titulo": "Gobierno exige a Anglo American urgencia en proceso de reparación por emergencia de Los Bronces",
+   "medio": "Ministerio de Minería",
+   "dominio": "minmineria.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNHI3OHpVWEo3d0xSb05LVWRGaFA5SnBqTTNqWUtEaHUyNTYxOUF2eWdNWkJuQjU2MEZUTnhBM3FYdGM3ZGpyNzJ3Sl9ZYmxvZklTZ0pFekZ0VFl1Z1IxWXEzMmxpMGxDbDlvQ0VLclRaamptazJQVUpsWE9nX3ViRFBpZ1Rta01RQ3pBa2hUdjY2U2dBeV9xcTdjd3NINEFJVWhORnl4dFIwY2tIUlFBemFENllHYkVfMjZObHhRZEtSSmwwTzFsVXlsakVyWms?oc=5",
+   "fecha": "2026-12-27T20:05:44+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T01:05:23.005288+00:00"
   },
   {
    "id": "a3d2fe06c352",
@@ -1621,6 +1697,17 @@
     "politicas"
    ],
    "visto": "2026-12-25T21:05:33.219848+00:00"
+  },
+  {
+   "id": "a06af626071a",
+   "titulo": "Contaminación en el río Mapocho: expertos U. de Chile advierten las graves consecuencias en animales",
+   "medio": "AdPrensa",
+   "dominio": "adprensa.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcFZNT01hODJNajZsVTQzSWVZVFl2aEpqOHF1Y1FrbUt0V2pzcjhSN1RxYXhqakdiZXkyc0NxRmpiX2FuSFB4TUVSQUtmaFg5NWVuQXhLeXdtbWFRcFF4MUxVU3VpazZaVlViOEYwaG1vdVNuNzNQaVhueGFXSTJaeDlWMWlYbU9pQUdnOGQxYU1PNXVJQnV0bFBISDY4anVRUlhkR0JENnE0bUpOcTlBZ1pNSVY2d0ItVmFj?oc=5",
+   "fecha": "2026-12-25T13:54:55+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T01:05:23.005288+00:00"
   },
   {
    "id": "a97ceee7a2b2",
@@ -4867,6 +4954,17 @@
    "visto": "2026-12-24T21:00:30.610744+00:00"
   },
   {
+   "id": "7ae99453ad6c",
+   "titulo": "Contaminación en el Mapocho: Club de Golf Los Leones denuncia muerte de patos, cisnes y peces",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS0NlLVI5MEsxSXpjQTVsVmFhYU5WTzVFQ3FPQ2s1ZU10MHd1WmgtVGdKN2R2Vkh5dl9obzFSQl9EMDZ3eW1qb0J0N0RRQnVOOXRiYlQwTENUT0xuUnBObUNnMWFLdU5iaEhPRzdGVG9jSTEzZy1SMVhfMWRFdlVkUm8td0wzTkJfS0lXaG0yMWlyUHR5YUhHT3hFV2F0NFpQbXo5TFp6cFBIcHo0QjVCWWk5R19nYlRCQmRaWHdPN0pkVmZyY3l3SmJQeHdEMlJI0gHWAUFVX3lxTE1FWkNwSWV1UC01OVlBWWxWemRHRWZKMmZSOEcxc3JIYXV1NEdlaVctLTZBU0FtcTNLTGlvM0taYWFQWWI2NEV2SFN0SE9lVjFSODlPZmZyMGdtNXhjakJNUlJpQ0pVaFpkLWl4TjZXdUNjR3VnanF6Qmp0bWhtM0dkUFdDUGNiR3pmYTgwZXRDaVlNdmsxRWtndTZ0VGNmUmU4SUNod29TSE9ENUlRYldGRFVzQU15S3BCcVRVM1ppX3BoQ253akZjelFiRlRoUE9obC1hOHc?oc=5",
+   "fecha": "2026-12-22T22:58:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T01:05:23.005288+00:00"
+  },
+  {
    "id": "d94baee26ece",
    "titulo": "Escala en Chile la crisis por el derrame tóxico en el río Mapocho y el gobierno denuncia a dos ejecutivos de la Anglo American",
    "medio": "Clarin.com",
@@ -7348,6 +7446,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "d4e7b0e29844",
+   "titulo": "CDE solicita medidas cautelares prejudiciales contra Anglo American tras descargas desde mina Los Bronces",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM20zTHh3NVJ6WDR6SllOWTRJR0tneG12R3AwcXRBREJHWVF3SXdjTUVPc0lzVHcxZS1yOUdjZVlZS3o2b2ZjNzFMZmt5OThjY1Q1TDhOMU5kWVNKSXdIZUVxQVVvT1VWSGUzaXhoMXpYWExXbzR4Ym5zZ2RiZnZLZnZNWVl1OVBVcjl0YmVUSmUzdXEwbkllY0RIMWpYcEs3Tm94d0VyU3E1dlV3bWhPMlhpZmduTjlaaHZORDdxaHVqbWsxVS1wbTN4WnJKNlluUUN5ci1tRlhBYXEyMXhyZ2hzVlhnd3lHSVHSAYsCQVVfeXFMTTZDZEh0LVlHbzBWcktMdUI2LVFkOWhJRFNsNEZoQjJMNFlEMzFuLVhFMjM5eHo1UWVTOWVNbkJRMDRXcGVUZXlOSUtTR3I1Ukp0TnB0dll6cFd5Z1J2MTFPQ09KdWJBemhRTVFWbGxSVUp5cUs5aUtOR05yRlpFeWhFSTh1X3VBQjU2ZUVUMjc1Zm5qeGVnbWx6QmQ5dXdhc2g4aUZIZ2w1V21LYUgxbngxR1dpc1pUR2ZZNWoxdDFNVkZDNlZ1S0xfQlpWUGdJdjB2MVNRSWxPNnNsMkptdXp6MkpzeFpYUmlHejdqUUtDX0ZCWFV3QXVNOWU1UzBxYXdFNWh2T2NPZlNv?oc=5",
+   "fecha": "2026-12-21T17:22:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T01:05:23.005288+00:00"
   },
   {
    "id": "2212d6de05b0",
