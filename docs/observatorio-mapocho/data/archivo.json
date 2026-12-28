@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-27T23:05:37.333956+00:00",
+ "actualizado": "2026-12-28T00:05:20.570870+00:00",
  "items": [
+  {
+   "id": "517602cab39e",
+   "titulo": "Inicia el bombeo de residuos en el tranque Pérez Caldera tras derrames en Los Bronces",
+   "medio": "Enfoque Digital TV",
+   "dominio": "enfoquedigital.cl",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEZWNTVVVm84dEtROUJ0X183TWxZQjRINmtadEZtS3pJOGdXblR6RlNFZDUwdDdicU9iNzJidWliWHRLRGUzVHBHS1RSbzF6WXJlbXZTa0hNVjUxTmJMaVRqRnFiTGt3REV5Qm5xaEJGSXRKLTdheVhtcmtHZ3hORHp5dFJ5R1pGQ3VzRTdsZjF3VVFfNHVPejIzbzZkaDB1LUJ1T3ZoTkpubS1wdzU3cnZB?oc=5",
+   "fecha": "2026-12-27T23:31:15+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
+  },
+  {
+   "id": "7b093076bff7",
+   "titulo": "Los Bronces destina sus relaves a Las Tórtolas, pero en la emergencia acumuló líquidos en Pérez Caldera",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZWROU2NGU09hb29qLTlBRU1jdTE1U3ZsX3pKUGptalVKOEdUdTVsWXMtV3lZSFVxczBFajZuQ1FWaHQwQ0hZWEQzc2xEVXRscS1rczdIbVZKMHJsZ0tjdUxIYm0yQld3V0pRUlBOeml0dWFjRy13U0ZIVUdHRXdrTmIwRUpMeG0zUmpKR1haQ1hXMjR3cmJmdDNUUExvTDVvbmtyLUo4UXhYcWpMM2lNeDNiM19kLVd2MnpZaHFBUTUtMzg?oc=5",
+   "fecha": "2026-12-27T23:03:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
+  },
   {
    "id": "f6c0a954dcda",
    "titulo": "Gobierno instaló puesto de mando en Los Bronces y descartó nuevos vertimientos tras sobrevuelo",
@@ -66,6 +93,34 @@
    "visto": "2026-12-27T22:05:21.924813+00:00"
   },
   {
+   "id": "c37de5b306cf",
+   "titulo": "Gobierno instaló puesto de mando en Los Bronces y descartó nuevos…",
+   "medio": "pulsoangelino.cl",
+   "dominio": "pulsoangelino.cl",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON0VrX3VnZTVickJScS1uTm1MLUFwNGZ0dWk1OGVyZk5wMHMtVXg4VmRaa3JZTTN1b3dxM2owMVhrb3pRY091Rkc3WThmYjNSNkFvY1VVaGw2WUVEcHFTbDY3aDA3MHhoenNwY09abGM0T0VRSkcycnRRNVRZYzhwUFdpeDRpYmZDeUZid0dwdzNFS1hYUnFxREV0SkVzYVU?oc=5",
+   "fecha": "2026-12-27T21:05:51+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
+  },
+  {
+   "id": "e96d6d199b18",
+   "titulo": "Ministro Mas tras sobrevolar mina Los Bronces: \"Verificamos que está sin actividad\"",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWlVJRURuVGRsNTJvUVNnaGxDOFpSREtETGo0aktMTHFjbm5UT0lQa0RTM0lsZU1vcjZid2VreTNtQ0k2UDdsRzJZdDhqcEJkc3RNYVNpMGRmT3RWT2w3dDFMNEFPMXA3amlyUkFVVUdyYUZsSlZJUU1teFU0ZEFpbHpjdXJzbjItXzA4azNqN0ZwY1ZYd0VlTlB2NnpxYzZOTXBOdjE0NDl1dUl6bWhyRmxuUHV6VlR5SFhWbTdzdTl0enljakhpZzllQXFyX2ZCcVhPNmxOZw?oc=5",
+   "fecha": "2026-12-27T20:22:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
+  },
+  {
    "id": "78a7f101fc1a",
    "titulo": "Ministro Mas tras sobrevolar mina Los Bronces: 'Verificamos que está sin actividad'",
    "medio": "Meganoticias",
@@ -106,6 +161,19 @@
    "visto": "2026-12-27T20:05:22.253428+00:00"
   },
   {
+   "id": "66340b64366d",
+   "titulo": "Cómo Los Bronces obtiene concentrados y láminas de cobre a partir de la roca",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaFJCSG1xNHM3NGlWLUtwcFhma1RyekRzTE9kd0FKYm9ocTRtTk8tdTVRUWN2eVJaRXlid1ozbmlrT05iVlZNZHRiVlRXamFhdjhQZWdGYnZoT0F6enM3UjFMdUVvNV9PVzlCdnhMaEc4bUFSXzFKY0x3MHllTTBwWW1NcTJ4c0pLTHZHZlh3cFI4WUQwTGZ5REEwU19wX3Bw?oc=5",
+   "fecha": "2026-12-27T18:49:57+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
+  },
+  {
    "id": "7dd90976d4c9",
    "titulo": "Manganeso en el Mapocho cae un 22% y disminuye el riesgo de racionamiento de agua en Santiago",
    "medio": "Revista Digital Minera REDIMIN",
@@ -118,6 +186,19 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-27T18:05:22.671094+00:00"
+  },
+  {
+   "id": "feefbe132a5b",
+   "titulo": "Manifestantes exigen el cierre de Los Bronces en nueva jornada de protestas por el Mapocho",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPLVFFT0c1amNQZERpUExiOWNOTG1vdWpuRXhiX0ZyTDNHSGpnbjZzVUx4VVpYWlhKWkNIRmc4VEtYZWZJQnl5RHdXX0lfVU5ibkVvOUstcHJoc0c5R0ZmTUNxWThNSmw2emZzdGtWQmxBVVNGc0ZuYTU2ZmxzT1N0dHhQbUgtNU5QWWxLVmFROTZIVkt5dlAzQVM5X2JyNGNMQXExOURKVFZoRDROVjZWd2NfU1pzRzhucjIxaHVINE5xcGdUQlI1Q3VRM1JieDdmbmpoLXBIRXlLalE?oc=5",
+   "fecha": "2026-12-27T17:13:57+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
   },
   {
    "id": "3bd6b77f14e6",
@@ -149,6 +230,17 @@
      "visto": "2026-12-27T19:05:20.797012+00:00"
     }
    ]
+  },
+  {
+   "id": "75bb0b059234",
+   "titulo": "¿Agua Benedictino está afectada tras desastre en el río Mapocho? Empresa respondió a información viral",
+   "medio": "La Hora",
+   "dominio": "lahora.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNWxBR3BTSUpDc1ZhWS0zSGp6eU9GNDVES1pGUFcxWFhPRFFWRmhqVmQ2N0NEd2RUSUZvanZxdVZqZHBkZ05Wd2E5cnZDaGtfWWxSTHFmOW9sRmxOMUJmS002cWY4MGg0Vko2RWZMTjZ6YWFQc19tRmQ2MUJLTUFEMHBBd0dzWHE2ZDBieFBaNUtiMy1sQzRGbUNPUTk5Z252cVZISnktZ3B4Z1VWek5BMUlBa0dBMkJVYVlyWDFySW1FZTFmcmNxMXVBQ0hJcE1DUXpFWQ?oc=5",
+   "fecha": "2026-12-27T14:50:27+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
   },
   {
    "id": "2cb4cc283267",
@@ -1216,6 +1308,17 @@
    "visto": "2026-12-26T05:05:35.863696+00:00"
   },
   {
+   "id": "33736a156e01",
+   "titulo": "\"Qué puedo comprar\": Joven crea web para identificar alimentos sin contaminación del río Mapocho",
+   "medio": "24horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTW8yQ2pXdDFBd0ZmS0VOZkhuWXhEd2k5SjhjUzl4bTVNdkVhdGxXR3dHZ1Rob19CZVVWWnMyM0dsWmxoRDhadUVXWjJFbzEtbFp3djdxeEJwaEFqVzNsOUFMeXdPbjgtQjFEbS1TeHZWTTlxcmJGLXk3YW52aUpZcGlqWGpDQWQxRU5ESWJ30gGTAUFVX3lxTE9HZEtPNmxyclJXVG96aTFhQzdoVkhPZERYRUpBZjFqNFFVNnFqbWJMNzJyV1dWWWZSNlNsRTNyLW1tTlFlYWg2TWpRLWNVSG42d1AtVDRhUDJPZDY1dVFkakdMTEtxZ2xDMWFXLUlERzBWNkNvbmVmdFp5R3Y4OUdLcW1yMG43N1NLVkZncEJtS1JCUQ?oc=5",
+   "fecha": "2026-12-25T21:51:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
+  },
+  {
    "id": "88ca91a8841e",
    "titulo": "La mina Los Bronces frena su vertido tóxico al río Mapocho en Chile",
    "medio": "Euronews.com",
@@ -2044,6 +2147,17 @@
    "visto": "2026-12-25T02:05:22.935931+00:00"
   },
   {
+   "id": "76e3e1a83863",
+   "titulo": "“Los efectos de contaminación en el Mapocho”: la cruel burla de Patricia Maldonado a la Senadora Campillay",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb25tRV83VGktMEstR3pnSEg1REc5U3RLR09JQm8zd2xKRzNKVkdhTE5uNjNiSG1VamtabUZlU0ZRRDhCRld2azFxV2tKS25INGtQa0x4OFRGOVR3Qmk0VzdkWlBKbUgzdjJoT2ZrYkVOdEFmS1h2MWhPTXptTU9qTkM0WUNNR3ZtRy1MUlp6NHBKTFYzd3RlU296cG0tS0NWelphdVhVMnhHYXhGb2IxYlJOclIzeWo0RnVQXzRXS21MeFR0SUFxOGNLNHR5RW1HMkxvYzB30gHqAUFVX3lxTE5MSDJZR3J4aWVQUFp4RkFXMzl3SktPUFFWYlFvLUZZOVdZeUpNVi1XQ3p1YXptb3ZjX1M4a3RFdS1yMEduV1hNd3M2VG1JeG02Zms2clFRZ1BuU2p1RTRJOFJhbW1hdzJpelBJM2w3VlgwTEZ5b3RnSUdEVTRaa2Z1SVlYVUZzWkwyZTVHdExUWVYwYjdqTU5uZ0I0MzlLclhSbXVsYXhvNWkxaG1pYVRIOXhreVdVQWFpX0VHcEloWW5sZFZsdzQxRjUxaXoyeGJWOTFiU3RhX0lVYzJSMVp4OE51VlNnTUpwQQ?oc=5",
+   "fecha": "2026-12-24T18:33:57+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
+  },
+  {
    "id": "bbd202639898",
    "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
    "medio": "Ministerio de Salud de Chile",
@@ -2336,6 +2450,19 @@
    "visto": "2026-12-24T16:39:20.814939+00:00"
   },
   {
+   "id": "1a1eb93e747e",
+   "titulo": "Sector minero aborda contingencia en Los Bronces y plantea la necesidad de reforzar los mecanismos de respuesta",
+   "medio": "Portal Minero",
+   "dominio": "portalminero.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWHNwUW1NZk1Ka1V5VUM1ZmNXYVRrY09QemJlRnVDS0Fhbng1UjAtY0ZvemNoWmtpT1pxZmZqSzVtZTRyV2NXRGpkUmtTUHpVZmJGTE9pU1VfclpfMFVPZzlnNi1oLWRWTk9PcWdEdlNjOHlRZjZFaDdIVFRpdTllbjFTVXVmcDJVMG02cmw5SXJ3aWxJRHo5cWwwUC1KVWNXSHo2bVFjOElGZTlVZ0c3UmZKazNFRDNZNlplQXZueTZLbXFiTE8zYXFlVFh1M21aZzNuQ0pYZw?oc=5",
+   "fecha": "2026-12-24T16:09:55+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
+  },
+  {
    "id": "fc15b99409ab",
    "titulo": "Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado en medio de emergencia en el Mapocho",
    "medio": "Universidad de Chile",
@@ -2496,6 +2623,17 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T21:00:30.610744+00:00"
+  },
+  {
+   "id": "2694278111e5",
+   "titulo": "Chile extendió el cierre de la mina que contaminó el río Mapocho",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaER4dkxUMHBfS1dyYjFBTV8tUGF6TWZlX2VzdVpfQXBGQm0zTjl0T1NDWGk2NFdUTG9oT3lsSUtIOGxFTHRYUGZXMnVTbkV2VEVtNlB0Xzh6QjMzcl9MYTVselZKM3hzVGJidGRUZG1KUlV1b05GZzBIMlB2ZWFwRm5jOEFuSHJydmlSQmFuMEtIQlIzQ3FCT1J6ZWl2a1hTTVVubFJUWDlZNDJGNEM4VkxSOUZsS2w4eVUzWUtwSm_SAdsBQVVfeXFMTTNIRDVVaDQ2MkxKRVVsaE1pZEdPQWlYdjQyNGxfOGdBaDFLV0pvUmVYYTJxQzRYR2E3MTFGMXNCMVVKQXZzdVo4bThBQ05PU3h3NERjbGx5RW56dWh6dEZCMjR0aHFzOVN0N1RTNVhyN1BzWVZuQmlfcE1xSEwyYTdOWkZmdFQ1NFE1alhrRHBfT0s2VklDcHJQa2FuOUxyUFhNRlpWRWhrdk9ld2dlNkZKNGhPMkhrVllLeUJuYzM5NEw4a2c5d3VvWkxOaXd4dTFyQkVwbW9xVHBZ?oc=5",
+   "fecha": "2026-12-24T15:10:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
   },
   {
    "id": "f36e1949ac22",
@@ -7614,6 +7752,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "2d320ad07115",
+   "titulo": "La ofensiva de la oposición tras derrames de mina Los Bronces: denuncias penales y creación de una comisión investigadora",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUE9OQnM0bkp2UUZheXRDb2txNkFRZ1NuNmhKOUtTYjZGYkFkcUVEYTZxa0xhZF8xR2dna2VyaWRvNHFNYU9pT0MyU3dreWFHZGJlT2dyYWYwalpLdXI4RHZxamQtWlVKcVhsY25LV3FtMUpIWDVucnVmbkRDdGtnUERrVmZTa251R0JISVNUQlA4aXd4MHBJYkZHdlNvVWFZcWRfUXhwaHVHQnRnYW5icmJtRTduVnIxT2RhQ2JHZ1h6cEU3aWNLSHBCZWpqdE0xeEF1ZTFFeV9nX0RDV1HSAf8BQVVfeXFMTzVzVVpLQzUzLTNqSFQ0U05CS0EzSWhzcWdzSV9zSE5MQ1pqWVZfc0NKajBIaDJObHRDSjRoc2lySG1INUVGakRVZ1dSNFpZUjdoQzB1Z21seFZoem9zOEpQc1huQVlKNVJvbUVvS3hrV2J6b09tZzlIVHdXYmxRWVh4RERpVXJuV0djdHh4VVBEXzNweWppUVVYR0oxdnU5TEwyUzRma0ZwcTkzVWlDRE55VEZFNl9vRE9NZldxamR5MWF3clZkNTk1UU8wYkptZXp5dFdjV3JnYW9XT1NpWUo2VWxTTjNNOXB3Vmd2ei1uRG9FOC1jRkI2LVlPWGk0?oc=5",
+   "fecha": "2026-12-21T14:14:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
+  },
+  {
    "id": "1c1d6e9d2d92",
    "titulo": "¿Qué daños genera el manganeso en la salud? Los riesgos tras contaminación del río Mapocho",
    "medio": "El Observatodo",
@@ -7755,6 +7906,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "67d37511e6da",
+   "titulo": "De dónde viene el agua que abastece a Las Condes, Lo Barnechea y Vitacura tras emergencia del Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNGF5ZFZ0Y285Z3lGSXFxQTI4b0J3WGF6YTFtN1ZqcTluZjY0d0tXRDhfd2RQMWN1SGk3N3N0amJmMWJ4OXlldXBobXFZdHdjUTB1bEFWbjN2RzdEOVE5cVI2WXd4WUFIZ1hGd0dVbGJkNHZsQy0zb28wQVR3NjRlS1hMMGdoME9CLUJ4a2dVbGN6eXVXOXBPMWFJNHM3RFRlRjQ3NGppUmZJdk1rdkVxbm9rbUpRaUEyb1lQWnBuc1AzMFp2Wkp3R0ItNnhjbjJzWGMtSy1SdTJvb05SSHRDZ0lsZXRnaUtoWEV3bXNTSnFXc1JpUnBnN2theFdKMXpsMFl6SzVXUHNicDZCSlZ6T1dRa1liN2l3cjlnbHBB?oc=5",
+   "fecha": "2026-12-21T13:32:58+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T00:05:20.570870+00:00"
   },
   {
    "id": "7a0994d68a64",
