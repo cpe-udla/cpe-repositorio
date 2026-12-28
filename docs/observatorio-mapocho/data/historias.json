@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-28T1205",
+   "generado": "2026-12-28T15:05:39.254687+00:00",
+   "novedades": 8,
+   "slides": [
+    "historias/2026-12-28T1205/slide-1.jpg",
+    "historias/2026-12-28T1205/slide-2.jpg",
+    "historias/2026-12-28T1205/slide-3.jpg",
+    "historias/2026-12-28T1205/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Alcalde de Peñaflor por calidad del agua tras contaminación del Mapocho: “No podemos tener ninguna seguridad",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdVFqOUdLOTFrYXlyVHIzUmE2R3ItSXpUcVRiakJ3U19ta2tTbGNjekJLQlcwUVVCWWtUR21ZMGJsODBNeTBIamtjUUQwR25UMzFpNFJFWC1jakktVXVFUkdXNWNUMDRGMlpvQllFVjQ2dWs4MkpfVTEzcG54dHR0b2RWam9ZNWxjNFZhZUhRVWhOYlVveXVPckdrbEdRXzZtRDBwUjNvUlEyWm1IdU43ZWZXakZuNTd5QWwtMV9fWlI5eXFFT3RnV0ZjZUl3SkgxNWtPTmstRzZtUQ?oc=5"
+    },
+    {
+     "titulo": "Contaminación del Mapocho: Comisión especial de la Cámara Baja inició su mandato",
+     "medio": "Cooperativa",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNZ0doNDdoYmRPRTRNTmdHZHRJWEl5Z2RkMF9tTUd3ZzNhbXMyTWNiY0MtLWNUVEpSaGhYdGRUdko4Y2JRZjN3dXduNy1fdzFyVGJNMmhDNS1PV1pWTTN0S2dHSjZwNXpNaDh0LXFmX0tpZ2VxMEVuYi1IYmFqNE9LZVdiOEZ5ODhuUVVyWFJNRUpkTVNXYWJacU0zYVR6NEJLdnJRU2FkQ3NUYkV4WmNKUDZsa2pMaHUwS0xPRDhWYk9pUW40bVI4cko2bVFxWV9KZFI1bjh2cFhzWkZMYXpnY3RWVWoydWMwenpzcWF6TDVkV2ZIT1HSAYwBQVVfeXFMUHF2aWhXREpBa2I1RVdxZkY4cndHOVZoelNCSkw3Tm9EbzJxRWpmVEdhRExBVmJqTFBuOTdmanBTSGtnSUFNRDRKV2RpYzJfVm5hSmNiNnk3ZXVVbFZWdWlyOU5WTnpTSzlXVG1xTTQxY0ZxSzUxbmFUenRkUkt2UHV4blFQc2FBc1dmTk0?oc=5"
+    },
+    {
+     "titulo": "Caída del 22% en niveles de manganeso en el río Mapocho aleja el riesgo de racionamiento de agua potable en la Región Metropolitana",
+     "medio": "Publimetro",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPX0ZRMTY5TWxDMzBGd1BPd3lTdzcxeXZORTNubUFvQWpXUUFWTDd1ZTcwT1FzLWphbVdmOEtycGg3UGdxd1o0a2N2SXZ1ZWptdlZnRW8yS0RCbzRwNXVheGJ6Q1hhdnY4V193MkREMlptLTREN2laRVBjbElodDA2LVg0S05lSXFGZTY4aTZBVm82YVY3cjNBRmNHWVNhVjVWWk5UaXlyNWY1U3pCMExmMnFtdVNzQ21JdUtVR1psenhZdURmQlpVejhyVnRZWk1zZ2drRERGR0wtWmFJb2laQVYzWFRPdDQ0X2d2dHRUTDNFcUE?oc=5"
+    },
+    {
+     "titulo": "Manganeso en el Mapocho cae 22% y aleja riesgo de racionamiento",
+     "medio": "FM Plus",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd18tNTZkWkphZzN6Q0xMLTNEc2hzLTBKUlcwTnQ5Z0dlN2dxSDBnSUtfV2pXNGViT2JqbGtJZ2VoOFhhWDZiQ1pfWTdIMkZyLVh0SUhaNjJJUDVVQXJBOGpyckNaXzVJYS0wOS1WMlQ1ZzFOQ3MzRnJ2V3A2RFdidkU3REJlVGRRTjVzOW5VRnVvNFNzbGxr?oc=5"
+    },
+    {
+     "titulo": "Gobierno rechaza declarar estado de catástrofe por contaminación al Mapocho: “No aporta la solución”",
+     "medio": "Teletrece",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUdubXpRWV9WSUptZ19FbDRLNHkwUEViaktPLVhyTUxaQ1N0NnF6NlVLdVFHbkdWWTR0NmNuNmhkYU5xUTRhSzEzakdIZVMteHYxejBZZjR6b3VrckU3aGJfU0J0RFhiZDRCMTY2LUlpZTJndVY4RWFlMUI0SzFKMVdwbHdWajM3b1A0eFJBenlJOURacDdRWGJzeHU0enNjaXRFVi04d2VYUl9ETzF0U0NyNHQ0QnctbGw4?oc=5"
+    },
+    {
+     "titulo": "Los Bronces: activan bombeo permanente en tranque Pérez Caldera y avanzan medidas para controlar emergencia ambiental",
+     "medio": "Portal Minero",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRFEzV3FQRUNrVXAyODhqTWY1TjYwTlNSZlhMejR1UkxBZWtBWmFadDJ1d2ppVWQxcG45RkxvVW5oeWNaNk50NkpiUmdFTU9NdHZMa1JqQUFYMXE3OHBOYUpqN19VdlNjb0JtUkd6eF9WUl90TDNPazJucGVnbWlWWTloVjdOaU5DQWZMLUdvaE5felU2b2NQM1ZpX3JGV2I4S19UbTdRZzd5ekpEUEFKbU9nQ1RKOFJENFBmcWVXdkp5OU9rX2s0SlYtZTZ6UXZVUmFYNXBOSDNvbVNoYmc?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "politicas",
+    "titulo": "The Spatial Impact of Crowds in the Chilean Social Explosion: A Case Study of Postpolitical Democracy",
+    "revista": "Papers in Applied Geography (2024)",
+    "url": "../publicaciones.html#pub-50-the-spatial-impact-of-crowds-in-the-chil",
+    "externo": "https://doi.org/10.1080/23754931.2024.2340475"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-28T0905",
    "generado": "2026-12-28T12:05:21.673812+00:00",
    "novedades": 1,
