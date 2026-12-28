@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-28T0005",
+ "generado": "2026-12-28T03:05:48.397870+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 4
+ },
+ "por_eje": {
+  "extractivismo": 3,
+  "vulnerabilidad": 1,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "2487cc0d2ad1",
+   "titulo": "Contaminación en el Mapocho: plantas de agua potable no pueden eliminar el exceso de manganeso",
+   "medio": "Araucanía Diario",
+   "dominio": "araucaniadiario.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTFkzUTFNQ0t6ZnVpcjBpdjNiQWgyR0xsdXdoZFpHRFg4UHFmcHo3RWRPbFBIa1ZqYk95WlU2WlNHcGU1WEQtV01fd01jbkRLZ3FRZ2Z0U2VZOTFoSGZNcWFidmUwVE9UdG53X3g3cWxnOTAwZndocnkxREQ0SEg0Nk1tQ0FpcUtfTGJvYUtHakxzRnZzYUZ5T3hXNzhKeFMzamlHdkI2eHN4UGp6bFhiZUtJMlV2c3gtZnVmb0RTWDXSAbgBQVVfeXFMTVJ0UkJ5eG9fUzE4RFpINl92X2dlb1hmU0hKdmVteEZqR0dINWI4eU1sWEZ0VFlvNnRYV09XSEM1OEg5RHZlQ0hVVk9iMkVWdW42eGJ1TjJDTGppcDVFLVp1dmo0Y2h1OFpBejVUalNscl84VEc2Znc1bkU0Um9UcGRKbGxWcmRSYTBaRnJwc2d0czhLOEtwRXdoQUJmYXllUl9oQjlLdG9fSDktd0VmdjdEMHJ5TG5uTA?oc=5",
+   "fecha": "2026-12-27T10:16:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T03:05:48.397870+00:00"
+  },
+  {
+   "id": "e6cb1faab191",
+   "titulo": "El Mapocho contaminado: ¿seguimos hablando de permisología?",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYW9Pay1EV0dWeHgtalRESnBLa2RCLXhQb1F3cktTcVFEenZIb29xME1uTDdUMk5GMDB5ZkZobHVoc3dmSHd3bVpqdzdPdF9EVktLUmw3eExWSG9GWU00eUlwS3ZmNTVmNlQtMzl5Y3p5UXl2dURtNmpvMXE4MkN3UlU5RDZ4am5PUk10N0tyVjQzMHgtN2p4QzNtQmM?oc=5",
+   "fecha": "2026-12-26T12:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T03:05:48.397870+00:00"
+  },
+  {
+   "id": "7f88c35b3898",
+   "titulo": "\"La culpa la tiene Anglo American\": Mas cita a CEO local de minera por contaminación del río Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNdkRfQ01GUzBRMTIxSHl5NUNDdzRlUEJ6cVZqTGtmME9tY1ZtYVhNOVBIejdGcldGaXdYX2VicmdJa2NST2tlR2p0dHhzakNwS0RPX1poaUloT2xiQVVMaXRrdGV3RHp6QjBZWVBqR0hNREdFaktuRlA0RFpqUjk1UWt3aUhXUExJNGdjdmxLSElqVExrZE1DVDVkS29reGRsOTBKZG1HNkJxSXlfVjhzaHB5T2RKbEZyQlFEakRJUTktZ1VwV01LWUJ0T0hZSzV5VGFYM1JPb1MzV0RRU01yUkRyWEF2dkI3RDNQMTk0U1BKdTRWNm95eTJLR2t0VnYtT2lwWXJ0eTJXQ3ha?oc=5",
+   "fecha": "2026-12-25T21:27:28+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T03:05:48.397870+00:00"
+  },
+  {
+   "id": "4be080fac3dc",
+   "titulo": "Orrego por contaminación del Mapocho: Hay acciones delictuales de Anglo American",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPVWdkbGN4WWJHR1FDQTB0YUJmeG9HbzZXMFppaVBtV2dWUTgzbkxnR0xEV3A4MTJUdFFQVVBjSEl3YzRlaVh6X1o1ZWxwNFdZTTJWcko3TEZYeURKOGNRTUpSWnpYYkRxdnpiYU1sUGp1VUM2dFJOWkN4MXQteXJOd3EtdE5zTlFqQUhlYXFXMkNIT2NoMmFzTUtndUI2SmtrOTh2T2N5NUI0dlJMMUM1VUU3WmxCekFZY2d5V2psd1FxbFk2ZTV0TFA0YTV5VmRTRm5lb1h6ZWdOVU9yRWZYeTVaWG9LVVpGR25XSloxNmYtUHcz0gGMAUFVX3lxTFBrTGlnbVowcTk0ZWQ4R3NyaHRSMW5XVDlXdlZ0X3J0ZnRlbGtKUHh6MU0zRGxhRGwzY3AwQXdWRVhYbFp3MFVjbDZ6OE9YNzVheUNKV21OTUptdkRoc21kZDMwV3g3RnpiV1NiMllxUHo5OEwzSmotUzJuNTI0NjZjNDdvTmJ4aFhtMGYw?oc=5",
+   "fecha": "2026-12-21T11:07:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T03:05:48.397870+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
