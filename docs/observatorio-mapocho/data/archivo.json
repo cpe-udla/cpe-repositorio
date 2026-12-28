@@ -1,6 +1,34 @@
 {
- "actualizado": "2026-12-28T15:05:39.254687+00:00",
+ "actualizado": "2026-12-28T16:05:25.212664+00:00",
  "items": [
+  {
+   "id": "ca5480c94a86",
+   "titulo": "Gobierno refuerza vigilancia en Los Bronces con puesto de mando y confirma ausencia de nuevos vertimientos",
+   "medio": "UCV radio",
+   "dominio": "ucvradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEhwa1RnYUZDZXJUZGZjUENqT05WVGg0djhFdGtyanphOHFfLVFRLXdxYWE2U2p3WEQtWkRyNlBpVWVaVGtPNDcwVTdSZ3NSYlY2MDFsQlUxMjJOVndPMHFOOTBocXE1TnY1a1p2dlMxSjRFZVcyZDV6NEdwQS1WVm5DX21nUTlfTFdfYmg4bVpjWS1UdWVVLWlFd252akFPVVJPd3p1TVU3SlFjMmNONnlZamJfczV6TkFaV21JS0FKQUR5cmZ1cTBIVTk?oc=5",
+   "fecha": "2026-12-28T16:02:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T16:05:25.212664+00:00"
+  },
+  {
+   "id": "da2cbea334fa",
+   "titulo": "Chile: presión a Anglo American para reparar a los agricultores afectados por la contaminación del río Mapocho",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNDJBa0t5dW8tYjRyWjEtQTVzc1I0WG16NUM2cW5XdlcyZ0RDaXdSeXpsNG52TWVuNzRqaUViYTdjY0IzNzBDbHFYVTVHNXlQT25wd0N2TFdpRERzaHFiYjhrSUQ4dDVkQV8zU3VMTXZlZkdaLUQwU1hldUxQbllETGNuakFiUWdBUENCVXQtdGpwdVRIazU5Ui0tNjBxcTdTZXp0eGFUS3JULV9yUmlaMjNRWlVybkM2Z1dlbW9XTjNhMEVGVmNYb2psNUU0T3Z6dHVnS21JTDJiNzQ5b2VIQmd5bUJjMHVRMERBQk1GYWgxQ25MX2E1dDNwMlQ?oc=5",
+   "fecha": "2026-12-28T14:56:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T16:05:25.212664+00:00"
+  },
   {
    "id": "2b24ee0857f8",
    "titulo": "Alcalde de Peñaflor por calidad del agua tras contaminación del Mapocho: “No podemos tener ninguna seguridad",
@@ -106,6 +134,19 @@
    "tipo": "Universidad",
    "ejes": [],
    "visto": "2026-12-28T13:05:24.658139+00:00"
+  },
+  {
+   "id": "2cb5d1cb44ed",
+   "titulo": "Diana Salazar, de London Mining Network, sobre caso Los Bronces: “Volver al estado inicial anterior a la contaminación es muy difícil”",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVVk2VHhkOTFneDkwWEYzN0xRZ3Q5a2U1RVZLZFZ1clpXQkI1c3RiN21XdE1QWndKR3NxVWF1em5HX3ZnWS13Nk80Z2dMRWRZNm9wVG1TY1NWeE10a0I5QTlWWXQ5dXdCR05NSXNqdlBVVTdDa3MxVkVDa2ZnLV9SajhHM2k0dUxMb3VGUGlXQVl3RGlRZkZLQ0dVZ0ZndjNhMWRlTlpWM0dzQWx2WGNTR0dlWk1CaUhIWVZaRUt6M3BIYnc5TjdzT1ZNZTk0Mlh0d3RrSWhlSVpZOWM2MmUyMWl1OUV1UEtLTDAzMUpDN1lyZEgzaTFINklRRGNYS3fSAaACQVVfeXFMTkFReTlvcmlrTGFIcFE2a0FCV08yM2ktcVlGcnU3QThMN2picllaV0wwY0Q5ZUxING0yWENvT0E1QzBROURhZjRKb0R2WWtCYVl6SHh3Z0NSZmNGQURGQ3JQT0lLNVZlZkJJSkh3R3p1TmRPU0c4TEJSbl91ckUycktVb1d3dGtsRXp0RWJYWnYwU2VQTkx1eWc0eUdfSTZPaGkwMVFrUTRpRlR2Rjcwb3dUUjFPYUp1dGd4am9MWGdlZXZ4S2w2b2VaZjNLMVd1T1ZtMEJrSTRGeGZ1bjRqNXdOVFFrTVZaNk5vRWF4c0M4M2R4eTZySkMxb2lmckRidnloRmdWQWliUnlnTUMyZWt1dk9YSDV1TldxTzNQNTI3?oc=5",
+   "fecha": "2026-12-28T10:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T16:05:25.212664+00:00"
   },
   {
    "id": "a9272f37639f",
@@ -3451,6 +3492,19 @@
    "visto": "2026-12-27T10:05:35.645710+00:00"
   },
   {
+   "id": "c9374e256584",
+   "titulo": "Antonio Walker, presidente de la CPC, por emergencia en el río Mapocho: “Ha sido una falta de respeto con el país”",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeklrNW8tendyczJJYmtUMVItdkNxNHhhajZwVnllYzJER2oyVGRRZ2ZaaHVia1hWejF3VmIyeWNUSFBrTU9fNmZJVm1VTzgtX0FjaXNYUHNKZmlmRUZoblFzdFREczhYdlVrSDd3T2lPTGh6V1lycmt4RDQtNmw4RGxvTXU0RFNQX1g5SkwwSGZzbWxwOWtOV0FtZHFITjZaOGtVUU1TMS1SN2RvY2hMVzlKQnd0ZkhZNlctSnZGY0NZQVpTd0NjdUFHWElSM2FrdDdCVG8zZw?oc=5",
+   "fecha": "2026-12-24T12:31:29+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T16:05:25.212664+00:00"
+  },
+  {
    "id": "6e76d7081201",
    "titulo": "Alcaldesa de Vitacura emplaza a Anglo American por crisis en Los Bronces: “Que no seamos el plan B los habitantes de Santiago”",
    "medio": "The Clinic",
@@ -3527,6 +3581,19 @@
     "politicas"
    ],
    "visto": "2026-12-26T14:05:23.197930+00:00"
+  },
+  {
+   "id": "9505a99c4e72",
+   "titulo": "\"Que el Estado se haga cargo\": Martín Cárcamo usa pantallas de Canal 13 tras emergencia del Mapocho",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNa1MtOElfTm95eWdxRVJqcnFpYUdCS2NBYzE1QV9tclFLNThsQk5JTnJFOTQ0TExDSXZ4Wm5DRUFxYnZfZXFpb2c2T0UxQlpuUUxRenV0a3BfUnhDa2RUY0Y4cnpmUWlIMDh6ME1iY0s0SExVbUN2UkFWVTVXWHlyVE1wOG1NT050c0JVa3BDX0o2SDZ2VEo0SW5sU1FxLTF1NGxVdVRzNlRyZ2otY3A2dEk2ZGxiajU0YmQxU3dHeGY1RjhZTmxmdUxBb19JbXc?oc=5",
+   "fecha": "2026-12-24T11:28:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T16:05:25.212664+00:00"
   },
   {
    "id": "d9a4b7c5acff",
@@ -7180,6 +7247,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "bf2ddb9663cd",
+   "titulo": "Contraloría amplía investigación por Anglo American y revela alerta por contaminación desde 2025",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNWVZnZTloc05mZ0RPX0hXSVdHRXRsZGQ2V3RDdmMyYUJmY281bjlURHIwWjI0R2ZoWXlaSnZyOTVnZGM5dzFuSDN5a0hFSHl6eTJObEIwNjNlTjBwaGQyaWloRTRJMUk0QkFsUzJPWm5Vc1pFcEVvNVlyUEszSGxCSWtydWprb0RWai13UUdsRzl0RnNyMlBFNTlBMDRSTy1MNWktN3NIMkQ0bFFiSGlaYnVsOGJjY1NBS2FuVWtWWmU4dXYyMDNVX1VPTnlweEk3VDkzaG1GdFF4OWJSbkFJZWE4U00tc0YtLUt3RjkwcWppZGs?oc=5",
+   "fecha": "2026-12-22T00:39:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T16:05:25.212664+00:00"
+  },
+  {
    "id": "e507bcf08e54",
    "titulo": "Contaminación del río Mapocho: Ministro Mas no descarta nuevos derrames ni restricciones al suministro de agua “si es que llegara a existir un peak de calor”",
    "medio": "CNN Chile",
@@ -7838,6 +7918,19 @@
     "politicas"
    ],
    "visto": "2026-12-26T19:05:31.303523+00:00"
+  },
+  {
+   "id": "70c4ccb0d7a3",
+   "titulo": "Tensión en Chile por contaminación del Mapocho: Protestas y Kast rompe el silencio",
+   "medio": "Urgente24",
+   "dominio": "urgente24.com",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTlFpSDNnc0FJVWFmYjJCRHJJU0RBcmRja2pFazdaRVliRXBGVy1IRjBWaENJanpfUlpfR0t5MWhUWWJrVWJuNV9CUlp5RThiVWwtMTVBWnhoemgyVWhVQnprYWRKcTBicFY1VFNSSlF0ZUYyV0pTc3dNY1A5V2ZtaEN5MHI1RDZHMHhZeG9FcFVXWDFDNXlTemVjTldhaXRHaWpXdmVrTy1KMW82SnRLSE1aRjNDSk3SAbwBQVVfeXFMTTBpSVctUWRULUQtWXJMVjNoREpQdjNOZnFYX2w0M1BTd1kwdklBc082ZHlLLVJsdUR5QlJZU1VGejdPZkkwSlczMEozakpyTW80Vk5hWWZES1NveGRpbkhhd3k2WW9CTldLZ1JveC05aDEtSWx6NXU1YlJMcVlXQ2RGQ1lVdWxkdS1sT1FPSE5rZEw3NkpZX0dMblpYOVlHeVpWSGhUOUZMZXN6RHFIZHpDcklsTUd3dDBCbWk?oc=5",
+   "fecha": "2026-12-21T19:18:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T16:05:25.212664+00:00"
   },
   {
    "id": "4741b021f6b9",
