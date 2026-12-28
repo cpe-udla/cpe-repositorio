@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-28T0605",
+   "generado": "2026-12-28T09:05:20.114537+00:00",
+   "novedades": 0,
+   "slides": [
+    "historias/2026-12-28T0605/slide-1.jpg",
+    "historias/2026-12-28T0605/slide-2.jpg",
+    "historias/2026-12-28T0605/slide-3.jpg",
+    "historias/2026-12-28T0605/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Los Bronces: parte el bombeo del tranque Pérez Caldera y el plazo de 70 días depende de una condición",
+     "medio": "Portal Innova",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xNG9faFEwSUJYOUk2LVV0UVNpTFlnWnlZaXpBdWowbHJGQUtJeVc0RjFqdmlkY0s0QWZ5R2xXeWJQUDNpR1BKVDY4cDBXcGkxT3JkdENsamdkZ3Zwc0RYX1BCd1EtRzdnMm9KU3JtbWxnN0E?oc=5"
+    },
+    {
+     "titulo": "Crisis del Mapocho: inician bombeo en tranque Pérez Caldera",
+     "medio": "El Reporte Diario",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHpTOWRQMXh3MVRhV0RDQUxzbW9La29LMGFCdDZnN25rSWdqX05sSEhFTEdualB1RHVjX0p6OGNXU3JyWW1HWmhzeVZsRXJhcElaUl9FZE90eHdJVC1aNjVhQ3R4UnpqbUdoallUQmpmaFZiNG5Za2tlcS16cm1mMnh3QXZfNzdyY1JGaHJZUFFEWkpVUjVEVWhQNm51LU1iajVZem14RjRUY2Z4LUhVd05wdTA?oc=5"
+    },
+    {
+     "titulo": "Los Bronces: comienza bombeo en Pérez Caldera y extracción podría tardar 70 días",
+     "medio": "El Mostrador",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQXg2QTBjVFVjYmtUbmsxMDB3QTMza3pKRWFiTFE0dWVxRTN0NGhJQVU0a3AycFpfOFladzRaVkhDV2hsRzVwSm5qekFKeVFBNTRhdG9td1BYS0VpMDZwNnZ4TWVRa0pjN3ZMRjZYT2h0ekR0bnBJTTgxVE5UWXZXaEw2WmxDRzlzc1V2TTF1NFhZQ1daX3N5WkRLNkZVWjJwZVBlN21YMy1RbUhmWjBJOUxKRWxyOFpZMzJmZFc2elJDbDJlS1VleGlHUHg?oc=5"
+    },
+    {
+     "titulo": "Contaminación del Mapocho, información pública y deber de diligencia a la luz de las lecciones del 27F",
+     "medio": "Diario Constitucional",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUU40OHpJQlMwZF8zMFNHSGZsQ1hYcmVOS1NSWDE1TjFVeHNNQVlKQ0dUWmlKV2U1dVZjVE5lNUh3dkZxY0luelhXZlFRcmxhSDRKeDdJM2JLN0tYdFAyNV92Wk1IbzYtSng4emw4VUhtWUlpcUY3V1VXbVhzbGxncVdHMXpjalR3UXBBb0hSUkNpblp6eS1PLU50RjdQRjZ6MEFNVElvZkxrajBoY3VYOV9tMkpqcTQtNHF6SGNqanhyOEdmYkZRTzBuT2Zzb1pJUmh3UWYwV3cxdWYxcElKQ0NVV3lsX0U?oc=5"
+    },
+    {
+     "titulo": "Los Bronces inicia bombeo permanente de líquido acumulado en tranque Pérez Caldera",
+     "medio": "https://auroranoticias.cl/",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNXzRLY0VNbWpkdFl4TmhkemJfVjlJNW1vc0Z1S0V2WGtYRmtXWkVRS1N4QUJMbzNpaU5qMnRhWTF4dnRBVV94OXNaemN5ck01X19ZR2E3MnpObjdBREN6QlRmcGViSUxZWmRFZ0R1S2pFXzdZdFVaMDdHelFRLW5NWWxqMEh3NHhmNkpEQm1CM2RyWnIyTDBpbUd1WUR2TEd0N3lrbTMyWWdGd3ZUTF9kSEFHLUtmcEJLMEc1Ng?oc=5"
+    },
+    {
+     "titulo": "Cadem: 92% evalúa mal la gestión de Anglo American por crisis del Mapocho y 76% acusa tardanza del gobierno",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbHcxOWRoM1pHVjN2N0JqWV9FZW1PcjBja1V1Ui1pd1h2aDRnbGRLNlZPVlpwTlVmWFBWZk1ESkVZUV8waE1jRXpGX0llamlUckM2UXdDUEFHR1FsRjliUHh0LXIyeG01THVOckFMcHpYc3ZvS1J6cktQMENIUlRCWmRQRUR6Q2xVMXp6ME5Na0MtZjN1VC01UFJRZUN1TWtMNGdHbGw1aWljaTR4VkdZUU5JWXpDY05GZVh2VHEwYnJsZWJNTmI0VWhHMldzQzg0UzFKa2JmZ0xEVk1STE9fQi1n0gGDAkFVX3lxTE41XzhjeElTYm9JZFBkTHJSRkstLXYzYlhHR3hhdWV4X3VmR0ViYWo2Rk9NYWJ3MHBNMnI2MFVfNXpJU1lWT0VXTzF3RjVRZ1ItLURtSHVwanFjSHhIaEZ2cXh2R2EtcHJKT2ZvZ3JYZzdBZTVNVkV2SUc4ZU85Y3JlcUJROGdNaUVTajN3NnJaUUowaTctNlhTam5qcjFuR1Bob1UyZ0tjOUtVX1g5WEppYkJYc3p2STlUbGlXUGp2cmFNU29EN0FTa1dyZnNBNnVMT1VZWjJqMzU5Ui1oNThDVEo4UTFlOWdRdVZXV3A0djBib0tEVk1MdGx2amFZQkdOYXM?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Bargaining the dark side? Fragmented extractivist governance under hybrid political arrangements",
+    "revista": "Journal of Economic Geography (2025)",
+    "url": "../publicaciones.html#pub-19-bargaining-the-dark-side-fragmented-extr",
+    "externo": "https://doi.org/10.1093/jeg/lbaf036"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-28T0305",
    "generado": "2026-12-28T06:05:22.833218+00:00",
    "novedades": 1,
