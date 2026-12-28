@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T11:05:20.776043+00:00",
+ "actualizado": "2026-12-28T12:05:21.673812+00:00",
  "items": [
   {
    "id": "a9272f37639f",
@@ -566,6 +566,20 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-27T02:05:21.393087+00:00"
+  },
+  {
+   "id": "d69d7cb1c499",
+   "titulo": "Los Bronces seguirá paralizada: Tribunal Ambiental autorizó extender la medida",
+   "medio": "Chicureo Hoy",
+   "dominio": "chicureohoy.cl",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNk9ZeW01SmRCcktjbk5fMkNxWG5FUXh0UG5pclVVUEo2eWxuUzhQYUJfdjAtcUZfSzFTMmVYWjdFMlVyczNkTWQ2Wm5Cc2RhamtLNkMyejA1dEs1UWc5MmROWEF2cjZvZkI1T2tBNW1WNjRNMFBRdnFHUWVQT082WTdmNF9PcDR1eHh4Vnc1TTRVSUg2?oc=5",
+   "fecha": "2026-12-26T22:55:02+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T12:05:21.673812+00:00"
   },
   {
    "id": "3d4f68b0ec47",
@@ -2762,6 +2776,19 @@
    "visto": "2026-12-24T16:07:21.631878+00:00"
   },
   {
+   "id": "aa9c4796900a",
+   "titulo": "Gobierno descarta muerte de flora y fauna por contaminación del río Mapocho",
+   "medio": "24horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWlRacHNwSnM4ejZCNmJNbUpCMGt4VTdyRkM2UWd6VThGcWVlVU1hY285M2ZTR3JjZDN2T2d6dlc0LUlIMExQTHRTdUpzUzNNYnMwVGExV0hIMTlqM3BJZWZZcTVMb3YxY2xkUHJEeWVGVHVTYkpWVkJHTnJwdHFLM2hsZkp1SnNJUUh6czJwanVGMFNUdFh6Z1JtWmNRUVVYbHlta1JhR2zSAa4BQVVfeXFMT0VOX3B2VW1uODNKaEhWUkZ1czNkc3oyZEFkSTlSR2szTlNSZXdFcjd3LUdKQVk2aHNYT3g1YXFZX2FMZlhXbnVsQkZDOXpudWxYNGdUTjE1Q21zN19hYkRNVzFKRHdMdUM1RGV6UkVFT2dEZG9CcmlXcm8tYVhmRGhDUG5OWHJYcVZNbG5JdElUZElLZ0FkeE5PWFZudWpVMHRzU0llYmdnbWM4MUZ3?oc=5",
+   "fecha": "2026-12-24T15:58:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T12:05:21.673812+00:00"
+  },
+  {
    "id": "aee7b18db62f",
    "titulo": "Tranque Pérez Caldera: Persiste el riesgo de rebalse y crece la preocupación por sus 48 millones de toneladas de residuos mineros",
    "medio": "reporteagricola.cl",
@@ -2826,6 +2853,20 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-26T09:05:33.108779+00:00"
+  },
+  {
+   "id": "be6f41e4c5d9",
+   "titulo": "Gobierno solicitará no comercializar lechugas regadas con aguas del río Mapocho tras detectar niveles elevados de cobre",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNanptanVobkZ1QnFiZGpFSFlITm5mWENuVnlXWVRpa0lHWWNIdUNOQXYtclh1aWtFQy1sOHpWMFR2TkhoS0h2SGdBM1kxQ3F5YWF5bERfSDJ4bVViZjE4UWo2YTVFZWRKNVdycFFQT3czWHY3WFp5MTZLT1RDYnJTdkI3eHJTeFVRLUJRTGplaHQ2elA5bzNyclA2bVV4c1JqV09GdlNPUzgyb3VxcnFhTmZMbjgyb3hxWW9GbDA2RE1mdTUzOXcxdzJ6NklRZWVUZWNXS1EzZ0NiLTA1LWthal92RDdiOFpmcndN0gH_AUFVX3lxTE5VYmFYY0RiRW93TXBIWEc4MWl5bkk2aU1SSHRRVHZVa1RmSno0VzFSZEhCdno5TU9nQnhMREpRVGk1anNMOUlHYTZVazN6OGxDYnRsY2o0NXhQdU9oQldNZGNhNVhiNzVsby1Qd2gtb25iT3ZuYXR4dVpsbk5rU3BNbHJXRVAxR2YxQ05WellQSUxkRkY5NkVLYnFhdWZ4cFJDQUF3dERjb3EtSUVjT0hHZE83eUJfOFpvOEJvclFVbFIwb1JTT0NBT2VxWEpzUkloWWR5bm9mME16cC14MEdCcjRQdkhuUEJKUUVfaFhqZ1BIa1J0emU1RXJPcHJUTQ?oc=5",
+   "fecha": "2026-12-24T15:38:10+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T12:05:21.673812+00:00"
   },
   {
    "id": "819cd1c1ada5",
@@ -3819,6 +3860,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T21:00:30.610744+00:00"
+  },
+  {
+   "id": "05c55770a62d",
+   "titulo": "Investigadores toman muestras en la desembocadura del río Maipo tras contaminación de aguas del Mapocho",
+   "medio": "Diario Financiero",
+   "dominio": "df.cl",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLWtRVDZkZUJhUFJKSkNrVl9zckllVnB1YmpCSXpIZGZNT1JoVkUxYVF6M0djcXdqczU2YzJJcjdHNkp6WjA0OG9FVXExbnJpd1BJSTNBNFdqdm04cmEyX3dZZzVrMU5ucTVGOThQVl9FalBMdnhUczFZOWRXd196U2NhS2cyY3JVVHFhcmR2dk1RUktrSmhBangxc254R0VMYW53Ny1PdXpDNjNoWjBOSg?oc=5",
+   "fecha": "2026-12-23T21:50:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T12:05:21.673812+00:00"
   },
   {
    "id": "477ec4d6382b",
@@ -5136,6 +5190,17 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "211d371a3785",
+   "titulo": "Contaminación del Mapocho llega al Club de Golf Los Leones: reportan muerte de cisnes, patos y peces en laguna del recinto",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZDJwRC1GNTkzR29BTklOWUE5bEMxUFVOQi1Vby1tVzJuSFdJRHBKcDFLT1JMaWUwY1ZxeUEzT01qYzZER1R1WjVWSUlhVm9WdHBhbUpmQzFXXzdIOUY2YnB3VWtPajZTVGUxb1B0UWUwRVE5UGk0cHNVWW5sWHJjSWl6SVFDTkVFUDBrMmFfanp2aVZ2M0lGS3Q4UW5QRU1aZjFhUHFoUGF6a2diRkIzVndZTXA2TDcxeVFIVGszcWIzUWNxOTBuaV9ERVdhOTBFNUVxY1M1R2dmX01sbjRaZllnMExEQllEc2JORdIBgAJBVV95cUxNZXVIWE5RN0ZVdmNtRGhyMms5dWdLZHNjeGdid2xTaHlTR3hETHNSZVctWmlTbVJOMkQySFRDWmdsQkk3R0dBUl9EUWtod3B5RnhmZ25UNEtIYkx5bTZyRWMtNEpnUElSTC1IQVV0WFJISlIwZWphblhNNHJoQkNxUS1GOU9ySW11QjlTRC03MHM1R241bFRVN3BmMUdTWmsyTWEyTDFkUnRDVTlEQzdEVWMxSklBQjl2c1h4a0xoRnZKSGlrcTlxZkpEOVRHeVh4TzBrZnkycnM4dy1CWko0Rld3b3g2NE1aU0x5UERYclItTlNhT2tFNUd0UDhXeEsx?oc=5",
+   "fecha": "2026-12-22T23:19:14+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T12:05:21.673812+00:00"
+  },
+  {
    "id": "af2fddef809f",
    "titulo": "CEO de Anglo American declarará como imputado por contaminación de Los Bronces en el río Mapocho",
    "medio": "El Desconcierto",
@@ -6152,6 +6217,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "dc7d0c8c2a66",
+   "titulo": "Quiroz y crisis del río Mapocho: “Lo primero es la salud, lo que le pase al Imacec o la economía después se arregla”",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUWNlc3FaVk5RalBRNkhTR19vb3cwQ0dqQzJRYzVSdkpNQ0h5VWdKaXVpeFVWS0I4a2h4SlpuMVMyWVRZVWF1TDZNd1hGbWh1VnotNWdKUmg5dXdRNk9KMzhUM3EyUkhrcllHaXBEejNfUm5KSVpIWTd3ZEFSTXFBWEc4a1FpWGN3c3hCN2pXcVhrTXdUNGhZZDEybldaWG91WXJqdnpscngwVVpOdE1QaG5rZ0x0bUZBRU9oU3QxQXlYMXpJZHRXZ0V3ZVdnUFlyU3FuWnJTM0Q1bnVzbjZNQkJR0gH2AUFVX3lxTFBrSFpxR3h5V1VmaFlRUHJkeTFtYlgxT2xfYlZJQjlXbGRVZVNXQnJuMEN2a0JacnFZLWtSdVFIbGtLYVJ5M21yVHUtRTVmdlp1WFFqVW1ZXzlOS0hnaDhFSlM4akh1V2V0VFNWMXViemN2RVNaZi1jZE80T2wyUzdDcWxhZW5DZmNKQ1dsVTNKcWwtNjRtdEpCNDlmVm90NUdzcFhzdFNrZWQ2cUhaYmdsVll1VmRFaG5aSVVGOGZsUVJ0b0NOVmZ5YnRtNGNNT2kyX0ZyeEhPblAwSEZWUWxvQ1B2bW9DRDQ3dW83SU4tM1Q1UzNHQQ?oc=5",
+   "fecha": "2026-12-22T14:25:38+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T12:05:21.673812+00:00"
+  },
+  {
    "id": "052ef447f70e",
    "titulo": "Agua del Mapocho está 600 veces más ácida que el río Maipo: ¿Qué significa?",
    "medio": "24horas",
@@ -6833,6 +6911,21 @@
     "politicas"
    ],
    "visto": "2026-12-26T07:05:20.889507+00:00"
+  },
+  {
+   "id": "56314ccb1e73",
+   "titulo": "SMA cita nuevamente a ejecutivos de Los Bronces y agricultores alertan por posibles pérdidas de cultivos",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdjdPa3pGVDZjRnNabkdqMmRfVHBqZHBlQXY5dkxScHZfY20zLXE1czVXRnFUMU1HNUhqdTBKamxaUVB2anNFMm9pc0lORW1sdjhjNXFuVU1RbkhveXhnbno1eVd5Q1dQRWowZUstVENjVWdqaEs5dlY0N3NtOWEwcnhJYjR3Q1BNUGZYUGZGNlhzRldZY3IxTTFLbzBuU1NfNnNmZG04N0tSOWI0V3BpWlBjRG15T25Yc2dXTVdyaHZVMXZiMFBoZmpVVDVOZnlsUEI3ei1rM1J6LXVoZmM2LVVR0gGDAkFVX3lxTE5ZUzRjam5iYy1YY0llZjZNVFhkeGF2WGM2TklIR3NtNERmbjBFWmpDRVhJLXZuZlh4aGJVdUkzWTdLUnpIeHJzblZHWVdLeHNxZ1otRUVFQ3RhemhJOHlERGw4RzJ1bzRRVmMtckFSby0zN3pMNG5CdmdQaHlTTEdYUDg0M21FNkQ4NF9oamw0M0xNaWFqa05wWkhIWWNyOXVQS0o4ZDZQTGJQU0ZWSTMyeU5BaHR1QWpaLWhRa1VYbmVCLUVza1haUDg2dGt6bnRKemRBcXcyRjlEZ2hZVUh2cEV1YnlXZGg5UGZWYThITl81ZGc3NjRCbjlYU2JtcjUzcjA?oc=5",
+   "fecha": "2026-12-22T00:32:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T12:05:21.673812+00:00"
   },
   {
    "id": "aef7718d5ca2",

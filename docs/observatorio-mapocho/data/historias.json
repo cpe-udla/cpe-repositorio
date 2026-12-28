@@ -1,6 +1,50 @@
 {
  "historias": [
   {
+   "id": "2026-12-28T0905",
+   "generado": "2026-12-28T12:05:21.673812+00:00",
+   "novedades": 1,
+   "slides": [
+    "historias/2026-12-28T0905/slide-1.jpg",
+    "historias/2026-12-28T0905/slide-2.jpg",
+    "historias/2026-12-28T0905/slide-3.jpg",
+    "historias/2026-12-28T0905/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Emergencia socioambiental del Mapocho: implicancias para la salud pública - Columna de - Lorena Rodríguez Osiac",
+     "medio": "Opinión - Cooperativa",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjQ0UlZiVFZrQmhwSVVGVGhtRmJzcEkxcGhYNGh3NXp1S1F6dFFkdEFsSzJHZXBqN0lEY2V1XzNNVWxFSmlCX0VjWndzUHRvMVFzZ01lT2RTSmUtLV9ncUg4d3F3WWJrY0FyUVJUTC0xUHBzNFBoSTQwc0VlaEJRWWNGMEZDUjJIYkVLc2NHYkt2ZjZEME5fcDdvWXJCWWo5bHBuRVZBanhYU21LcGk4RXdJR0taakF5X3BjRlVuRjNIT1NQWW5Rc2VuOThweTkwMk9IczA5bw?oc=5"
+    },
+    {
+     "titulo": "Anglo American enfrenta querella, paralización hasta el 15 de enero y presión para compensar a los afectados por el Mapocho",
+     "medio": "Interferencia",
+     "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/anglo-american-enfrenta-querella-paralizacion-hasta-el-15-de-enero-y-presion-para%22%3EAnglo%20American%20enfrenta%20querella%2C%20paralizaci%C3%B3n%20hasta%20el%2015%20de%20enero%20y%20presi%C3%B3n%20para%20compensar%20a%20los%20afectados%20por%20el%20Mapocho%3C/a%3E"
+    },
+    {
+     "titulo": "OLCA presenta recurso de protección contra el Minsal y la DGA por reabrir las bocatomas del Mapocho sin demostrar que el agua está libre de contaminación",
+     "medio": "Interferencia",
+     "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/olca-presenta-recurso-de-proteccion-contra-el-minsal-y-la-dga-por-reabrir-las-bocatomas%22%3EOLCA%20presenta%20recurso%20de%20protecci%C3%B3n%20contra%20el%20Minsal%20y%20la%20DGA%20por%20reabrir%20las%20bocatomas%20del%20Mapocho%20sin%20demostrar%20que%20el%20agua%20est%C3%A1%20libre%20de%20contaminaci%C3%B3n%3C/a%3E"
+    },
+    {
+     "titulo": "Los Bronces: parte el bombeo del tranque Pérez Caldera y el plazo de 70 días depende de una condición",
+     "medio": "Portal Innova",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xNG9faFEwSUJYOUk2LVV0UVNpTFlnWnlZaXpBdWowbHJGQUtJeVc0RjFqdmlkY0s0QWZ5R2xXeWJQUDNpR1BKVDY4cDBXcGkxT3JkdENsamdkZ3Zwc0RYX1BCd1EtRzdnMm9KU3JtbWxnN0E?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "politicas",
+    "titulo": "Exploring the contradiction in the ethos of urban practitioners under neoliberalism",
+    "revista": "Journal of Planning Education and Research (2024)",
+    "url": "../publicaciones.html#pub-41-exploring-the-contradiction-in-the-ethos",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-28T0605",
    "generado": "2026-12-28T09:05:20.114537+00:00",
    "novedades": 0,
