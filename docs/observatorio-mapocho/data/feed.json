@@ -1,6 +1,46 @@
 {
- "actualizado": "2026-12-28T18:05:31.836747+00:00",
+ "actualizado": "2026-12-28T19:05:20.763061+00:00",
  "items": [
+  {
+   "id": "6d71eb2e2fa7",
+   "titulo": "Alcaldes buscan máximas sanciones contra responsables por contaminación del Mapocho y alertan que emergencia ambiental continúa",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPX0NoUEQ2YlRMbkNwMVFBUUJSdGhSTGlROEY3eGFiUXYzTTNjU2doSk9jMi1OcHFfalF1LTBacWl2QXB2WFJpbVhVRnY0WE9pSHVNZGtpb2V5eXNuME82Z2hwcHhlQXp3ZDB6clJCYTBOWEpCZWhESXJkcTZmRnZfMmVKSmg5M1RRSHE0S1htSEU3Nm5KaGZPVDZWWVdSMFdhQ1FxNVpUTV9fRjMzN09zcGc5QU54MU1vWDU5UUJRX0hJeExvRDFndXN5Z1NRV01HTkdrU3BEOXgwRjFjeldQVUt1UkpBaVluckpMWTJ6ZE5kWDRxeGRmTlRlS01NVERL0gGiAkFVX3lxTFBrbWgyVjJGMFJRRnlEb1J2OFk4clRMSHI0RW1udHJ5YlNCcjZLeFo5Mnhmd2dFWlo2d2wxdWxCRUFqZWZDQmp3aFoyZlk5dzVVeTdCRWVIVE5KVmp3ZE5LM1p3LWdxbGhQcExEUGYyOWU0RzV5VGltZVQ0cGY0TW5VUFgzTW5CM1gyVV9OMkphWUZoMDQ3b3dHUGRuNG1MbTQtUUF6Z1p5UzREVW1BOVFIVUNzQzZQMFJIblpJR3poRGg3Z20wYzVITkEtREF0NU10TUJxaTNsMkVpRS1pTmRSclExM3JVMjB5SUpvT1FPcE83OU1YUGVkSk5BRENGYlY4eExjcTNsTEljbHBGRTNEd0s3LU1XcFJZbWpEY1FybXZR?oc=5",
+   "fecha": "2026-12-28T18:51:46+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T19:05:20.763061+00:00"
+  },
+  {
+   "id": "4e0848b64310",
+   "titulo": "Ministro Mas resalta avances en tranque Pérez Caldera, pero advierte que persisten riesgos en Los Bronces",
+   "medio": "Radio Agricultura",
+   "dominio": "radioagricultura.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTWpYcENVYUhWWnRHcFJjMjYzMmxaTmJ4Vktqekt6dE9wZ01MMUZOMXY3MGdfaHROSTBsZVVESFRkVzluRFc2djJISDViMEhGOE5uUElzMXBUQmJGdVhmYVBkNW9UeU1LazlGQWlUNEpiRzJiZU83SndLUzZmc1N3RnIzSk9KNDItY0Njd182Qk8xN3Q5X0EzVFdPdk9iODcwY1VWQk5MeGlwRDhlbTNkUnNEbmhjaWNOMnlDWC1UdFdiaW1XZEY4T1prS0RkWl91S3FCYlBuRTZJYTF4cW9XSUNXVGFfM0NBTHhCdW52cnFuUVFWb29n?oc=5",
+   "fecha": "2026-12-28T18:36:46+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T19:05:20.763061+00:00"
+  },
+  {
+   "id": "f3cbd7fb36db",
+   "titulo": "Una Salud Cuenca Mapocho: el plan que anuncia el Minsal",
+   "medio": "Portal Red Salud",
+   "dominio": "portalredsalud.cl",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5kM2Y4RHd2ZG5jVWxseGswV1JWNFBLcjdPYThVaXVjTlpYcmpJM1hJQW5FbWZJV2ZLQnhyQ3IwaHFTNEhsLW1hY3REVE5BUXNkSmh3UFF3QkloUW5pMVJXSkZaMVcwNFp3WWRFUzVBYWxDanYxZTJZU3FPdmlpc1U?oc=5",
+   "fecha": "2026-12-28T18:21:06+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T19:05:20.763061+00:00"
+  },
   {
    "id": "8cf4f57b6862",
    "titulo": "Ministra Chomali anuncia Plan para la cuenca del Mapocho con enfoque intersectorial para proteger la salud, la seguridad de los alimentos y el medio ambiente",
@@ -27,6 +67,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-28T18:05:31.836747+00:00"
+  },
+  {
+   "id": "573c4c365f1d",
+   "titulo": "Contaminación del Mapocho: Gore metropolitano y oposición piden decretar estado de catástrofe",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWWVzS3hxU0NLRHRWa3dDU2prSHMxQ0YzWlFpMEtNaGtRMkVWbmdlV0FEQ0R0UjFZbFh0a3dIRUtzUUs1QjRscEQ1Z1I2MmQ2dXdyYVZ4d2dYOUcweHd4QzRVUmkwUmx4aTFxWncyOERQUXRzQzFoOVR0UUxGTmg1NUQtZy1yU21tdklVc1dGM0hHQ2tYQTlnYlVWeF9TTkpNbEFEUG9YVUswTTEyRG1EQjJWTVYySnlnRHJDRG1Kal9ROWVudTI5WnBKMGFWck51UDN0VWxBZlZiZldUUUFJSHBmQVhucExwZFhPVmU0dkNZMDJYcFHSAYwBQVVfeXFMT0xIbWZDYnIwTlpoVFVucUFvaEJseGIzOE51U1g0UnIycEFsaGdocllsYUJwbTQzSXpEdHBXR0owQks1WVBIQnFvVWdPdTN2STV1N2xyX2ZvLTNKQmZDQXdjNjlxZkZxTUIxaUxqcG5JcmFSZWFzNkY2Y2htRDlqY2NVb3o0S2RlT3pTcVA?oc=5",
+   "fecha": "2026-12-28T17:22:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T19:05:20.763061+00:00"
   },
   {
    "id": "443169d820ff",
@@ -1158,6 +1211,17 @@
     "extractivismo"
    ],
    "visto": "2026-12-26T18:05:25.018198+00:00"
+  },
+  {
+   "id": "c2116108a726",
+   "titulo": "Reabren 19 bocatomas del río Mapocho tras contaminación y autorizan nuevamente venta de lechugas",
+   "medio": "Sabes.cl",
+   "dominio": "sabes.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOV2t6amd6SzhLRVZKdzg1Z0hXZ0ZxbXlqMFY4aE5LaTRjVWc3cDlFYW8xZVlZbGNJeHJSdE9BTEg2VGVkdW1yS29yZkhpVWkzei00UklzNUxVekx3X3E4Z3hVMV9kbjN4dkp4aHJ2V25tYzNsS2N5Zk0tYlYyWk92YVpNY3ZueDNlOC1aTGlxUW9Wc09jM1p3VmJLbkpmMnJPb2NEcGRSQ09LdHotQnRGOGpCZUlaYWNuZWV2Qi1DTEY3SzQ?oc=5",
+   "fecha": "2026-12-26T17:10:29+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T19:05:20.763061+00:00"
   },
   {
    "id": "e9707275713a",
@@ -2545,6 +2609,17 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-27T18:05:22.671094+00:00"
+  },
+  {
+   "id": "b705dff17808",
+   "titulo": "Crisis ambiental en el río Mapocho: Medio Ambiente se reúne con ONU para coordinar asistencia técnica",
+   "medio": "El Dínamo",
+   "dominio": "eldinamo.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQVjZVWHI2ZFZKZUVDWTNjZzNKSm10OTNIWFpRU0IxelVEQVJob3FkMXJ6dTZ3aEhmVkxEbEVpZDdJaW9MNG1rVnF2TUI3RjZraktaX3NtR0x3dGVuNm5RMjBNM09RczZRa2JkTnYyZFhHekZOXzRLblIyQUxxa3I3ak5LUGNBOEV6alRDLXhsWnF4UzRCdmhHcS1sVzc3SjVJU01WaE05TF9pSHJmWkdCcGNvWlJCM1pWaEVESGl6Qmp4TzdxLVRGMXFCT3gzTlVCVkFQOXpSY3k?oc=5",
+   "fecha": "2026-12-24T20:47:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T19:05:20.763061+00:00"
   },
   {
    "id": "cc7d7a1b0e90",
@@ -6634,6 +6709,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "4275d92d0291",
+   "titulo": "Ministra de Salud dice \"que no es seguro acercarse al río Mapocho\" tras denuncias por reacciones alérgicas",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZmY3QlVMQkt4QlY4anpQRlBwU1R4UlM2a2ZURVZIV0RSZm9lQVYydGdxV3NKRjAwb3gzMFFsdVFUZmRSc1V1VThldm80SlFGdXJQcXFSRDZJbGJNbW5sWHVvem1MVDEzNnVWWUIxMUNKSmR1X20yWXFzZEUxQnJ1eEJjNWZ1d3BKT0dxQlJOQ0w1OXl5akNsMEpCdjEzNzdIeVdPVlcteVhYQkg1Q3ZFajBoR3VQSmVWWUxDQmFyd1luNWFV?oc=5",
+   "fecha": "2026-12-22T14:58:09+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T19:05:20.763061+00:00"
   },
   {
    "id": "44c2d65d891c",
