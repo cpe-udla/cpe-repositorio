@@ -1,14 +1,11 @@
 {
- "ultima_verificacion": "2026-12-28T19:05:20.763061+00:00",
- "nuevos_en_esta_verificacion": 7,
- "detectados_ultima_hora": 12,
- "publicados_ultima_hora": 3,
- "total_items": 887,
+ "ultima_verificacion": "2026-12-28T20:05:23.401487+00:00",
+ "nuevos_en_esta_verificacion": 13,
+ "detectados_ultima_hora": 13,
+ "publicados_ultima_hora": 4,
+ "total_items": 900,
  "consultas": 25,
- "consultas_con_error": [
-  "\"estero San Francisco\": HTTPError",
-  "Mapocho manganeso: HTTPError"
- ],
- "cobertura": "parcial",
+ "consultas_con_error": [],
+ "cobertura": "completa",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
 }

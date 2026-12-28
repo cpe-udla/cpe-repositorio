@@ -1,0 +1,212 @@
+{
+ "id": "2026-12-28T1705",
+ "generado": "2026-12-28T20:05:23.401487+00:00",
+ "total": 13,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 13
+ },
+ "por_eje": {
+  "extractivismo": 10,
+  "politicas": 3
+ },
+ "items": [
+  {
+   "id": "a9f0b13437cf",
+   "titulo": "Los Bronces: revelan que 184.000 litros de solución ácida llegaron al estero San Francisco",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORkFJMXcwNGl1YjVJaG1SMl94d3pwRTZPYXVHWVZJUlhURHBuSDNiN20xQzhjak1YQXVoS1ZYcEdVU2FpSHdfdXpTbmg1Y2Q1UW1GU0tzRkx0Y3dQT1dqUThTRE5kakpvc3RPTUJKMjNRQWh5X2dRcmRRTUhvT1dzakl1STU3aGJxTkZnZ2xPamxrdXU5S2RIbDZoM2o0dW1YYlMtWDRDZ0ZGbmpKSm5fcUpn?oc=5",
+   "fecha": "2026-12-28T20:02:21+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "c67ea387ad57",
+   "titulo": "Anglo American compromete ayuda para afectados por contaminación del Mapocho",
+   "medio": "El Dínamo",
+   "dominio": "eldinamo.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQUxOY3VBQTUxb0JOV2lnRThuUDFaLXlaVm1LMmhBc0luVVdtaVRjOWhFSF9leHYxYUwxLTBxZ1JZTTRYUjVkMTRCNEF3UjJ4Sm5VRUpyU1VtUGJOeElVRXJwekJFM2ZCQzhmVHZjdXpGRHpQT2dIbjZod04yNXNTYWwteWdwTldWYU5NS3JjeGFRc0FrOFB0eDJlUGUzYWtybFhJdFR6RnN2cG4wZHFzNTVsb1RyZTNH?oc=5",
+   "fecha": "2026-12-28T19:55:49+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "b9989b83b33a",
+   "titulo": "Plantas que absorben manganeso: la oportunidad de la biotecnología frente a la contaminación del Mapocho",
+   "medio": "TVN",
+   "dominio": "tvn.cl",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSzFsTXFaQzRZOTd2SkM2ZU9YbEJuUG53Y3pMYzFPdzNPRjFKclRqTUhCNHhHSl82YVhqWlJ4YUhOdnN5QnlCUENVUjdubUpLUW1DemJ4SW9uUno2TVpuUnNRelBSalZEdllaRlJWREdoRlNjNHlIMV9DdmdCRzVtd1k1Yjd0bE4tZ1BweWZmR0Z6ZUVwX0xGSEYyRWFUUXVjR1U5RdIBqgFBVV95cUxPT3k2c0JQbWYyVUFCdGc2NWhEMk16SUVzRDdlY2dHbzRqYXpHckg4bHR1Y2h2TlBkTzBwaDRTbzdHUEdsbVdQOXFuWVVGMFZkZ0s2bC04Yzl3X1laS2VFZDM5YVdNZGFhV1pyd2FQZDdnVUhrbk50aDlXNHJ5Vm9oUldORlNiVFVlWTdiWERBX2JNR0JWa1RkaWFNdGlxa0FpZ0pQVmtBaEpIQQ?oc=5",
+   "fecha": "2026-12-28T19:35:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "4ef6dc862c92",
+   "titulo": "Anglo American admitió a la SMA que continúa filtrándose ácido al afluente del Mapocho tras falla de barreras",
+   "medio": "Resumen.cl",
+   "dominio": "resumen.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN1pFNzJGVlRxcGVMdUt5OE1rTHZwNUNFNi1ZOUM3X3pFb3JjTzN1Z3BjVFltaTdPdllBM1F3RVI5U2pEMXh0TkNhTUxzeUdUVTFIYmFONmt2ckVpSXJhSGg5eGM1RzZFSHRIY2tjZVZ2Q0FpUWlPaWRja0xqRHo5bkgwVWZza0tFek5JNzNMYkhlVWltRVNieVBsZmk4NzFRcnRMLVFrSXQ4blNhcnpmRjd1OThkMTBjZXVLTTVqV21kS3Z6LWxYTkVjM2w1eXJDWVh1cA?oc=5",
+   "fecha": "2026-12-28T19:11:01+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "172c10ef8fa0",
+   "titulo": "Reportan nueva filtración de ácido en Los Bronces: Anglo American levantó ocho diques pero escurrimiento continuó hacia el Mapocho",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPTU5aQUlmZXRvcXVuS3dmWlRMQUkydDRrZmc2V25OendLS2hzdnJ1TE1fazFfeXc5alUtNjF0ZWtQcWtsQ3ZGVC1FalM0Q1lFandLQzVyS1NmUG1kZXhXRk1QQW5sRjdYSkZ3bDRXZWpqbmVLWWlzTkZPSGZPT1EzTVZtRUVOQXV4T3VUUDMzV0tOT0JPT1lDenZWb3Rub0JIUGNiYkdxZGU1XzFMRnNHTFlYUFV3SUlXYmZtLWFnVTlMUEJ6OGVwWTh0VmoxT1hNdWFmb0g5Rko4cTVuaHpzUHc2NG9MOGF1dnNsQ3JWS1pqZ0ZsRE1mM9IBjAJBVV95cUxNMlNxeGxjdF96UUtiSTFQNXhNTmVXa1BqY2tfQTEtY1RVcGhSVmg5RHRESWczdmp3aGZuTkZORm1fNERCNmJMV3czc1lqWXJaZllyelFGQ25lMFhnN0V6dnR0YmdnNWtPX3ZEWHJ4WjFJcE5Zd3lReW53bWZ2WkdMVnFkOC13bWxVR0Iwa1J0OFI2eldWOXpFM1Z1d25Nc3BTLWhGQXNnUjNBakhhai1xZDlxdUtTVXFLM2Z5V245VFNZT05uQWExWDZaNEVHQ3RZMk1mbXJxaWcyaUkzdzh0U3dZbkliOFNFWlhBYlJYMnJvclZfaE1pMWdsS1NQYWxic0Nob19JNjdCczRv?oc=5",
+   "fecha": "2026-12-28T19:02:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "ce3e85861f5e",
+   "titulo": "Proponen cambios al diseño de multas y fiscalización ambiental tras emergencia en Los Bronces",
+   "medio": "AdPrensa",
+   "dominio": "adprensa.cl",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjctTXp5eVI3eUJqNGVXTl9GQVk3QnV3NDJsTTlDNXBfOTl6Y1BqNHExbFBranNzWHl1bmQ3MUJPeWZYclkyVjBENHZlZ3doMXFjNThfSmwtTXJZT2ZLQ2xQNHJWQXRIN2VyMGdlOUpIaE8zTkl3Y0JKLUpmM3ljYjRzaWFuS3NheGVzbDJPWi1DblV6QldZUXhkU1FGUUdSOXU2UDg0TVFDX3Z5ZHBWcml6NEk?oc=5",
+   "fecha": "2026-12-28T18:27:48+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "0ac27ada2e99",
+   "titulo": "Cadem: 76% prioriza la protección del medioambiente tras contaminación del Mapocho",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQTBVWUppTEEycFg2ZVpQVDRzQUhfeFhHSmtySy1aMGdBQ3U5anZUcDNrcXNZTW1wc2Q0ZUZPaG5OMEV3YVozRFJBQXZvdWJ0QmpEekdDb1FDSjdOZFB6OGg4WEludGJJY095MXM4X2I4US1OYUlWbzhkdktDaGZROUY5OU9LcDlpWWJsM25tV0FxamdYOEFqSGNaQktlOFhnRjc5MG1BdTN1dC1WUjNZY2FxODhRSHJHY3hQdk9HUVBqX1U?oc=5",
+   "fecha": "2026-12-28T18:27:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "7ec775128709",
+   "titulo": "Anglo American admite que ácido seguía llegando al Mapocho",
+   "medio": "https://estapasando.cl/",
+   "dominio": "estapasando.cl",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNVRwSUM1MUNnZ0tVNnNWUW5fUjlYSllUUTg1d0pmVHE4ZmRiYnRnX3VyazZ6VHlsalQtMWRWbXVlNDIwcWVTN0NmY21PTWhLMlR6SEF4UDB0dkVTdjN3Q3pVNndkdDhRMU1sNkJ4T3pJMDdOM2NoSXlvcEhybGo1TWRBXzZmWkZmMnItYWhVSzJGQmlERGc?oc=5",
+   "fecha": "2026-12-28T18:13:59+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "9a7da342b510",
+   "titulo": "El parche de Anglo American duró menos de 16 horas: el ácido volvió a filtrarse en un afluente del Mapocho",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "dominio": "canal9.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN3cwaEtud015TURBVGhHMWtZNlYxQ2hadFVSQVNlbmYtSXlrakFQclZKdWZuWGpER2IyV3lGOEhBOGQyZXFUWjlDZkV0Wk5mNGhlcExPdTFJZlVNQnhpbmRVamVRS251eVZ2U01UeFFrc2RBMXVYcldfX3QyUm9aTS1yVWQxeXBkemYwLXJrR19DampjT1N6a0dQNS1Yd0VMaldtVW8yOGQ0LUd6MXV1MndMRlFLSTUzajh2dWZnYnBkOWRjclFLaExPV21SUmxrM3Nwdg?oc=5",
+   "fecha": "2026-12-28T18:10:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "373eb62fe565",
+   "titulo": "Crisis hídrica en Los Bronces: Anglo American admite filtración persistente de ácido al estero San Francisco",
+   "medio": "Enfoque Digital TV",
+   "dominio": "enfoquedigital.cl",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNOUVFdk1YZEEyTzBucFV5bjh1eEtxOXV6ZGJZcUt5QXgyaFJJMVllY183N2xweDVvcVpVUmdCXzRNdmgtTy1aN3JiUTVCb3ZCVW40YjhfbUVGU1ZKdGpwT2JvRDNkQjJhR1Q5VW9NRG1idWMzQ21JSWtMSW5qVmlHVWdCdDljVjNZM0RPLVZZbWc3ay1CV3JQMjdDRURUVDcwUWpIcEMzVDFzZ0tlank1Wk5IdENEcTBMb1pHWFpfQm4zSnRXSDdlV1pVZldpZDg?oc=5",
+   "fecha": "2026-12-28T18:06:20+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "4a42dde5b871",
+   "titulo": "Lo que no vemos en la contaminación del Mapocho",
+   "medio": "Mestizos Magazine",
+   "dominio": "mestizos.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOERGU2JfNkFXSGM4azNHSmJyZ21LWF90aV9hN1dOaXdYaUJNbnlmU1hHNVBicW8xVkZSNGhLN2pDTXg0N2pRcVM4ckM3NDh3d09zdEhQWVVQTUR6NWdIT1FncGZ5bDlCZjdhVTFPcFU3b0U4UnJrUXNtNTdsdEF5LTEwd3dVb2c0RUtKZUdNQV9Kd2kwbUl0R2N0b0hBZlFtT1NTd2p5aEnSAbABQVVfeXFMT2dGd0dEOUs2blZVLWpaSWg2ZFo5bDBid0t0R2cwYmRBRlh5Q2FOQnloSFVfTXdJY1dJdFVIeG5aa3JBTGJYRVRrcFc0T1huVVVINDBaN3A1alNZcjhueWlCYWMzeHpNb3ZZcS11dTZnMjRmdjExRkQzaV8wd3gyUTZVczZWQlBPRlhFak04cGswNHZST2lTWlAyZ0lqQTZIN1Q5VWpiaTEyS2RiT3dWNko?oc=5",
+   "fecha": "2026-12-28T15:37:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "7d3e37a0315c",
+   "titulo": "Campos confirma que cultivos fueron regados con agua del Mapocho",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQeExOQWprLVFMQWlJSl9scV8xMUtZdmY4dGlsZ29VYzBzUmx0QUs2Umt6QktQQW41NFZVQkFFRmVOMnZxVl9JUDNqRjNWRnFScmdYbmx3TVZjRUJGTU54dllDMlpSakE2TlV5TGlvMWw1eGRoTVg0QXc5c1F0SFVSUml3TFk5c3pfOXJqSXNVNlB4M1l3Um42R2VHNGM2X2FmdHh5VFV0NFdaYXVMbXFCWg?oc=5",
+   "fecha": "2026-12-22T22:46:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "34d618c5d9ab",
+   "titulo": "Arriesgan hasta 10 años de cárcel: CDE se querella contra CEO de Los Bronces y gerenta de Medio Ambiente de Anglo American",
+   "medio": "Diario Financiero",
+   "dominio": "df.cl",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU0oyd1dSS2tMdUdLRUF0SUhROHlmWTZjRFVIa2RVLTI0TGdMVVByaUtaUFhNRDl4dWxrYmdoWnFoc0dxQVRPWnlpdWpCWWFfOTVnVGw0RklvVnZlc0NSUFd4VzJ0SVY5WlJVSURhM0kxVFUzV0VST3ROZGVua2kxaldjZ2Z5RlZwMUwtSGRyOUVxWVpPYlc1YnBjTWJWTGlNb3NCMjNvemFhZ2toZ2Z3Nmsyaw?oc=5",
+   "fecha": "2026-12-22T12:08:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T20:05:23.401487+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
