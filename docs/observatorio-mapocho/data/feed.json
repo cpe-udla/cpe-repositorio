@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T20:05:23.401487+00:00",
+ "actualizado": "2026-12-28T20:10:37.883431+00:00",
  "items": [
   {
    "id": "a9f0b13437cf",
@@ -418,6 +418,20 @@
    "tipo": "Universidad",
    "ejes": [],
    "visto": "2026-12-28T13:05:24.658139+00:00"
+  },
+  {
+   "id": "65dd1189126b",
+   "titulo": "Columna de Opinión Emergencia socioambiental del Mapocho: implicancias para la salud pública",
+   "medio": "Escuela de Salud Pública",
+   "dominio": "saludpublica.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOY0FUVVJ6ZXZ5cU5yUzdland0YUtYWlhwR2ZHTnFwQUJtS1RXSDF1TjVfN2NOQWRrYUMxTXlfV0hLLUQyYTRBUkJRSi1hdDU3aWNnUGNCS2l3aVRGN1JRRVdtcGZrTmFaTjF0ZDFtZHV6VUFfZ0xRSldZWWdWd0hfVW9oSHlrc1E0VnNDT0lZdHY3YTB3SVlPanZxVTJpU0xfMHpKRU1VOGtXMUdVM3VDYUt1OVZ0MmNzY2NZ?oc=5",
+   "fecha": "2026-12-28T12:12:21+00:00",
+   "tipo": "Universidad",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T20:10:37.883431+00:00"
   },
   {
    "id": "2cb5d1cb44ed",
@@ -1094,6 +1108,20 @@
     "politicas"
    ],
    "visto": "2026-12-28T13:05:24.658139+00:00"
+  },
+  {
+   "id": "c8477dd51875",
+   "titulo": "Tribunal Ambiental autoriza extender paralización de Los Bronces hasta el 15 de enero",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUmFvZFBINmhFYW9DUzEyMEQ5TDZhbGlmazJmVDlxY2NlY0N2MUVJNHB6U1RWYm1rS1E3TkE4Uzc2Z3VqX0ZBLXBzQS1tS2s1dndwelc3MGdvYm9rVVNDMU05RDNUMl9jcVNHMlFHdVN2YTBDX05RODJZVEFITmIybXl0UnBCRDNtVnJYbTZQU1cwUWJMaVdfZy1NQzcxTHlyWXlXT3RNS005c2VvVHJBdkFiT1hBUXZmYTN0M0dn0gHSAUFVX3lxTE9wM3lzeTNSNTYyNkhiWnVjZTdPZk5mSjVDXzJ3UzloOXRWSkw3ZzAyT09hOFBwZ0pOOTZaWEVrSmQ4NXprcFh5VTlSdmdKTVk4dTEwSEpZUG9CYVNXTFZFcVFEOTMwdUJoUGNIdFdHVERueHk0ZVJidWZJSHNvMW5ma3lsdmFKSUU3MEE5VDVFZE1xLWQ4N1hWejBXMkJILUxBekZTb2hKWDZsd21GSGc2SXhFNlZ4V195N1Z6Q0xMSWEzQTFRQXpPSmFFMXJGN19XUQ?oc=5",
+   "fecha": "2026-12-26T21:48:18+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T20:10:37.883431+00:00"
   },
   {
    "id": "f3c69f4f83a0",
