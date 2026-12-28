@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T06:05:22.833218+00:00",
+ "actualizado": "2026-12-28T07:05:31.140676+00:00",
  "items": [
   {
    "id": "2ca84ddc7791",
@@ -288,6 +288,17 @@
     "extractivismo"
    ],
    "visto": "2026-12-28T00:05:20.570870+00:00"
+  },
+  {
+   "id": "ecaf13e07a86",
+   "titulo": "Chile extendió el cierre de la mina que contaminó el río Mapocho y frenó la destrucción de lechugas",
+   "medio": "elDiarioAR.com",
+   "dominio": "eldiarioar.com",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWE9VbFBYSUJMVzZudXFaRTl0OG91eTNtbzBIN3FNaTZZMWFrN2hLSmZvbEhKQnE4NDlhcEwxRHNRM3h1YVVoUzFkUDdnZDcxZ3VNRzNQa185WGlITGxhdV9wLVZsUnN5MmlqSFQwdkNtVk1vME91UXk3MnhCZy02d1FXN1RXbENHYjBlUE5RVUZueldoNlR2MWU5R1BHbEtFOWhrSHhjdWNBdV8zbHVLVkNUM0o4Ti10aktfejZnWjd5NHFyRm9hdkJLRl9heXRaY2doQW1GVXNkd9IB3wFBVV95cUxOcHhZRUFqc0NjMlNmc3N5aEVaNDhGSDZKOGFkVlpNdnhqR2RXM3FneHBzaWdXN2lrY1NLdTVaM2pnQlRlVW0ydEZteWJCejBxWk9QTFlmYXByUHM5bVBXeEludE00blBmbG1iYVM3YktFaGVBOFZ0bExJTnNDTUV4bUtzRXZ6am5GbUJjMi1oUWFaaWhXeWlKZFNXSXRMY21HNy1VU0YtNnpHc2FJX0NZZTVXZW9HaUtNcGh5dFVXdVBNaWh6cHN3ZkdCMnFQYXkwdnZPSlYyWmRNTHRFWVJB?oc=5",
+   "fecha": "2026-12-27T16:42:38+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T07:05:31.140676+00:00"
   },
   {
    "id": "3bd6b77f14e6",
@@ -4103,6 +4114,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "fdae1cb10612",
+   "titulo": "Las verduras más susceptibles a acumular metales ante la contaminación del Mapocho",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnlWTE1BbWVudnJ2RUgyTHZQN1otU1EzTTZGbkI2LUt0ZFN3eFNnSWx2LXJfVktPYkhRUTdBUmRFQUFSOW4zNzY0ZXVVNTUzRUFWNlpzLTkxV3hBV3hCUUtLNnFVenhTd25tYW8tdjZGNkV1c2xFcDRwcE0xc1hvV1RvRWNHMm42djhLY0o5Z3NpUXAzZGRyZ19FY1RKTVF0SmZxM1o5MkFCTnEwZEZVOXJ0TG5BTHFMWEI1WW0zbw?oc=5",
+   "fecha": "2026-12-23T16:37:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T07:05:31.140676+00:00"
+  },
+  {
    "id": "f9a3228cbe1b",
    "titulo": "“Es una coincidencia poco habitual”: ¿Es atribuible la muerte de animales a la contaminación del Mapocho?",
    "medio": "La Tercera",
@@ -6284,6 +6308,20 @@
     "politicas"
    ],
    "visto": "2026-12-26T22:05:46.776552+00:00"
+  },
+  {
+   "id": "173616e453f6",
+   "titulo": "Emergencia en Los Bronces no está contenida: Gobierno no descarta nuevos derrames ni restringir el agua",
+   "medio": "Central Noticia",
+   "dominio": "centralnoticia.cl",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejNOYnFBejd5eTY3OEVLOVY4MzU3NTBhRGxYT014MksxWktLOWpwR3VmN0o3ZVZQdnZPOFRHVHVjVGNsNDJka2ZtLWtIM2U0YU82SU1xV2dNeDFJb1dpM29kVXF1WFJLMmxxX1RucVA2R19DWVlBOURmamhPSlU1SEppQ0YxODJITTZJc2d0QnVFNm5xMmdtZg?oc=5",
+   "fecha": "2026-12-22T11:33:30+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T07:05:31.140676+00:00"
   },
   {
    "id": "f4e1400e25bc",

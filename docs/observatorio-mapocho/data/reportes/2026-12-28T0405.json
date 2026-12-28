@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-28T0405",
+ "generado": "2026-12-28T07:05:31.140676+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "extractivismo": 2,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "ecaf13e07a86",
+   "titulo": "Chile extendió el cierre de la mina que contaminó el río Mapocho y frenó la destrucción de lechugas",
+   "medio": "elDiarioAR.com",
+   "dominio": "eldiarioar.com",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWE9VbFBYSUJMVzZudXFaRTl0OG91eTNtbzBIN3FNaTZZMWFrN2hLSmZvbEhKQnE4NDlhcEwxRHNRM3h1YVVoUzFkUDdnZDcxZ3VNRzNQa185WGlITGxhdV9wLVZsUnN5MmlqSFQwdkNtVk1vME91UXk3MnhCZy02d1FXN1RXbENHYjBlUE5RVUZueldoNlR2MWU5R1BHbEtFOWhrSHhjdWNBdV8zbHVLVkNUM0o4Ti10aktfejZnWjd5NHFyRm9hdkJLRl9heXRaY2doQW1GVXNkd9IB3wFBVV95cUxOcHhZRUFqc0NjMlNmc3N5aEVaNDhGSDZKOGFkVlpNdnhqR2RXM3FneHBzaWdXN2lrY1NLdTVaM2pnQlRlVW0ydEZteWJCejBxWk9QTFlmYXByUHM5bVBXeEludE00blBmbG1iYVM3YktFaGVBOFZ0bExJTnNDTUV4bUtzRXZ6am5GbUJjMi1oUWFaaWhXeWlKZFNXSXRMY21HNy1VU0YtNnpHc2FJX0NZZTVXZW9HaUtNcGh5dFVXdVBNaWh6cHN3ZkdCMnFQYXkwdnZPSlYyWmRNTHRFWVJB?oc=5",
+   "fecha": "2026-12-27T16:42:38+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T07:05:31.140676+00:00"
+  },
+  {
+   "id": "fdae1cb10612",
+   "titulo": "Las verduras más susceptibles a acumular metales ante la contaminación del Mapocho",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMnlWTE1BbWVudnJ2RUgyTHZQN1otU1EzTTZGbkI2LUt0ZFN3eFNnSWx2LXJfVktPYkhRUTdBUmRFQUFSOW4zNzY0ZXVVNTUzRUFWNlpzLTkxV3hBV3hCUUtLNnFVenhTd25tYW8tdjZGNkV1c2xFcDRwcE0xc1hvV1RvRWNHMm42djhLY0o5Z3NpUXAzZGRyZ19FY1RKTVF0SmZxM1o5MkFCTnEwZEZVOXJ0TG5BTHFMWEI1WW0zbw?oc=5",
+   "fecha": "2026-12-23T16:37:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T07:05:31.140676+00:00"
+  },
+  {
+   "id": "173616e453f6",
+   "titulo": "Emergencia en Los Bronces no está contenida: Gobierno no descarta nuevos derrames ni restringir el agua",
+   "medio": "Central Noticia",
+   "dominio": "centralnoticia.cl",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQejNOYnFBejd5eTY3OEVLOVY4MzU3NTBhRGxYT014MksxWktLOWpwR3VmN0o3ZVZQdnZPOFRHVHVjVGNsNDJka2ZtLWtIM2U0YU82SU1xV2dNeDFJb1dpM29kVXF1WFJLMmxxX1RucVA2R19DWVlBOURmamhPSlU1SEppQ0YxODJITTZJc2d0QnVFNm5xMmdtZg?oc=5",
+   "fecha": "2026-12-22T11:33:30+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T07:05:31.140676+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
