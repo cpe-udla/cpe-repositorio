@@ -1,0 +1,114 @@
+{
+ "id": "2026-12-28T1505",
+ "generado": "2026-12-28T18:05:31.836747+00:00",
+ "total": 5,
+ "inicial": false,
+ "por_tipo": {
+  "Comunicado oficial": 1,
+  "Noticia": 4
+ },
+ "por_eje": {
+  "politicas": 3,
+  "vulnerabilidad": 1,
+  "extractivismo": 3
+ },
+ "items": [
+  {
+   "id": "8cf4f57b6862",
+   "titulo": "Ministra Chomali anuncia Plan para la cuenca del Mapocho con enfoque intersectorial para proteger la salud, la seguridad de los alimentos y el medio ambiente",
+   "medio": "Ministerio de Salud de Chile",
+   "dominio": "minsal.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcWJya3VxOVNZcTZUdDNxcVhEM3NzUnZfTlRSRHZMVFRkZHp1YS0wTnFXcENWSk5pN3U3bE15ZGt5S1pVbDAyNDRDam45LWhYRFJNSDdiWVptcVRHVVk2R25USVRfN0VnMHA3T3hJVU9mOWZjZ2hFdEx0NTVqOXdHTUFaMG9CM01UU043TzRCWU81UlBXRGNNUWRib2ROM1JqVUc1TTFvWWtBODRySmI4akxJWUhPdEt0ZTZmWTJxOXVxaVhQSXJycW90Zlk4TlpteWpzUEo2UmE2Y3F5NDhiU0QwYmRYXzNFZHppZGo5aU50V1ZYdlBxWHo5ZnBHc1JsWTBVRTJVNFdObXc?oc=5",
+   "fecha": "2026-12-28T17:56:02+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T18:05:31.836747+00:00"
+  },
+  {
+   "id": "31304382a7b5",
+   "titulo": "Anglo American reconoce que filtración de ácido al estero San Francisco persistía durante Navidad",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTNLRlE3a0xUY3JUWlF1bWFjQVNDMkJiNXFDWkloenludnIxV2pjX1VzcXh5c0RKWnRjOFA0VGNYRnNSX3VHaU1aRXh1WnJVREh5eHRpSXhveE02aFZFejNMSzdRY253NU5wdllzeldsc19EMGdKWGpET093ZU1LdjJnNnluR25DanBHd0QzTTJMSHNRdm9KTHE0b2RLc1RLOGR3VDRnU0NtSVZUU2dFY1FxdTlhUGRhNVpLdFhKa2RXZWxmT1VtTjFhcTRURUlZcEE?oc=5",
+   "fecha": "2026-12-28T17:41:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T18:05:31.836747+00:00"
+  },
+  {
+   "id": "6b8ac954d120",
+   "titulo": "Valdivia se moviliza en defensa del río Mapocho y de todas las aguas",
+   "medio": "Diario Sostenible",
+   "dominio": "diariosostenible.cl",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODhKTDgzbXNWWDFxT040WVNnYlJHelJVdm9aZzRmenI3LWQtUlN2czF1SlBJeDVlOVBVcUc1S1lVV2oya2dyekFTWElHUElMcXdfOS1tTGhaX1lXb0g2VU15NlhUQ2cyTDkybzhQR2FNaFFVWWdka1RENTUxVFI2cTVRODVQMkNPcXl1b2dnbmRoTnRhc1pVbEVSaWJYUEJ0VEwybGRRTzB3YzRwQmJfeFEzaVhORmdWRy03RzFfVTBNWEgzaUE?oc=5",
+   "fecha": "2026-12-28T15:31:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T18:05:31.836747+00:00"
+  },
+  {
+   "id": "63d84b76cdcb",
+   "titulo": "El Gobierno de Chile anuncia demanda contra Anglo American por contaminación del río Mapocho",
+   "medio": "EFE - Agencia de noticias",
+   "dominio": "efe.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFoxTVF3LXhMUmhaYXBvaFZLY3FYS0tTRk1aalNZc3RsYUd3TzVwbkwwb0tYZmhfdi1oR0diQm1BUDRzb19BYzZZRk8wZjJ0c2NfN0VDcnJQZmRQZ0czdnhWa3pocGFVM0Y5T0EzWnR0bDY3WkY1Q1hCY3hpWkd0ZVN0TFFwbE11cTR4MFFTNnpVUDhQ?oc=5",
+   "fecha": "2026-12-24T21:09:06+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T18:05:31.836747+00:00"
+  },
+  {
+   "id": "34ee57da0b03",
+   "titulo": "Ministro Mas no descarta cortes de agua por derrame de Los Bronces",
+   "medio": "TVN",
+   "dominio": "tvn.cl",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN29NbDZ2eXV4anlTSjNUbFFaUWlZbFlCeXBNaElvUGlNcmJja1JTQnRwcGVqdnBUUjNpdUtVS1FxQ3hXR1FXNXk5bHRZeG40V1d6d2lmci1YOVQxQTU3QVZOaVJyNUNTLV9qbFpzZkVTTWRndm1OVXhaOHc2OG43UEkxY3RuZXh5WkNkQWhMa1J1WWlMbElwRWNwdmppVUHSAaQBQVVfeXFMUHA2SkIyZ05yTzBSREdPbXBPLWZoOUpoYV9HSnNxbnk3UnRGZHd3Q05tMVpSX3dTZFkzWDVZbjFtZ19TcXJnd1RoVVBvNzlyZk9WUWhMajRVWE51OXh2S0swN2JHdU9XdjN5M2pQUXBJNjRmUjZpT0lHd1pMNEdKLXVqc2hFSHNmYUZZNWFJd0gxWkljLWp0NTFUcXE2ZnBZSWtMeDU?oc=5",
+   "fecha": "2026-12-22T01:33:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T18:05:31.836747+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

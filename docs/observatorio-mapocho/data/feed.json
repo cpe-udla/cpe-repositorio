@@ -1,6 +1,33 @@
 {
- "actualizado": "2026-12-28T17:05:25.298603+00:00",
+ "actualizado": "2026-12-28T18:05:31.836747+00:00",
  "items": [
+  {
+   "id": "8cf4f57b6862",
+   "titulo": "Ministra Chomali anuncia Plan para la cuenca del Mapocho con enfoque intersectorial para proteger la salud, la seguridad de los alimentos y el medio ambiente",
+   "medio": "Ministerio de Salud de Chile",
+   "dominio": "minsal.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcWJya3VxOVNZcTZUdDNxcVhEM3NzUnZfTlRSRHZMVFRkZHp1YS0wTnFXcENWSk5pN3U3bE15ZGt5S1pVbDAyNDRDam45LWhYRFJNSDdiWVptcVRHVVk2R25USVRfN0VnMHA3T3hJVU9mOWZjZ2hFdEx0NTVqOXdHTUFaMG9CM01UU043TzRCWU81UlBXRGNNUWRib2ROM1JqVUc1TTFvWWtBODRySmI4akxJWUhPdEt0ZTZmWTJxOXVxaVhQSXJycW90Zlk4TlpteWpzUEo2UmE2Y3F5NDhiU0QwYmRYXzNFZHppZGo5aU50V1ZYdlBxWHo5ZnBHc1JsWTBVRTJVNFdObXc?oc=5",
+   "fecha": "2026-12-28T17:56:02+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T18:05:31.836747+00:00"
+  },
+  {
+   "id": "31304382a7b5",
+   "titulo": "Anglo American reconoce que filtración de ácido al estero San Francisco persistía durante Navidad",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTNLRlE3a0xUY3JUWlF1bWFjQVNDMkJiNXFDWkloenludnIxV2pjX1VzcXh5c0RKWnRjOFA0VGNYRnNSX3VHaU1aRXh1WnJVREh5eHRpSXhveE02aFZFejNMSzdRY253NU5wdllzeldsc19EMGdKWGpET093ZU1LdjJnNnluR25DanBHd0QzTTJMSHNRdm9KTHE0b2RLc1RLOGR3VDRnU0NtSVZUU2dFY1FxdTlhUGRhNVpLdFhKa2RXZWxmT1VtTjFhcTRURUlZcEE?oc=5",
+   "fecha": "2026-12-28T17:41:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T18:05:31.836747+00:00"
+  },
   {
    "id": "443169d820ff",
    "titulo": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho",
@@ -38,6 +65,17 @@
     "politicas"
    ],
    "visto": "2026-12-28T16:05:25.212664+00:00"
+  },
+  {
+   "id": "6b8ac954d120",
+   "titulo": "Valdivia se moviliza en defensa del río Mapocho y de todas las aguas",
+   "medio": "Diario Sostenible",
+   "dominio": "diariosostenible.cl",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODhKTDgzbXNWWDFxT040WVNnYlJHelJVdm9aZzRmenI3LWQtUlN2czF1SlBJeDVlOVBVcUc1S1lVV2oya2dyekFTWElHUElMcXdfOS1tTGhaX1lXb0g2VU15NlhUQ2cyTDkybzhQR2FNaFFVWWdka1RENTUxVFI2cTVRODVQMkNPcXl1b2dnbmRoTnRhc1pVbEVSaWJYUEJ0VEwybGRRTzB3YzRwQmJfeFEzaVhORmdWRy03RzFfVTBNWEgzaUE?oc=5",
+   "fecha": "2026-12-28T15:31:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T18:05:31.836747+00:00"
   },
   {
    "id": "da2cbea334fa",
@@ -2469,6 +2507,20 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-25T08:05:23.009463+00:00"
+  },
+  {
+   "id": "63d84b76cdcb",
+   "titulo": "El Gobierno de Chile anuncia demanda contra Anglo American por contaminación del río Mapocho",
+   "medio": "EFE - Agencia de noticias",
+   "dominio": "efe.com",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFoxTVF3LXhMUmhaYXBvaFZLY3FYS0tTRk1aalNZc3RsYUd3TzVwbkwwb0tYZmhfdi1oR0diQm1BUDRzb19BYzZZRk8wZjJ0c2NfN0VDcnJQZmRQZ0czdnhWa3pocGFVM0Y5T0EzWnR0bDY3WkY1Q1hCY3hpWkd0ZVN0TFFwbE11cTR4MFFTNnpVUDhQ?oc=5",
+   "fecha": "2026-12-24T21:09:06+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T18:05:31.836747+00:00"
   },
   {
    "id": "77960b3b461f",
@@ -7199,6 +7251,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T21:00:30.610744+00:00"
+  },
+  {
+   "id": "34ee57da0b03",
+   "titulo": "Ministro Mas no descarta cortes de agua por derrame de Los Bronces",
+   "medio": "TVN",
+   "dominio": "tvn.cl",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN29NbDZ2eXV4anlTSjNUbFFaUWlZbFlCeXBNaElvUGlNcmJja1JTQnRwcGVqdnBUUjNpdUtVS1FxQ3hXR1FXNXk5bHRZeG40V1d6d2lmci1YOVQxQTU3QVZOaVJyNUNTLV9qbFpzZkVTTWRndm1OVXhaOHc2OG43UEkxY3RuZXh5WkNkQWhMa1J1WWlMbElwRWNwdmppVUHSAaQBQVVfeXFMUHA2SkIyZ05yTzBSREdPbXBPLWZoOUpoYV9HSnNxbnk3UnRGZHd3Q05tMVpSX3dTZFkzWDVZbjFtZ19TcXJnd1RoVVBvNzlyZk9WUWhMajRVWE51OXh2S0swN2JHdU9XdjN5M2pQUXBJNjRmUjZpT0lHd1pMNEdKLXVqc2hFSHNmYUZZNWFJd0gxWkljLWp0NTFUcXE2ZnBZSWtMeDU?oc=5",
+   "fecha": "2026-12-22T01:33:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T18:05:31.836747+00:00"
   },
   {
    "id": "8ede0b36c977",

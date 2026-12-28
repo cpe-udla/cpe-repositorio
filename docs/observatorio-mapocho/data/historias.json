@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-28T1505",
+   "generado": "2026-12-28T18:05:31.836747+00:00",
+   "novedades": 6,
+   "slides": [
+    "historias/2026-12-28T1505/slide-1.jpg",
+    "historias/2026-12-28T1505/slide-2.jpg",
+    "historias/2026-12-28T1505/slide-3.jpg",
+    "historias/2026-12-28T1505/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Ministra Chomali anuncia Plan para la cuenca del Mapocho con enfoque intersectorial para proteger la salud, la seguridad de los alimentos y el medio ambiente",
+     "medio": "Ministerio de Salud de Chile",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPcWJya3VxOVNZcTZUdDNxcVhEM3NzUnZfTlRSRHZMVFRkZHp1YS0wTnFXcENWSk5pN3U3bE15ZGt5S1pVbDAyNDRDam45LWhYRFJNSDdiWVptcVRHVVk2R25USVRfN0VnMHA3T3hJVU9mOWZjZ2hFdEx0NTVqOXdHTUFaMG9CM01UU043TzRCWU81UlBXRGNNUWRib2ROM1JqVUc1TTFvWWtBODRySmI4akxJWUhPdEt0ZTZmWTJxOXVxaVhQSXJycW90Zlk4TlpteWpzUEo2UmE2Y3F5NDhiU0QwYmRYXzNFZHppZGo5aU50V1ZYdlBxWHo5ZnBHc1JsWTBVRTJVNFdObXc?oc=5"
+    },
+    {
+     "titulo": "Anglo American reconoce que filtración de ácido al estero San Francisco persistía durante Navidad",
+     "medio": "El Desconcierto",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOLTNLRlE3a0xUY3JUWlF1bWFjQVNDMkJiNXFDWkloenludnIxV2pjX1VzcXh5c0RKWnRjOFA0VGNYRnNSX3VHaU1aRXh1WnJVREh5eHRpSXhveE02aFZFejNMSzdRY253NU5wdllzeldsc19EMGdKWGpET093ZU1LdjJnNnluR25DanBHd0QzTTJMSHNRdm9KTHE0b2RLc1RLOGR3VDRnU0NtSVZUU2dFY1FxdTlhUGRhNVpLdFhKa2RXZWxmT1VtTjFhcTRURUlZcEE?oc=5"
+    },
+    {
+     "titulo": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho",
+     "medio": "BioBioChile",
+     "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOVBEY1lET3RZeGQtUEYzOHlOY1FnQjVxbDE0RllEeVZPSUJ4ZUM1VnUzbmEtU1BhcUgxanQxLTVXalVWV3hVSjdnMzMybEFnWnVjNEhyOFB2alRURF93c3pweFBHY2NOQWxxNEhYLWVkdUV3WXNVSnFYaEVNdFpaaG12d0FCbF9WU2JCOGJSekYta3duR1BjZ29hSzREMTAxNFBsRmJXYkpEYXFneXEwNmttRnBQZjNkYldnSWp0dV9rUWhsT3VWS3VzVlB5T0pmb3puNkpPaGdEandyTkNjc1NmbnBoclNDelE2MmZYdS1vdURlcEtJanNiTGEzN0pyenNKZmFnTVZIcGRfT0Vj?oc=5"
+    },
+    {
+     "titulo": "Las dudas que persisten sobre el tranque Pérez Caldera y la amenaza de los últimos grandes deshielos cordilleranos",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUzhHX0dtWS1LYm9iSUhDQnVDbjVIdUtWMkpnaWVLWVgtWWJNSkw1RE95eTRZRmM3RWJjUnB6S3VhV3dEMU43ekl5U1U4YkRraDlSdGlBVXdISFp6ZXNiTjZoVzVvYmprNl9WRVZLSmFtZ2tULUxtRHlETXFnUERfa3ZGTGs2LWRUQXQ4RUZQcHgzZEZ0QzZ2R1lTRUVQVFJ6ZklIWnQwZkNSNWJBUUNYNl81QUxrYTZjOXJEZ1o3STJaSGdKdFVyOFRwRnBnSFR5ZkJMa3V3TURPMnZkUXRmcUtlek52cUxYVzkwWDBlQQ?oc=5"
+    },
+    {
+     "titulo": "Gobierno refuerza vigilancia en Los Bronces con puesto de mando y confirma ausencia de nuevos vertimientos",
+     "medio": "UCV radio",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUEhwa1RnYUZDZXJUZGZjUENqT05WVGg0djhFdGtyanphOHFfLVFRLXdxYWE2U2p3WEQtWkRyNlBpVWVaVGtPNDcwVTdSZ3NSYlY2MDFsQlUxMjJOVndPMHFOOTBocXE1TnY1a1p2dlMxSjRFZVcyZDV6NEdwQS1WVm5DX21nUTlfTFdfYmg4bVpjWS1UdWVVLWlFd252akFPVVJPd3p1TVU3SlFjMmNONnlZamJfczV6TkFaV21JS0FKQUR5cmZ1cTBIVTk?oc=5"
+    },
+    {
+     "titulo": "Valdivia se moviliza en defensa del río Mapocho y de todas las aguas",
+     "medio": "Diario Sostenible",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOODhKTDgzbXNWWDFxT040WVNnYlJHelJVdm9aZzRmenI3LWQtUlN2czF1SlBJeDVlOVBVcUc1S1lVV2oya2dyekFTWElHUElMcXdfOS1tTGhaX1lXb0g2VU15NlhUQ2cyTDkybzhQR2FNaFFVWWdka1RENTUxVFI2cTVRODVQMkNPcXl1b2dnbmRoTnRhc1pVbEVSaWJYUEJ0VEwybGRRTzB3YzRwQmJfeFEzaVhORmdWRy03RzFfVTBNWEgzaUE?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-28T1205",
    "generado": "2026-12-28T15:05:39.254687+00:00",
    "novedades": 8,
@@ -2195,56 +2249,6 @@
      "titulo": "Manganeso en el río Mapocho: seis preguntas sobre los posibles riesgos para la salud y el medioambiente",
      "medio": "De Mar a Cordillera TV",
      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWXd2OWwycEJic09RMVp3ZXp4b2VCWU1FdnhSM0QySVR4NVJ3M1JvY1Jneml3bUVfN09hdjRzQ1R4TzJ5UW1qVUdVZFFFbXhFYkdjZ3NDc29rQW9PcGJ4Rjd2VlJqLUNMSV9lTzdPY1pmOGJYT3IwazZRVDZRRWFZOVMxQ3pKRHcwYzdFRlRWU1NGNHpPMHpYMW9vd05xUVFXQmRxcmh5SVBIa01rMDR5MllYZWR4U1UzbEtNSFFkcG5KaGRZaXJmVzE0TmVGc1pBbEg2WmF4dGhxb21I?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Green (ing) extractivisms: Chile's mining evolution and adaptation to the global energy transition",
-    "revista": "The Extractive Industries and Society (2025)",
-    "url": "../publicaciones.html#pub-25-green-ing-extractivisms-chile-s-mining-e",
-    "externo": "https://doi.org/10.1016/j.exis.2025.101618"
-   }
-  },
-  {
-   "id": "2026-12-24T1028",
-   "generado": "2026-12-24T13:28:37.971808+00:00",
-   "novedades": 10,
-   "slides": [
-    "historias/2026-12-24T1028/slide-1.png",
-    "historias/2026-12-24T1028/slide-2.png",
-    "historias/2026-12-24T1028/slide-3.png",
-    "historias/2026-12-24T1028/slide-4.png"
-   ],
-   "fuentes": [
-    {
-     "titulo": "Desastre en el Río Mapocho: U. de Chile pone sus capacidades científicas y técnicas al servicio del país",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPck5qaU4wbXVwcExrZnNGOVFQYmkwbnp5SWtmemVLUmJQSHM4a1U1UlRuOUM0WnM2LTYyZG1pcGFrZDZvTGtpRWZuYkZ2T0k0THFvV21CdUEzdmRGZjBxNkUxMC1wanF3ZjN1SExYbVZKdDY3OVdpcndobVNiUU1abzJOWmlQT2NTeFdJT2dGTmNGSnVocDJVcjg1cmtOWWVhal9jRHU2V2Z5ck5XZGJhdV9jT0IwSlZURDJrUWFuRjE1N3BxcG1BOGVKT1lYVDMtenFJSw?oc=5"
-    },
-    {
-     "titulo": "Contaminación de manganeso en el río Mapocho en Chile: cuáles son los riesgos para la salud",
-     "medio": "Perfil",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONTVMZlg4bU9pSXJSVU9zclpYQWJWdlFGdXBOcmZUdWlUXzFRdEd1X3N1RVYzaVVHd1hUSTFxMl9rNnVndlpQc19JWEpMOTlfUFRSRG5DWFRvZUEtbzV1RUdmSFlxYjNxT0lVd2N2TlZHMEFYRTFCWEFjZGtwZzllTlpUOVBkWTRBc0N0dmdPaHBZY3d0VTM3eE9uQndINFhsbHVyTUFnaWw5QTh6bTFwNnRab1YyRDVtakhmanlxYzVwNE11cl8ydXJ0bGRZZWZQQUVlQ0xyamJHODdX?oc=5"
-    },
-    {
-     "titulo": "Anglo American reconoce ante la SMA graves fallas instrumentales y descargas estimadas al estero San Francisco",
-     "medio": "Enfoque Digital TV",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMGJZT2dMTURMcl82WWM3MHBodFdud0txR2M3aWJJbF9wUzE0czhhSXI4X1BBT1VDQ0FyOGNXVFBsLWR6NXdKQ1YyLVJZVVJBcjVrNlVGdzNYSmZiY2dkay1PazNtVUFDdTJjNlBaTzA1ekdBSFpyRURIbGhRbXY4Ym9JNkRPdXNBc25pdHJhX1RFaWhhQkJBZVJUQ09Lc2U1NkNzY19FY05idGtvSGRtcWNVYnk3Z3ZYQnNpOVlYM3ZVMWdOS0NMVGlvckxwaF9hbW9J?oc=5"
-    },
-    {
-     "titulo": "Anglo American anuncia que Los Bronces estará paralizada por 15 días hábiles más y Wanblad confirma apoyo a los afectados",
-     "medio": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPdVdBVDNNS0VuQlJ4cmhwc2xMOVh5NENYcFB3OHVFZC1RdUh4VlhCbVdHMVBUbWVBanFNTVg5QUV6aTZ4Nks5ZGl5M2VSSTRJZWVtbnZkZ3RKQVJ2WFFGbWNiTEw2Y3VweHJiRFZlcW93TFl3LXJoQnpiSWtwNFhqcG9tNmFLM3I3Uk5UWF9SUW9jNm91REkwUjJDS3VOUE5FZGNselVMSzVlNVBmWE02RHRiYTFIazhiTFdndnBHeG4tcC16MlFxSzdSMzhWQlJfbG9ZWnZOaF9QeHFEYmRpQXpURWUtRmVNbUdBTkFSUTVqcFJZ?oc=5"
-    },
-    {
-     "titulo": "Manganeso en el río Mapocho: seis preguntas sobre los posibles riesgos para la salud y el medioambiente",
-     "medio": "De Mar a Cordillera TV",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWXd2OWwycEJic09RMVp3ZXp4b2VCWU1FdnhSM0QySVR4NVJ3M1JvY1Jneml3bUVfN09hdjRzQ1R4TzJ5UW1qVUdVZFFFbXhFYkdjZ3NDc29rQW9PcGJ4Rjd2VlJqLUNMSV9lTzdPY1pmOGJYT3IwazZRVDZRRWFZOVMxQ3pKRHcwYzdFRlRWU1NGNHpPMHpYMW9vd05xUVFXQmRxcmh5SVBIa01rMDR5MllYZWR4U1UzbEtNSFFkcG5KaGRZaXJmVzE0TmVGc1pBbEg2WmF4dGhxb21I?oc=5"
-    },
-    {
-     "titulo": "\"No sabía que estaba contaminado\": Tita Ureta reveló que estuvo a punto de bañarse con su hija en estero San Francisco",
-     "medio": "Teletrece",
-     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaXQ1ZlM2ek5ZTXdCbEotOV9YbjhIZ0VfcTBJSnZrSXF2elVudklSMkJ5bEtSeHg0MWlaWjZRTl9rNUlTQVYyZnU1NC1BRjFEcmhhbkw3dzBBSDN6R25iVmpZdTlNTFhDOEk4UmN3RjZaUDVlcmRQVHR5Z1FoRzhKcW9INVlLSmlOMEk5WC11MW96T1lMdkNXX05pLVZaalpRcjFhNGtGY3dxY2Vrb1FFNk9ONnY5MzZDd3YtMWJHVzFMVUJwbHF0OA?oc=5"
     }
    ],
    "lectura": {
