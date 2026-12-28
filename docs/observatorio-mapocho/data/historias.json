@@ -51,7 +51,12 @@
     "externo": "https://doi.org/10.1080/23754931.2024.2340475"
    },
    "instagram": {
-    "estado": "pendiente"
+    "estado": "error",
+    "motivo": "POST 17841414527909833/media_publish: HTTP 400 {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El archivo multimedia no está listo para publicar; espera un momento\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_id\":\"AF-MIx0gUeZLm_tqAOqtDf5\"}}",
+    "ids": [
+     "17906318181680932"
+    ],
+    "fecha": "2026-12-28T15:07:59.171990+00:00"
    }
   },
   {
