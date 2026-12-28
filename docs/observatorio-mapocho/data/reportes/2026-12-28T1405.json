@@ -1,0 +1,126 @@
+{
+ "id": "2026-12-28T1405",
+ "generado": "2026-12-28T17:05:25.298603+00:00",
+ "total": 6,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 6
+ },
+ "por_eje": {
+  "extractivismo": 3,
+  "politicas": 3,
+  "vulnerabilidad": 2
+ },
+ "items": [
+  {
+   "id": "443169d820ff",
+   "titulo": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOVBEY1lET3RZeGQtUEYzOHlOY1FnQjVxbDE0RllEeVZPSUJ4ZUM1VnUzbmEtU1BhcUgxanQxLTVXalVWV3hVSjdnMzMybEFnWnVjNEhyOFB2alRURF93c3pweFBHY2NOQWxxNEhYLWVkdUV3WXNVSnFYaEVNdFpaaG12d0FCbF9WU2JCOGJSekYta3duR1BjZ29hSzREMTAxNFBsRmJXYkpEYXFneXEwNmttRnBQZjNkYldnSWp0dV9rUWhsT3VWS3VzVlB5T0pmb3puNkpPaGdEandyTkNjc1NmbnBoclNDelE2MmZYdS1vdURlcEtJanNiTGEzN0pyenNKZmFnTVZIcGRfT0Vj?oc=5",
+   "fecha": "2026-12-28T16:39:50+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
+  },
+  {
+   "id": "db02d7042fc5",
+   "titulo": "Las dudas que persisten sobre el tranque Pérez Caldera y la amenaza de los últimos grandes deshielos cordilleranos",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUzhHX0dtWS1LYm9iSUhDQnVDbjVIdUtWMkpnaWVLWVgtWWJNSkw1RE95eTRZRmM3RWJjUnB6S3VhV3dEMU43ekl5U1U4YkRraDlSdGlBVXdISFp6ZXNiTjZoVzVvYmprNl9WRVZLSmFtZ2tULUxtRHlETXFnUERfa3ZGTGs2LWRUQXQ4RUZQcHgzZEZ0QzZ2R1lTRUVQVFJ6ZklIWnQwZkNSNWJBUUNYNl81QUxrYTZjOXJEZ1o3STJaSGdKdFVyOFRwRnBnSFR5ZkJMa3V3TURPMnZkUXRmcUtlek52cUxYVzkwWDBlQQ?oc=5",
+   "fecha": "2026-12-28T16:31:21+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
+  },
+  {
+   "id": "2982393318b3",
+   "titulo": "Contaminación al Mapocho: ministro Mas explica dónde irá el agua que se extrae del tranque Pérez Caldera",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlk4OGw1dVYtYTM2UmhhNWtjUXdqNjJMMHlOUUN5UVdKZlJMRG42emhlX3F2OXNFZ18zZkhhb3g0MmJ2M0RwTjNDbUpmejQ4NGZhSVdGUHVZYlJaMlZudDlFSDhoZU1Xemp6aHRRWnhVczBROWFsVzZNbEJTUllrWGVWaVZHTGxGY1hDSDJEZS1ldWc4MWhJeHNJZVlmX2xsWGVIMWgwZGNLODlKVkthUzVoSjM3dl95Y0p2Zm9KYm1aREE?oc=5",
+   "fecha": "2026-12-28T13:57:32+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
+  },
+  {
+   "id": "7c714806fccd",
+   "titulo": "Gobierno afirma que el riesgo de racionamiento de agua por Los Bronces es mínimo",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "dominio": "canal9.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLXh4dml5MkZ2UlBUTlV4Mm9HMllXTDVCLUplNTVZcHVJRG1XRDBQNUhQMWM5bmNnLXd2ckZKb1dHVVZOanJDQkJOSk4weU54N3F4aVk4aXlXTWFJVU1GNV9OZ0dSb05reTk3dTBwVm1RRFZlMUpuZjVaTEtSZ0IwVl9wM2drR3NvNXZaempRVkZOR2pKN0gxNFJpc19HckFqdXhBeXBaVTFkaG5nWUdUNU1CaVhEMWJPNGdidllieTJzdFloN2k4UjUxWFNRWllPQThRMFJBbw?oc=5",
+   "fecha": "2026-12-28T13:23:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
+  },
+  {
+   "id": "d419035ac781",
+   "titulo": "Derrames de Los Bronces: por qué la recuperación del río Mapocho podría tardar años",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS21YSGFnZE9pa3k0NkJ4aVlyUEtlOXRYd3c4bVpTQ09ZX3BKdklQVmhLazlBRjF0VFBydTJSdXpTeDlOQWhFSzJDRUxtWlROeC0wUWdHcG5wSVFZTGZFX2hMQkJhYUlFV1Q4em5fY1NqV1ZJcUVBSTh1Y3hweWRSTWdKNk03eHBUVnRwNndEeW1Pa2RVQ1ZkS2dCVzhsU3hoRVdVZWE4LWVPN2FLeUQyRkd1QXNZYUZkS1NnRVZOX25TSFZKUnEtWkl1MjgzN2sw?oc=5",
+   "fecha": "2026-12-25T08:08:57+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
+  },
+  {
+   "id": "90a2c223ad88",
+   "titulo": "Ministra de Salud llama a no acercarse al río Mapocho: “No sabemos cuáles son los efectos en el largo plazo que esto puede producir”",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNWozRXFSUmpVdlNKaVZaSENPY0ktcDdDcWJyV3pMUWgxSXhDWXl0aVI0dFRlQkluYmZZTnRYaWtBMGxyS3dNb05VNEhjSnBSMUlqVlhXZVY0X0RsNDhpTlZTR1gtbzlodzRZd05BZ09idm1YdEhoRG9zTk1ZWFkwVkw4M283VDJDalltTWxXN2VlT2hNcFJhNnVDNGhxQkNaT1M5VF90TjFmeG5pOFhMbHNfRzdVTk5qT1lSTEZqVTZTUXZualhNczJodjlmMnF2V3diX180LVNHdjAwSjBCc3phRGVibFlTUDVRRGticm9ydw?oc=5",
+   "fecha": "2026-12-22T19:46:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

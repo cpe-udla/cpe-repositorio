@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-28T16:05:25.212664+00:00",
+ "actualizado": "2026-12-28T17:05:25.298603+00:00",
  "items": [
+  {
+   "id": "443169d820ff",
+   "titulo": "Parche de Anglo American duró menos de 16 horas: ácido volvió a filtrarse a afluente del Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPOVBEY1lET3RZeGQtUEYzOHlOY1FnQjVxbDE0RllEeVZPSUJ4ZUM1VnUzbmEtU1BhcUgxanQxLTVXalVWV3hVSjdnMzMybEFnWnVjNEhyOFB2alRURF93c3pweFBHY2NOQWxxNEhYLWVkdUV3WXNVSnFYaEVNdFpaaG12d0FCbF9WU2JCOGJSekYta3duR1BjZ29hSzREMTAxNFBsRmJXYkpEYXFneXEwNmttRnBQZjNkYldnSWp0dV9rUWhsT3VWS3VzVlB5T0pmb3puNkpPaGdEandyTkNjc1NmbnBoclNDelE2MmZYdS1vdURlcEtJanNiTGEzN0pyenNKZmFnTVZIcGRfT0Vj?oc=5",
+   "fecha": "2026-12-28T16:39:50+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
+  },
+  {
+   "id": "db02d7042fc5",
+   "titulo": "Las dudas que persisten sobre el tranque Pérez Caldera y la amenaza de los últimos grandes deshielos cordilleranos",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUzhHX0dtWS1LYm9iSUhDQnVDbjVIdUtWMkpnaWVLWVgtWWJNSkw1RE95eTRZRmM3RWJjUnB6S3VhV3dEMU43ekl5U1U4YkRraDlSdGlBVXdISFp6ZXNiTjZoVzVvYmprNl9WRVZLSmFtZ2tULUxtRHlETXFnUERfa3ZGTGs2LWRUQXQ4RUZQcHgzZEZ0QzZ2R1lTRUVQVFJ6ZklIWnQwZkNSNWJBUUNYNl81QUxrYTZjOXJEZ1o3STJaSGdKdFVyOFRwRnBnSFR5ZkJMa3V3TURPMnZkUXRmcUtlek52cUxYVzkwWDBlQQ?oc=5",
+   "fecha": "2026-12-28T16:31:21+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
+  },
   {
    "id": "ca5480c94a86",
    "titulo": "Gobierno refuerza vigilancia en Los Bronces con puesto de mando y confirma ausencia de nuevos vertimientos",
@@ -83,6 +107,34 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-28T15:05:39.254687+00:00"
+  },
+  {
+   "id": "2982393318b3",
+   "titulo": "Contaminación al Mapocho: ministro Mas explica dónde irá el agua que se extrae del tranque Pérez Caldera",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSlk4OGw1dVYtYTM2UmhhNWtjUXdqNjJMMHlOUUN5UVdKZlJMRG42emhlX3F2OXNFZ18zZkhhb3g0MmJ2M0RwTjNDbUpmejQ4NGZhSVdGUHVZYlJaMlZudDlFSDhoZU1Xemp6aHRRWnhVczBROWFsVzZNbEJTUllrWGVWaVZHTGxGY1hDSDJEZS1ldWc4MWhJeHNJZVlmX2xsWGVIMWgwZGNLODlKVkthUzVoSjM3dl95Y0p2Zm9KYm1aREE?oc=5",
+   "fecha": "2026-12-28T13:57:32+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
+  },
+  {
+   "id": "7c714806fccd",
+   "titulo": "Gobierno afirma que el riesgo de racionamiento de agua por Los Bronces es mínimo",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "dominio": "canal9.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLXh4dml5MkZ2UlBUTlV4Mm9HMllXTDVCLUplNTVZcHVJRG1XRDBQNUhQMWM5bmNnLXd2ckZKb1dHVVZOanJDQkJOSk4weU54N3F4aVk4aXlXTWFJVU1GNV9OZ0dSb05reTk3dTBwVm1RRFZlMUpuZjVaTEtSZ0IwVl9wM2drR3NvNXZaempRVkZOR2pKN0gxNFJpc19HckFqdXhBeXBaVTFkaG5nWUdUNU1CaVhEMWJPNGdidllieTJzdFloN2k4UjUxWFNRWllPQThRMFJBbw?oc=5",
+   "fecha": "2026-12-28T13:23:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
   },
   {
    "id": "a545d024a6be",
@@ -1973,7 +2025,13 @@
     "extractivismo",
     "politicas"
    ],
-   "visto": "2026-12-25T15:05:22.610040+00:00"
+   "visto": "2026-12-25T15:05:22.610040+00:00",
+   "versiones": [
+    {
+     "titulo": "Gobierno entrega nuevo balance por emergencia en el río Mapocho tras derrames de Los Bronces",
+     "visto": "2026-12-28T17:05:25.298603+00:00"
+    }
+   ]
   },
   {
    "id": "9d8c5cea7676",
@@ -2176,6 +2234,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-25T10:05:23.292184+00:00"
+  },
+  {
+   "id": "d419035ac781",
+   "titulo": "Derrames de Los Bronces: por qué la recuperación del río Mapocho podría tardar años",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOS21YSGFnZE9pa3k0NkJ4aVlyUEtlOXRYd3c4bVpTQ09ZX3BKdklQVmhLazlBRjF0VFBydTJSdXpTeDlOQWhFSzJDRUxtWlROeC0wUWdHcG5wSVFZTGZFX2hMQkJhYUlFV1Q4em5fY1NqV1ZJcUVBSTh1Y3hweWRSTWdKNk03eHBUVnRwNndEeW1Pa2RVQ1ZkS2dCVzhsU3hoRVdVZWE4LWVPN2FLeUQyRkd1QXNZYUZkS1NnRVZOX25TSFZKUnEtWkl1MjgzN2sw?oc=5",
+   "fecha": "2026-12-25T08:08:57+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
   },
   {
    "id": "dcef3fbae444",
@@ -5976,6 +6047,20 @@
     "politicas"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "90a2c223ad88",
+   "titulo": "Ministra de Salud llama a no acercarse al río Mapocho: “No sabemos cuáles son los efectos en el largo plazo que esto puede producir”",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNWozRXFSUmpVdlNKaVZaSENPY0ktcDdDcWJyV3pMUWgxSXhDWXl0aVI0dFRlQkluYmZZTnRYaWtBMGxyS3dNb05VNEhjSnBSMUlqVlhXZVY0X0RsNDhpTlZTR1gtbzlodzRZd05BZ09idm1YdEhoRG9zTk1ZWFkwVkw4M283VDJDalltTWxXN2VlT2hNcFJhNnVDNGhxQkNaT1M5VF90TjFmeG5pOFhMbHNfRzdVTk5qT1lSTEZqVTZTUXZualhNczJodjlmMnF2V3diX180LVNHdjAwSjBCc3phRGVibFlTUDVRRGticm9ydw?oc=5",
+   "fecha": "2026-12-22T19:46:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T17:05:25.298603+00:00"
   },
   {
    "id": "8310b408d886",
