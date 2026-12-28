@@ -1,0 +1,101 @@
+{
+ "id": "2026-12-28T0705",
+ "generado": "2026-12-28T10:05:22.196099+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 4
+ },
+ "por_eje": {
+  "politicas": 3,
+  "vulnerabilidad": 2,
+  "extractivismo": 2
+ },
+ "items": [
+  {
+   "id": "a9272f37639f",
+   "titulo": "Emergencia socioambiental del Mapocho: implicancias para la salud pública - Columna de - Lorena Rodríguez Osiac",
+   "medio": "Opinión - Cooperativa",
+   "dominio": "opinion.cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTjQ0UlZiVFZrQmhwSVVGVGhtRmJzcEkxcGhYNGh3NXp1S1F6dFFkdEFsSzJHZXBqN0lEY2V1XzNNVWxFSmlCX0VjWndzUHRvMVFzZ01lT2RTSmUtLV9ncUg4d3F3WWJrY0FyUVJUTC0xUHBzNFBoSTQwc0VlaEJRWWNGMEZDUjJIYkVLc2NHYkt2ZjZEME5fcDdvWXJCWWo5bHBuRVZBanhYU21LcGk4RXdJR0taakF5X3BjRlVuRjNIT1NQWW5Rc2VuOThweTkwMk9IczA5bw?oc=5",
+   "fecha": "2026-12-28T09:43:54+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T10:05:22.196099+00:00"
+  },
+  {
+   "id": "3a20e6c0917a",
+   "titulo": "Anglo American enfrenta querella, paralización hasta el 15 de enero y presión para compensar a los afectados por el Mapocho",
+   "medio": "Interferencia",
+   "dominio": "interferencia.cl",
+   "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/anglo-american-enfrenta-querella-paralizacion-hasta-el-15-de-enero-y-presion-para%22%3EAnglo%20American%20enfrenta%20querella%2C%20paralizaci%C3%B3n%20hasta%20el%2015%20de%20enero%20y%20presi%C3%B3n%20para%20compensar%20a%20los%20afectados%20por%20el%20Mapocho%3C/a%3E",
+   "fecha": "2026-12-28T09:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T10:05:22.196099+00:00"
+  },
+  {
+   "id": "f19f658ced16",
+   "titulo": "OLCA presenta recurso de protección contra el Minsal y la DGA por reabrir las bocatomas del Mapocho sin demostrar que el agua está libre de contaminación",
+   "medio": "Interferencia",
+   "dominio": "interferencia.cl",
+   "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/olca-presenta-recurso-de-proteccion-contra-el-minsal-y-la-dga-por-reabrir-las-bocatomas%22%3EOLCA%20presenta%20recurso%20de%20protecci%C3%B3n%20contra%20el%20Minsal%20y%20la%20DGA%20por%20reabrir%20las%20bocatomas%20del%20Mapocho%20sin%20demostrar%20que%20el%20agua%20est%C3%A1%20libre%20de%20contaminaci%C3%B3n%3C/a%3E",
+   "fecha": "2026-12-28T09:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T10:05:22.196099+00:00"
+  },
+  {
+   "id": "92ab3df74bac",
+   "titulo": "Ministra de Salud pide no comercializar lechugas regadas por surcos del río Mapocho: arrojaron aumento de cobre",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS1BuME8wa2p4QXlEa3JIUnJNTHF6SXFsNmdfR181X2RCOTJQR01hc3JXWnZDVkpPbGEtLXdObkRrdjhGWHI3NThGRGFaZzFBUmJxcW10Tk9vRDI5N3Bkd0lpQlFYcEd3aTNBNWhnWUZiT2hYd1VVUGZPVTdhenpUdnc0MzdUc3FhQWdjU19GZDAwbjc1WExnZ2ktczg2SDhCN1N0cXA1SHdEblQta2x1VjhxdzNwR2ZuaEFj?oc=5",
+   "fecha": "2026-12-24T15:52:29+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T10:05:22.196099+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
