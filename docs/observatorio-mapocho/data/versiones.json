@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T12:05:34.213021+00:00",
+ "actualizado": "2026-12-28T13:05:38.191814+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -1379,6 +1379,12 @@
    "original": "https://www.t13.cl/noticia/nacional/ministro-mas-asegura-no-hay-riesgos-derrame-tranque-perez-caldera-23-12-2026",
    "revisado": "2026-12-27T14:05:35.180270+00:00"
   },
+  "43d0bffcff5d": {
+   "copias": 1,
+   "huella": "5836d2858755730640f75f6c476b8e41bff6354d44beb5f78a17e7f6073ec71a",
+   "original": "https://www.adnradio.cl/2026/12/21/tension-por-crisis-del-mapocho-revelan-que-alto-ejecutivo-de-anglo-american-dejo-plantado-al-ministro-de-mineria/",
+   "revisado": "2026-12-28T13:05:38.191814+00:00"
+  },
   "44c2d65d891c": {
    "copias": 1,
    "huella": "9cb1a493096f31391b63719146b2f50c2fcc958ee7a6660c8a4e2557a811e232",
@@ -2142,6 +2148,12 @@
    "original": "https://www.bbc.com/mundo/articles/cr933pdlzeyko",
    "revisado": "2026-12-27T23:08:13.446898+00:00"
   },
+  "6c7f0b91adc8": {
+   "copias": 1,
+   "huella": "9e5a0b3106a9f4098defcea86fda68102270868f1f53fbdb24858c547936b558",
+   "original": "https://www.cnnchile.com/pais/emergencia-en-el-mapocho-ministra-toledo-se-reunio-con-representantes-de-la-onu-para-coordinar-asistencia-tecnica/",
+   "revisado": "2026-12-28T13:05:38.191814+00:00"
+  },
   "6ceb63f771ce": {
    "copias": 1,
    "huella": "cc0a286fe78f49a8d1b11425eb44f43db67609babe3abb53e9dbc7d1532ae6d7",
@@ -2680,6 +2692,12 @@
    "fallos": 4,
    "original": "https://es.marketscreener.com/noticias/anglo-american-detiene-los-vertidos-de-la-mina-los-bronces-al-estero-san-francisco-en-chile-ce7850d3db8df226",
    "revisado": "2026-12-28T01:22:54.155759+00:00"
+  },
+  "855798ec0501": {
+   "copias": 1,
+   "huella": "6e54ebcbde06cd9aeecf1d32ea53d129ca475a811ff1ecf3672c62be2f212b56",
+   "original": "https://www.reporteminero.cl/noticia/noticias/2026/12/anglo-american-estabilidad-tranque-perez-caldera-los-bronces",
+   "revisado": "2026-12-28T13:05:38.191814+00:00"
   },
   "8557aba8175e": {
    "copias": 1,
@@ -3399,7 +3417,7 @@
    "copias": 1,
    "huella": "ad4e8745ce759ffedd472f4f6c15972f750ab0a38f509a870c15bb0e7989dabc",
    "original": "https://opinion.cooperativa.cl/opinion/salud/emergencia-socioambiental-del-mapocho-implicancias-para-la-salud-publica/2026-12-28/064151.html",
-   "revisado": "2026-12-28T10:05:33.475140+00:00"
+   "revisado": "2026-12-28T13:05:38.191814+00:00"
   },
   "a968d5a2638d": {
    "copias": 1,
@@ -3412,6 +3430,12 @@
    "huella": "2a22c3add3f004f8d0540b844409a6837fac23782ae50355f64611ad4094785a",
    "original": "https://portalinnova.cl/manganeso-mapocho-baja-reporte-25-diciembre/",
    "revisado": "2026-12-27T18:05:37.788899+00:00"
+  },
+  "a9729c6de2c5": {
+   "copias": 1,
+   "huella": "da838ddfdfdc4069eadd646dfca7b431884ede7be51d43f92494aaf5a6820698",
+   "original": "https://www.usach.cl/news/consecuencias-ecologicas-y-sanitarias-la-contaminacion-del-mapocho",
+   "revisado": "2026-12-28T13:05:38.191814+00:00"
   },
   "a97ceee7a2b2": {
    "copias": 1,
@@ -4087,6 +4111,12 @@
    "original": "https://www.facebook.com/BBCnewsMundo/photos/el-gobierno-de-chile-declar%C3%B3-una-alerta-sanitaria-en-la-regi%C3%B3n-metropolitana-por/1724443355710644/",
    "revisado": "2026-12-28T01:05:34.876608+00:00"
   },
+  "cb907b898fb2": {
+   "copias": 1,
+   "huella": "f236c5f0c2b1c3041af5d97655b5a8e85c5049220e61bd46bc4dbdc0bb09260f",
+   "original": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sernageomin-y-crisis-de-los-bronces-ya-no-llegan-contaminantes-al-mapocho/2026-12-28/092933.html",
+   "revisado": "2026-12-28T13:05:38.191814+00:00"
+  },
   "cbea5e188582": {
    "copias": 1,
    "huella": "170547755986ae409394b3580ffa4972a887b11d381a530eda6dde146749b93c",
@@ -4145,7 +4175,7 @@
    "copias": 1,
    "huella": "d4c76a4b22b45dfe70d65db6128a8449476281cc4d8f59271d17dfc934d7e93a",
    "original": "https://www.m360.cl/noticias/site/artic/20261224/pags-amp/20261224101204.html",
-   "revisado": "2026-12-27T13:05:33.452698+00:00"
+   "revisado": "2026-12-28T13:05:38.191814+00:00"
   },
   "cfd28deac8b2": {
    "copias": 1,
@@ -4262,6 +4292,18 @@
    "fallos": 4,
    "original": "https://adprensa.cl/los-bronces-informa-que-detuvo-las-descargas-al-estero-san-francisco/",
    "revisado": "2026-12-28T06:05:35.940383+00:00"
+  },
+  "d3b08376a2a6": {
+   "copias": 1,
+   "huella": "f704ef8b7c95946d04ba809d1c913e0ff196025db5d97ccd979544013a09e660",
+   "original": "https://www.t13.cl/noticia/nacional/fiscalia-oriente-cita-declarar-como-imputado-ceo-anglo-american-por-emergencia-22-12-2026",
+   "revisado": "2026-12-28T13:05:38.191814+00:00"
+  },
+  "d459c544cffb": {
+   "copias": 1,
+   "huella": "75154d0991cbd95e82743506da76780b99b561cef8618a55da764105f1655ec3",
+   "original": "https://www.ex-ante.cl/negocios/anglo-american-mas-tensa-cita-los-bronces/",
+   "revisado": "2026-12-28T13:05:38.191814+00:00"
   },
   "d4b01d439682": {
    "copias": 1,
@@ -4784,6 +4826,12 @@
    "original": "https://www.radioagricultura.cl/noticias/nacional/contaminacion-del-mapocho-baja-manganeso_20261225/",
    "revisado": "2026-12-27T14:05:35.180270+00:00"
   },
+  "f0250c66d30e": {
+   "copias": 1,
+   "huella": "7a40e32750ffccd7bf5af9f14d83e15f274a10be9f4e3059755defd5583d0635",
+   "original": "https://www.24horas.cl/los-bronces-tribunal-ambiental-autoriza-extender-paralizacion-de-faenas",
+   "revisado": "2026-12-28T13:05:38.191814+00:00"
+  },
   "f04abcef827c": {
    "copias": 1,
    "huella": "ad0fb2be9c89ef8dad893b709332d7d599d1be002cc6d2d589f5761fe03d6223",
@@ -4941,6 +4989,12 @@
    "huella": "2fe507234145982cc17677bdf47737ea88e977f864c5f333eca03aa8f47c7e68",
    "original": "https://radio.uchile.cl/2026/12/26/expresidente-boric-propone-a-kast-paquete-de-medidas-frente-a-la-crisis-ambiental-del-rio-mapocho/",
    "revisado": "2026-12-28T12:05:34.213021+00:00"
+  },
+  "f6130f15a857": {
+   "copias": 1,
+   "huella": "7478622ecbda203e3c78a7851d223f27babca40cb04a9a62984df41092545e60",
+   "original": "https://www.portalminero.com/los-bronces-activan-bombeo-permanente-en-tranque-perez-caldera-y-avanzan-medidas-para-controlar-emergencia-ambiental",
+   "revisado": "2026-12-28T13:05:38.191814+00:00"
   },
   "f65660d9180f": {
    "copias": 1,
