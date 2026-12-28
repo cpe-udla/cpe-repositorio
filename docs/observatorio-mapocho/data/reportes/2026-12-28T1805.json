@@ -1,0 +1,265 @@
+{
+ "id": "2026-12-28T1805",
+ "generado": "2026-12-28T21:05:43.353916+00:00",
+ "total": 17,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 16,
+  "Universidad": 1
+ },
+ "por_eje": {
+  "extractivismo": 11,
+  "vulnerabilidad": 1,
+  "politicas": 4
+ },
+ "items": [
+  {
+   "id": "9a04959f5aad",
+   "titulo": "Desastre ambiental, hídrico y agrícola en el Mapocho: ¿quién paga la cuenta de Los Bronces?",
+   "medio": "Portal Innova",
+   "dominio": "portalinnova.cl",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb2VhQ3pXVktNVVlVSjR1QUw5bHZCd2pWcWlYaVFnSlVsbW1tdjM0UGZ6SFZRUFd1N0hFVVFsSXVOLWdJd2pSNkR1VlFubDAzTXlELWFsQlYxbXlXTWQ0c2NmZmEwSFVrQ0lMX0ZNdHFUZXZrSUNEUG1vT2oyOXZtdUw2cUFlTm1qQVY3MVcwOF9hcFYtSUpkdlBmVDRlR09FNGtoeU1Ja2pwQm5YTGxLUk53?oc=5",
+   "fecha": "2026-12-28T21:01:49+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "634b2e628d7b",
+   "titulo": "Anglo American reconoce nuevas filtraciones de solución industrial al estero San Francisco: 172 mil 800 litros en 48 horas",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNV1VXWEl0LTB1Q0F1MmdFNTFLMlJyR2lQUlpZSC1YRkw4RnVuV0h3d1FIVlRlZnJac3FqbWNLa0I2QldQdUZlcVFBU0YxbTZRRmVxNWJHUlRVbFBYb0dGSW5QeUsxMVNabFNSM2QtUUc5dHpOcDdjUWEtVF9VY1NoRElfMUZzUGQzaGY1QzdObHNEQjI5YkRydlYxZjZ4RGNFSkpzV3hjbGxNQUprSERaeVNZb1RWQmFqbWZYME4tR1VaaC1tallLTVQ5UlpZZVc0Nkp5OXZtNWFCME13RlpENWhyalQ4QUlNdV9PbVBn?oc=5",
+   "fecha": "2026-12-28T20:55:11+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "b56286d08bc8",
+   "titulo": "Los Bronces inicia el bombeo permanente de soluciones ácidas desde el tranque Pérez Caldera",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQckNUWndDVUpJZEJ0SXZBSmJGRmptdHVhQUNOMlJzR3ZYdnZCeTFhRVVJZ0o4WU1NNWlvdEpFWERGaXc4NXJmTmNKc1VFTTdvNlBDV1ZDemxEYXR4VEVJZEppMWtmcXhwamRhcFBZdnUzZlpxZXEzNDh5Z0xTYklWVkU0LWVTOVNEMml4Q1ctbXg3a2pLbHF2M2tUdjJNd3pGNzV2NmpXNzhTb013dVhBNUNTQnE?oc=5",
+   "fecha": "2026-12-28T20:51:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "8138d316b498",
+   "titulo": "Ministro Mas admite vertidos al río San Francisco, aunque asegura que se trata de una cantidad mínima de material",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "dominio": "canal9.cl",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ01Rc3Z2UlB2NzVjTi1WbFczVzEyb3huN2NwRi1oMWRkVmJfQUtsLTFOZnBFWWxsODRtbElzUi1FOE9nVV9VQ3NJaHFjd1lUc2ZDdDZ6cTJ5SDBiUmh6UXY5SW1RV3pwZ1dTcnAzNmxQTVY2em13V0lrTUIyUWR5dEs3SmllTFdmYXJkeTBCX0c3d0ZuMGgtNFd2SzBOci1McGJfSUQyb0VOekg2cnljdXFJMEZBaFZXeThLUUhrZHkzVjNuSlhZMUdMdw?oc=5",
+   "fecha": "2026-12-28T20:41:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "e130698b4c5a",
+   "titulo": "Anglo American confirma que filtraciones tóxicas al río Mapocho no se han detenido",
+   "medio": "La Hora",
+   "dominio": "lahora.cl",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQWthZUpnWFdsVjNMczUtV3R0Z252MnlUektfTUljLU5IdHN6WG5WUEFlUkhSUDh3WmJBM3dmclNNSGFmZXo4T0FqSjFkVERNdWNTVGh3NnBmQXFIdUswUTRxWEtwSmppUV85VkZkXzNKbXZoVEhEaWpORW5icFpCN3o5QjlLSnJUOVQ1RG5xVXpTZmJxWTRieTY2Q25pTktlV0NMNjZfZlpqX2ItTGRpZnJSWUdIeU03clZJUw?oc=5",
+   "fecha": "2026-12-28T20:39:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "e1531ed88d60",
+   "titulo": "Los Bronces: Anglo American reportó descarga de 86 mil litros de solución ácida al estero San Francisco durante Navidad",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQmNEV3BoR2RQb3I5WWVHWW9XLUhILWJZNjNydWFPVWZ4WER2eC0tMVhmRUVxYURUVkJRZjZNandrOFFLRk5lcmJjMThIWTJKUXVRZzVNalhybzVrRkZDb2lONDR2QTFMa3hYQWk1MDl3M0xMX0lUQzdjaU9sZE9aUEdFQkh3MDhCajNjR1g5YzBZaVktSjlpRDUzbmZrcW5SWHY1X29ZN05kV2FiYUVYblhnM0YyOUxaOHNKVmx2SHNGcng5SFVmdnNRcm9lMGNxWGFVZlllLVlkMzlUZVppcm9IN2JmRGtNVW9QejJldGh4LWot0gGWAkFVX3lxTE5xc2JkNVlTVkpTSkVVcXdNSXg4U2dTUHlXT3R4RE01bVl5bGtHTTBXWEpiUDB1bnRndWZOWTliX09BTUp4MDFEVEtMZjhhd2F5Ql9GMGhnc0tyVXd4VmpuNTlVaDFPZnQ1dU5ESGlPb2hHbktMVTdFSUxNVnRvelpVcy1wWTJfN08ycy13ZGZZYjZYN1JUTmNybGw5ZnV5M2ItcU5oR1VkQ29Pa2JfTkxhQndQUFdhY3ZOeFItS3YyYW0wVzJpVkEtYjNweXZhUzNGdHpXMTl1YWpVeU9iLV8wbEQ4aU1DN1R5WVk0LVhOdWh1R29IQzFPVS1BdmsxdEZINDQzMGxNcGxWcHdudXJSOG44aEFB?oc=5",
+   "fecha": "2026-12-28T20:38:49+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "c78588da20cf",
+   "titulo": "Mas reconoce filtraciones al río San Francisco pero afirma que es un \"poquito de material\"",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOckJpYVRtWDFmUllKZFB5Z0I3bWlGYldPSXMzYnZiT2h0bGZtTXI5aUhEYk5sUDlNZHVhMnFHWC1zSWFJXzU1OWhaYmUybWNkX0dPNkRzM25xMTc2M3QyTVR0ejNlbWlqaXRNUVUyR0pZMXB4dzNxT09kTzZRRnRTTzdmNGdTejdwSWJyYk5qdDRlVGlEdUptVklIdHpYNVVlQWN0OWlBQkdJRlpnbHdqQkRqTkJLX0RJNWRjOFJxSmlCNm9PX3M4REpram9DODFtZGZJM1FUZHgtdzJtaHdBZ2dMeFNJYzhKSE9vNw?oc=5",
+   "fecha": "2026-12-28T20:32:11+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "e5985b729018",
+   "titulo": "Los Bronces inicia el bombeo continuo de solución ácida en Pérez Caldera y el Gobierno estima unos 70 días",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOThCb09OV1VLQnBVclB2YUZRb00tUWlqV2U3NjlnLW5SOUVJcFN6UllRY3AzbjQ4dnByMUJiQlE1R1NXdmRnS2F0ZS1xZVpHRWNGUlRuV0dhMjZWZFJSMUhLeHl4VnFjcS1lSkpYNUFSUEZKdXliUFJoMWVNbEJ1NXZPZWp5V0p0dnotWEpZQWlQQ0dnZ05XZE80NVpscG8weDdLZnZHdWV3NnU0SUI4dHBGU2ZoSVU4Z2dYNWhrajZrb1JrMTBzaw?oc=5",
+   "fecha": "2026-12-28T20:29:24+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "93877d37c9dd",
+   "titulo": "Filtración de ácido en Los Bronces: el parche duró 16 horas",
+   "medio": "Portal Innova",
+   "dominio": "portalinnova.cl",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EekwxUmljTzVickU0NTZURWM2enVZYUdyNnVxcVREdFJoX2w1ZFBpa0UteWtvOHlyWVJtaWxqX3dyQ0JwbTU2QjVvZlZvSHFnYWRMU3MwOWFxd3Z1UklNOXJ6NFoyY2pfZVZTYzc1S3Fab05VSm42dA?oc=5",
+   "fecha": "2026-12-28T20:28:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "786fc795df57",
+   "titulo": "Filtraciones al Mapocho: Anglo American admite que siguieron hasta el domingo con otros 172.800 litros",
+   "medio": "Central Noticia",
+   "dominio": "centralnoticia.cl",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPelNQWTgwRXlrSElSTmkzNTlxVzZvLVR1dlM4N2NqXzM4bG1XMklUTkdRclptYzJ1X0dHQ1haZkFPRU41VXo0YVhsckNUTlNucnZyRzRxWXVPRjJmVFpoYk1XYWlRdm1FdmluaDlpbGRBSjVOaEJjWklvVkJHWko0NmR2VHdsVENMel9rcVFtUlBrYWM?oc=5",
+   "fecha": "2026-12-28T20:22:57+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "8d39b8076020",
+   "titulo": "Desastre en el Río Mapocho: U. de Chile pone sus capacidades científicas y técnicas al servicio del país",
+   "medio": "Universidad de Chile",
+   "dominio": "bachillerato.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOXRaNHZTZEk2VkNiWExuSTRtdlRFdVhJMVhSTURnbjRCaEk0WEN0c2pvNUpqeTBLOWxTZ0trRzRCSVZiR29WSnpsUnNFX0FJRENWSk90QldJdVhMdFJmVms0VnNWOThWRFltSDUzWWY4cldqME5yby1sX1FSSmRfU1RuT3FfOHJaZHdka3EwX3hCX3VpVmlCX3JCemZSTDFpczZCMzM2dWtFLTk5OVA3N0tCa183bjVxNVNJZWhtV2E2RE1udWk3YjY2cU5EdHZXY21fV0dVSjBtTDJGcXJRM2pRbw?oc=5",
+   "fecha": "2026-12-28T20:16:05+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "d4b4abd15a86",
+   "titulo": "Anglo American reconoce que continúan las filtraciones de soluciones industriales hacia el río Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSVhrY2otdTZscjF2SVVxMTdmYktZYVhpNkh3MEFyV3hwZ0tXTk9VNV9QS1VqNHcxSy03UzVPLXNmc0VRQmZIS1dUNWpJZ0JtY251S014a0hXeUk3eUxPcktXRTRkb2dzLXhQYWowOW1WM0ZmSFpyTmZxVUVVOXE4ZG15d0dOeFFRS1RDaEZJODJMRUdVTUJKM2d0bDFqRHZPNmVrSDNidlRtVm9iV2ZNSkxqUGFnaFBPUXFaWDNYMzljY2Q2WDcwQ3hrUHV2OFFPVEVEeXJuM01LUU0taGtHZDF5TlZZcFY4MWFhZzNPa3VMNzN2dkhIb2pHck5iVmRfR2VZTU0yOU1JeDNHNjBaSGZBbw?oc=5",
+   "fecha": "2026-12-28T20:14:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "eef5b62cf4e6",
+   "titulo": "Crisis del Mapocho: Anglo American admite que siguen las filtraciones desde Los Bronces",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdFlya0lWRjVmTEpVbUhFcG5TSk9JVU1KRk1YU0UyVEUwOGRPaEJNNXplODUwTW1ZOHNXZ2x1Nmh6akNzRDdyQXc5MVRMM2wyeFFaV1BTRVRvQ211UHZ5QlFGcVNGRDdvcWQ0WjlOOFFtdERpUm5NMW8zY3Bsblo3SUotSWw0RmkxeHllNWFrajRZY0dZV3Blbi1zWm4yTTNNRmQwc0JPakROOFl4NXRMWXI1N0IxMURtaWRtVF9WMTZ4Q09CemNmY0RKQ3M1Z0JqNzVjblF3?oc=5",
+   "fecha": "2026-12-28T20:10:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "da4cf10c2eae",
+   "titulo": "Los Bronces: ácido siguió llegando al Mapocho pese a las obras de contención de Anglo American",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa1VhSzVILXBwUkdXcmNGOFZIZnR4R05GdmlrcVBFeW5rb05PdU82cXVCdXlCRmEwNGkzV3pVM3RVWGgzRkEzQ2FkemMxYzZPNjdHX0cyZXczSWNpVlp5N2kxd0ZPM3pBZ0psdXhsUXF2NzlyeU9uV3lWVy1CV3Y4SWxyaDJRSGZkbFNYZ0NxdlpEa2ZZTXpqR1dZem1DZXpCTzc5cXFHbEhGbzhsQ3hXODVNdzhDVWltejhvc2NQR3ZJZ0otcmlCanZDRE9hcWN0QlFlNFpmUTlKTEl5R0Jn?oc=5",
+   "fecha": "2026-12-28T20:10:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "c4b78925b5e5",
+   "titulo": "El Mapocho teñido de verde: escasez, contaminación y dimensiones emocionales de la crisis hídrica chilena",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVHF3NVYtZ3VnUnMwQU5VYzBrVEpkVXp5TEZxNUwzMEZuT2ZpWDk1NHlDbjJiWllFLUc2MlpGWlNPdTRCcXlVZ212UEtSa0c0YkpRU3dPbExCNE1rdXBZdkR3V2FzVE9WTEhKT0NweTNldFdFbW9XNTd2TjBTN3R0ZXRmaTJoWXJrNmpramVCdTlSQ0FOUnJuWHV4UlR6bUdEOWNORXktUHpHajRLNTdKdGNtaHJ3M29nYXo2ZHlGUDk4dEJKR0NoSjh2RDd3eFQ2SEpvUDk0aw?oc=5",
+   "fecha": "2026-12-28T19:45:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "775475c99354",
+   "titulo": "¿Qué contiene la querella contra gerentes de Anglo por derrames al río Mapocho y qué penas arriesgan?",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNUkR2eGsxM2JIOGxuY3o2UkxUclJVenROcFoyWnJBZGRlTnNVM00wQzVzRkJhTW4tUFdqSWdUcmxwczNIUjRYZU9vWUxYRWRDMmhTS0pFb1hETVFzZHlfc2JuaUVraWRTQjdNbDZiSWpmS1dTUkR1QmhXYTV1am5fWHBXWlg3LVZRTkR1NDJrS2RONEpURTNXMEw4blRnVGZuVzFxZ2EwaTFHSWRHZWRIX0hOck5BaGFaMnlIQWRnUlJaQnA5d2hfM25yRkQ5M1VlSnV2bzhnS3hQSnhnQVkwcElMeWhVUmI0UE1RUlNiUWg0UE01b1RnY0t0eEFwWDEyV1h1UERYR1dqc3B4T2kw?oc=5",
+   "fecha": "2026-12-28T13:17:22+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "70fa6c9826e8",
+   "titulo": "Gobierno evalúa decretar estado de catástrofe por emergencia ambiental del río Mapocho",
+   "medio": "El Diario Santiago",
+   "dominio": "eldiariosantiago.cl",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb011UXJIajhWZ0o1dndCS0hqSE0ycTctRkozUHVHT1B4MkwyX2ZJNEZkSGhQS3hNYjIyVG9QZ3N4bl9GT0tYeVMzek5qWUpkZ2Jvb1dUM3pZMDNjQ1I5Y0ZMX2x5SG5uN241bWx4X0RoSk56eVVGSjcxcTI3eXNSOTZfQ0tLM0lWZEc5ZHlrNU5kYk82clRZcFc3OVM?oc=5",
+   "fecha": "2026-12-25T20:35:01+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-28T21:05:43.353916+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
