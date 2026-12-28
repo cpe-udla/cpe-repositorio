@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T04:05:50.477543+00:00",
+ "actualizado": "2026-12-28T05:05:50.661222+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -881,6 +881,12 @@
    "huella": "63139b37645f483b5e9be4609ea81cdd425fcd9b8442abd189b3a315aa1ce7a1",
    "original": "https://ciencias.uchile.cl/noticias/248838/ciencias-ante-la-alerta-sanitaria-por-contaminacion-rio-mapocho",
    "revisado": "2026-12-27T23:08:13.446898+00:00"
+  },
+  "2ca84ddc7791": {
+   "copias": 1,
+   "huella": "bee72bf1dd1e8fd0765e1226e60ad8cd136b9f327386b86f74084b8a09791f05",
+   "original": "https://portalinnova.cl/bombeo-tranque-perez-caldera-los-bronces/",
+   "revisado": "2026-12-28T05:05:50.661222+00:00"
   },
   "2cb4cc283267": {
    "copias": 1,
@@ -4087,6 +4093,12 @@
    "original": "https://www.meganoticias.cl/nacional/539144-anglo-american-comunicado-suspende-operaciones-en-los-bronces-nuevo-vertimiento-condiciones-climaticas-complejas-21-12-2026.html",
    "revisado": "2026-12-28T01:22:54.155759+00:00"
   },
+  "d073312dac51": {
+   "copias": 1,
+   "huella": "7e20207649eb067d3a4efb0199db530521d823d3b9fe1bb2d4b48385290af585",
+   "original": "https://www.latercera.com/nacional/noticia/gobernador-orrego-por-contaminacion-del-mapocho-creo-que-todo-el-mundo-aceptaria-un-estado-de-catastrofe-por-la-magnitud-de-la-crisis/",
+   "revisado": "2026-12-28T05:05:50.661222+00:00"
+  },
   "d09cfb1589e4": {
    "copias": 1,
    "huella": "91245d4ad7a7357597986f3ac62f96b386a707392771f43a68bd687cd9c8e049",
@@ -4403,6 +4415,12 @@
    "huella": "2c64cc8bb3aff90d5397b2a7192a181b84f8b0959e301536c0d6e25f22f42d19",
    "original": "https://www.redimin.cl/anglo-american-reconoce-que-sistema-de-aguas-de-los-bronces-sigue-vulnerable-pero-descarta-riesgos-de-estabilidad-en-tranque-perez-caldera",
    "revisado": "2026-12-27T17:05:34.752771+00:00"
+  },
+  "e129712ff51a": {
+   "copias": 1,
+   "huella": "7b1f5308d832e50b6987f05febcba96683f592ca0fa9896040ec8e7a96be34ee",
+   "original": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B014_-seguimiento-de-los-riesgos-agronomicos-y-de-inocuidad-evento-Los-Bronces.pdf",
+   "revisado": "2026-12-28T05:05:50.661222+00:00"
   },
   "e129bc47e96f": {
    "copias": 1,
