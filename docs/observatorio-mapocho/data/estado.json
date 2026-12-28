@@ -1,11 +1,13 @@
 {
- "ultima_verificacion": "2026-12-28T21:05:43.353916+00:00",
- "nuevos_en_esta_verificacion": 17,
- "detectados_ultima_hora": 19,
- "publicados_ultima_hora": 14,
- "total_items": 919,
+ "ultima_verificacion": "2026-12-28T22:05:21.045463+00:00",
+ "nuevos_en_esta_verificacion": 14,
+ "detectados_ultima_hora": 31,
+ "publicados_ultima_hora": 7,
+ "total_items": 933,
  "consultas": 25,
- "consultas_con_error": [],
- "cobertura": "completa",
+ "consultas_con_error": [
+  "\"Los Bronces\" Anglo American Mapocho: HTTPError"
+ ],
+ "cobertura": "parcial",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
 }
