@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T13:05:24.658139+00:00",
+ "actualizado": "2026-12-28T14:05:23.560379+00:00",
  "items": [
   {
    "id": "f6130f15a857",
@@ -376,6 +376,20 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-28T07:05:31.140676+00:00"
+  },
+  {
+   "id": "15e8bd36cb16",
+   "titulo": "¿Compensación a afectados por contaminación del río Mapocho? Gobierno y Anglo American acuerdan conformar equipo de trabajo por indemnizaciones",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVEFjdlBBY2NTckJlTkR0ODlOZ3dJdkQ5TlI0RVVtQmdDNDJycVBDZnRFZXIzRG1DNE1CNExMRkhsYkgta2xLWFhDWkJheTlTVllfY3F2MHVGVS11dHB6MmM0YmxBWEZhcDJvcE5qMnZJVEMwVVFIdDdKVVBGc0dpeDZpSlZSU2d3aUdzQnltX0NxMUFjck9nWTN4VFBnT29VTWprUUNTaFN6QWFKcGRxZnE4TXJ4bmNaYzhGQk4zT1Bqa28tSFBzTDZwaUthc0VaSFFlLS1fYmJwMGozYm53NjVWSjhzd09ZUHJjOUliVjYxdmh4eDNEYnVWeGI2U3g5UWc?oc=5",
+   "fecha": "2026-12-27T16:32:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T14:05:23.560379+00:00"
   },
   {
    "id": "3bd6b77f14e6",
@@ -1216,6 +1230,20 @@
    "visto": "2026-12-26T14:05:23.197930+00:00"
   },
   {
+   "id": "3574d81725a4",
+   "titulo": "Gobierno define plan de vigilancia sanitaria para monitorear la cuenca del río Mapocho",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOXljQTZSSkRGRTFCaHc1Rks3MkVCaGVZYnJMS0tVbjA4TlNUSXdiV1ZYc1hJV0p2MmdUcmZIZEQ0MlQwR2dCRGZHUzZIb2cxTU1LTVRwa3h3NVlsMnd3amdpZjZPOTdsSGRBWE5uRFJYSGVlWlRkTUVObmFPMlRWcWJTeVktX1pRRUhaT0RYNW1sLUtIUFRwVWU3TkNTQ0FuT05OT2UxNXNTTHpKaFRQWUR6U1ZSa2NzQW1mRk9ZbldkeTh4?oc=5",
+   "fecha": "2026-12-26T13:39:28+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-28T14:05:23.560379+00:00"
+  },
+  {
    "id": "f2330efecbad",
    "titulo": "Acuerdo por US$ 5 mil millones entre Anglo American y Codelco queda en riesgo ante posible sanción a minera Los Bronces",
    "medio": "- CIPER Chile",
@@ -2039,6 +2067,17 @@
     "politicas"
    ],
    "visto": "2026-12-26T16:30:26.743871+00:00"
+  },
+  {
+   "id": "f8bc5a7746e5",
+   "titulo": "Chile busca cooperación de la ONU por contaminación en río Mapocho",
+   "medio": "teleSUR",
+   "dominio": "telesurtv.net",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNlhwUWdGYXNScVdDMG00aGxJSDQ3dmJqMk5DOGZIVnp4U2hFbzRqOWFocFgyLWdZVm9sTUo3NUVqc0dPT25FRnFXaWxuQ2xKM3oxTGZkS19peEw2cHFtT1BHTTdvQmFCNzhVUVlGTF9VTG41NEdFWHV4UkU0Zi1TbEQwQWI3WEgtWmpEVE1fT0lfb1FCSnpkZw?oc=5",
+   "fecha": "2026-12-25T04:37:01+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-28T14:05:23.560379+00:00"
   },
   {
    "id": "a27341258ad1",
@@ -5305,6 +5344,20 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "db0606095a65",
+   "titulo": "Chile presenta querella contra Anglo American por contaminación",
+   "medio": "Pulso Diario San Luis",
+   "dominio": "pulsoslp.com.mx",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQczVwNm1obVFnM3JDMVBTTnRxd0NUNnVIRjZVMVFDSTJRTVdvTGo5TjRGY2MxQTJWWUtqZFF4bmpmY2l2TjFWUmtiV1RFc3ZDVmdUXzZUSTRVSW1nMllaQXBmanpUUVhEdXRkUHYxSVVBWFk0aWlhQ0RiNE0ybi05ZGJQSEVhNDVxRE9rdGZrZ1Y3Nm1QenZTNV9qLVc5MG9uRnVrQdIBqgFBVV95cUxQQzFGYkpBbGUxa0RaZG8xTWNlVGtqbGd3ZnNNaGY1d2ZlaTRBZlFGeUtFb1ozLVRPYnNsOWV3amdyRWp5Rmx3TXU1SGxfd2VQZW4teG5lWkllenBjVkQzRF80d29pZUFjNndDTGJ4MW5VQjdxczh3OGg1SDU3cENfMmY2TEQxNkg2RlF6djJKTjZzNWtXQ0FjSkxMMWNIcEIxWmlDcnNhNEd0dw?oc=5",
+   "fecha": "2026-12-22T23:06:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T14:05:23.560379+00:00"
+  },
+  {
    "id": "2370d9bf5bc0",
    "titulo": "Ministro Campos confirma riego con agua contaminada del Mapocho; fiscalía prepara citación a CEO mundial de Anglo American, y Congreso despacha a ley reforma al mercado de capitales",
    "medio": "- CIPER Chile",
@@ -5658,6 +5711,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "3345ab5d3870",
+   "titulo": "Contaminación en río Mapocho: Santana (PS) pide que Cozzi (RN) se inhabilite de CEI debido a que fue abogado de Anglo American",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOb1FqRWJObzZJZnVBa0pMOUhwdGMzUlJGZXd5aUFjMnZJWEhPZGU5U3hMYjFFelRQSXc2ZGRZVl9wUkZJLXRPYnVJRE0tNlNTRkFZUG8zMjdtSWRVRjZxS1UycEtUcDF3M3VTMHlmc3lrX1JMQnI1U3FDWEh6YWJYZzE2QkozV01lYzBvSDhlNnVEZGlFWV9wcnctUktmR3pmZlpiTlRxU1d0S3U4RkZRVlV0ZXVFVU11dXFoeEJPaVFBOHRKUkpOTk5iT1poczh0aWNFaEtocWhsQ25tUk9CQ3NrQnJCTms?oc=5",
+   "fecha": "2026-12-22T20:21:31+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T14:05:23.560379+00:00"
   },
   {
    "id": "e9992e94a25f",
@@ -7180,6 +7246,19 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "9ace6552c3d7",
+   "titulo": "Contaminación del río Mapocho: Ministerio del Medio Ambiente anuncia tres medidas para evaluar impacto de descargas en Los Bronces",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOV0xhaXR1YlBjVTRZZFF1X1pTbXJKeVdlZ05sS3BMYklnTG03WEo0cXg1UENHQXVUWnZVbzdyaGxrX2xLeVBnU0p1MFNfdTJ6bFZQdTJRR1loVEsybEhYa2luMGR1eUpQeVlCaW9XQ1ZacmNQbjVKNHpPWTh2bTZONnNTZXM0WWFYOFJpdHc0WEREYldUMWs3YWlVZDB0QzBwT0ljM21leGdoemIzT21IdW80cXdGX0NCNlpzem9LRUpxU3ltNGttSDBfdjNhSGRFRHBPUjB3VFFpQXZoZHJjRllR?oc=5",
+   "fecha": "2026-12-21T22:47:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T14:05:23.560379+00:00"
   },
   {
    "id": "90bb9a4a8215",
