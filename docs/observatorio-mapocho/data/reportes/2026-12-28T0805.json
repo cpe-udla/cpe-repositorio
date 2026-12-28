@@ -1,0 +1,86 @@
+{
+ "id": "2026-12-28T0805",
+ "generado": "2026-12-28T11:05:20.776043+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "extractivismo": 3,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "d30c65aeb5cf",
+   "titulo": "Segundo Tribunal Ambiental decretó de oficio medidas cautelares contra Anglo American por la crisis en río Mapocho",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRVhkbmtmVUFHd0loY3AzUjk3QmxPcXpEYU5nbnNhV0djQnljTDZHQ2tHcnRmMzRWbGQzblFhOWFFbmhuM2hRR3J6bFRuWE5pbWN4RXJSTDZDZ3FaMi1jVmRscDJaRFpVNktlNmtSRnRBNG80WVplNHRwaUNvQ3RkZmkwSVVRd3JHemFYY0lBbnNxNC1IajZ2ZWJWeVgyOWV5VTFfV0g5VjF3Q01CRGpVZTJMcTF4ZXg4Q3BpaklNWnBjd2NnOXFOWm14OVNyYTh3dTl3aHRVZUt1aHd6aktDVGRIWQ?oc=5",
+   "fecha": "2026-12-24T18:58:33+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T11:05:20.776043+00:00"
+  },
+  {
+   "id": "5897a4f12eea",
+   "titulo": "Las millonarias pérdidas que podría sufrir Los Bronces ante paralización por desastre en el Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUnhteTBkem5JSHY0RC1kMkNRUU91bmtuLUwwMmVjb0FhUWNQLXBsTm85bGx0QkhTV210UDFZMmFKc0RBUnQwOVpOOHFLaFBLNHZqLV9PMXhLMWFSVmIxUERzbnRrbnBEbE84bHBTMUwyUUYxdFVRVk5CUWJYMFhFYjlUUU5EWUZCUFZQWWdTWmp1bGVUODFEMVlyWEpSQjc0NFYxX2VRVUxRVDlfYlUtRGYtRzByQ2RScmZSTjl2UDZYRWxVWTdqNU1Scy1qM01JQ1haU29vU1h0WlhLRW5tNTJvaWdROVdNb3FkdnE2WHBJNEpQNXVFcjBxYTQzT0RDRlVtRkRLRzZMc1R3ZkE?oc=5",
+   "fecha": "2026-12-24T17:07:20+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T11:05:20.776043+00:00"
+  },
+  {
+   "id": "a2d01fc419c5",
+   "titulo": "Chile: CEO mundial de Anglo American declara en calidad de imputado por contaminación del río Mapocho",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWWJQWktzWlA0WF92emlHN284YWszcm1rWWRqUHFOQ29yazBZcy00UUg5VEphZndYd2NrdUtDTlFvV0h3TnFPUmIzcFVRMXNPbkE3RHYwck51YTAyck4zMlZYQjFYcVJtQlRRekVudnlJdDBiQUg3UGFSSDFOX0VhLUVkc3FPdGkwVnVnQ0dBcGlSaGdPNHlCUmtwNE83OFlTWThfNGE3cWpVdmVyb1V0dHotbEZ6TnpiRG9UMDdGblF1el9ldkdZc3N0Z2F2MVdrMjU5bmE2TTAyaEZ5T1I4S19BM0h0QlBwaTlObE1oYV_SAYsCQVVfeXFMTVYzTktPRnNyZXprQm9qNnVkTFNBcm11VXA1NzNfd09uVUc2ZEpvd01rNFMtWGNIVzZRdHBKNlJCZ0JjN2VRX2Zmb1pLRVp6VFRhb2hHb05lQ1FWTnRXakVKeWNWWHRfLUdkd0t6MW43dnlTTmIzc21odHlHaVdzZW9CWkwzNlJSNE4tR0tQWXlzQTRrMmpQTWU2Q1QyMDB3cEdFNE5vY1VmR280ek9OLU5zTHJkS3o3T3hTOVUxWFg4N01raFl3Q3lXa1FQYzNRUjEtTnNSWjVlb1p3TXdURGdpUEt3emZvbXM4M1Z6d0NpVTBsdDNlUGxMRXl4cWdySTlVZ0R5akYxRDlF?oc=5",
+   "fecha": "2026-12-23T14:13:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T11:05:20.776043+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

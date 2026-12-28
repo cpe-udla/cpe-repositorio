@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T10:05:22.196099+00:00",
+ "actualizado": "2026-12-28T11:05:20.776043+00:00",
  "items": [
   {
    "id": "a9272f37639f",
@@ -2284,6 +2284,20 @@
    "visto": "2026-12-25T02:05:22.935931+00:00"
   },
   {
+   "id": "d30c65aeb5cf",
+   "titulo": "Segundo Tribunal Ambiental decretó de oficio medidas cautelares contra Anglo American por la crisis en río Mapocho",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRVhkbmtmVUFHd0loY3AzUjk3QmxPcXpEYU5nbnNhV0djQnljTDZHQ2tHcnRmMzRWbGQzblFhOWFFbmhuM2hRR3J6bFRuWE5pbWN4RXJSTDZDZ3FaMi1jVmRscDJaRFpVNktlNmtSRnRBNG80WVplNHRwaUNvQ3RkZmkwSVVRd3JHemFYY0lBbnNxNC1IajZ2ZWJWeVgyOWV5VTFfV0g5VjF3Q01CRGpVZTJMcTF4ZXg4Q3BpaklNWnBjd2NnOXFOWm14OVNyYTh3dTl3aHRVZUt1aHd6aktDVGRIWQ?oc=5",
+   "fecha": "2026-12-24T18:58:33+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-28T11:05:20.776043+00:00"
+  },
+  {
    "id": "a212d4673e89",
    "titulo": "Gobierno se reúne con Naciones Unidas para coordinar asistencia técnica ante contaminación del Mapocho",
    "medio": "Teletrece",
@@ -2485,6 +2499,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-27T05:05:39.570244+00:00"
+  },
+  {
+   "id": "5897a4f12eea",
+   "titulo": "Las millonarias pérdidas que podría sufrir Los Bronces ante paralización por desastre en el Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOUnhteTBkem5JSHY0RC1kMkNRUU91bmtuLUwwMmVjb0FhUWNQLXBsTm85bGx0QkhTV210UDFZMmFKc0RBUnQwOVpOOHFLaFBLNHZqLV9PMXhLMWFSVmIxUERzbnRrbnBEbE84bHBTMUwyUUYxdFVRVk5CUWJYMFhFYjlUUU5EWUZCUFZQWWdTWmp1bGVUODFEMVlyWEpSQjc0NFYxX2VRVUxRVDlfYlUtRGYtRzByQ2RScmZSTjl2UDZYRWxVWTdqNU1Scy1qM01JQ1haU29vU1h0WlhLRW5tNTJvaWdROVdNb3FkdnE2WHBJNEpQNXVFcjBxYTQzT0RDRlVtRkRLRzZMc1R3ZkE?oc=5",
+   "fecha": "2026-12-24T17:07:20+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T11:05:20.776043+00:00"
   },
   {
    "id": "da221b1ae166",
@@ -4488,6 +4515,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-26T08:05:23.516766+00:00"
+  },
+  {
+   "id": "a2d01fc419c5",
+   "titulo": "Chile: CEO mundial de Anglo American declara en calidad de imputado por contaminación del río Mapocho",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWWJQWktzWlA0WF92emlHN284YWszcm1rWWRqUHFOQ29yazBZcy00UUg5VEphZndYd2NrdUtDTlFvV0h3TnFPUmIzcFVRMXNPbkE3RHYwck51YTAyck4zMlZYQjFYcVJtQlRRekVudnlJdDBiQUg3UGFSSDFOX0VhLUVkc3FPdGkwVnVnQ0dBcGlSaGdPNHlCUmtwNE83OFlTWThfNGE3cWpVdmVyb1V0dHotbEZ6TnpiRG9UMDdGblF1el9ldkdZc3N0Z2F2MVdrMjU5bmE2TTAyaEZ5T1I4S19BM0h0QlBwaTlObE1oYV_SAYsCQVVfeXFMTVYzTktPRnNyZXprQm9qNnVkTFNBcm11VXA1NzNfd09uVUc2ZEpvd01rNFMtWGNIVzZRdHBKNlJCZ0JjN2VRX2Zmb1pLRVp6VFRhb2hHb05lQ1FWTnRXakVKeWNWWHRfLUdkd0t6MW43dnlTTmIzc21odHlHaVdzZW9CWkwzNlJSNE4tR0tQWXlzQTRrMmpQTWU2Q1QyMDB3cEdFNE5vY1VmR280ek9OLU5zTHJkS3o3T3hTOVUxWFg4N01raFl3Q3lXa1FQYzNRUjEtTnNSWjVlb1p3TXdURGdpUEt3emZvbXM4M1Z6d0NpVTBsdDNlUGxMRXl4cWdySTlVZ0R5akYxRDlF?oc=5",
+   "fecha": "2026-12-23T14:13:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-28T11:05:20.776043+00:00"
   },
   {
    "id": "d569b863f85e",
