@@ -1,6 +1,50 @@
 {
  "historias": [
   {
+   "id": "2026-12-28T0305",
+   "generado": "2026-12-28T06:05:22.833218+00:00",
+   "novedades": 1,
+   "slides": [
+    "historias/2026-12-28T0305/slide-1.jpg",
+    "historias/2026-12-28T0305/slide-2.jpg",
+    "historias/2026-12-28T0305/slide-3.jpg",
+    "historias/2026-12-28T0305/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Los Bronces: parte el bombeo del tranque Pérez Caldera y el plazo de 70 días depende de una condición",
+     "medio": "Portal Innova",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xNG9faFEwSUJYOUk2LVV0UVNpTFlnWnlZaXpBdWowbHJGQUtJeVc0RjFqdmlkY0s0QWZ5R2xXeWJQUDNpR1BKVDY4cDBXcGkxT3JkdENsamdkZ3Zwc0RYX1BCd1EtRzdnMm9KU3JtbWxnN0E?oc=5"
+    },
+    {
+     "titulo": "Crisis del Mapocho: inician bombeo en tranque Pérez Caldera",
+     "medio": "El Reporte Diario",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHpTOWRQMXh3MVRhV0RDQUxzbW9La29LMGFCdDZnN25rSWdqX05sSEhFTEdualB1RHVjX0p6OGNXU3JyWW1HWmhzeVZsRXJhcElaUl9FZE90eHdJVC1aNjVhQ3R4UnpqbUdoallUQmpmaFZiNG5Za2tlcS16cm1mMnh3QXZfNzdyY1JGaHJZUFFEWkpVUjVEVWhQNm51LU1iajVZem14RjRUY2Z4LUhVd05wdTA?oc=5"
+    },
+    {
+     "titulo": "Los Bronces: comienza bombeo en Pérez Caldera y extracción podría tardar 70 días",
+     "medio": "El Mostrador",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQXg2QTBjVFVjYmtUbmsxMDB3QTMza3pKRWFiTFE0dWVxRTN0NGhJQVU0a3AycFpfOFladzRaVkhDV2hsRzVwSm5qekFKeVFBNTRhdG9td1BYS0VpMDZwNnZ4TWVRa0pjN3ZMRjZYT2h0ekR0bnBJTTgxVE5UWXZXaEw2WmxDRzlzc1V2TTF1NFhZQ1daX3N5WkRLNkZVWjJwZVBlN21YMy1RbUhmWjBJOUxKRWxyOFpZMzJmZFc2elJDbDJlS1VleGlHUHg?oc=5"
+    },
+    {
+     "titulo": "Contaminación del Mapocho, información pública y deber de diligencia a la luz de las lecciones del 27F",
+     "medio": "Diario Constitucional",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUU40OHpJQlMwZF8zMFNHSGZsQ1hYcmVOS1NSWDE1TjFVeHNNQVlKQ0dUWmlKV2U1dVZjVE5lNUh3dkZxY0luelhXZlFRcmxhSDRKeDdJM2JLN0tYdFAyNV92Wk1IbzYtSng4emw4VUhtWUlpcUY3V1VXbVhzbGxncVdHMXpjalR3UXBBb0hSUkNpblp6eS1PLU50RjdQRjZ6MEFNVElvZkxrajBoY3VYOV9tMkpqcTQtNHF6SGNqanhyOEdmYkZRTzBuT2Zzb1pJUmh3UWYwV3cxdWYxcElKQ0NVV3lsX0U?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Extractivism",
+    "revista": "Climate and Development (2026)",
+    "url": "../publicaciones.html#pub-7-extractivism",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-28T0005",
    "generado": "2026-12-28T03:05:48.397870+00:00",
    "novedades": 4,

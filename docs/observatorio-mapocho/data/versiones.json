@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-28T05:05:50.661222+00:00",
+ "actualizado": "2026-12-28T06:05:35.940383+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -493,11 +493,9 @@
   },
   "180d4674d717": {
    "copias": 1,
-   "error": "ValueError",
-   "fallos": 2,
    "huella": "0c7164f0ae719bf7adc622c4b39f09f569b6161133e583e8d53beca4da76bb18",
    "original": "https://g5noticias.cl/2026/12/24/puede-afectar-tu-salud-seis-dudas-que-deja-el-manganeso-en-el-rio-mapocho/",
-   "revisado": "2026-12-27T05:05:53.132465+00:00"
+   "revisado": "2026-12-28T06:05:35.940383+00:00"
   },
   "1845878acd1f": {
    "copias": 1,
@@ -1081,7 +1079,7 @@
    "copias": 1,
    "huella": "d5777f0428231392e2d5fea45bdb51ca358595b02a721954106c4e14bf661960",
    "original": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-obligo-a-cerrar-preventivamente-un-sector-del/2026-12-24/184457.html",
-   "revisado": "2026-12-27T05:05:53.132465+00:00"
+   "revisado": "2026-12-28T06:05:35.940383+00:00"
   },
   "37f2ab8a6f2a": {
    "error": "URLError",
@@ -1153,9 +1151,11 @@
   },
   "3a4197c36057": {
    "copias": 1,
+   "error": "URLError",
+   "fallos": 1,
    "huella": "fe4d89d9b7991b7126f694f880816195d21808c5fa8b994785caf80518814005",
    "original": "https://estapasando.cl/nacional/anglo-american-calculo-al-ojo-sus-derrames-en-el-rio-mapocho/",
-   "revisado": "2026-12-27T05:05:53.132465+00:00"
+   "revisado": "2026-12-28T06:05:35.940383+00:00"
   },
   "3a53260243ce": {
    "copias": 1,
@@ -1878,9 +1878,11 @@
   },
   "5ec23f02d527": {
    "copias": 1,
+   "error": "URLError",
+   "fallos": 1,
    "huella": "9a2f88be4ba71719fd04e9e2c75d71d583d6453dfa5f12314e3b5c3d45f3515a",
    "original": "https://estapasando.cl/politica/subsecretaria-de-salud-descarta-contaminacion-del-agua-potable-tras-derrame-en-el-mapocho/",
-   "revisado": "2026-12-27T05:05:53.132465+00:00"
+   "revisado": "2026-12-28T06:05:35.940383+00:00"
   },
   "5f144af3bc11": {
    "copias": 1,
@@ -3211,9 +3213,9 @@
   },
   "a27341258ad1": {
    "error": "ValueError",
-   "fallos": 3,
+   "fallos": 4,
    "original": "https://www.soychile.cl/valparaiso/sociedad/2026/12/25/977423/los-bronces-rio-mapocho-maipo.html",
-   "revisado": "2026-12-27T05:05:53.132465+00:00"
+   "revisado": "2026-12-28T06:05:35.940383+00:00"
   },
   "a36052b0f620": {
    "copias": 1,
@@ -3421,7 +3423,7 @@
    "copias": 1,
    "huella": "4f1ff5e2289cbb4ab4df3e1925316af214fbfb16d549cfe80c6e1524a7418c7c",
    "original": "https://www.canal9.cl/episodios/2026/12/24/sma-mantiene-paralizacion-en-los-bronces-y-advierte-a-anglo-american-delito-por-incumplir-medidas",
-   "revisado": "2026-12-27T05:05:53.132465+00:00"
+   "revisado": "2026-12-28T06:05:35.940383+00:00"
   },
   "adaf2fa6fdbc": {
    "copias": 1,
@@ -3523,7 +3525,7 @@
    "copias": 1,
    "huella": "f387f3252df3c84bb4bab18d347d89d042dca9e6fe7fb3648126f0ff73fd8597",
    "original": "https://chile.un.org/es/328114-chile-emergencia-ambiental-en-el-r%C3%ADo-mapocho-sitrep-n%C2%B02",
-   "revisado": "2026-12-27T05:05:53.132465+00:00"
+   "revisado": "2026-12-28T06:05:35.940383+00:00"
   },
   "b2eebb7ff707": {
    "copias": 1,
@@ -4059,7 +4061,7 @@
    "copias": 1,
    "huella": "d331cefb3f1bb267bbac2c529e541ece54009351bfc138cb77d2fbf998788815",
    "original": "https://www.24horas.cl/actualidad/nacional/colegio-medico-recomienda-consumir-verduras-congeladas-contaminacion-mapocho",
-   "revisado": "2026-12-27T05:05:53.132465+00:00"
+   "revisado": "2026-12-28T06:05:35.940383+00:00"
   },
   "cdfd1dc26b00": {
    "copias": 1,
@@ -4179,9 +4181,9 @@
   },
   "d3a3943539f9": {
    "error": "URLError",
-   "fallos": 3,
+   "fallos": 4,
    "original": "https://adprensa.cl/los-bronces-informa-que-detuvo-las-descargas-al-estero-san-francisco/",
-   "revisado": "2026-12-27T05:05:53.132465+00:00"
+   "revisado": "2026-12-28T06:05:35.940383+00:00"
   },
   "d4b01d439682": {
    "copias": 1,
@@ -4312,7 +4314,7 @@
    "copias": 1,
    "huella": "c2e6bbdce6faac7e08705d8c2a430965883fea1491c19bd2e3c1cd2aea036331",
    "original": "https://www.canal9.cl/episodios/2026/12/24/riesgo-persiste-en-tranque-perez-caldera-los-detalles-de-la-clausura-de-operacion-en-los-bronces",
-   "revisado": "2026-12-27T05:05:53.132465+00:00"
+   "revisado": "2026-12-28T06:05:35.940383+00:00"
   },
   "da81fd823d9d": {
    "copias": 1,
