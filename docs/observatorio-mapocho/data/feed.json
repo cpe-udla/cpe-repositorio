@@ -1,6 +1,82 @@
 {
- "actualizado": "2026-12-29T18:05:41.674838+00:00",
+ "actualizado": "2026-12-29T18:57:41.611701+00:00",
  "items": [
+  {
+   "id": "0be768755773",
+   "titulo": "Manganeso en el Mapocho: Aguas Andinas explica qué falta para reabrir las seis plantas detenidas",
+   "medio": "Chilevisión",
+   "dominio": "chilevision.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdllsVDMwTDRKTmNJSW9sZXBLZDNtYW10dUgxWUhvZ3p0LUVjS3B4SS14NGJhNlBFbDdpQkJVVlZMR0VkaFZSZ3dmSXI1NmlPU0JqQkVKQVRsWmpWa0c3MDNUSVFSQjI5TVpNRWQtVlR1LU50VnRlLUc2WHRXX2tVNXlCekhkTWZmQWNyTkhSSkk0Q1EtQU9OV3N6QUdjTkstUnJRakR6UU9xSjVGd09tQkdpcmFJYTZObmY3NlZPVU5CcGs1cEl6ck1EMmtpQ1pURFlPY2l3?oc=5",
+   "fecha": "2026-12-29T18:50:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T18:57:41.611701+00:00"
+  },
+  {
+   "id": "4224c49d620d",
+   "titulo": "Aguas Andinas condiciona reapertura de seis plantas a estabilidad sostenida del manganeso en el Mapocho",
+   "medio": "El Periodista",
+   "dominio": "elperiodista.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd3lFYkNCQ1MtS09KTXgyTHJRaEZxMzhZUHc0RmdMRjBQdzZsX1djRzJhQ0xnWUxTMl9Bc3ZjdVBuU3VaWVU5MDRxWWlkT0pqR3RIZXcxUlE2V2xQRG42bWNmLVF1QldEdzBmSVY3RWZmcWYtRW5IWXozWW1UYWNRYm5HSnlDT1pMVE0wZHBVTXFyQTBDUldMSGRzeUFQcHh1dWNoUGYxV0RWeHZkUXpRQTE3SmpNQlluTmJKZTVxcFVnYWI2Znh5OTU2emJDRVo0R2dPSXlUNA?oc=5",
+   "fecha": "2026-12-29T18:42:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T18:57:41.611701+00:00"
+  },
+  {
+   "id": "eb2e5ac8315c",
+   "titulo": "Chomali advierte límites para rastrear lechugas regadas con agua del río Mapocho",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUEYxUzJIY2V2WS1RYURYSjFtQjl1OU9iSnllRWJsSE5NMEJxb1RZZVBhWTNYbkE0ZjdxZ1RrVmY0SzhrSk4tTWJpOHJmN2Izak90UGp1WnBpbkdUNU9qQ0o1QUlDc3owSzI0b2pOM2xySjgwVWF4MDYwQVBuczdhczhxWDVXMmJnTUsyR0ZCX3VBNm4tZGVPVkFDS1RmSVB3ZWo5emVR?oc=5",
+   "fecha": "2026-12-29T18:14:57+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T18:57:41.611701+00:00"
+  },
+  {
+   "id": "f0c24c74360a",
+   "titulo": "Medio Ambiente prevé para marzo de 2027 el primer informe de impactos de los derrames de Los Bronces",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb2RoRzdZY0dpYV92WUtYdnJnQml2SUVJUWd4T0N6YmF4aFhWN3ZmbXdEQVhrN28zMkZjX1ZDTXNNR3hoWDF4ZzRzS3F6RlRkWTBrazNaRjVZaXh1VHBlalMzcXNrMjBFbTZ0ckUySG03cmlyTXVQemhmc0thRFBDeVh3UkZPUEhPMGtRU2Q2d2VCM0xaS1RWNkY3d1lCZUJiOGVCbzdzYi1xRzEtVkx2UXAtZl9ibTJHekRVdlBWM0Y?oc=5",
+   "fecha": "2026-12-29T18:06:07+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T18:57:41.611701+00:00"
+  },
+  {
+   "id": "0de3cf93773d",
+   "titulo": "Aguas Andinas mantiene seis plantas detenidas pese a una lectura bajo el umbral de manganeso en el Mapocho",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONWtNRE5ZdC1MNXY3SUpxWTMweS1XQjJCMUxaX0tlMkM5cFZpWWwtR28tYy1ZOU1FdXE4UGZkQnVidzNlcFIxS3JpOGo5VF9lRkJNWFJYZ0pfSEVNUXRmV3RGTUZ0NWNJdF9zWUdNVndxamVfX3NVVFJnZ3RobEVfclJEdURXSXU5cDJ3NkR4OTFXam1FMEY5YWcxcHRCQ2Y2T1F6blhtaFRpYUtrOUxRblcyVGNLc3gzeFZ6blllZEV0UU1qVkxzZQ?oc=5",
+   "fecha": "2026-12-29T18:05:45+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T18:57:41.611701+00:00"
+  },
+  {
+   "id": "e266b3693b39",
+   "titulo": "Nuevo sitio del Minsal permitirá revisar datos del río Mapocho en medio de emergencia ambiental",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNdm0tVnphWGhWeldselBCdlpFMWZVSHFRaWE3NjJUN1dDV2gtQTJCRF9MX0hPeUFYT09yTlFZWHIyRk1WRHdydkZtTzdORjRKX1BqaWwxU09sMnAxSWViTDRiLWNIVjNEdWpxRkdjQVotOHotWUdMc2laaHpkUDJUeDFlRW9PbTc1VU0zUnZ5Mi1oQkhaOER2eUNLUThLZ3YxMC1IQkpobGhyb0c1QlV3MWluSnZMQllJemJJcmJZdlIyaVBNWExORHhzOThoX25pLWVnQ0ljcEZhdWRwYXhfeHl4aXJoa2dnTHFvWGllSnhyMU5wM3pqYWJTTlVPcG42VkNBdHpMVW1ZZw?oc=5",
+   "fecha": "2026-12-29T17:53:59+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T18:57:41.611701+00:00"
+  },
   {
    "id": "fcea93c971ef",
    "titulo": "Gobernador Orrego convoca a más 100 expertos para elaborar Plan de Recuperación Ambiental del Río Mapocho",
@@ -467,6 +543,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-29T13:05:19.604330+00:00"
+  },
+  {
+   "id": "e94cee7febe7",
+   "titulo": "Mañalich sobre Los Bronces: pide estado de excepción y advierte “una bomba atómica sobre Santiago”",
+   "medio": "Central Noticia",
+   "dominio": "centralnoticia.cl",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQkFpa1BPQjlPdE9ncXJJZHg0ME9CcFdmZUhGdUEtblg2Um40YV9nc0hSSlB1bnRjaXdSa1RYYmN6SEdyWmFTSEpodGdzM2hWMkpWYkpvQUlZQXUtdlBid2VZQmJlSWxtZUhlSzQ5Q196c3JnWWpyd1JKY2RoYmVLTGtIVUZOZWVhdWxNSw?oc=5",
+   "fecha": "2026-12-29T12:35:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T18:57:41.611701+00:00"
   },
   {
    "id": "706a7b95f1f7",
@@ -1381,6 +1470,20 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "191dfd396a2c",
+   "titulo": "Anglo American reconoce ante la Superintendencia del Medio Ambiente vertido de 184 mil litros de soluciones ácidas al Mapocho durante Navidad",
+   "medio": "Diario El Ranco",
+   "dominio": "diarioelranco.cl",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPN25nNG1peGxkNEZpc3k1cEx4M3Zxa0pvaFJWbE5Wc3F5MVNzX0R6dGItcHVUSk1LYTA2d0VGVGNZODBsWXE4b2pZWjBWaVZVYkZqTWFjd0taanAzSkdWRko2Q280SkwxX0EtRGZNdkRwSUJnUnVGQ08yNTB4Um52OFl1RlhKazB3aW5ucVV3QlBVSHV4WG5HMDdkT2N1ZFhnR0dHdWFoNngtOG8wYmFmSjFZczVkdnBBWkxGb3JSMFdxb1ZjZzIzSzgwNTBWR0NYZ1dCanE0YUVhMl9FLTVaZDNEOFIxb2lpUTFxcjhzN1RQaDhyQVRHWHFQYnhkczhJTFhuWWNGMVlSZw?oc=5",
+   "fecha": "2026-12-28T20:29:38+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T18:57:41.611701+00:00"
   },
   {
    "id": "e5985b729018",
@@ -6488,6 +6591,19 @@
    "visto": "2026-12-28T13:05:24.658139+00:00"
   },
   {
+   "id": "2d39f1bee3b8",
+   "titulo": "Mapocho verde: la grave crisis ambiental y política en Chile por el derrame de metales tóxicos en el principal río de Santiago",
+   "medio": "Yahoo",
+   "dominio": "es-us.noticias.yahoo.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZVdMd2Y0Y3lrbGlCd1YxTHpGUEM5ZFo5eWJNOU1Rd0Zwd2pieHdjVFRSdjVQZm11VnYycTM1Z0haSjdjQVZVSGxtczFBbEtBaFdoRlV2S29tSkswSlB1ZDlyUFJEdUN4LV9LUUwtX0lRcTBOZG5NcEMxYWpwWTZ1WHhndDJOWFdqd28xemhTeUF2VXRRSDNnMTV3?oc=5",
+   "fecha": "2026-12-23T22:05:13+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T18:57:41.611701+00:00"
+  },
+  {
    "id": "05c55770a62d",
    "titulo": "Investigadores toman muestras en la desembocadura del río Maipo tras contaminación de aguas del Mapocho",
    "medio": "Diario Financiero",
@@ -6655,6 +6771,19 @@
     "politicas"
    ],
    "visto": "2026-12-24T21:00:30.610744+00:00"
+  },
+  {
+   "id": "c5bce188624e",
+   "titulo": "Crisis del Mapocho llega a Londres: manifestantes se reúnen a las afueras de las oficinas Anglo American London",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNT3R5Z1lueW1hTExjX0pfZDRBWFJJd2dYajN1aURsbUZibGVHS3VtRURMT3dUNU9JODU4ZUZXYl8xa2dudDhrenZkVjVQblJlWHh6cmZCa19JemgzcGg4bHFVTGlIZ2NvSFZtemo5VEJ6Zy15WUZWYVBXb3dsYnVBZDNEakNseFFJQmpyZHByWDl1cFhtUHNPYnNOSGxIN3Jab2U4SWNha3Z2TENyT0t3SFVGbzF6RjZzV1Q0V3lha2stWjhQbmFHMHlPeWVTSDhQbDBFcy1Eb0ZXUjZWOXBhYnkwOG01Mk3SAYgCQVVfeXFMTVBCYTJpa2xTeERUWlByOUJKTWJMcmRRZ1lDNjRQX19sY05jVGxSbXAta2txZG01M1lBdk44bDhyZlowUm1JUkFwb2pnamR4bHdiMU5aVVM2OE1rOUhXTGM3MlpiUndOYW9NbjU3VFBiM3NvNVc1akwtakRkOU1RQW5qcm1kblRFVDF2Y3Q2S3J2a0NFbXpSck5ja0V1ZGd6cE10MlVmUENFTmFqZFd3UDc0WWNnQUVudHhZbGFXN1NRS2xHZlhpY3o2V0RBRFRnUnFDWF9ZVGo1REJnVmFQeUxzaklUOGdqdVl3QVYySzhVeXd0amZjbkJJVHdaZTItal9lU0k1bUVK?oc=5",
+   "fecha": "2026-12-23T20:27:31+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T18:57:41.611701+00:00"
   },
   {
    "id": "52dabc8cb3ec",
@@ -7178,6 +7307,19 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T21:00:30.610744+00:00"
+  },
+  {
+   "id": "01958a622dfe",
+   "titulo": "Cámara Baja aprobó dos nuevas comisiones investigadoras por contaminación del Mapocho",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc05fVDBLeXU0Mmd4Snc0R2F5amZvaFZxdmxMR0RNWm1oakFVYjF1VEs5R1h1dlV2aVFZeE1MMmJlc29mU041M3pUellubUpPV1J0WW1OWjZxUVB4QVB4eFJyYk5RbWVDcUh3VndyZFBUZWNUMnJsV3hzMlVPZFVNdzloMXFFTmdlWkxMbHkzbl93d0RhZUV4VFJlS3I2eEQyNUZBMmFlNFNsZ2hhVDdYNy1XdjY5b3F5T29DdjR5d045a0RGY2o1SWtQbGdqZUQwVlNkMzU1SUV3eFJi0gGMAUFVX3lxTE1NSkF6UXowam5QQ1dGQy1pWWNUcG1jSlNIZklybWJOQ2laMW9hWXhsV1loWHpmMDF2QlQ1MmFRcVdvbW92TlR3Z3JnUWE0T0Y5ZWowbjFwajh5bUFxZnlDcnBrZHdMOGlEaWhwTVFCZlQ2d3BqMlBPOE9uMDgwM3ljb3ZnT2xXQTgwU0VU?oc=5",
+   "fecha": "2026-12-23T14:30:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T18:57:41.611701+00:00"
   },
   {
    "id": "62561998ce12",
