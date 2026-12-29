@@ -1,6 +1,97 @@
 {
- "actualizado": "2026-12-29T16:05:24.451630+00:00",
+ "actualizado": "2026-12-29T17:05:31.751355+00:00",
  "items": [
+  {
+   "id": "a41b2423b886",
+   "titulo": "El rol de las universidades ante la crisis ambiental del río Mapocho",
+   "medio": "Pontificia Universidad Católica de Chile",
+   "dominio": "visionuniversitaria.uc.cl",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQXE5SGxDS1RMRzNoR0JxMXdfb2NvYVFUVVgxZ0g4Q1hoOEhOalgzSjQtbWtCQmk2YXZHUGlwbXV0Sy1fbUg2X0pLX25sWFpvZkFMUWpadlpwUUFDSXNLekZBRW9Td0oxVzhsZ3dRMER4cVpiWXB5dUtvTzYzN2pQVVcwcTllWExuTEdGMEpWT0E1ZVAz?oc=5",
+   "fecha": "2026-12-29T17:00:34+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
+  },
+  {
+   "id": "d342501ebcfd",
+   "titulo": "Emergencia en el Mapocho: ¿Cómo aseguramos la inocuidad del agua y los alimentos?",
+   "medio": "portalredsalud.cl",
+   "dominio": "portalredsalud.cl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQckdsdk8wcTRrN0JodVRSdVRidE9ueGlaRHQyemlKWmotOUQzOGNDUk5rZlNxQm1JRUtDUnhaTy1CYWNQUm11NUpMZlZuWEhhVTdCYTJOSnc5WVpyYy1aSFZmQ3p2QXdaMHQydWFyTFlOWlhyYm4wVTJUYjRZdzNxaE50bDFFTnFrWDdaR1Y1V3M4WTJBemM0UmNZeWJlWmg2NHpleTVTSEh1VF9XMThUc2hjb2VtcDA?oc=5",
+   "fecha": "2026-12-29T16:56:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
+  },
+  {
+   "id": "864763204eb1",
+   "titulo": "Balance: A septiembre de este año Anglo American ganó la friolera de US$523 millones",
+   "medio": "estapasando.cl",
+   "dominio": "estapasando.cl",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdVJrdmNtX1VXbnhZZWNkWUxVeDc3aFB0dm9sUU9jb2dSOU1IT0l4bkszUE91Q1U3Z1dCVkQ5QlRua09vSHJyaGdKNnhoRGh4YUUxbjh1WGpMOW5odmF6MDNSVkZXX05NWWZVcVBkNjREWEFKM216d01LVG00Mm1iWldlbk5UaGtjeVJVZ0phZm1zVU96N0pTenRnenFSYlNsZW1uUi1QZVgyRDM5RjBxS0ZjclZHdw?oc=5",
+   "fecha": "2026-12-29T16:50:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
+  },
+  {
+   "id": "8df862b1e586",
+   "titulo": "Las otras consecuencias del Mapocho: Congreso Futuro corta vínculos con Anglo American tras emergencia en Los Bronces",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbHdMMnhmZjlid0FlSF94cVB6SmZqR3p6UzQ4X0xmaEVjQ1BlbTR6WUtCRW9NUXFvZVYzWXlNc0pjMXR6OHFTdlFpa2tfc3FVSE1jX0dUY1RHRm1RTlpaT1djbVBScThkVnhvQVZjTUlCYzlvcmtSQmw2SUUwbFJDOG9UbU1VczJEU2ZTcGdKYmE1aTBBV1dnMkJhUWF6dmZzTFJRcHk0d0MwZ1JjT3E0TndtWXRXSHBsREREbU5yOVRxRWlSNTlaS05Tb3FwdlRYM0ZOcGJtS0wyWUZZSHBrSGh1eVB3T3l3RnBWQTJVY0V1QQ?oc=5",
+   "fecha": "2026-12-29T16:30:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
+  },
+  {
+   "id": "a44c91ddb09d",
+   "titulo": "Falla en sistema para desviar deshielos en Los Bronces provoca nueva alza de manganeso en el río Mapocho",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYjBoYWhDSnBUejZCMzJOdkU1RXk5N250ZlhMZGptU28wUFhpM1FXR09BYUtkSnpadFBIc2k5WnVTRHJtVU91OWhzQUN5cHNqYWZuZ0JydUZGSEViMTc3R2dhYmdjZ1RXNUpTcE5BM0lBcUMtdEhJSXpNVDVjRzVkVnVwQm9yWlA0NVF2aUJ6MTFUUE4yUEk2bGxKOXdXR2czNG5DWDFoekVFRGl5N2Z0V05OMEZsUVJUaG9sdzlUU0N3Zjd4cmE1RWY3Y2Z5algyamxrUDJ1SdIB6wFBVV95cUxOSl9ZTWRtaHlDWEwyU1lScFBYc2pEakoxcE5HLTNxRXZtejNiZTJzbFhhMVFRT0Uyd2pZWHFhM2hGVWNxY1JRR2lDSWlWdHZVWG1jWHNLUmZESGsycm16bFBMbmtYN1hGXzRKbkpEZWx6bFM1cUNmWEw3NnhDZngza0tLMEZaVXZlSDRlejVRRVg0bkhFZDN0THVGYUNLLUpJUm9UcjU1SFVVbk1uLXlaMzhtUmhfdTNzSmZTT0FNRE94ZmZUcm1RS09YTUZwYXFZU245dVlXWnd1Z0lXTnV2VFJkdDBVYnRnTkNj?oc=5",
+   "fecha": "2026-12-29T16:19:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
+  },
+  {
+   "id": "caadecfb3e97",
+   "titulo": "Chile descarta más derrames en el río Mapocho y asegura que se trata de “filtraciones” de residuos en Los Bronces",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPSm55bmpwcjFGYjZUeWwteVJfYjF1REVBZkxBZFo5bkxibC1WTTQ4OUJmeDBHNnlGZWVqVkJoc2hKdzFCc190WndiNkQxYjNveWQtZWloUDdPQWRfZGpRbG0zaDZucEZPb0U0TlRXeVZHX1NJUkI5RzZvODVzeUdZTVN2aEJVbDVUV2IyYW52UnNIMkthM3JZMGFPNS1zOEt4X1NUR2ViZldXN1JKaV93NVVCZjR4b0pUTG10NEFoU0JQbXZ4Qk82b3NUeFdJcHp0YXAtRTlHSzRycVAzT2I0cUZVWUdhRFpMMFlGVm5oREpHbkhrckNtZGpIYndYNnfSAZoCQVVfeXFMT01pdW1BdzJ6eVZBc3NXd3I1eFR2cThXdGNUZ0wxSnFSTlJmbmN0bjlib284RzhYYklSaWFLVFMzei1fMDBZSWowdTkxLXhXTkFxdkEyUHNfYjR5NXVEZTBVYVNYcTBpUDJIRXh1QjFlZWF0TGR6WnRZd2Q2SFQ0bmJxbFdFdHl1X1pWZWtjUzFHU0E4Q0I4Q213cmQ5WjJndjR6R3EtaUpiQkNmcFZIbVlaS1c4Yjd1ZWZabWltLTFqZkZDZHJTVjNBMnFxNTFWSjBtTkw4cGw2b3VxZXE0Uk1zb0paWWdESEF6cVBJWWw0Uk5OdG9ZaU9wVlk5aHZSUkpHTTBFaEZQWjZMWWxLZDlGVE5TanMxRUpn?oc=5",
+   "fecha": "2026-12-29T16:16:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
+  },
+  {
+   "id": "01a77530ff66",
+   "titulo": "Contaminación río Mapocho: Anglo American solicita más plazo para cumplir medidas y revela que todavía no puede desviar los deshielos",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPOVhFLWpHZXhxdGtmSUo3cE1tekUzUGQwTzV4Z2tKdkdtQzZpZUFxRExBMTNiUGxjR0txU1d6UE10RHNmRGltdlNCdEN1V3pKNVhjM1ZocjkzazhoeE9HVF9EV2ZLRDdaWkM0MmlHbHVfQk1sMVVYUERxQU9zbGd3cUdTUWduWG15RWVQUUZacGFkVFpNSGlzS1FsT0NYZGlKRDhIX0FVcUs1YWQ5YUZEeDJWanNwYlFFNFM4c3RERzZ4RFd1UVBlMXp1UG9XVVJCX3hxVQ?oc=5",
+   "fecha": "2026-12-29T16:13:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
+  },
   {
    "id": "c321deedfc83",
    "titulo": "Ministro de Energía y Los Bronces: \"No me compro esto de que acá esto fue imposible de prever\"",
@@ -14,6 +105,17 @@
     "politicas"
    ],
    "visto": "2026-12-29T16:05:24.451630+00:00"
+  },
+  {
+   "id": "0599c705e976",
+   "titulo": "El Mapocho como crónica de una negligencia estatal",
+   "medio": "Facultad de Arquitectura y Urbanismo - Universidad de Chile",
+   "dominio": "fau.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjk0aHZBVTlEbVNxV1p5OUlCRlhwc1Y1dGVzdFh1T2NIQS1tWkpNZjZzOFVjZVRTSk5JWDRlTnpBdFRwWUR6M1NweXFfSWVlaUpMWWxWRzNvX2JqeE1zVXVtd0l2RTF3ZUtfbFFGN2JwVFdLbXM2WExaZTRHVFdHUUdtejhfS0ptMUNxZnFKSE5BUQ?oc=5",
+   "fecha": "2026-12-29T15:39:22+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
   },
   {
    "id": "53b38dde4943",
@@ -41,6 +143,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-29T16:05:24.451630+00:00"
+  },
+  {
+   "id": "010218ca01f9",
+   "titulo": "Minsal lanza plataforma que centraliza datos sobre emergencia en el Río Mapocho",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOclZkRldid0FsbHRjV0g0VUtCblVoWkd1RkRCdWZqZ2E0emdMLTh5ZDQxOV9BWUlsTDh4dmVxbUFLX2N0UjA3dUZGb1VVSm5rRWk5X09VUDlzdjVnaTBhZU85RFlxZE9fXzFWUTM1YjloT0k4dFYya2ZST1NER0x0M3FuX1NYT2paeE10eDN3Q3U2aVlHZ2ZITnprS3dLcmNvd0o0cHVYNHdGYXZRYTJOaGxzaFpad9IBuwFBVV95cUxNaHhZbkN1RXRmUDZGNW5DSUh6NVljTGtxOU5zTG9kQUVRaGFhNGZ0b0U2TW0yb0NPd1FKWERtOEF5MUNvYWpNNjFrNENOSVozOXNXUUM0VTN3YkFXMF96eHYtRTVxemJpRVl3eEwyLUNpdTZENk0wbVF0ZFowS3BTMHpPNEZrREJMbUVJcXh4blIwellHelhzRWowSTdXUnY4R1I1cHowNVRMUTRpUVpoQmkzWVJQb185aUJ3?oc=5",
+   "fecha": "2026-12-29T15:33:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
   },
   {
    "id": "f472999e5c39",
@@ -120,6 +235,17 @@
     "politicas"
    ],
    "visto": "2026-12-29T16:05:24.451630+00:00"
+  },
+  {
+   "id": "348c7c0fc9d7",
+   "titulo": "DGA deja sin efecto orden de cierre de bocatomas del río San Francisco y de cauces, canales o sistemas que reciben sus aportes | Dirección General de Aguas",
+   "medio": "Ministerio de Obras Públicas",
+   "dominio": "dga.mop.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNV2tYenFsNjI2bkVITjdZQWRJRE8xTGFhR3R1NHpQX0pFUFhHVW5VVHEtVm4zclNrSnBwX0E2cWxNbGtXUlpxbklwbVJ1RGxpZWdqNDEzejlScFF6THVxcWZfbnU5Z05rRlZkSjZwUklReXdzWDBRaWhHakU0R1EzVVpCcF9NTHJ2UlBJYTR1QVdkYUVyVnkzak1ZZk5MVWE1bDhCcmRUR1o0NU9oRE5yZm9hRk4tRlpwSlVRaHJwYWF2VkMxazJIRVRJenlKWTYwSXByQTlKQnNSdkxBc2xMajVaSQ?oc=5",
+   "fecha": "2026-12-29T13:54:27+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
   },
   {
    "id": "6a7b0ad9ae37",
@@ -1781,6 +1907,19 @@
     "politicas"
    ],
    "visto": "2026-12-28T15:05:39.254687+00:00"
+  },
+  {
+   "id": "4b826f08ae4e",
+   "titulo": "Chile cierra por tiempo indefinido una mina de Anglo American tras un derrame tóxico",
+   "medio": "France 24",
+   "dominio": "france24.com",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcDVRb0NBQ3ppNHM4SkNSRjNWeE5wTUNyVDV5c2NrQWkzelF4MERBSkMyY2NUTG5PX3Z0aWxzTUNQUXlkaF80VXN6Mnh0VUU3SHJEdmZ0T3lJeE80ZzN0X0hQb1RERHhHaXI4YWgtWUZrbWNaOExkVGNVandyVVYyMnBKcDh1dDFudGp0b3Bld2szRmFrejlwM21Mb2U1SmpTTzZ6ZHlVVjVZQ3AzYkN3SExGUHNWRjlCQmY1c0pIREYyMkZLanZBMG1xbHFEVGdFVVdWRm5Fc3pJZw?oc=5",
+   "fecha": "2026-12-28T13:05:46+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
   },
   {
    "id": "f6130f15a857",
@@ -5111,6 +5250,17 @@
    "visto": "2026-12-24T21:00:30.610744+00:00"
   },
   {
+   "id": "88b860cf30ea",
+   "titulo": "Mapocho contaminado: Hogar de Cristo alerta por personas en calle",
+   "medio": "24horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUXEtbHFYYnhmbFB6T21aeGlHWHZhZDRIMEJLOWh2ZkpBNHEweEh5OFBhdXNEeDlqSXpwLW5NdWlnRFpSb2VwU1cxQmEzRm5jZXVPbTVScTBMSjRCeWdRX1RiWnFmMVZkc0J2M2dKRFdsbm96T1NPajhidll6UFo2U0pQbWxWY1VvYjBsdTJvLUl0aDR10gGaAUFVX3lxTE1RSm42LWNJd1czbG5Lb0lMS1lJNDlPcGlpNXVfODcxWUhicWJydFkwZUtEbjJIQ3BCVmhQWFN3eU9XV25mQllOY3Qtb1ZwN1hQWjM0MGo4NGdGOHJJTjdxQi1RNTBFcS1zanVYZVlTWk45OVJtUXpZWXY5bU1uUklxYUxGWmdSMlJWT2N6YlBVMEJHOUVsQ01Ha2c?oc=5",
+   "fecha": "2026-12-24T15:23:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
+  },
+  {
    "id": "6c7f0b91adc8",
    "titulo": "Emergencia en el río Mapocho: Ministra Toledo se reunió con representantes de la ONU para coordinar asistencia técnica",
    "medio": "CNN Chile",
@@ -5568,6 +5718,19 @@
     "politicas"
    ],
    "visto": "2026-12-26T14:05:23.197930+00:00"
+  },
+  {
+   "id": "fc143c43608b",
+   "titulo": "Santiago se querelló contra Anglo American por contaminar el río Mapocho",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQM2lMOWVxeE9XeU1SX0hWV2pjSVNwU1dmQS1XMFpaTk9aTmdvNnRpc3dKdkNyamlfLXZPX1l5SDZoaVhsUGpaVV9FYk9qVUpHVXFfZ2hrZU5NMnNCRmtud3MwdmpqMVBPR2hxdmVsbVVLZU9JTkRISjZVTElnNUVnN3ItVU9nTThQYjd2dGVMVW12NVFVWXJFNG41Y2Z1S3pzdmMzdW5HNW4tMmJVcnRrQ3N0ZW5zSFQzNjhTb3BIZUtTRjA5aXdTLWhrY2pmb1FCZnMteFpYLUczcVBFYnJqRnRPTi13UWoza1BTVXJReXFvRHlWZmdJ0gGMAUFVX3lxTE1aQW5yNDFUZ3RoOEM1QkN2QnZOS0xqMm1FV1dwQkRZeThCbEpHOWNDUUx5WklhTm1rQlFHSzQ0LVFwb1BSVzR3a1d1eFQyUjlzUWpoeEk5NkJLZjN1Z2hNTUNUNURtSUJwcGJabnZyUXBwak5qYjRNdWE2QkRaMHZYQWR6eHJkQ3BzZGk3?oc=5",
+   "fecha": "2026-12-24T11:33:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
   },
   {
    "id": "9505a99c4e72",
@@ -6433,6 +6596,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "7583c26d2f51",
+   "titulo": "Cierre preventivo de piscina Tupahue: las medidas de Parquemet por contaminación de río Mapocho",
+   "medio": "24horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMEc0SzRLaHRpU0ZtalBIWmV0clloTmtaUTlodllnQUt6MmFGVEd1RHc4Q0I1Qkpia2IxeG1CRk5nRExYSnk1UVQyYXQ2Z2NiRjFoUXFYSzZNanMzeHNac0pMRV9QdFZNVUxwbl8wdGRFWTNRSXh4Ni1FcHJ3d2dOLVVKMXpMOHFfcVYxcDBsQWptUGZFb2loMjBHOFZLbndCQU81OVhveEg4ZUd5QVVIOVF3NVA0VUFCejhLZFNWMXhIM0VjdVFRekhscHNLTFRh0gHWAUFVX3lxTFAtNGdzbGZtUEhOTC1rQTF4bW1UTXVrZnpmdXpYUUpZZE5xLU0wOEUycU9vWUdPc2RDZUlnVC1FbXRmbENZX1FLbGVmN2l4YmtmR213cV9udU1zWUhnMnZDa2hxT3RYRm5UejE2ZjdpUUUtMFpJeFN0OUQ3S0MyQzNCR2Z6OTdDYXg3NDZEVzhERS1lek9tWUJUYUZIV01wLUs3MWJYdmdJWUJLcGNoaExuVU9IREJxVlRtNC1XVlZvRV9DdU5yYXI1Y0xKS25hbWJQdWNLTnc?oc=5",
+   "fecha": "2026-12-23T19:48:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
   },
   {
    "id": "77f12b4d90d5",
@@ -8197,6 +8373,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "8cca130d24f8",
+   "titulo": "Chile presenta una querella contra ejecutivos de Anglo American por la contaminación del río Mapocho",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNNDR3YzZFVGJSM0lFRW1jeTJsb1U3V0pkaWJZbGwxSGQ4WUtNQUl5RVliSjlRUVNNdVd2MktTR3NPWTlnVXlnZHAzZFpGbm15bXJSNk16aEI4SDJHUVpfVmp5REF2TFFYSGdGNy1faF84d0R2VWlkaGJsZjVqWF9LcFZ1UjVUbV9saE52ZHZDcWJxbEstblRyT29QZGpOU01xTU9aUFlLQnYyNVNTNm1FV1dacFVMeFl6V182dTd3NGhpUEJqN2R4NkJ5TV94T3huZEpqa0dGWHhxZlpzd0ZZNmlhLXBYVHdEOW56bkcyNUrSAYsCQVVfeXFMTXRrY3lmMFZXbThWXzdCa2hJMXNXNGhXZFFYekdfanhweUNCa3R3cWloaWFpNW9CaUR1VlotR0xPQzJEaVVsejZCZUFDLVZ0c28yODkyVHB5cTI4cEJvMUR5LTFGZHJHTmctSnIwOTZwS2xPaGwyNEllMzljZEY4d2NwX2pEcGFxQjdXLTNHM3BkOUhlNW5PU3dFcFZxTXBRakFLWE9kM05vVVVJNEtlT3RQZUpJQXZ3b1hwODRqd0pWY0wwYUp0TFN3YkpLQ2VmQzM5dmE2aU9QQ0pSSDRkZnZjeWlwa09STWNIZjYycEZ4RmJRNlhsRnJjWHp3Ui1OeHN1cUdLd284a3lr?oc=5",
+   "fecha": "2026-12-22T18:32:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T17:05:31.751355+00:00"
   },
   {
    "id": "9703165bc739",
