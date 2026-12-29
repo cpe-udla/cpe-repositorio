@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-28T2105",
+ "generado": "2026-12-29T00:05:21.911097+00:00",
+ "total": 5,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 5
+ },
+ "por_eje": {
+  "extractivismo": 3,
+  "politicas": 3
+ },
+ "items": [
+  {
+   "id": "85bf7bd52ea3",
+   "titulo": "Anglo American detalla obras en Los Bronces tras filtración al río San Francisco",
+   "medio": "El Reporte Diario",
+   "dominio": "reportediario.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcXN3ZThhM2pTSUNNQzZrSGVzUG9JZTZ0TElxOExqVlZTOV8xRVNYUDJva0NjRGxCVGQ5ck1TaEl5X1RXQmdzY1VNWDdmS0h4dnQ2MmlQTGRtM3h5ZnQyc1JjNFVsdFR5Zk5YcGhXcHdXblVHT05pM1JvemVQUmRMWENCTUhSczE5ZXBHYUlweDUyUjRRS2pJUWY1eGg4Z3kwTGc3WUxQR3lNQno1LXBqazc5b3NRVFNXNk12aXAwNUxpeU1CSUw2eDVVTER2NFUzTVE?oc=5",
+   "fecha": "2026-12-29T00:02:52+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T00:05:21.911097+00:00"
+  },
+  {
+   "id": "95528cf8defd",
+   "titulo": "Contaminación del río Mapocho: gobierno descarta estado de catástrofe pese a que persisten filtraciones de soluciones ácidas",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdFBDdHlQN3k2Uk1fcEdYS3k1QklFYzktYWNybzJmdXdaVVdoOEJRTVQydnFCRUIxRXhJd29Ba1JoQUw2cDg2ZVpxRm1KM3N6Y0h2NldrNS1yQ2k3TDB6RXVEcUhwOXdxSE1mU3B2bjVQbHFoWkdIWi1ZVWE5R1doOUpnYkNyX0tkTkZYTjVJaFdodTN0Ml91NFVyaUZ3dHM2UEV4SlBBYVJmRGtCWm5LNDBrT3BsYU1HcUtlaEVRWWc3V2JWejJWWlh1aENiRVhuTEVUek4tNk9WVDNGMEhfUDVTdTJlN1ZzUW1DdkFJS3hhMHZ3WUhrX19vdw?oc=5",
+   "fecha": "2026-12-28T23:41:26+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T00:05:21.911097+00:00"
+  },
+  {
+   "id": "2c748878c387",
+   "titulo": "Anglo American descarta nuevas descargas en Los Bronces y afirma que filtraciones no impactan al Mapocho",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMXVpXy0wV1JhMTZXNHNrUFBtSkxvZ2RuWmJDYzhoUmZrU2d1SGM0ald3NFBRYmJfUTlLRm5oeW5QM1FJbDFBc1JEM3VzRUR0c2xteXA2SEppRi11aXVlMVlkY3MtU2V5LVVpdlgycmgxeTh5WEVKNEl1bFlyTEdyZ214Tk5PLVdzcV82d0xmRWtkeEdaTUl3Y1IzZXZlMHdqcEUtVXUyRXNaUE1vUU5BajRHOG9kWkJnQlZ4cU9WVWlUZVE1S3lsSzh4eEdqRzFhcXlhTjlUb9IB6wFBVV95cUxNU3lfSHpfY2ZjaVhHUHViMUV0R1lPbU1mZVZFM1JISEJWOTh2LXpDUmxhQWtieDJOZjd3Y3dhdGlJWHQ2Rmt6dXdnalpSdU1reXZ1N3N6aS03Xy1NdHNtVjdSR0ZkUUd0dDNZS2NVZ2dDOFdFVnZRRVV5SDlNMkk1T0ROYUlpUjZMUEZyVFhtUkJfbUlTT3dVT1hRWkN1aTAtNHpJR1RTODlvakFtWnIyRExFamx4Y0o2MEU2bzIxUHltcU5tdTA3Qkw0UC1TWlRnWnlFUS02VXJiRzlMMmxybWpBSngxc3liMUhR?oc=5",
+   "fecha": "2026-12-28T23:40:27+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T00:05:21.911097+00:00"
+  },
+  {
+   "id": "92bd727970fd",
+   "titulo": "Ministro Mas confirma que continúan filtraciones en Los Bronces hacia el río Mapocho",
+   "medio": "Insular FM",
+   "dominio": "insularfm.cl",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNHEySkR3NXFpWHpXYy04bGdMMklqSEM2aGlpZWFSeW1NSG1nbVR0LTJMMUdmcUtfTUhhSzczTmNreVlZbnowWHNkNFFuODA2aHJkams1T3p2NWw1MW1hSXdpZGdjeGFIT29qSXhOcjh3cUJrUjZkT0NEWThQNnl6RHFfc2RmNl9ZZVJZUW1pR0c1eXFjdFdaTXhtVFlla3dVcHBibnpuWDlrZXNBS0pj?oc=5",
+   "fecha": "2026-12-28T23:27:08+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T00:05:21.911097+00:00"
+  },
+  {
+   "id": "cfeed67a5c7b",
+   "titulo": "Kast suspende su primera visita a Rapa Nui ante emergencia ambiental en el río Mapocho",
+   "medio": "El Dínamo",
+   "dominio": "eldinamo.cl",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTWZ1RXVxREdGYnBtVUdhR053dVNSSnh2WEtPUUJ0VmlpbkVQbUY4UlZXbG91dzdBNjNDWUZvUFlLdWVQS25mVmJaTm9IQ0dGVTBRUGpFQmQxLW5rQVRyVGFnWmk0ODNJdDVpNkxtWHp4U1p5MldxYmpmeVkzM2JaUG80R3lBcno4TTdwZDJ3ZUlMeFZpdU5XM3lSSW9ONmVSak1xS2YtV29DeFMtZGZ6Rkl3Xy1KbFJEZmc5bW1takdxWWs4aURyd1FESQ?oc=5",
+   "fecha": "2026-12-23T21:01:01+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T00:05:21.911097+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
