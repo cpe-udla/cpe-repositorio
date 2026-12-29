@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T08:05:22.606612+00:00",
+ "actualizado": "2026-12-29T09:05:34.573973+00:00",
  "items": [
   {
    "id": "e88a22c61fd2",
@@ -101,6 +101,17 @@
     "politicas"
    ],
    "visto": "2026-12-29T02:05:24.107245+00:00"
+  },
+  {
+   "id": "440b96c35bb4",
+   "titulo": "Estudiantes UC se movilizan por contaminación del río Mapocho en marcha marcada por incidentes",
+   "medio": "El PUClítico",
+   "dominio": "elpuclitico.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbWNtbnBJd19oaUFXbDBFbHNXTkU4MkkyWHYyY3lkMkZ6VVBfQk9pdWwza2tocUlFaVdBT0FsTkhxRXZDQ0hqRldfbnhLLVlmYlU1Wl9CSGRvbW05VkxpM3ZlalpEMlc3VEhEamFDVzBuQXNiSGctdFNGWDZfZnhHdnlrZGhqVzZYNTJiMDh0MG5LbjFkYUJ4ZTQxTUZ1amFmT3dCdXNLOFpLWlkzTmZoT1VlcjY3bjNSeDV0UWQ0Q3RlbFVKQlFCd3R0eGJGNUc3bWhQRU5R?oc=5",
+   "fecha": "2026-12-29T00:31:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T09:05:34.573973+00:00"
   },
   {
    "id": "447da2559dc7",
@@ -2013,6 +2024,20 @@
    "visto": "2026-12-26T22:05:46.776552+00:00"
   },
   {
+   "id": "5115ebffe223",
+   "titulo": "Tribunal ambiental ordena extender paralización Los Bronces hasta el 15 de enero",
+   "medio": "Diario Financiero",
+   "dominio": "df.cl",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkVReERtbUlJRXdRZ2dfVmp6REtvOTZTVVF0b3pja3RjbVYtSmY1M2I3cmxsU05TRjVwYzRWLUxWaGthcURzazgya2FKSlp1SnA2RkRBOGZiVWtYRjI2cG01V3FWMGxHQnkwRnFUeF9JMS1aY3JvQ3hieWhNRFNLSlVDcUJDR2hFOE1yYmNBRTcxSUpRZDlIT1VZQ0VUN3NhLS1MOUtCQ2JQUTFIQVE?oc=5",
+   "fecha": "2026-12-26T21:40:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T09:05:34.573973+00:00"
+  },
+  {
    "id": "f2d846d0e790",
    "titulo": "Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla",
    "medio": "The Clinic",
@@ -2072,6 +2097,20 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-26T20:58:52.223954+00:00"
+  },
+  {
+   "id": "4407bf47b4b1",
+   "titulo": "Los Bronces: gobierno reporta avances en medidas de mitigación, pero advierte que “dejamos de creerle a la empresa”",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcGU3by1rZGlLMVE4ZUlWNHNLektfdG45S3BDMmt3eTJ4bU5GdVhMakdpdk94dUFFcC1wbEt2ZzAyRDNJYVFRR1JIWnhtUG53OUdJVFZjemhFNUJ6VFdfeVRhUTNFdjlYQS1KRWt3R091V2dBcF9BTUpBMHBrMjNUMGdUdzl3MHBoNEVUWUx6bUYxSFFYWXEzZkJsNlpEWHFoVm1wdldrSEluU1hncHJ6aDVrcFNZek1Bd09tTmxjaWJiNHIzYnlxaGtCNWZ6NVJxRkREWWpyeFlmcEZ0S1FhYk9pYV9JT202Xy1V0gGMAkFVX3lxTFB0ci1hTmxkM3I1bno4LUhIT1BBemhISlVLSjU1VkotNmlaUnVvSHVxNzdJdzJBVk14TkFMMzhGMjBpQUJCZ21NMll5WlJVamVVUHlldlF1S1lVRC12ZXhCa255eWpWbFpValZxRWlnWmxOZnFwa3JPRlhtNUFiSUczc2E2SHFLSjUzcHJyaGc1T1JmcWdHZThYSlZDYml3US1aQWdzMm5jMU9CajJGcEx5czcyT0ZZMzk5UWhtWmt5eDhVTnVRc0twRHNnV1Y4VFB5V09YQmdYa2RrT24zZGZBVGxTOHZYUVRVWGRnVG4xRk5PaVk1NmJJT1BZVEZQQ3NCVnBHMXpNZVA2Qlg?oc=5",
+   "fecha": "2026-12-26T20:00:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T09:05:34.573973+00:00"
   },
   {
    "id": "957af09f2c11",

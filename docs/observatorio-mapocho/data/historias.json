@@ -1,6 +1,50 @@
 {
  "historias": [
   {
+   "id": "2026-12-29T0605",
+   "generado": "2026-12-29T09:05:34.573973+00:00",
+   "novedades": 1,
+   "slides": [
+    "historias/2026-12-29T0605/slide-1.jpg",
+    "historias/2026-12-29T0605/slide-2.jpg",
+    "historias/2026-12-29T0605/slide-3.jpg",
+    "historias/2026-12-29T0605/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Mujer recibe perdigón en medio de marcha ambientalista contra contaminación del Mapocho",
+     "medio": "Teletrece",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY29CSmRxbmZRSWNkVEEyWXJXWjFWcC1PRW1QX1l4RzZoemNhcWFjYXNic3pwY1RkbG1DbVFnSzJVVnU0UDdqcVJJN3JST29OQk9YZkNuQWl5Q0xKQ0RwTGM5RVRpajkyYm8xeTRiODlqVGdzMEFDWW42eTVmeEIxYl9GZlFaOW13OVlNRmsyMkZBZjU5eUZmazE1M0xNS01kbldfb1lwMEc3cHdjQW43NV9lY0IwTEZGcERVRURpSF9ZR2Vf?oc=5"
+    },
+    {
+     "titulo": "La cuarta manifestación por la contaminación en el río Mapocho acaba con incidentes y desmanes en Santiago",
+     "medio": "EL PAÍS",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQnhrVmlTb2M1cm1RMGZyaS0wVThEVHpWRU1ZMTFQQ2x6bF9qLTN2Y2tsY3hYVDFfTk1HWTFzMUN0QllNUXByUXNCbVFpcUctU3Q0b2xnYnhmbW9EQ1phSmtNdUJPakF4YVJlTmwweG9lak9EOXBNb2NnMktfbDhsV3hPUVRzVWdzaDhiMHZldERSVllKTEFaRzdlbWM5cVhCcVFNS2Rka1N0T1JYMURWSU5sUGJNOFBUc2Z0SkVBVjZjc3ZNRUVtV04ySndOa2t1a2ZId1hpQnVncENmTTgxbtIB9AFBVV95cUxNbV8zXzNLbTAwMzNBcnF5ZV9namtXMG1UQVpoVzZiMTB4Qmw2bWw1VTRnREQ3ejZKekFqRmhZUDJuTkN0Y0F6VEt5Q0tBcEp2S21zYUswbUROSWtIMXNlYzl0Y2UtU2NIR2N6UlB2TlFCSXhDZzdPQ2lmRG5kN3pxbktaT3h4OThxdy1tMmVYdlVPNEJIYi0yVFp5VjViZUNjbzBicVZUb0w0cEZSbGxteVpSanFkcnlJNExkYUtPVlliRFdrQUJ1cUxQaGdKUUV4LTFSSDRGTUIxLUdFY0EwOXNmTlg2MTBBVGdWU0lCa0VwWkRI?oc=5"
+    },
+    {
+     "titulo": "Ministro Mas reconoce que continúan las filtraciones de material al estero San Francisco: “Es una mínima cantidad”",
+     "medio": "Puranoticia",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGhkOXRwbDZiVUZaZ1BVXzVqa25GeWFUMGp0NkZvcVlvTFd2ODNET1VVWm9DazNIR0NJZWpPaURBNm5CY2ZLVE9uM2xsNEJwMVZVTnVsVy1nSkNPeUFHUHBJOEVhQXJsSTA2cFBvTzJFcklBS1JZNWNONUFGU3ZvSGJ3c29JcTN2TVJlc1FfTnRiVnBabXJLTW85Rmkzd1VORjRUMDlYbGlmaHRrSmRV?oc=5"
+    },
+    {
+     "titulo": "Anglo American reconoce que continúan las filtraciones: afirma que no afectan al Mapocho y descarta nuevas descargas",
+     "medio": "Diario El Centro",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcnN0Y1p6RFhYU2xtdGlDcF9pYVFkWHJvUjdSanh1Q04xVnREc0xYcHFISXctektodmx2T3FndnczQzZ5VkRTOXZYejBVN0c3eksxbnVBMVByZjRGbWNTWWlQOUo4Q3paem50MWJmcHBYXy1aaDgxblBFbTE1b0lfZWhLLXNXbXJsV0xFRURrUUNXeDdZekY1eVpyRVFGbUdPV0pzRGFJTlJTRExYUElrTXh0bEk2alRzSzhIYUowb3B0VU1reXJoOC1UOVVVXzlWQ19uWDdKOXRac2lVV05XZlpsN01rbU9Ra2EzR1hR?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Bargaining the dark side? Fragmented extractivist governance under hybrid political arrangements",
+    "revista": "Journal of Economic Geography (2025)",
+    "url": "../publicaciones.html#pub-19-bargaining-the-dark-side-fragmented-extr",
+    "externo": "https://doi.org/10.1093/jeg/lbaf036"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-29T0305",
    "generado": "2026-12-29T06:05:28.761244+00:00",
    "novedades": 1,
@@ -2233,60 +2277,6 @@
     "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
     "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
     "externo": ""
-   },
-   "instagram": {
-    "estado": "pendiente"
-   }
-  },
-  {
-   "id": "2026-12-24T1339",
-   "generado": "2026-12-24T16:39:20.814939+00:00",
-   "novedades": 23,
-   "slides": [
-    "historias/2026-12-24T1339/slide-1.jpg",
-    "historias/2026-12-24T1339/slide-2.jpg",
-    "historias/2026-12-24T1339/slide-3.jpg",
-    "historias/2026-12-24T1339/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Contingencia ambiental en el río Mapocho",
-     "medio": "MMA – Ministerio del Medio Ambiente",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTJpZUYyUjlPTXdtTk5QazFsTkxmRHdVNkk1SEFoZ0tDSU9UZ2pqdjZnbGVfa3RsVm96c0NpX09DN1JjRDdUQ3B6M0J1UGMtY3dxQ1RWT3BIYXdwZnpYZ1pOb1QzTUh3eEc1QUNqN1IyOEZiRkVVMmJhYlc3aDkycTdZdGJyM1FWbGlVV3VuVmZhNHYyNTVwRmljZXV3c0JEQTdUVEFFSm5kalFyTFJ6eEdQZ3ZBSmE2cVFUMGRzMWRHUXBQZG9kNnBfT19rQlBMWnd6TDl2V0lnQWJPM0x2bk54S1pwXzhC?oc=5"
-    },
-    {
-     "titulo": "ISP aporta sus capacidades técnicas y analíticas ante la contingencia del río Mapocho",
-     "medio": "Instituto de Salud Pública de Chile",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0tXV2xhV0d2dHE4a0dMTHhzVmFqaC13bWRxYkprR2JkTFA2enpBZURiZTdsZVZBVjF6R0lQUHFISkVYaWdVeGY3U0lDSjRUdW8yRW85UUZMYk04ZlRrclE5MFY0Q0ptelJwX19Wa2loTlFkWEZGaVNxcFdmMVFpV0N1cWd0QllReFdiRjZWX1pBak9pcmc3ZkowellpZG1meHJ4cnFvSnBYR0RvNXcwNy1Wd1NmVUVmUlpn?oc=5"
-    },
-    {
-     "titulo": "Anglo American admite que estima las descargas al estero San Francisco sin mediciones directas",
-     "medio": "El Desconcierto",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZzhMVkJMX2NnVVFQdWFoaENzUGxGUmFLSXBLTmtGdmw5U1JrNGtNdjg1bWRZRlZaRTkzQXc4YlhiZ29fY2I0R29VemFLVUlCU2NMcXBpZEhaRml6NHdKSm11QXZXYzhwVG5GMG9OMTRlYmhpelJCU0JRLXpPRlZ0SXRDTUs5Z2VoUkRTb0YxWGxNLTFMd1NvY1pLa1p1UlNYNEtDYlFhY25ucGUzWGs0UV9ncXNJandLY3FFa1JMRWIzLVZCV1E5S1pUaHV6YzNkcXQ0RDdKTQ?oc=5"
-    },
-    {
-     "titulo": "Mapocho supera 16 veces el límite de manganeso para riego: los resultados del ensayo de Buenos Días a Todos",
-     "medio": "TVN",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVJJTDBBR0tvLVZoRnJJRkswdjduRG5oWDNSN3J5Q21lZGh3Mm9iUmFpZ2hvNWVsQ19XejBuc19KN0ZjbWRsaWRwUW9IaGlJOHZab0ZEZFNWZVAzeEd5RUdwejBWczVCcmxZdWdnazZrTTBMaGE3SExFcURHWVlDa1VSTXFRakttWktQWnlMdl9GWDcyVFpTS2kxT0VOOWJxQkhuXzJueTlaSlJFODJTWWQ0eUNrN05LTnh2aVhYTHFUVWV0bXpReDhhaG0?oc=5"
-    },
-    {
-     "titulo": "Gobierno anuncia querella contra Anglo American por Ley de Seguridad del Estado en medio de emergencia en el Mapocho",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb3pKREgtMmFoV0RzTW9UZnRwWUM5ekZQS1VDdGtZT0NIb2JMQTlWSU1vcEpqYUxhMVBZbnludFB1d3BtQnZiRnRPUm95bi1Way1DZ2NWVmVEeWZmZ2o5cjFFRVlqSjAtWTFQRWh1UW9IVmVTa1BDM1lrLVBBa2d1RVEwWnBoY3FBZ1B0SUZ2SUNUWmxKNVp6YlAwZnZyWGN5eGtFWGc5QlZma052eEdpRHdHNi1jZkFMVjU3VTJ1RjBEVS00dlVmamVuMW9VZ2pUdFoxT2ljVHdBcXVGVUtHYXhhN1ZXNUk?oc=5"
-    },
-    {
-     "titulo": "Manifestaciones por crisis ambiental del Mapocho llegan a casa del ministro Quiroz: Gobierno confirma un detenido",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONHA5QUJuMmlUUjdPcldGbW5GNHlBUUhmZFhXcmhITk5zOWN6M2M1MzM1VTRpTnByem9ZeHI2SXlyVnhmUlhMRlhSdlNhenZuSW5jUjdmZVp6blBRRjN4YzVxWDdtczVoSndUcWJob1U1VmMxN2F2QTR3UEZJNlpYVC1oeXo2dVRvOVU0cDJQTy04SnhmQU1NQk1tYU9XQ1ZtTDZXS0lIRmNWTWgzZzQwNDBwd0RoR25jTGxieVdqUDZIUGl0aVpnWjR4QkdHODBadjlYdHZ0aTBCVkdrTDY2QS1R?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "El capital en la era del Antropoceno. Una llamada a liberar la imaginación para cambiar el sistema",
-    "revista": "AIBR: Revista de Antropología Iberoamericana (2024)",
-    "url": "../publicaciones.html#pub-40-el-capital-en-la-era-del-antropoceno-una",
-    "externo": "https://doi.org/10.46661/rec.10326"
    },
    "instagram": {
     "estado": "pendiente"
