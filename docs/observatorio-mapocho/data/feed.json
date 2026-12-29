@@ -1,6 +1,34 @@
 {
- "actualizado": "2026-12-29T14:05:20.721445+00:00",
+ "actualizado": "2026-12-29T15:05:26.820880+00:00",
  "items": [
+  {
+   "id": "a024e89983ec",
+   "titulo": "Ministra Toledo anuncia Plan de Monitoreo y Recuperación Ambiental para la cuenca Mapocho-Maipo tras derrames de Los Bronces",
+   "medio": "MMA – Ministerio del Medio Ambiente",
+   "dominio": "mma.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMHJoMXp4XzdqRnhYR25PVnJFVjRoaHBIODJsQk9SSi1sT2VkS2hNTFRDeGdIalVJaTNCYzlFRzA4a2EwNVFJbnVickJ1QnowWk54NGctcE55aHM1VVh2cjl5WHVBXzhpMzZ0ZjJTY2hsajViazJHNGlWUVdoLTZRSmVueVJjdzk0WTkzWHdOaC03OUpnVXRBaExJSkduY0psRnh0Z01XdmQzNWV1Wkg3UEYtMFNCVWZOemRnRkplaV82RFBsdFNhY2czNlJFVTRDeDJMWklhZTNPWUV6?oc=5",
+   "fecha": "2026-12-29T14:51:23+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-29T15:05:26.820880+00:00"
+  },
+  {
+   "id": "03288ba3815b",
+   "titulo": "Ministro MAS afirma que las filtraciones en el río San Francisco no son nuevos derrames",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "dominio": "canal9.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGM2Y2RkeDh3VVVhZ0hsSkc2WUFUdEotdVpWZFhza3BpNHpTczdqck9zNFVzODFrZ2NWbU9vbU1LZDZzN1hycV9VOXlwOTJvVVBUVmhHM2VQLWRPM1U2ek1Uell4SmtIZkZrRS1vLWp5bHl4ZWp1ZFNpTXlvMGJZWnlJNlcxVHlleFZXd3dLTHJtMUFORU54OHhqcXd6TmlieXFYcmNUT3BWaGVNLVRtRFRDVE0zcGpPVTB2V2RYa3o3SV9GcnVDbV9iZUZySVJxT0NN?oc=5",
+   "fecha": "2026-12-29T14:24:53+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T15:05:26.820880+00:00"
+  },
   {
    "id": "6a7b0ad9ae37",
    "titulo": "Mas aclara dichos sobre remanente en río San Francisco: \"No hay nuevos derrames, son filtraciones\"",
@@ -789,6 +817,19 @@
    "visto": "2026-12-28T22:05:21.045463+00:00"
   },
   {
+   "id": "a37429e1c511",
+   "titulo": "Río Mapocho: Orrego y oposición piden al Gobierno declarar estado de catástrofe",
+   "medio": "Radio Pauta 100.5",
+   "dominio": "pauta.cl",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbTNUNEg0Y2RZdU1veVp3NHZsMERXaFhtUGNYVmlscWRRaTJyTTg5V3d1aGl2VkNfQU95LU50WHV4UmZiOERLdG9KWFJwX2QyRHBaZ2puTmxXcms1RmNIc1A4QjgyNk1heUVDbVhvV1R4RGdMWHhlTmpOU0p3VG11ZXhXUVN2d3FMMDNqbkxRdUp3Q2hMOVFUaXBVeXJLbmNNX3dsWVBtMjdOWXNsbXNMWldkaFQzdUlsc3hUWnh3WkhZY3Rm?oc=5",
+   "fecha": "2026-12-28T21:45:32+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T15:05:26.820880+00:00"
+  },
+  {
    "id": "f5d696373bf1",
    "titulo": "El desastre no paró ni en Navidad: Anglo American admite que se le han escapado otros miles de litros de contaminantes",
    "medio": "La Cuarta",
@@ -1558,6 +1599,30 @@
    "visto": "2026-12-28T17:05:25.298603+00:00"
   },
   {
+   "id": "b0421e48f2df",
+   "titulo": "Chile | Miles de manifestantes exigen el cierre definitivo de la mina Los Bronces, operada por Anglo American, tras los derrames contaminantes que afectaron al río Mapocho",
+   "medio": "NODAL - Noticias de América Latina y el Caribe",
+   "dominio": "nodal.am",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPOTBQdnlqdHVpLWM4ckRSZVgyU18zazQ2VF9MUmZQTWpKU29KS1gzMHF6NmUwWTI2WFZWRkhrMVZOZDMyTmF1UnZhSUpzOWs3enF5SEhlRjA0dHdUc0JlRFhtc2hkWDc4cEowMjBXZVFvRERhM2h5WTNHUHZveHZUZGVjRjBRYU91YVpuM1dIWl9oTlowdFllbFBEdDNuQ2M5RjRFdGF6OE9qcUd1dlRXb3lTaHpDR2ljQ3A4Yml4WTRkbzNfMnVDX1htdDJwVnBENHFQRFlrZnJfeVZXUGdwUTktUmhJel9LdnlxZC1DbDJuTjRHZUdmb1pyRER2WThxSFFaTG10SWJJcUk3QjFTaHJVNFgwWEM3dUtGYWd0OGNOc0E?oc=5",
+   "fecha": "2026-12-28T13:44:38+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T15:05:26.820880+00:00"
+  },
+  {
+   "id": "4213d2e7f384",
+   "titulo": "Más de cien escritores participaron en encuentro poético por el río Mapocho",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQVRmSWVZY3ZjZTVSLTVmdTJWb3NGWU9uQlpGWnFiOW5rQzN0bTZycURlLXNVaFdGT2oxdWRBdnVReG54dEt3U3A5Rlc1TENkUEVvZDdxemVLLXJHWmx0M1BtR3FXU19ZTVJvOENXQzhxMng1dzBSaXpKbnBvX0Q0RElEc0NoRXdnMExIZkdjbm9fdDdVWjgwbVlfeG1GcU5EY3dlZ2VZcmJ3TkV4TU1WR3VwNS04Z0o2R25tdV9jTQ?oc=5",
+   "fecha": "2026-12-28T13:30:32+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T15:05:26.820880+00:00"
+  },
+  {
    "id": "7c714806fccd",
    "titulo": "Gobierno afirma que el riesgo de racionamiento de agua por Los Bronces es mínimo",
    "medio": "Canal 9 Bío Bío Televisión",
@@ -2322,6 +2387,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-27T02:05:21.393087+00:00"
+  },
+  {
+   "id": "f63b40398614",
+   "titulo": "Municipios se querellan contra Anglo American por contaminación en río Mapocho",
+   "medio": "El Día",
+   "dominio": "diarioeldia.cl",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3liYUpsRzVDeU5QUVZtcUgwdDVyUDh2RHBGbUQtdW1wdDRvVHNGN25YbW5QOGljdm8yZjByVTd6QUoxM29xYzFLdENiUzZXZWR3YlItS0NnYk92NzZCR1B1QTg5RG9KVU5STm14YklkUk4zVmQzakRkeWN5c285elA1c0MtOUh4eUNOV3lsU19WNkpoZF9tZ0dDWWV3d1B0LW1WNFdLblg3aHZpLUw0Wl9JdlZLY2xreThPcFVuMTQwZk5RUkxoLWNjeXNmNmc?oc=5",
+   "fecha": "2026-12-26T23:35:13+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T15:05:26.820880+00:00"
   },
   {
    "id": "d69d7cb1c499",
@@ -5551,6 +5629,17 @@
    "visto": "2026-12-26T04:05:24.813753+00:00"
   },
   {
+   "id": "746ef36f66c4",
+   "titulo": "Contaminación del Río Mapocho en Chile: una advertencia que Mendoza debe escuchar",
+   "medio": "La Ventana San Rafael",
+   "dominio": "laventanasanrafael.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUkR2eER6VW91UlI5WUU2amktM2lQTldhZjNYWktqMUNTTW92cnZYbXdURFFCdEp3U3Uxd0pfWEt3UHJPUl9sdVRJckVzMDhOZ1ljTTY5QWluQVVZMzBEVjZqLWJ3YlcwV1JCTHpSVXB3RkVKVHg4aWxKU2JPTzhGbjFfa19mUGx5MG1pb2xuTG11YVNFaUh3TGl2Y2xLT1RQTlhQdDVMV3BlOGEtUm9jcUlHTGFOQQ?oc=5",
+   "fecha": "2026-12-24T06:15:26+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T15:05:26.820880+00:00"
+  },
+  {
    "id": "a7793a68ebf9",
    "titulo": "Al límite: así luce desde el aire el tranque Pérez Caldera",
    "medio": "Cooperativa",
@@ -7964,6 +8053,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "2b82b8a6115d",
+   "titulo": "Mapocho verde: grave crisis en Chile por derrame de metales tóxicos en río de Santiago",
+   "medio": "Teletica",
+   "dominio": "teletica.com",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNc19kSWhnTHhWd0o5RUlsN2ZvWEFhdFhPX0JmWFQxVzdQRUoxZDdTZGhjazN1M3A4dGJrU01KUDhCNUJXSExPV3F2M1RpOVFrTi1jOF9FQUU0cnpfZlNSZlNUbXBMbEZzTEZUeFZLalV5SHR5VVpCTEc2dVprckhoM2F2RFYza3lIWl9DZjlERkwxbEJMNnB3cFBGTFBGU0NMTW45VEJHUHY2OW91UmdkWVBIWkRfS0tOdzllTE8wQTFTMVlHaHhaeVl3V1c?oc=5",
+   "fecha": "2026-12-22T18:18:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T15:05:26.820880+00:00"
+  },
+  {
    "id": "0e417fb35e34",
    "titulo": "Anglo American y la mina Los Bronces: El agua de Santiago y de las regiones abastecidas por el Mapocho y el Maipo no puede depender de una mina en su cabecera de cuenca",
    "medio": "ONG Fima",
@@ -8176,6 +8278,20 @@
     "politicas"
    ],
    "visto": "2026-12-26T22:05:46.776552+00:00"
+  },
+  {
+   "id": "9c245d3ec065",
+   "titulo": "Alerta ambiental y sanitaria en Chile; minera Anglo American contamina el agua con metales pesados",
+   "medio": "La Jornada de Oriente",
+   "dominio": "lajornadadeoriente.com.mx",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmdJeHpNN2lMQVUtck9Vd3NQTlJUVDhVUjdnYjl6cEhJZTYzdTI4LU90UlNSa3h2QjIxQUNHNl9Xb3N5a1ZadXRyYjdHSGVnYUtTUTNJekMzTFJmeVJKSzFlbTJ6OGd1VXdHcThXbzEtajdBSGZfYlJ3ZnNWSjBlS2d0UFFfNTFlYXYxWnpBNUJIZW5JYk5HT3ZqcTgwTmw0SG9XM1hR?oc=5",
+   "fecha": "2026-12-22T16:18:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-29T15:05:26.820880+00:00"
   },
   {
    "id": "92083084c136",

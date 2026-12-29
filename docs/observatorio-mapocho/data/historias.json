@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-29T1205",
+   "generado": "2026-12-29T15:05:26.820880+00:00",
+   "novedades": 12,
+   "slides": [
+    "historias/2026-12-29T1205/slide-1.jpg",
+    "historias/2026-12-29T1205/slide-2.jpg",
+    "historias/2026-12-29T1205/slide-3.jpg",
+    "historias/2026-12-29T1205/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Ministra Toledo anuncia Plan de Monitoreo y Recuperación Ambiental para la cuenca Mapocho-Maipo tras derrames de Los Bronces",
+     "medio": "MMA – Ministerio del Medio Ambiente",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMHJoMXp4XzdqRnhYR25PVnJFVjRoaHBIODJsQk9SSi1sT2VkS2hNTFRDeGdIalVJaTNCYzlFRzA4a2EwNVFJbnVickJ1QnowWk54NGctcE55aHM1VVh2cjl5WHVBXzhpMzZ0ZjJTY2hsajViazJHNGlWUVdoLTZRSmVueVJjdzk0WTkzWHdOaC03OUpnVXRBaExJSkduY0psRnh0Z01XdmQzNWV1Wkg3UEYtMFNCVWZOemRnRkplaV82RFBsdFNhY2czNlJFVTRDeDJMWklhZTNPWUV6?oc=5"
+    },
+    {
+     "titulo": "Ministro MAS afirma que las filtraciones en el río San Francisco no son nuevos derrames",
+     "medio": "Canal 9 Bío Bío Televisión",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGM2Y2RkeDh3VVVhZ0hsSkc2WUFUdEotdVpWZFhza3BpNHpTczdqck9zNFVzODFrZ2NWbU9vbU1LZDZzN1hycV9VOXlwOTJvVVBUVmhHM2VQLWRPM1U2ek1Uell4SmtIZkZrRS1vLWp5bHl4ZWp1ZFNpTXlvMGJZWnlJNlcxVHlleFZXd3dLTHJtMUFORU54OHhqcXd6TmlieXFYcmNUT3BWaGVNLVRtRFRDVE0zcGpPVTB2V2RYa3o3SV9GcnVDbV9iZUZySVJxT0NN?oc=5"
+    },
+    {
+     "titulo": "Mas aclara dichos sobre remanente en río San Francisco: \"No hay nuevos derrames, son filtraciones\"",
+     "medio": "BioBioChile",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObzR6QUFCSDBIeFdlaHJHSmxOdU5mSkV5UzJyY3paTW55R2JPZWVGLWJIUVBVNEFWZXJJd0EwaUJvenVyMWlGVVNYazhFaUdLQm51bHhlM0s0YmhHQzRLS3pYaFFocEFBOU5TUkhXbUxpZjVUZ0NMUlRIb0FGSE8tSVNsOWFPemZ4NkVRNE1VeG9VeWY5YlYzMXVMaVVuSjVhLURrRUg1b0NJY2FTTFdDOFExa1hKUV9IeWFrVUs4TVMtOEg3M0pqUUFFZk9XUjZSRWE5d1A1SlQwSEFsMXdoNjNOYm05R3IwcFMxUmxaRTRva05o?oc=5"
+    },
+    {
+     "titulo": "Datos públicos de monitoreos de calidad de aguas de la DGA permiten comparar niveles actuales e históricos de río Mapocho",
+     "medio": "Dirección General de Aguas",
+     "url": "https://dga.mop.gob.cl/datos-publicos-de-monitoreos-de-calidad-de-aguas-de-la-dga-permiten-comparar-niveles-actuales-e-historicos-de-rio-mapocho/"
+    },
+    {
+     "titulo": "Anglo American descarta nuevas descargas en el estero San Francisco en Los Bronces y habla de “infiltraciones remanentes”",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZDRoZGJsekY5M0ZFeGhFdndQdzkzaTJXLThnMlpwN3d3cGpES0xiU2xGbVUwMExOTzZOVEkzWjJyZjBJeHVBV0xhaU9ZckRJNTQxRlVNc1V6ck5CWWVncUVDX0NfSnB1MFBGZVI0MUpPd1k0QlNSeWVRU2xycE1sWjV1VzdYVmNsUWFDTktLOG1XRzd3bEE4OWJYb2JYNnpyTDNGU0F3bzBybnFOOHBaaXl3cEh5T3p2OUNseVlLYXlLaXFBRDdURVlQNlFEbEVqczlScHNtT0ZhUldfd1YwRXFOQWtNVXNFNmZidjg4WjhLZ1ZGS19HTHg2WEdfSEHSAaACQVVfeXFMTWlBNDJzU05yYTJVdWx1TUZJVGw0TVBTVXNISENrd2Z5R19zS3pwUS1WZVVNY3VEcGNUU3VzRS1LZGhZVHY0WjQxZ2tka3E4WldsMUFvdXQwMnFndmlqMFRXV3BhUHlRcEUxdWpTUVdpbWEydTkxUXlTakxUcXg2NjVRVF9fVjBkZ0FYSFZrNDdpSXVlS2xUeE9PNHd5dzdkcXRCM041Y3NfQ0VETnFORklONXI1eWxBckVTNXI0SWF1cndSSGRPcUtLTXpmdTJVR0lpWDF5X2N4TWNodEdTRy1ZN0ZuTXRIUjB2SzdqTHRuTl9GeDhtYVFZdm5vbHBiZVFWVURsaVNpbUtBQ1FwYVEtUXJHNjktOUprRUtmdGVY?oc=5"
+    },
+    {
+     "titulo": "Los Bronces enfrenta 17 derrames y seguirá paralizado por orden de la SMA hasta enero",
+     "medio": "https://estapasando.cl/",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2NoUXE2YnNYUXZlMXdKNXZLUG9hbTd5NlpTZWY0WEZ3cnNrZURsOHROUDlFMmVNc21Rc0hjRG84Y19nRGRId1RVTG1Dem1TX0FDWVcxR3R4SUpqMDVDUzJFWC1OTERJbjRlSFkwSDY4cS1OcDgzZVVWSkJCdF8wUVM3eW9pQ0FDY1F4ZXVNRFlHS2RDZ3NhSlJMa2RhQ1gwdDJDZG4tLTNtUHNYZjVoYmFMSTRfOEpSTWc?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "El capital en la era del Antropoceno. Una llamada a liberar la imaginación para cambiar el sistema",
+    "revista": "AIBR: Revista de Antropología Iberoamericana (2024)",
+    "url": "../publicaciones.html#pub-40-el-capital-en-la-era-del-antropoceno-una",
+    "externo": "https://doi.org/10.46661/rec.10326"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-29T0905",
    "generado": "2026-12-29T12:05:18.859163+00:00",
    "novedades": 6,
@@ -2233,67 +2287,6 @@
      "18356168593268137"
     ],
     "fecha": "2026-12-24T21:05:16.304090+00:00"
-   }
-  },
-  {
-   "id": "2026-12-24T1553",
-   "generado": "2026-12-24T18:53:39.609107+00:00",
-   "novedades": 27,
-   "slides": [
-    "historias/2026-12-24T1553/slide-1.jpg",
-    "historias/2026-12-24T1553/slide-2.jpg",
-    "historias/2026-12-24T1553/slide-3.jpg",
-    "historias/2026-12-24T1553/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
-     "medio": "Ministerio de Salud de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS3ZQN2l2T05VeVd6OUNzYzJ0bXMxTDRJbklHYzJCeUpxU0JqY2laWDFuWU9Yd3F2RzlsQnNRX1duMFFYUGZRMDNhQ1BTLXZka0NoQnNvOU5OS0JqTnFVSEEwOF9IS3NjeUxIOWpyTU01V3M0Q3ZZOHdPekZhN3J4M24tVm42T3lCc2NXQWpaWVpXZXR5dHV1cDktNk4zdHp2X0xmQVQzellmV1lpVEI3UXhMWExPSjBiMFV2YmQyMGpsakkwV3A4ZnpNNlV0bFRRNTdrbjdhMUVNZGFGQk0zWThaTEFNRGNpVm1Sb19WZ21Rdw?oc=5"
-    },
-    {
-     "titulo": "En vísperas de Navidad, niños, niñas y adolescentes entregan al gobernador Orrego sus sueños para Santiago y piden recuperar el río Mapocho",
-     "medio": "Gobierno de Santiago",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRS1aZFhfUVhkWWdXS1hUeUlKNEwtckdLZmRZd2NCeDRFMmZQRjloZWk2NGRmLW5HNHVFTV9xRVJVTG1BSC0teVgxNlZSWDdkWElKaVJVYkhjNWJxblBtTU1rbVdrSWpMYzZuVnZUbFRDLVNwV2FaTHdPZ25JTlFyTVpYQVRmQjlVb2lKU3pNUXd0eHdZS1pFOWVYN3E3cmE0SFFOSHh6WXJOSUxkT2ZaaWpES2ZhRGd3cUFfN3dWUG16OUppM1VyYTQzNGR2ZXY5elZWNldNSW00R2gxaEhZZ29MajBheGVwUVBIZjQtM0hOMzFKdVVwakVrT3BVeW0wdW5KZkItbjV6VzA3b0E?oc=5"
-    },
-    {
-     "titulo": "Contingencia ambiental en el río Mapocho",
-     "medio": "MMA – Ministerio del Medio Ambiente",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTJpZUYyUjlPTXdtTk5QazFsTkxmRHdVNkk1SEFoZ0tDSU9UZ2pqdjZnbGVfa3RsVm96c0NpX09DN1JjRDdUQ3B6M0J1UGMtY3dxQ1RWT3BIYXdwZnpYZ1pOb1QzTUh3eEc1QUNqN1IyOEZiRkVVMmJhYlc3aDkycTdZdGJyM1FWbGlVV3VuVmZhNHYyNTVwRmljZXV3c0JEQTdUVEFFSm5kalFyTFJ6eEdQZ3ZBSmE2cVFUMGRzMWRHUXBQZG9kNnBfT19rQlBMWnd6TDl2V0lnQWJPM0x2bk54S1pwXzhC?oc=5"
-    },
-    {
-     "titulo": "ISP aporta sus capacidades técnicas y analíticas ante la contingencia del río Mapocho",
-     "medio": "Instituto de Salud Pública de Chile",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0tXV2xhV0d2dHE4a0dMTHhzVmFqaC13bWRxYkprR2JkTFA2enpBZURiZTdsZVZBVjF6R0lQUHFISkVYaWdVeGY3U0lDSjRUdW8yRW85UUZMYk04ZlRrclE5MFY0Q0ptelJwX19Wa2loTlFkWEZGaVNxcFdmMVFpV0N1cWd0QllReFdiRjZWX1pBak9pcmc3ZkowellpZG1meHJ4cnFvSnBYR0RvNXcwNy1Wd1NmVUVmUlpn?oc=5"
-    },
-    {
-     "titulo": "Anglo American admite que estima las descargas al estero San Francisco sin mediciones directas",
-     "medio": "El Desconcierto",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZzhMVkJMX2NnVVFQdWFoaENzUGxGUmFLSXBLTmtGdmw5U1JrNGtNdjg1bWRZRlZaRTkzQXc4YlhiZ29fY2I0R29VemFLVUlCU2NMcXBpZEhaRml6NHdKSm11QXZXYzhwVG5GMG9OMTRlYmhpelJCU0JRLXpPRlZ0SXRDTUs5Z2VoUkRTb0YxWGxNLTFMd1NvY1pLa1p1UlNYNEtDYlFhY25ucGUzWGs0UV9ncXNJandLY3FFa1JMRWIzLVZCV1E5S1pUaHV6YzNkcXQ0RDdKTQ?oc=5"
-    },
-    {
-     "titulo": "Análisis CR2 | Contaminación del río Mapocho: ¿qué nos enseña el caso de Los Bronces sobre la resiliencia urbana?",
-     "medio": "Centro de Ciencia del Clima y la Resiliencia",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObklyeXRRQk5LemxTcllyelhPZ3N0OC1RWldURG5XZWdUeWJCa2RoclRiUlZuM0RwT3Q2THg3dTJUZFZLTTktaW02anphcFRsY1pQWFBMd1ZvejZ4dFFoNjRsZm1mZGNZWUtLRk4wRmVhQzgtOXFYSnpLbnJrOThfR0VyMWtzZEM5QWV1LU9tX3diMnhncnNFRVQzSGNMUjk2Q1NsTW1LZWxDazBfM25KTmVqckE1TmlRUHZRQ2FCMEt5bVYzNklB?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
-    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
-    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
-    "externo": ""
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "18138679105837496",
-     "18113266511360456",
-     "18346627951278500",
-     "18111731963197074"
-    ],
-    "fecha": "2026-12-24T18:55:53.517208+00:00"
    }
   }
  ]
