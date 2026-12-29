@@ -1,6 +1,45 @@
 {
- "actualizado": "2026-12-29T10:05:26.924584+00:00",
+ "actualizado": "2026-12-29T11:05:22.361960+00:00",
  "items": [
+  {
+   "id": "b7523e65d399",
+   "titulo": "Siguen abiertas 19 bocatomas y no hay nuevos derrames en el Mapocho",
+   "medio": "SanCarlosOnline",
+   "dominio": "sancarlosonline.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlhiajNzNkQtSDI3aWhQRlVBd2FBSndueE9GN0gxQjFlb1EtdTdHZlpKeDRFQk0tZmZVdUoxZ2RSbklxOXVKMUUzeXhLaHl5UC15WDRKZ3NmWEh2cjJQZVNWX2VoSlpLdTJhS0hfeUZ5T3hQWWpTZ29OOFdFd2JFenlHWU9OVGxY?oc=5",
+   "fecha": "2026-12-29T11:02:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T11:05:22.361960+00:00"
+  },
+  {
+   "id": "172dbd31d1cc",
+   "titulo": "Contaminación del río Mapocho: manganeso 56 veces sobre el límite",
+   "medio": "Renovables Verdes",
+   "dominio": "renovablesverdes.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTklEWGhXc3RRSk5ERGNlNTFvaGZBZVUzMTB4Yl9kckN4Vi1odGJFX0ZyTm95VndRQThxczdBTTJFaEF0OFZvdFNaNlQ1WkQ2MDFJYUdjRmQwXzZvbmRrb09ZZC1ib3ZvSkFfeHg5S2FlLTd0LV9LbFNRWi04UFBpcmdVYWFuZk51TUtzWTlCWDhTOGctcVlPMHFaSF9jR0pBRUZFdmVkLU53Q2hleldtd3lZMkhoTXJWZmJfVjFEUWRqbVNQcDNyRkt5dkJlYUhKM1lPT1FmRGRoODMxTUE?oc=5",
+   "fecha": "2026-12-29T10:19:22+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T11:05:22.361960+00:00"
+  },
+  {
+   "id": "62b1ad2f1394",
+   "titulo": "SMA identifica al menos 17 derrames en Los Bronces y exige extender el monitoreo hasta el río Maipo",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "dominio": "canal9.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSzJOWV9IVVhSaDVZTW1qb0YySlBrdGhSeWtwb2hycHFxVzZTQ1V4VWtaUGVpVjU3WFF6dWpGcDREc2N2TnNrVG1kYXV2N3Njb3VxR3Y3Z1NPUFA1aG5wU1kzOVNNRDVadEx3bnFzaXJqeVlOUzFZU2lJWHBCYU9qYk1FUV9oU2U4d3A0VWp4cEFiZGZTN0VLM1lpN015XzNrR293eEpQT0lEdGU4eElpSUZaVEZvNDhXNUctX2dyWmthUkZJdGF6Nmw2VFdzRDhOSEE?oc=5",
+   "fecha": "2026-12-29T10:11:11+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-29T11:05:22.361960+00:00"
+  },
   {
    "id": "35777b2fa639",
    "titulo": "Superintendencia ordena ampliar monitoreo tras detectar 17 derrames en Los Bronces",
@@ -14,6 +53,21 @@
     "politicas"
    ],
    "visto": "2026-12-29T10:05:26.924584+00:00"
+  },
+  {
+   "id": "088604d74c29",
+   "titulo": "SMA detecta al menos 17 derrames en Los Bronces y ordena ampliar monitoreo hasta el río Maipo",
+   "medio": "Atacama Noticias",
+   "dominio": "atacamanoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGlEM3k4RGlaanFXUnJUMUI3S2N4b2xPeW93Z3psNThCRzd4MlVXUEhIZjJPZ1NFUXMwc19FTVU1Q0NGY3JHaFEyM0R4VjY5X29ZcWdEdDN0QUhvSGxmaTlDbjZGeUJzWFdSZ2ozenRGOVN3TmJIV0YyQ3lUckFwRENTbEQyVXdhWjhFV0lWc0R6QUxMVXV6NXpnb1ZDbUhma1JiZUF4TUxFRWZyWEtWNXlxNDhEOTlkUEU0dlI4VFN6TEJ1TjNHUTFGaGlDTUhkWXc?oc=5",
+   "fecha": "2026-12-29T09:56:34+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-29T11:05:22.361960+00:00"
   },
   {
    "id": "e31e9ed3593c",
@@ -370,6 +424,17 @@
    "visto": "2026-12-28T23:05:23.442130+00:00"
   },
   {
+   "id": "fc3fb1d3cfb3",
+   "titulo": "Río Mapocho: experto advierte cómo las respuestas ambiguas de organismos agravan episodios de ecoansiedad",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa2F0RmdQZmUxYWlxSFpkU0t1R2lUNUZkYUNKV2NTODV2TFhEMUlPQ2tFWkZPTGNtZWxzb2xuQnNqRGR4YUx1WlBreUVhc0ctS2lneHFfaDZGWWJVY200MTR1SHI5SjBESUpzWnp1RGlpSkkyOGdZSUpVd29SbFVEQ3JoNU4teDl6d2JjMWNDSHlTSmlNanZQNFVodjVXLUg4bEEyOHZ5MmFnbHI1cEtmdWlZZFgzNl9fSDNvaEx4aG5NMi1JUVVVU0JodjFhZmdpZVloakhtWGlyRF9X?oc=5",
+   "fecha": "2026-12-28T22:30:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T11:05:22.361960+00:00"
+  },
+  {
    "id": "7c8c71b93c3e",
    "titulo": "\"Todavía filtra un poquito\": ministro Mas reconoce que filtraciones tóxicas han continuado en el estero San Francisco",
    "medio": "La Hora",
@@ -380,7 +445,13 @@
    "ejes": [
     "politicas"
    ],
-   "visto": "2026-12-28T23:05:23.442130+00:00"
+   "visto": "2026-12-28T23:05:23.442130+00:00",
+   "versiones": [
+    {
+     "titulo": "\"Todavía hay un poquito\": ministro Mas reconoce que filtraciones tóxicas han continuado en el estero San Francisco",
+     "visto": "2026-12-29T11:05:22.361960+00:00"
+    }
+   ]
   },
   {
    "id": "d1f1c2da6dce",
@@ -5291,6 +5362,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "35e451274136",
+   "titulo": "\"Es una catástrofe ambiental sin precedentes en Chile\": la dimensión de la crisis por el vertido de metales en el río Mapocho",
+   "medio": "BBC",
+   "dominio": "bbc.com",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MdjZMLWttU0V3bFJodU8tdmF1TDlnSDEtdUN5anNtaUZfblJ6RTVJRUdOVkp3c0I4SW9WdlE4RmpDR3RrYW9KUmFwc0RUcjZHWVVkZFhYbE1VQUpN?oc=5",
+   "fecha": "2026-12-24T00:41:42+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T11:05:22.361960+00:00"
   },
   {
    "id": "f15c9f755ff0",
