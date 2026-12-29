@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T03:10:27.518464+00:00",
+ "actualizado": "2026-12-29T04:05:21.049062+00:00",
  "items": [
   {
    "id": "f280fc995e09",
@@ -52,6 +52,17 @@
     "extractivismo"
    ],
    "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "a536b80aa57c",
+   "titulo": "\"Alrededor de un litro por segundo\": reconocen que siguen las filtraciones hacia el río Mapocho",
+   "medio": "Diario Huarpe",
+   "dominio": "diariohuarpe.com",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRmIyT2xkRXBWTXB3ZEtlVzNCbXlCRkkxWXRWS1VmemdHYzB3SEE0WVZjdkxGWkJ1b0FZUkxIRmxyLThWd1pXNjVYeXNIQXJPeGZQdmFpc21nV2QzZVdzcm42Z3BzNUwxU1JCVkRzUnI5bDA5YktBcVlGd2FyN05wNFBKeVBmbmZVbURzbzl2N0hSOXNtUy14VzNjb29pNzlFR2RsbGhCRQ?oc=5",
+   "fecha": "2026-12-29T00:52:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T04:05:21.049062+00:00"
   },
   {
    "id": "a649c819ed30",
@@ -1036,6 +1047,19 @@
    "visto": "2026-12-28T18:05:31.836747+00:00"
   },
   {
+   "id": "fdb812a620de",
+   "titulo": "Anglo American compromete fondos de ayuda a afectados por contaminación en río Mapocho",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNTMtRTZmemdTaUFobGZ3d1o2aEVnZGpqMDUzUDhGUHdPUlZmS3RwZFN4c0FQeld1Zlh2T2VMcUJGMk96VWxkZEtpOFpRQ2hIdFZKQlctY25ldE5xRGR5MVR4RE5iNzd0bXNma3VjRWVlTDh4ZTZTa0Jldm04ZXdZeFRwWXE1NUJEdnZPR3RUOE1ydjE0WmpScGhOOTJaenlhcUZidFRSbWY0bzV5RkFqdXVoWVdacXpueW56ZHNiYk4zOXAwdmc?oc=5",
+   "fecha": "2026-12-28T15:27:18+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T04:05:21.049062+00:00"
+  },
+  {
    "id": "1f8f80935e1d",
    "titulo": "Contaminación del Mapocho: ¿Cómo ha sido la comunicación de las autoridades?",
    "medio": "Tele13 Radio",
@@ -1653,6 +1677,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-27T15:05:20.046381+00:00"
+  },
+  {
+   "id": "75dd3821fdc6",
+   "titulo": "Los Bronces: niveles del agua permitiría procesarla y gobierno presiona a minera por remediación a corto plazo",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQb0tiRUxxUDE0X1MtMk1WcHh5Ymh4TzB3bWptTC1HLXZEekh1b0F2N2xSaUFqOWo2Q05Cc3hPaExyZlQ3STZXVXdvNTlWdUppR05fUmF3QTdvSDZLYWQxWHNibnBxLU80Wk53R1pXV0R2dEVOTUpPWHJRbW96QWE3N2tqOGVObTVrT0diejMzLXlTM2FXX2dWcHNldjQ2emZCYmUwdHphLUNuajhNN2RFNk44bTlhUU9aVXFaOGd6bmV2bU1GcHViMHN5R1MwWWdub1FEQ0xldlNPR2Q3NFYyaXNVY3VKdm1t0gGKAkFVX3lxTE5ObzZzRE1LbXdlTjkzdmRtdWZ6VUhsZWJ4dTktM2FpT2M4TU1lX1V2SmVGRUc5TURBaHN6TW9KUUdEZGZRNXJpeEo0SjZkRTNySTlsZWstQzhwZjBOR0k2UTY3UE1uU0NkdU1IaWRsUDViNHA5bUJacEVpY1RMS3RZYWhXRWZWQXhGRjZGZ2dobjhybEdwLWhZNVZ3WnUtUHFxZEVfa3JpUWdfRDg5cy1ZNTFNZ3cxVmJ4T1hTMlhVSGZ6VTZwcUVSbExKWFNCekJ6LTMwZmNveHVHZk81clJ5QzRFYl9tMnFCWWNDVDhwaWhiSmVSbzY4TnJFNUFDTWNNM21Rcy04NW13?oc=5",
+   "fecha": "2026-12-27T14:31:46+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T04:05:21.049062+00:00"
   },
   {
    "id": "d57dc9b4bcf6",
@@ -7706,6 +7744,20 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "676e08e163ec",
+   "titulo": "SMA desmiente a Anglo American por derrames en Los Bronces y presenta tercera denuncia a Fiscalía",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMU10RUYyX2hjaVcxZ3NKOVVjbWVZMmVFRjlmQkpSYmVRNmNHa2NHdFlKd3I1dE1Zby1nWGNBYU1UZ0tLWVc3X0RPZ19oM2dKaGp2aFAyZ3RIMThHeDJzY1VPbFA1V3VDQkFpUGUxcGVwdUh5NmRhbnpEaUlILU9PNzh4Wk4yUnNzeUd5ODVTZUN2eUZPVk50TTNYWVVxc0VFcUxfRHNndHVZakttZmxnZ1B4bnFqaUdNY1U5aXBLZmhXTXNLVTJuTmxiMDZtdVpNaVY3ZzNhcXNTVEo4c2FJNnZ6d2k?oc=5",
+   "fecha": "2026-12-22T15:29:26+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T04:05:21.049062+00:00"
+  },
+  {
    "id": "0916660f3f2c",
    "titulo": "Crisis del Mapocho: Gobierno de Santiago y expertos piden auditoría a Los Bronces y muestreos diarios de aguas, suelos y cultivos",
    "medio": "Gobierno de Santiago",
@@ -8027,6 +8079,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "f7ef0251755f",
+   "titulo": "Ministra Toledo recibió a Anglo American tras segundo derrame: acta no menciona emergencia",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaGVBdWdMRVRxcEMwM0wtbDZFczlHMmxqLVB4UFlBMy1rLXBQanFsb3Z3am9lTmVtSldQaUV0cUZyaUJtNWVCaG92a19wMVpvUHdKMFNQLXdQbVZ1RnJjUHZmaE5SeXl1NWp0R19nMVpHSmx2NUQ4aW5fdEdid25ITTNjWGpBdVY4UXRhLVpLSG9KbGN3NW1TZkxnVUJDV012a3NzWi13V2V3SWpsRTY2RWk0ZGtieV9NRlgyWHVxS1BrTDYxMHowdnc5bVMydS0tN09pbDBBU2NOdw?oc=5",
+   "fecha": "2026-12-22T13:25:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T04:05:21.049062+00:00"
   },
   {
    "id": "0e16c6ff8bed",

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T03:10:40.786475+00:00",
+ "actualizado": "2026-12-29T04:05:33.379984+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -2332,6 +2332,12 @@
    "original": "https://www.cnnchile.com/pais/quiroz-y-paralizacion-de-los-bronces-por-contaminacion-del-rio-mapocho-generara-caidas-en-la-produccion-de-diciembre-y-enero-y-espero-que-recuerden-esto-cuando-salga-el-imacec/",
    "revisado": "2026-12-29T02:05:39.328895+00:00"
   },
+  "676e08e163ec": {
+   "copias": 1,
+   "huella": "00258fc8b2fa028558fffc1ccc5e000d09a21c8cefdd54dad06777f95fd4bf96",
+   "original": "https://www.elmostrador.cl/noticias/pais/2026/12/22/sma-desmiente-a-anglo-american-por-derrames-en-los-bronces-y-presenta-tercera-denuncia-a-fiscalia/",
+   "revisado": "2026-12-29T04:05:33.379984+00:00"
+  },
   "67810ebc42e0": {
    "copias": 1,
    "error": "ValueError",
@@ -2691,6 +2697,12 @@
    "huella": "4521394967eb576a4fef37f2069ca2dd7edc30c037e281b9ebc8ea192ff97eca",
    "original": "https://lahora.cl/cronica/2026/12/27/agua-benedictino-esta-afectada-tras-desastre-en-el-rio-mapocho-empresa-respondio-a-informacion-viral/",
    "revisado": "2026-12-29T03:06:46.899426+00:00"
+  },
+  "75dd3821fdc6": {
+   "copias": 1,
+   "huella": "9e03a8262e002f0a3908d36e47a31cefb0fe7f89006cbd3c399c3bfafbdfd59f",
+   "original": "https://www.latercera.com/nacional/noticia/los-bronces-niveles-del-agua-permitiria-procesarla-y-gobierno-presiona-a-minera-por-remediacion-a-corto-plazo/",
+   "revisado": "2026-12-29T04:05:33.379984+00:00"
   },
   "76357c24ca12": {
    "copias": 1,
@@ -3912,6 +3924,12 @@
    "huella": "09d03a9ee4c825a1cf3207cfd3989522bed1f00270a5ce695dcdb15b91a95962",
    "original": "https://www.diariousach.cl/contaminacion-en-el-mapocho-expertos-se-reunieron-con-el-gobierno-de",
    "revisado": "2026-12-29T00:05:34.217250+00:00"
+  },
+  "a536b80aa57c": {
+   "copias": 1,
+   "huella": "1a9cd2a2ae68e99c08f50058a8f319905711d926bfe1ec847c6ff4bbea1b5e75",
+   "original": "https://www.diariohuarpe.com/nota/reconocen-que-siguen-las-filtraciones-en-el-rio-mapocho-20261228215200",
+   "revisado": "2026-12-29T04:05:33.379984+00:00"
   },
   "a545d024a6be": {
    "copias": 1,
@@ -5851,6 +5869,12 @@
    "original": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/gobierno-instalo-puesto-de-mando-en-los-bronces-y-descarto-nuevos/2026-12-27/180551.html",
    "revisado": "2026-12-29T02:05:39.328895+00:00"
   },
+  "f7ef0251755f": {
+   "copias": 1,
+   "huella": "ed95c8e0d6ef6dccc0575086ad524e2e022e182db396ac12f9f4f01d92b177e4",
+   "original": "https://www.elmostrador.cl/noticias/pais/2026/12/22/ministra-toledo-recibio-a-anglo-american-tras-segundo-derrame-acta-no-menciona-emergencia/",
+   "revisado": "2026-12-29T04:05:33.379984+00:00"
+  },
   "f8304aff26a4": {
    "copias": 1,
    "huella": "b2873f79a26f6de4482a26bdde6706562185e6f587dd77167acf8d43baaa0d4a",
@@ -6014,6 +6038,12 @@
    "huella": "c3a5c9a442b55e633599622b083c1e0f1e46331f207fb259fe25c2bc35e07a4b",
    "original": "https://www.t13.cl/noticia/nacional/estas-son-las-verduras-mas-susceptibles-acumular-metales-ante-contaminacion-23-12-2026",
    "revisado": "2026-12-28T07:05:42.557617+00:00"
+  },
+  "fdb812a620de": {
+   "copias": 1,
+   "huella": "7324d8d715057a1dd61f3ef661110d1c4e4babeb6fc5beaeae1b6447a8605630",
+   "original": "https://www.latercera.com/pulso/noticia/anglo-american-compromete-fondos-de-ayuda-a-afectados-por-contaminacion-en-rio-mapocho/",
+   "revisado": "2026-12-29T04:05:33.379984+00:00"
   },
   "fdd4c110c4b4": {
    "copias": 1,
