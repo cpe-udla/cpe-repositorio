@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T11:05:34.361547+00:00",
+ "actualizado": "2026-12-29T11:20:59.540318+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -2939,6 +2939,12 @@
    "huella": "a1f560133b585c17edc3097cc095c4254ced83e934e08995466f4438c0dd12bf",
    "original": "https://www.ilustrado.cl/noticias/tita-ureta-muestra-su-nerviosismo-al-confesar-que-se-bano-en-estero-afectado-por-contaminacion-del-mapocho-20261223174900",
    "revisado": "2026-12-28T20:10:52.095585+00:00"
+  },
+  "7c53fad44656": {
+   "error": "ValueError",
+   "fallos": 1,
+   "original": "https://www.t13.cl/videos/nacional/academico-uc-riesgo-tranque-perez-caldera-4-millones-camiones-material-28-12-2026",
+   "revisado": "2026-12-29T11:20:59.540318+00:00"
   },
   "7c5bb751f005": {
    "copias": 1,
@@ -5929,6 +5935,12 @@
    "huella": "c06b3cd984312331e8a5e026c2b73a4ec45b9b16f9ed7071a1d6af906c1f0faf",
    "original": "https://portalredsalud.cl/2026/12/24/alerta-sanitaria-mapocho-cronologia-recomendaciones/",
    "revisado": "2026-12-28T14:05:36.515869+00:00"
+  },
+  "f5d696373bf1": {
+   "copias": 1,
+   "huella": "08ca8d401175bff148b4068b406612ed2b7dc501c04f5b6028990917a8422e28",
+   "original": "https://www.lacuarta.com/chile/noticia/el-desastre-no-se-detuvo-ni-en-navidad-anglo-american-admite-que-se-le-han-escapado-otros-miles-de-litros-de-contaminantes/",
+   "revisado": "2026-12-29T11:20:59.540318+00:00"
   },
   "f5e61a99aaad": {
    "copias": 1,
