@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-29T1805",
+   "generado": "2026-12-29T21:05:20.615964+00:00",
+   "novedades": 20,
+   "slides": [
+    "historias/2026-12-29T1805/slide-1.jpg",
+    "historias/2026-12-29T1805/slide-2.jpg",
+    "historias/2026-12-29T1805/slide-3.jpg",
+    "historias/2026-12-29T1805/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Los Bronces: académico de la UC advierte sobre riesgos del tranque Pérez Caldera y llama a revisar la seguridad de la infraestructura minera",
+     "medio": "Portal Innova",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSUdoaU01YUpZQ2RpZHRZRERzWl82ci1OSVFiZkQ3UVNQTUk1RXJPMTlQQUZzUlluSDh1dk9YU3VsWkYxRGVrWnpEWk5pVzZVME5JbE84R2pwbTlnZjhPdUs1OHM2T1E3NjZWbEdOYVdFR1ZicURwVGhYOGRxLTJNNmhzYzRucFZvNXhXVUg3TDY3TmpKckJiV3Y4WkZEdkduUm9sR0tGc1ZiMUJFeDU2OGVWaFFMQkNFSGxsc3M1NklRNmoxTHo5M092YWVoenIxaDVQUGZuUWZqUHdHZk9TNnA1V05MRjBYYklfNDJyNnFhamhiTUhN?oc=5"
+    },
+    {
+     "titulo": "El Gobierno de Kast asegura que terminaron las filtraciones de tóxicos de la mina Los Bronces en el río Mapocho",
+     "medio": "EL PAÍS",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcktfRV9kLVhEVEZVT2xrZFFLOHo4ZnFucmFyVmFZUXk5SDRpRjY1dlBtVk9zeXc4aWtETVk1VEhybTBva2tsZGI2NnVGXzZlSkl4dnk5Q1NLQU9NQkJQUzV4amdHTWNhMGE5dmtTaWgtQ2M1cE5ka1NQcmFCaEpTX243a1kyRUJHNDB3SFkwRG9ab0hsckhGR2tFTV90Z3pEaldmemRLWmc5bTBZX1J2MzQzN2theTVxNHVleExUdWp3WTNDeldDbG5jNjhvYVNreGUwQnBrQW8yLVU0SzJFekROR3k3WEXSAfsBQVVfeXFMUEZYQTR1RXR3QXl0bldnYldEakRFX002dmhMS1FXYjhEUEdGODk5VkpReGxPZ2Vfby03QjlPQUZUMHd0eGFIWUZndkRpcUl0NUR0c0dlWVhJaGl3OUNWOXlvVmNmVUxKRmVIMTlSSG5STUc1a2ZIZHRQeWhaaTNGVWFCTXZuZXFrUmlOcEt1WXFqWjJaZjNEZnduSndqTmhBX1JERmZVXzNkc2Y3MnJJdTM5US1wdWtoTkNDZGFyaEFWZVctc0lvSUd4ZDFWMUNzY05KQVBKS09Ld213eG0wRHBINEZiRnNNS2hxME1EWFdvTWo3TW5tTThhbXc?oc=5"
+    },
+    {
+     "titulo": "Ministro Mas afirmó que “no hay filtraciones” en Los Bronces y que se está monitoreando el tranque Pérez Caldera",
+     "medio": "Chilevisión",
+     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQ0Y2X1U0ajduTFFyd1RNdWtDX094Rkh0Z1VwYWpMVEsyU0praXFMS00xTExCZmNOUmY4WVdLd0hDM1lTV0hWXy1TQ081RkE5SUNIRkdXY3Fndl9CNWhGajBtWTJSQkNOVDNTU05CZE14Z2c3cEZZcW9qblRHMFY0R3pOV1BlQ0RBSVRvZFhqMFJNZHIxQzlvVndaaXU1Q2thbThKaE91NzdtSTAwbVFtOW0xZ3YxbHhDX1UybnU4d2RtSkFsR29BSEY1SkozbUdJbWFoY01KVk9xNzhsVEhJeFRrOHp5UjkteGljdlExLTRZT1hZODk3RmRRRQ?oc=5"
+    },
+    {
+     "titulo": "Nueva plataforma del Minsal permitirá vigilar la calidad del agua del Mapocho y evaluar riesgos sanitarios",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMk9IUkUxSXR2UDRBTmRwUVhmdXNBdzZBM1l2OU1SUVowOExOZ2V3Ql9fV3R4VWpBejR0NDQ0VVlhUWw0emZ0Yi1VSU9Qb1Uzakk2REEwZS1kX3A5cGlxU1RoYnNMc3V1NGxKV3E2U0ozU2dULW5Xdld2Q0NBZEZORWZzam0wWVJsSWxWUUNLMmRmVEc0NGhqS0Eydkx2UWRsdWlHWWhxWmZ1S09HZDN3MXNEWXFoWW5GejcxeFNhdnhkRW5JLUZ2aVF5bjRzeVBzaDYzQ1RVbVV5QQ?oc=5"
+    },
+    {
+     "titulo": "Tras fiscalización diaria en Los Bronces: Mas asegura que “ya no hay filtraciones” hacia el estero San Francisco",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbTNfYk5LSWNnOFBvRHh6UF92OWcxX2ZWTnZNZkVnMnFCODEtM2c4UFBieGpwSk1fcUMtNGFZQWZNV2hHcXYwWE90R1plMHh5c1dwZ3p5eng1Mmctd1liNTZDS2xTTHhEczhhdmV4blVfaC11Z2gzN09LMTFhX0RBdW1BRVJycEtkNk96MnJkeGxLTy03UmRCbWJRdDNuTnBaczlXMXZOUU1XcHp0clZMYktrbUJCZ19tZk1HRXZsaTJDbHJBWkJKMmVyXzdGMWFPRnVNSkp4cUJ4QUJRYllKS3loXzZoLVpv0gGKAkFVX3lxTE5MaEYzVjQ1MmtuT0lIZW5ibjk0Y19VVktkY3JUQ2lpY2ZvWkF2bUxiX2tvX0E3cG9Ydk1DWGwzUWE3Y0FBUDRidGZEY3VkeXJ2bW5wTDg5cjc5emZNZlFzNmVsZDdPQWh5ODMzMmhVX0lqQ3dGMmdIbDA4eFJmZUthZ1owQmt4MGFZOWRXRWFHeEtUa0h2TmNzOXFtdzVBdEg2TGRJYkM1ejJKclBGVGZxWDQxX29KYjhoT25YX2NtQTJLZldEQWFCRzEyOThiWGRiQUNnWVg3X1FNRVdpa1BkRlFGa19CRFZTeEJwVGdMbFJ2YWRsX3NlM05helRZTXhXWTcxUEMzZ1Jn?oc=5"
+    },
+    {
+     "titulo": "Mapocho: Aguas Andinas mantiene seis plantas paralizadas y exige estabilidad del manganeso",
+     "medio": "El Mostrador",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLUxsNlpwWkV2NVQwRGNZblRWWmRmX3hqdUY3NGdVU3JGUnZQcW5fOUVXbkwxdzRBR3hkV014SGRsYmtGdElqeEFOTnVWak5zbXd6OW53VDE4aFJNY3c5RzRmOERWR0xGVnkwa3NSSVVXNEtxYnR3RHA5NHM1NXNvaldpNGMyelBKZm9QUEgtVC1Wa2c5cEo4LV80UnJBTW5FNXBuTFh5eF80RDF4ZVJzTVdkS3kxRjROTjRRem5Ddm1la0ZVVzhFcmxuRHNRREVZa2hfaFNCYnlMQQ?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Extractivism",
+    "revista": "Climate and Development (2026)",
+    "url": "../publicaciones.html#pub-7-extractivism",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-29T1505",
    "generado": "2026-12-29T18:05:41.674838+00:00",
    "novedades": 21,
@@ -2243,57 +2297,6 @@
      "18122244808802936"
     ],
     "fecha": "2026-12-25T00:08:27.785114+00:00"
-   }
-  },
-  {
-   "id": "2026-12-24T1818",
-   "generado": "2026-12-24T21:18:18.848480+00:00",
-   "novedades": 4,
-   "slides": [
-    "historias/2026-12-24T1818/slide-1.jpg",
-    "historias/2026-12-24T1818/slide-2.jpg",
-    "historias/2026-12-24T1818/slide-3.jpg",
-    "historias/2026-12-24T1818/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Denuncias fauna silvestre que presenta signos de afectación por contaminación río Mapocho",
-     "medio": "Home | SAG",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ0dLVEI4Ul8tWi1ZOC1Oc0dwbkNMUmJQUDl3OGJhN09oU1p6bTNzSUFZY0t1X3ZZNGdmMENZeFR2Z2dINk1lUV9DTnlVOThrMmpVaVJnOU5OdmUxVGlLVk1LalRJN1g3TWpMM2RmX0FjQk9qMVg2cnpaRndrSFQwLVVnYjBqU1JEdlNFRnFzb3k4NmZ3YzhmNWRjamxhU0VVTUVTSjFfWkZoM21mZGZ3S2xKYTJENWJIWVUxODZ3?oc=5"
-    },
-    {
-     "titulo": "Minsal prohíbe venta de lechugas regadas con agua del Río Mapocho, como medida preventiva, y autoriza la apertura de la bocatoma Mallarauco",
-     "medio": "Ministerio de Salud de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQS3ZQN2l2T05VeVd6OUNzYzJ0bXMxTDRJbklHYzJCeUpxU0JqY2laWDFuWU9Yd3F2RzlsQnNRX1duMFFYUGZRMDNhQ1BTLXZka0NoQnNvOU5OS0JqTnFVSEEwOF9IS3NjeUxIOWpyTU01V3M0Q3ZZOHdPekZhN3J4M24tVm42T3lCc2NXQWpaWVpXZXR5dHV1cDktNk4zdHp2X0xmQVQzellmV1lpVEI3UXhMWExPSjBiMFV2YmQyMGpsakkwV3A4ZnpNNlV0bFRRNTdrbjdhMUVNZGFGQk0zWThaTEFNRGNpVm1Sb19WZ21Rdw?oc=5"
-    },
-    {
-     "titulo": "Crisis ambiental en el río Mapocho",
-     "medio": "Facultad de Derecho - Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeFJyOUtjUEpPVmxaUndiRllKVGNoSmxKZVBjcG1qb1RoQjJUZ19KOE1aaVlSNG1yWVR1bnhnbHF5NVlzalRlNE9fOTFxc3MxSHU2RjJvYXlUZ1RCU05mR3BfaTNZZ1FOM05JRmZVY1JhYnVjQ0xzS08tYWdUNnYtNA?oc=5"
-    },
-    {
-     "titulo": "Mapa interactivo muestra como se dispersa el manganeso en el río Mapocho por derrame de Los Bronces",
-     "medio": "elciudadano.com",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNZ01aRlE5RXZCcUROVF9UYUxiLXMwbGdUT3hRcUQtQkRCRUpMSnVXbjNwNW9PWG9JYlVpUFRsZUtwTGNUUU1TaFJJYUpfUmwyNFB5OHJWY29ZeUJVVnByRVdqSEVZR2VqaUgwREFTS0Mzb2VtVldfZFNpcl9kV1VMR2lNMFVya04xOW0yX3hJTkZzT3hDWEJGQnpSOE05MkFSSk45Y3JuaVNydDB3a29pY2tSREpxeWgxaWVVSDVJS3RhSk94RWJqTVJkQ19NeThmMmRJLTZmQQ?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Extractivism",
-    "revista": "Climate and Development (2026)",
-    "url": "../publicaciones.html#pub-7-extractivism",
-    "externo": ""
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "18036590609684291",
-     "17930680746202576",
-     "18132740732515450",
-     "18103217783537912"
-    ],
-    "fecha": "2026-12-24T21:20:43.982239+00:00"
    }
   }
  ]

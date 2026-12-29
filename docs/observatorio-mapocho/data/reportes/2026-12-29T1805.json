@@ -1,0 +1,148 @@
+{
+ "id": "2026-12-29T1805",
+ "generado": "2026-12-29T21:05:20.615964+00:00",
+ "total": 8,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 7,
+  "Universidad": 1
+ },
+ "por_eje": {
+  "extractivismo": 4,
+  "politicas": 4
+ },
+ "items": [
+  {
+   "id": "e319fb485064",
+   "titulo": "Los Bronces: académico de la UC advierte sobre riesgos del tranque Pérez Caldera y llama a revisar la seguridad de la infraestructura minera",
+   "medio": "Portal Innova",
+   "dominio": "portalinnova.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQSUdoaU01YUpZQ2RpZHRZRERzWl82ci1OSVFiZkQ3UVNQTUk1RXJPMTlQQUZzUlluSDh1dk9YU3VsWkYxRGVrWnpEWk5pVzZVME5JbE84R2pwbTlnZjhPdUs1OHM2T1E3NjZWbEdOYVdFR1ZicURwVGhYOGRxLTJNNmhzYzRucFZvNXhXVUg3TDY3TmpKckJiV3Y4WkZEdkduUm9sR0tGc1ZiMUJFeDU2OGVWaFFMQkNFSGxsc3M1NklRNmoxTHo5M092YWVoenIxaDVQUGZuUWZqUHdHZk9TNnA1V05MRjBYYklfNDJyNnFhamhiTUhN?oc=5",
+   "fecha": "2026-12-29T21:03:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T21:05:20.615964+00:00"
+  },
+  {
+   "id": "9a34f028c980",
+   "titulo": "El Gobierno de Kast asegura que terminaron las filtraciones de tóxicos de la mina Los Bronces en el río Mapocho",
+   "medio": "EL PAÍS",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcktfRV9kLVhEVEZVT2xrZFFLOHo4ZnFucmFyVmFZUXk5SDRpRjY1dlBtVk9zeXc4aWtETVk1VEhybTBva2tsZGI2NnVGXzZlSkl4dnk5Q1NLQU9NQkJQUzV4amdHTWNhMGE5dmtTaWgtQ2M1cE5ka1NQcmFCaEpTX243a1kyRUJHNDB3SFkwRG9ab0hsckhGR2tFTV90Z3pEaldmemRLWmc5bTBZX1J2MzQzN2theTVxNHVleExUdWp3WTNDeldDbG5jNjhvYVNreGUwQnBrQW8yLVU0SzJFekROR3k3WEXSAfsBQVVfeXFMUEZYQTR1RXR3QXl0bldnYldEakRFX002dmhMS1FXYjhEUEdGODk5VkpReGxPZ2Vfby03QjlPQUZUMHd0eGFIWUZndkRpcUl0NUR0c0dlWVhJaGl3OUNWOXlvVmNmVUxKRmVIMTlSSG5STUc1a2ZIZHRQeWhaaTNGVWFCTXZuZXFrUmlOcEt1WXFqWjJaZjNEZnduSndqTmhBX1JERmZVXzNkc2Y3MnJJdTM5US1wdWtoTkNDZGFyaEFWZVctc0lvSUd4ZDFWMUNzY05KQVBKS09Ld213eG0wRHBINEZiRnNNS2hxME1EWFdvTWo3TW5tTThhbXc?oc=5",
+   "fecha": "2026-12-29T20:48:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T21:05:20.615964+00:00"
+  },
+  {
+   "id": "7eb71c37d572",
+   "titulo": "Ministro Mas afirmó que “no hay filtraciones” en Los Bronces y que se está monitoreando el tranque Pérez Caldera",
+   "medio": "Chilevisión",
+   "dominio": "chilevision.cl",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQ0Y2X1U0ajduTFFyd1RNdWtDX094Rkh0Z1VwYWpMVEsyU0praXFMS00xTExCZmNOUmY4WVdLd0hDM1lTV0hWXy1TQ081RkE5SUNIRkdXY3Fndl9CNWhGajBtWTJSQkNOVDNTU05CZE14Z2c3cEZZcW9qblRHMFY0R3pOV1BlQ0RBSVRvZFhqMFJNZHIxQzlvVndaaXU1Q2thbThKaE91NzdtSTAwbVFtOW0xZ3YxbHhDX1UybnU4d2RtSkFsR29BSEY1SkozbUdJbWFoY01KVk9xNzhsVEhJeFRrOHp5UjkteGljdlExLTRZT1hZODk3RmRRRQ?oc=5",
+   "fecha": "2026-12-29T20:22:02+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T21:05:20.615964+00:00"
+  },
+  {
+   "id": "239213ce0462",
+   "titulo": "Nueva plataforma del Minsal permitirá vigilar la calidad del agua del Mapocho y evaluar riesgos sanitarios",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMk9IUkUxSXR2UDRBTmRwUVhmdXNBdzZBM1l2OU1SUVowOExOZ2V3Ql9fV3R4VWpBejR0NDQ0VVlhUWw0emZ0Yi1VSU9Qb1Uzakk2REEwZS1kX3A5cGlxU1RoYnNMc3V1NGxKV3E2U0ozU2dULW5Xdld2Q0NBZEZORWZzam0wWVJsSWxWUUNLMmRmVEc0NGhqS0Eydkx2UWRsdWlHWWhxWmZ1S09HZDN3MXNEWXFoWW5GejcxeFNhdnhkRW5JLUZ2aVF5bjRzeVBzaDYzQ1RVbVV5QQ?oc=5",
+   "fecha": "2026-12-29T20:14:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T21:05:20.615964+00:00"
+  },
+  {
+   "id": "ae6b1bef3a2d",
+   "titulo": "Tras fiscalización diaria en Los Bronces: Mas asegura que “ya no hay filtraciones” hacia el estero San Francisco",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbTNfYk5LSWNnOFBvRHh6UF92OWcxX2ZWTnZNZkVnMnFCODEtM2c4UFBieGpwSk1fcUMtNGFZQWZNV2hHcXYwWE90R1plMHh5c1dwZ3p5eng1Mmctd1liNTZDS2xTTHhEczhhdmV4blVfaC11Z2gzN09LMTFhX0RBdW1BRVJycEtkNk96MnJkeGxLTy03UmRCbWJRdDNuTnBaczlXMXZOUU1XcHp0clZMYktrbUJCZ19tZk1HRXZsaTJDbHJBWkJKMmVyXzdGMWFPRnVNSkp4cUJ4QUJRYllKS3loXzZoLVpv0gGKAkFVX3lxTE5MaEYzVjQ1MmtuT0lIZW5ibjk0Y19VVktkY3JUQ2lpY2ZvWkF2bUxiX2tvX0E3cG9Ydk1DWGwzUWE3Y0FBUDRidGZEY3VkeXJ2bW5wTDg5cjc5emZNZlFzNmVsZDdPQWh5ODMzMmhVX0lqQ3dGMmdIbDA4eFJmZUthZ1owQmt4MGFZOWRXRWFHeEtUa0h2TmNzOXFtdzVBdEg2TGRJYkM1ejJKclBGVGZxWDQxX29KYjhoT25YX2NtQTJLZldEQWFCRzEyOThiWGRiQUNnWVg3X1FNRVdpa1BkRlFGa19CRFZTeEJwVGdMbFJ2YWRsX3NlM05helRZTXhXWTcxUEMzZ1Jn?oc=5",
+   "fecha": "2026-12-29T20:04:26+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T21:05:20.615964+00:00"
+  },
+  {
+   "id": "46e3398e1d04",
+   "titulo": "La violencia lenta del Mapocho",
+   "medio": "palabra pública",
+   "dominio": "palabrapublica.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBDVzQwSkhrTEw0eHNOaUF3amxnWEFWRl9HTnAtczZyT2M1VnVsbXd2c1dwalNncFE4bF9OekhJcUFvR1ZVNFQ5cm5NTkJDazNXbmNoeWMtZl9ycnE5cEVYT2NudHF3bHBoZER5U1VNaFU0dw?oc=5",
+   "fecha": "2026-12-29T19:23:25+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-29T21:05:20.615964+00:00"
+  },
+  {
+   "id": "2301609300d7",
+   "titulo": "Contaminación del río Mapocho: qué revisar antes de firmar una oferta de compensación",
+   "medio": "EstadoDiario",
+   "dominio": "estadodiario.com",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE04OXdhLWJ5ZXJFcWhzZU1vbjFreDNFZUJaNmNhc1pDbGR0bFBZaGQtVF9HTk4tWV9XcDZhLTduSGlvM0xVTU90ZEZKYi0wRER3THo5ekhWQ1I2LUhvU2xCdTZDbC1qMDR6SmxlcFIzVVg3UQ?oc=5",
+   "fecha": "2026-12-29T17:40:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T21:05:20.615964+00:00"
+  },
+  {
+   "id": "bec84751e3bf",
+   "titulo": "Minsal lanza plataforma para revisar datos sobre emergencia ambiental en el río Mapocho",
+   "medio": "Epicentro Chile",
+   "dominio": "epicentrochile.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUTNDc1h3MmhaOHRxSUVRb2JJWGhOaWVHbjNzenRVVm9QcTlHZ2FEa0tldGZkanNvWk9xckgzeGF4X1R1b25NdTlWZkg2NTcyYlhuTWl6MmRWOTM4VmRpcm5SOFdJc3NZaUhuLVpvaWtCajk2YW83M3ZPWFlyTWlHdGdxYzJUMkdFS3ZfV0hlSEVwTFRMZ3c4czl2akFQek1YVWJuY0QwWnVaZ1A0QklHazFCdmRFSUdRbmN2Z3ZsVnFaNFNTVjBPaHZB?oc=5",
+   "fecha": "2026-12-29T17:23:33+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T21:05:20.615964+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
