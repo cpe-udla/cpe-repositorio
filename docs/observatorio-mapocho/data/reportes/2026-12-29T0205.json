@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-29T0205",
+ "generado": "2026-12-29T05:05:27.269559+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "7f65ea4106b0",
+   "titulo": "La cuarta manifestación por la contaminación en el río Mapocho acaba con incidentes y desmanes en Santiago",
+   "medio": "EL PAÍS",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQnhrVmlTb2M1cm1RMGZyaS0wVThEVHpWRU1ZMTFQQ2x6bF9qLTN2Y2tsY3hYVDFfTk1HWTFzMUN0QllNUXByUXNCbVFpcUctU3Q0b2xnYnhmbW9EQ1phSmtNdUJPakF4YVJlTmwweG9lak9EOXBNb2NnMktfbDhsV3hPUVRzVWdzaDhiMHZldERSVllKTEFaRzdlbWM5cVhCcVFNS2Rka1N0T1JYMURWSU5sUGJNOFBUc2Z0SkVBVjZjc3ZNRUVtV04ySndOa2t1a2ZId1hpQnVncENmTTgxbtIB9AFBVV95cUxNbV8zXzNLbTAwMzNBcnF5ZV9namtXMG1UQVpoVzZiMTB4Qmw2bWw1VTRnREQ3ejZKekFqRmhZUDJuTkN0Y0F6VEt5Q0tBcEp2S21zYUswbUROSWtIMXNlYzl0Y2UtU2NIR2N6UlB2TlFCSXhDZzdPQ2lmRG5kN3pxbktaT3h4OThxdy1tMmVYdlVPNEJIYi0yVFp5VjViZUNjbzBicVZUb0w0cEZSbGxteVpSanFkcnlJNExkYUtPVlliRFdrQUJ1cUxQaGdKUUV4LTFSSDRGTUIxLUdFY0EwOXNmTlg2MTBBVGdWU0lCa0VwWkRI?oc=5",
+   "fecha": "2026-12-29T04:25:37+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T05:05:27.269559+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
