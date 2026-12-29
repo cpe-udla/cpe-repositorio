@@ -1,6 +1,44 @@
 {
- "actualizado": "2026-12-29T18:57:41.611701+00:00",
+ "actualizado": "2026-12-29T19:05:22.052777+00:00",
  "items": [
+  {
+   "id": "ec7b7f28443f",
+   "titulo": "Tranque Pérez Caldera podría terminar en una filtración sin control",
+   "medio": "El Reporte Diario",
+   "dominio": "reportediario.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNakU1bmtGMDI0T2lKcURzN203NThZNEhjcndBQmJOS2w2Y3lEOTFTSjZCbldOYU1SMmhpenlxWW1YYmxMVzgzMFNHeGgyQnhFOE9fODZZdzU4Y3pmeTdqX2ktalp4dElxdkZTMEU5UkNxamticmNhS0oya2kzZW1GWlNTaVNERUtpazRGS3ZYQnVhU0lhLTBpSGs5Q3JZU0NFN3FQM3liTWFMdWZoV3NZazlJSUFlbUNiREFrY0pqY28?oc=5",
+   "fecha": "2026-12-29T19:04:31+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T19:05:22.052777+00:00"
+  },
+  {
+   "id": "731162ebe779",
+   "titulo": "Aguas Andinas mantendrá plantas paralizadas por manganeso en el Mapocho",
+   "medio": "estapasando.cl",
+   "dominio": "estapasando.cl",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaDlPbElCaDFHd1hHbllmdzlJN0FXamtZb3ByekM0VEFxWU96X2JYd0JIeUFaXzNfekZoU3Jna1lvQS0zbFNnTmxwdFAwSW8wUUFIakdNRnhwV0FFQmx1elFtYmZob1dEaGdFcHNyTk1MQm5OUHhab0I4Z3V2M3VzekpsUmV3S0d0cHpmblBBejF3N2NqZjRFb2dyb2tnVkNVbmVHajJqbw?oc=5",
+   "fecha": "2026-12-29T18:57:34+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T19:05:22.052777+00:00"
+  },
+  {
+   "id": "b6e9279a1f42",
+   "titulo": "Contradicción en La Moneda por chat de WhatsApp: SMA desmiente a Salud y Agricultura tras crisis en Mapocho",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWHR5RGYyV2ZKRG1Sc00xcWE3VDJBWS1lNERNOHBBcUpwVG9TdlpTMEhxMUJKdmgzXzZmUVZsaUk2dWVua1ZBZ0FJeHFqdTZpZG40TTdoVFFGY3ZJWkpzamlsWWpYMkQyTy11VE80ajVidkxXak1jSUdNM0tXenlPTmxNcFJZOUFleTJBdEVYM09xX2RpRGlTR1JvX0k4OFc3Z1RzdllKZWVsZlh1Qzh2RUJISDIyT0VMUTZFRUZucW9rSHJ4NVVSVkx2OThLbUkxSmVaSFlrWXNoZ9IB7gFBVV95cUxQaG1aX21oRHJRSzNRRUpqT011SU9jc0pFWk5YdjdTc0RYekdRa0hzOGJqRmE2bnVUR0V1b0htWGQzQTFJVzdTaGxzMGV2S1c0VW9tbjAta2hZYTBqZWRramQtRkNjUUFlYWdnVHRkM1FGb1dHVGV6c2lqeDVNbkh4bzExZ3JHR3MzNXhCTTR6U1BROW56U0dsU1VxOUFtb0NfMjlxOFlJbE85NXcxRzBsT05hcW5TcnZDZmkyU0pObVUzM0xFcWN3azNVM1h2YnA5Slc2V2tvMHppY09oZWEwaFIxdTNvcTdwSVNvS3ZR?oc=5",
+   "fecha": "2026-12-29T18:54:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-29T19:05:22.052777+00:00"
+  },
   {
    "id": "0be768755773",
    "titulo": "Manganeso en el Mapocho: Aguas Andinas explica qué falta para reabrir las seis plantas detenidas",
