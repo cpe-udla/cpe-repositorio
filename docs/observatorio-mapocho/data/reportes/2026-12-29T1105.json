@@ -1,0 +1,231 @@
+{
+ "id": "2026-12-29T1105",
+ "generado": "2026-12-29T14:05:20.721445+00:00",
+ "total": 15,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 13,
+  "Comunicado oficial": 2
+ },
+ "por_eje": {
+  "extractivismo": 6,
+  "politicas": 5
+ },
+ "items": [
+  {
+   "id": "6a7b0ad9ae37",
+   "titulo": "Mas aclara dichos sobre remanente en río San Francisco: \"No hay nuevos derrames, son filtraciones\"",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObzR6QUFCSDBIeFdlaHJHSmxOdU5mSkV5UzJyY3paTW55R2JPZWVGLWJIUVBVNEFWZXJJd0EwaUJvenVyMWlGVVNYazhFaUdLQm51bHhlM0s0YmhHQzRLS3pYaFFocEFBOU5TUkhXbUxpZjVUZ0NMUlRIb0FGSE8tSVNsOWFPemZ4NkVRNE1VeG9VeWY5YlYzMXVMaVVuSjVhLURrRUg1b0NJY2FTTFdDOFExa1hKUV9IeWFrVUs4TVMtOEg3M0pqUUFFZk9XUjZSRWE5d1A1SlQwSEFsMXdoNjNOYm05R3IwcFMxUmxaRTRva05o?oc=5",
+   "fecha": "2026-12-29T13:31:36+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "dd78c50ee0ad",
+   "titulo": "Datos públicos de monitoreos de calidad de aguas de la DGA permiten comparar niveles actuales e históricos de río Mapocho",
+   "medio": "Dirección General de Aguas",
+   "dominio": "dga.mop.gob.cl",
+   "url": "https://dga.mop.gob.cl/datos-publicos-de-monitoreos-de-calidad-de-aguas-de-la-dga-permiten-comparar-niveles-actuales-e-historicos-de-rio-mapocho/",
+   "fecha": "2026-12-29T13:28:47+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "8afe6e4efe7c",
+   "titulo": "Anglo American descarta nuevas descargas en el estero San Francisco en Los Bronces y habla de “infiltraciones remanentes”",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZDRoZGJsekY5M0ZFeGhFdndQdzkzaTJXLThnMlpwN3d3cGpES0xiU2xGbVUwMExOTzZOVEkzWjJyZjBJeHVBV0xhaU9ZckRJNTQxRlVNc1V6ck5CWWVncUVDX0NfSnB1MFBGZVI0MUpPd1k0QlNSeWVRU2xycE1sWjV1VzdYVmNsUWFDTktLOG1XRzd3bEE4OWJYb2JYNnpyTDNGU0F3bzBybnFOOHBaaXl3cEh5T3p2OUNseVlLYXlLaXFBRDdURVlQNlFEbEVqczlScHNtT0ZhUldfd1YwRXFOQWtNVXNFNmZidjg4WjhLZ1ZGS19HTHg2WEdfSEHSAaACQVVfeXFMTWlBNDJzU05yYTJVdWx1TUZJVGw0TVBTVXNISENrd2Z5R19zS3pwUS1WZVVNY3VEcGNUU3VzRS1LZGhZVHY0WjQxZ2tka3E4WldsMUFvdXQwMnFndmlqMFRXV3BhUHlRcEUxdWpTUVdpbWEydTkxUXlTakxUcXg2NjVRVF9fVjBkZ0FYSFZrNDdpSXVlS2xUeE9PNHd5dzdkcXRCM041Y3NfQ0VETnFORklONXI1eWxBckVTNXI0SWF1cndSSGRPcUtLTXpmdTJVR0lpWDF5X2N4TWNodEdTRy1ZN0ZuTXRIUjB2SzdqTHRuTl9GeDhtYVFZdm5vbHBiZVFWVURsaVNpbUtBQ1FwYVEtUXJHNjktOUprRUtmdGVY?oc=5",
+   "fecha": "2026-12-29T13:19:51+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "001ea0c05a06",
+   "titulo": "Los Bronces enfrenta 17 derrames y seguirá paralizado por orden de la SMA hasta enero",
+   "medio": "https://estapasando.cl/",
+   "dominio": "estapasando.cl",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2NoUXE2YnNYUXZlMXdKNXZLUG9hbTd5NlpTZWY0WEZ3cnNrZURsOHROUDlFMmVNc21Rc0hjRG84Y19nRGRId1RVTG1Dem1TX0FDWVcxR3R4SUpqMDVDUzJFWC1OTERJbjRlSFkwSDY4cS1OcDgzZVVWSkJCdF8wUVM3eW9pQ0FDY1F4ZXVNRFlHS2RDZ3NhSlJMa2RhQ1gwdDJDZG4tLTNtUHNYZjVoYmFMSTRfOEpSTWc?oc=5",
+   "fecha": "2026-12-29T13:16:32+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "ece34a0a48a5",
+   "titulo": "Académico anticipa catástrofe en Santiago por Los Bronces y dejó en shock a Mónica Pérez",
+   "medio": "Ilustrado.cl",
+   "dominio": "ilustrado.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNcWhaaEdFbVVHR2k1U1FncnBOVzFWOGozclBXRWh6ZExEcFF3cS04eHVoa0NyNDNuY0FmeFFRZjEyMkFad2FsSWl3MWZuRVdzOHlNQUltemF5ZU9xRWNOY2NPakg5UXdaelBBWkhBTW1HeUhmU1JfQVVKZzNRa1ZsMDZSMndYaFlpZ0NtSXhMZzNONWxGWHpFb3loQnoydkRjcDU3NE1wb3lPVGd1VGlYVVBiZmxvRy1ELVpRRDJFNGI1ZXhkbVhKemxxUFJsemttWVY0?oc=5",
+   "fecha": "2026-12-29T13:13:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "c83a5fe28bca",
+   "titulo": "Filtraciones de Los Bronces elevan niveles de manganeso en bocatoma San Enrique",
+   "medio": "Nuevo Poder",
+   "dominio": "nuevopoder.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbDlrV3BVX3Z4ZU45Z0FhZmhMM09LajF1ZGVZc1h5ZkRmRkh2NzNtTWY0a2l6VG1jYzRfbm9WZkFLZGNIeDRJMTZ1RllrUWJ4ZlI0cEpxYWJaVUhicnVLcVphQXZtRm1ZRmV1ekp5eGd2Ym9wMUF3REJTRkVoVy11eXdUc25YM3lrSjQ0UllfNGNNcmFkdVlRWU9lczN4bkVnMTNNSlQ2ZWpzZw?oc=5",
+   "fecha": "2026-12-29T13:11:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "003dff9e26fd",
+   "titulo": "Ministro Mas descarta nuevas descargas en Los Bronces, pero reconoce persistencia de filtraciones hacia el estero San Francisco",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjVNdlczSlFrUXgyYmljWjQwdWdRYjlpcWFQMEZPdV9NNzdaVzctX2NIbDZmT3lTS3o4VkdqNVAyTTA2TW1kTV9QR3N0ZURoUmxINl9IM2ZkZ0hhQWo4c091YjBaNDBQZXVMZjNld2Fyb3VteEU0c3hSUnFpdXgwQURsMF9ucW9PeVBlWnBMd2pFeWhZVWd3V1FB?oc=5",
+   "fecha": "2026-12-29T13:07:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "c6e77e371130",
+   "titulo": "Contaminación del río Mapocho: Exministro Mañalich advierte que “esta catástrofe no ha terminado” y critica el “excesivo respeto” del Gobierno a la empresa",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQYmVKWnFYcWxNZG9JTFBRNi1Jd3Vnbm9DRUZla25kdzdfMnFkM29pcHluUzdaX1AtMF9hQ0hvY25OMTZtU0MzM3g1U1lYYTF5WU1IMVFGbEwzVy1ENmQyZGFuV2NBTUxqVFVPWTNxeHFzamFFWDdqN0JueGpwSFRRNEtwM2cxbzFpczRRX0hwN2liLTFhMl83S0R2TmNBNjBWSUU4eXhOZmZra0tTX3BGekEtOXdUM1lvd2tpbWg3QUI4dmlQTnY1ZmwxazJCSTcwdXB0b3ZRMnRoRzFHQ0kwRHg5NWpCYlNWTTRHYTFVMmJYbnozQ1JtWnRJc3NaNkxGbGdPa3hpTU5TZ2VxYVNpX1RzaHI?oc=5",
+   "fecha": "2026-12-29T02:51:51+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "3d006f0f38c2",
+   "titulo": "Gobierno descarta declarar estado de catástrofe por contaminación en el río Mapocho: “No aporta la solución”",
+   "medio": "La Cuarta",
+   "dominio": "lacuarta.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZTdqM0tIR2Vac2xEOTJoaFYwbzdXSnB1OGNiRzdxZm81cTRCanZZQVBHZFYwLU5MejItRzl4Z19jX1ZWWWRuSzk3Y1dOc1NzN1NJS2J1TGhLcEZ3cW5DN2xZS2J5SlkxYlNucmhOT0NHdWZ0WV9tYld2THhGbjNFejVfWWdhRXRfUERXNFdxbUNSVlhicUpKODM4eFB4aVJabV95dmJDWTR4OERvSzZ3OEk4THZuOERTUV8wZlRCakhlekt3bm1LTUhQVWx6MkphczBER0pQMV92MHdwVFHSAf8BQVVfeXFMUFlDeTd2SlBYUzcwTW9RNTVBeXZrYjhld3lzNjg0dUtIbk1pZTcxN1VJM3ZXTXphVnFhQmJXMGkwWGt4WE5HTU1YZU9kTHJZVmtzalNtSmNNcWV2Ym5fWHg1ODMwTVJxV1JZeERmLWtMaEJBR3JYdGNVbXJMbXJ2RjA0dllmWFZ3ZUhhd2lZYVFXTUYzNUxaUTVJQTFnaUpwZFFFVEE3V3dSZUtWaE1aVWhZUV96LWF2Z00yQjBBelVjY0lWNnJMb0ZzdXowc1BGTXhYbjQxM0loZzYzLUFyZ2NUam1QZ3ZodTBPdlJ2ZU5ORm15NFJRRXRzZExKU3hr?oc=5",
+   "fecha": "2026-12-28T15:38:09+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "43a9136926e3",
+   "titulo": "Sernageomin y crisis de Los Bronces: Ya no llegan contaminantes al Mapocho",
+   "medio": "Cooperativa",
+   "dominio": "m.cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRDlIRlpoYlNqRDVsLVJaUzVqVGI3X2l4SEhlWW9tcGJBSDM5RXlocDlBLS1Td3pReVkyOFdjU1BPT1N1dHUxcUoxWG96a3FzM3NBMXhkY1ZKQzlSMWxscGJIR0NMVTd3dEVQQ2RIV0pwc3FmSHhhajFMUTA3Sld0VkhfT2pxQlI1YS12N0JaUlhqRGlpQlJuYllMRVlWQ01GYk9jOHVLTVFxcEdfYnd6czZicVFDbTNWSHE5ZGphZ3cta3ZVVlU5UXVqemxIWFdFbTNDUURjS3dJQjhGcjdCVlN5NU9PbE5QYmJKSS1ZaUtrVThlc2fSAYwBQVVfeXFMUDFSeTNvUTBDMXRBWXA1d09nbklBRU1ydUItaWhfT0YwN09FaHdRMkZYcUR4Qi00b0RadEV2UHdteVZuSGpoSTRqcEkwdDdrLU9rRHRxOEEtbHMwb01XbHAwUnVWaHY2dm91WldBQmxyQm1jVnJLbnZseTEzRlFpb1k4NWpkX3pPSXNyM0o?oc=5",
+   "fecha": "2026-12-28T12:24:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "4fc1e757c338",
+   "titulo": "Crisis del Mapocho: Tecnologías de purificación de agua surgen como alternativa para consumo",
+   "medio": "PressLatam",
+   "dominio": "presslatam.cl",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONnhraTczcU5hbXF4LVZXdVUya1R0TjVySUdXa0xEYjdfVUR3MmQwWXhzTW1GN20yQkhWVTJiNGhXdVRwWE5wRDJvZ2dKS1dwWjU1WHVmZ2FZVHJTdVpudTMzbEZFOU5BUnNNVlZWcW1WV3BKN3V2LXpNXzEyS2M4VGQyUkFKOHRNUmxHQ2NrSEdZRkd2d2hyWDFFbzdCLVJsYXB3anVURmZ4d3VfYXdFOVNaNmxxaXBmeWdzY2VlNNIBvwFBVV95cUxONnhraTczcU5hbXF4LVZXdVUya1R0TjVySUdXa0xEYjdfVUR3MmQwWXhzTW1GN20yQkhWVTJiNGhXdVRwWE5wRDJvZ2dKS1dwWjU1WHVmZ2FZVHJTdVpudTMzbEZFOU5BUnNNVlZWcW1WV3BKN3V2LXpNXzEyS2M4VGQyUkFKOHRNUmxHQ2NrSEdZRkd2d2hyWDFFbzdCLVJsYXB3anVURmZ4d3VfYXdFOVNaNmxxaXBmeWdzY2VlNA?oc=5",
+   "fecha": "2026-12-28T11:22:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "969e2142196c",
+   "titulo": "DGA deja sin efecto orden de cierre de bocatomas del río San Francisco y de cauces, canales o sistemas que reciben sus aportes",
+   "medio": "Dirección General de Aguas",
+   "dominio": "dga.mop.gob.cl",
+   "url": "https://dga.mop.gob.cl/dga-deja-sin-efecto-orden-de-cierre-de-bocatomas-del-rio-san-francisco-y-de-cauces-canales-o-sistemas-que-reciben-sus-aportes/",
+   "fecha": "2026-12-26T13:20:05+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "a10d55affac9",
+   "titulo": "Crisis por la contaminación del río Mapocho centra semana en Chile",
+   "medio": "Crónica Digital",
+   "dominio": "cronicadigital.cl",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORVJoNlJHaUhzV1FMaFNBUnJJcDV2bjdkb1ZPR3RmQWx4Wk9KU2RueWZOMWZXR25YX3V0TTRMbG5yMWwteUNyRS1qeTZWRTJ6N1JoVWtpc1MzZVBQYlRqc3Jlazk0bF9tcE1GMlpWekhCLXVOMGQxVVREcjFzMXhSQVRRdmZ1WFJGZm9SMWo5aDdldU9EcVo3ZA?oc=5",
+   "fecha": "2026-12-26T12:01:42+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "3a4408275e95",
+   "titulo": "El desborde del Mapocho",
+   "medio": "EL PAÍS",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TSG1mNDhYdEJFS215aE9jVS1weEFDWERNUjlvQTRrLWdydEhiRkx1TmxyYkVlcFVMTmJ5UHBhR2R2TkJ3d1VxODdrRGpRdUFxSFduOEMtTkRBc1oyTEE3RTlMZWc3eTVEQ0VDV2ozbzlCd9IBhgFBVV95cUxQRmlldEhQUm9oVS0ycllJc09faE9tVlJsLWtldVpuNU5EZjQ3Q0JiVWFGOVhZWEFHYlpncGRteUZRQXFpNnp0S2JQR2szTjRWMlEwNG5rSUdhSXYtR0c2Y2pBODdBT2NkbHVNMXdLUllKZjRyOEFGRXRuVl80OWFZUWZzQ3V2dw?oc=5",
+   "fecha": "2026-12-26T02:30:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  },
+  {
+   "id": "0919363dcd06",
+   "titulo": "Conceptos de la crisis del Mapocho: glosario para entender",
+   "medio": "Portal Educa",
+   "dominio": "portaleduca.cl",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVHZCQndUcWRJU2lFWmgzYmUtUHZBMEVkQzU2THJKdUw3OTc2MlptRVhuZ254dm9mUmZsTnRXWi1EcXd4LUJXbEFOanNaU2VEY0FaZUstOGFET3JvWG9aUnhHM2RNbmloNy1kUWpLamJvQ1VqZE1SbV9KdERSNHE1TzBCMkpReFZnOGg0VXBlYUZtUnh2d2prOU1VSEJ1Uk0?oc=5",
+   "fecha": "2026-12-25T20:33:57+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T14:05:20.721445+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
