@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-29T0003",
+   "generado": "2026-12-29T03:03:56.817883+00:00",
+   "novedades": 7,
+   "slides": [
+    "historias/2026-12-29T0003/slide-1.jpg",
+    "historias/2026-12-29T0003/slide-2.jpg",
+    "historias/2026-12-29T0003/slide-3.jpg",
+    "historias/2026-12-29T0003/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Anglo American reconoce que continúan las filtraciones: afirma que no afectan al Mapocho y descarta nuevas descargas",
+     "medio": "Diario El Centro",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcnN0Y1p6RFhYU2xtdGlDcF9pYVFkWHJvUjdSanh1Q04xVnREc0xYcHFISXctektodmx2T3FndnczQzZ5VkRTOXZYejBVN0c3eksxbnVBMVByZjRGbWNTWWlQOUo4Q3paem50MWJmcHBYXy1aaDgxblBFbTE1b0lfZWhLLXNXbXJsV0xFRURrUUNXeDdZekY1eVpyRVFGbUdPV0pzRGFJTlJTRExYUElrTXh0bEk2alRzSzhIYUowb3B0VU1reXJoOC1UOVVVXzlWQ19uWDdKOXRac2lVV05XZlpsN01rbU9Ra2EzR1hR?oc=5"
+    },
+    {
+     "titulo": "“Si eso pasa, no se va a poder detener“: Experto dejó en shock a Mónica Pérez con ”el escenario más catastrófico” en Los Bronces",
+     "medio": "La Cuarta",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZnRFSWUyWGphVUtBZElrZ1ZKWDdFQm5LOENTZ3dBMlRqSGJVcndMOE10R2JRS285ZnlZc2tEQ1lSdWtRMl9neVZZMkw0S0tVeEU1ZkQ5d1BuN0NnaGFneUIzRmE0Rm5NN2hBUTNvS01uX0FwNHBtZTJ6MzZzNHdLaGFBdjV5M3ZzemU0dlBvQ2NTWVUwNTZTRWZrQnRzN3hXeTJFR2FxN21vYW5MSVhjcjdVUkl2ZVJRZS00bGF2VktjVFQxZTlFSzYxMXZQOHFiRWtjVFFicGtsbWNRTUhzMlpwQS1Pc2hxemxKMEJUWTRXSzN30gGWAkFVX3lxTE9GekFLWFZLb2pqV2dfZEl6RHVMbjVWVnprMWlkYTdOMTVvNjR4RzNqdl9zRUxUZ2dTeFYyQTQzSlVWQjFOcVh3ZDRoLUZvZy1WaHA3bTB4akxkb0E5eF9qbHhmR2lVVzFKNTc0Y3FsQlVjd0hMTnBGOFhjVFBmS3lrelpqT2IxMWhJZkxINWszMkZPRzZUSWxOVF9fR3RXQkFTWTJBbUJ2NnVaWWg2X0Y3R0k4ZG1xSGtENllUQV9xZjB1RVZ4R3oyVjlTUEV6RUNPMTlZT1BSY0VDemdJRTc5b2tiZmZzczZ1QkF4NldVN21ZVXVaRXpocWRTWUdBc0VYWlBRQWJfZEhrMmlRdzc2T2FtcUZ3?oc=5"
+    },
+    {
+     "titulo": "Actualización Los Bronces 28 de diciembre de 2026",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1US1VEanFDSTRib2NQb0hUYU5HWk42aF9nd0JhY2VDMmxtaFQwYkFibi1vd29tVjl2UkxZQjhtbHdUbmxfajU4QmVCbVJQSkNNRksyUjJNQUxBTjlDVjM3YnpyVVk0cnFDM1dtQW9wMTBwLVFja1NzOVMtWEk?oc=5"
+    },
+    {
+     "titulo": "Ministro Daniel Mas confirmó que persisten filtraciones desde piscinas vinculadas a Anglo American hacia el estero San Francisco – La Razón",
+     "medio": "La Razon.cl",
+     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORHhOVmEzNi1zZEdoVVk0YVdqdDgtNzVvbFZOdXNJUU14WGJjWTVuNnFVZkZoWUlGc1M3aXg5SVp3aVRpYjhBUHVBc0g5ZFhjX2J1bEdicnlVaUNqUGlxOXZsdDVGR2RCcHBaejJyZXE1eWxWSjlaUmxRU1JnY0NUbDRweUNwbVRGdVdyTk9XUVV2cndhLUpfNUlOUGN0UmEwMHI5ZHROTlpjTldLYUdzd0d4SW9reGZVeGxIdURKUW1WWnNoOEhWbGFFTl9PZUxES2h5UldIbGF6Q1JLZWRwUFNSeWtxbUNwdmdkSzdMdGN1c0lEa0E?oc=5"
+    },
+    {
+     "titulo": "Ministro Mas descarta nuevas 'descargas operacionales' desde Los Bronces, pero reconoce 'escurrimientos remanentes'",
+     "medio": "Meganoticias",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN1Z2b0Rfa0ZlTGY3VzJXamt3bWU4U3dqTFBhM2dpam5WTEpFVzJLVUc0T204aEIwczN2cmVIMUZYZUJzM3FqUThIek1MSE11d2l1bEZZS3FkMzZzVkJxV1FWWG1KbmJTVW8wdGttVXlhbTdqMUtHN3Q3UXZoalhseUE2cVNfcXFVRFBudmZjbEN5Tlp0aE5BaUdDdjZZNW1LMmtmUnAxaXJHV1U1OVNHbmVtYk5HV0szVFN4Ujl2UWU0d3dPNVVGUzAyRlh3Rk50NWs2MTZTV2l0bGPSAeABQVVfeXFMTkNGb2lqaHZKRjFyVlNHWlBTSDdpZ0k5S09qM3JBdGdleHRSN0tocWwtMkhjaS1xRjBRRVpVTEFIRVQwZ2x4OWhINHJma25jWmJoNmMtbU85cGRQUng3TEtoUDJDbEVlVy1fRzJvWEVZa3k1TmM3VmNPODlyNXczT2FWQ012dXkyX3RZZEt4WkRUSVZPRnFGTUhydjZFN3J2U2FPX2I1SFpWNVpPS1dGTGxuRnkzV2VES2hXSkp4QVFJc3VpTXpLU1lsVmRYeUR6cXJyWEdnMHFtTmdFZ2t1Nnk?oc=5"
+    },
+    {
+     "titulo": "Los Bronces: Mas aclara que no hay \"nuevas descargas operacionales\" y atribuye filtraciones a \"remantes\"",
+     "medio": "SoyChile.cl",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTlExMzdDM0N4QkhfU3U2Q0wxQ29XckRpbzFFSjhkd0ZoRFQ1TlhYWG1yS3BUeUFPQ1oyMjFmZjJ5SFlxRWpXM2Nna3ZQS2tTTS1pUGY3RUp1ZEFsYU1kLVFBVXR4aFFvQmpRcmZ5cTJMWF9fZk56TDB4V2YyMUVEQnJkWWlMY1NTZS1KVERyeEl6SnNUWkxfZ3JKUnEzcmhHbTRhcg?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-28T2105",
    "generado": "2026-12-29T00:05:21.911097+00:00",
    "novedades": 20,
@@ -2229,60 +2283,6 @@
     "revista": "AIBR: Revista de Antropología Iberoamericana (2024)",
     "url": "../publicaciones.html#pub-40-el-capital-en-la-era-del-antropoceno-una",
     "externo": "https://doi.org/10.46661/rec.10326"
-   },
-   "instagram": {
-    "estado": "pendiente"
-   }
-  },
-  {
-   "id": "2026-12-24T1105",
-   "generado": "2026-12-24T14:05:19.252135+00:00",
-   "novedades": 13,
-   "slides": [
-    "historias/2026-12-24T1105/slide-1.jpg",
-    "historias/2026-12-24T1105/slide-2.jpg",
-    "historias/2026-12-24T1105/slide-3.jpg",
-    "historias/2026-12-24T1105/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Mapocho supera 16 veces el límite de manganeso para riego: los resultados del ensayo de Buenos Días a Todos",
-     "medio": "TVN",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcVJJTDBBR0tvLVZoRnJJRkswdjduRG5oWDNSN3J5Q21lZGh3Mm9iUmFpZ2hvNWVsQ19XejBuc19KN0ZjbWRsaWRwUW9IaGlJOHZab0ZEZFNWZVAzeEd5RUdwejBWczVCcmxZdWdnazZrTTBMaGE3SExFcURHWVlDa1VSTXFRakttWktQWnlMdl9GWDcyVFpTS2kxT0VOOWJxQkhuXzJueTlaSlJFODJTWWQ0eUNrN05LTnh2aVhYTHFUVWV0bXpReDhhaG0?oc=5"
-    },
-    {
-     "titulo": "Desastre en el Río Mapocho: U. de Chile pone sus capacidades científicas y técnicas al servicio del país",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPck5qaU4wbXVwcExrZnNGOVFQYmkwbnp5SWtmemVLUmJQSHM4a1U1UlRuOUM0WnM2LTYyZG1pcGFrZDZvTGtpRWZuYkZ2T0k0THFvV21CdUEzdmRGZjBxNkUxMC1wanF3ZjN1SExYbVZKdDY3OVdpcndobVNiUU1abzJOWmlQT2NTeFdJT2dGTmNGSnVocDJVcjg1cmtOWWVhal9jRHU2V2Z5ck5XZGJhdV9jT0IwSlZURDJrUWFuRjE1N3BxcG1BOGVKT1lYVDMtenFJSw?oc=5"
-    },
-    {
-     "titulo": "Contaminación del río Mapocho: ¿Por qué las plantas de agua potable no pueden eliminar el exceso de manganeso?",
-     "medio": "www.elrancahuaso.cl",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSnQyYnk2dFRPMUZpTEtUWmhmWDgtbnlxbGFhMkFWUDZwdXdOcXl4MVNfTVRJSlNhdDJaVUV1N2tNOHNsSlllcGRUSE9sSlVJbzRUY05iM0phZWhfRko0V0ljRkU1N1dra21MVEg5ZS1YYXZWMWFWZTlmYU9TRmlQODNPOVVUdHJfSldCRTdkUjk4Y0NqY1JGNVBaaFRGTmVTU2JkdHFQLUtLUHJXU0EyR2tKSlNFdWFhYV9OVi01ZUdDODJPWHEw?oc=5"
-    },
-    {
-     "titulo": "Alerta sanitaria Mapocho: cronología y recomendaciones",
-     "medio": "portalredsalud.cl",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTUpjSkJpck5MWnNVSERiSFk1akJfSzF6dlJZVEUwWFd5dS1SOV9KUU1QMUhnbF9Za2dwLTItU09KNTZ5NU5hLUc2U3NTMUlLelo1MGFlU3NjV3FTa0VZZ3NoZEF4aUxodHJmdUVxcDB6UUtQMlRwbmQxLWJwdDJTSnozeWdEX2UxWlIxRWNJbHNCRTQ?oc=5"
-    },
-    {
-     "titulo": "Alerta ambiental en Chile: qué efectos tiene en la salud el manganeso detectado en el río Mapocho",
-     "medio": "Red43",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOY0xZWlpxcDA5RHFIMWRSNEZqOWxLbElCNTJ0SXU4Q1ZIN2xmdDFyOHpwOXJYcElVWEM2QktYbjkzaVV0eFV5c3l5cmRfLW5kd0ZvNXRGRzlGZmtUV3VTbU1DNU83MFR3N01Yclo4RW10eFhRQzdFV1ppYXZrUEZZZlhzMjV5czF3cG90RVlfVzQ1dGUzV3FjOWtkdXhISXVnRmJEXzBfc1hjUEZIb1lCUXJNdjlvcHNuYkkwX2RhS1M0REk3SnRXV2MzT0NScHBFNG4xV2VmVDh6RGc1OHNn?oc=5"
-    },
-    {
-     "titulo": "Contaminación de manganeso en el río Mapocho en Chile: cuáles son los riesgos para la salud",
-     "medio": "Perfil",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONTVMZlg4bU9pSXJSVU9zclpYQWJWdlFGdXBOcmZUdWlUXzFRdEd1X3N1RVYzaVVHd1hUSTFxMl9rNnVndlpQc19JWEpMOTlfUFRSRG5DWFRvZUEtbzV1RUdmSFlxYjNxT0lVd2N2TlZHMEFYRTFCWEFjZGtwZzllTlpUOVBkWTRBc0N0dmdPaHBZY3d0VTM3eE9uQndINFhsbHVyTUFnaWw5QTh6bTFwNnRab1YyRDVtakhmanlxYzVwNE11cl8ydXJ0bGRZZWZQQUVlQ0xyamJHODdX?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Green (ing) extractivisms: Chile's mining evolution and adaptation to the global energy transition",
-    "revista": "The Extractive Industries and Society (2025)",
-    "url": "../publicaciones.html#pub-25-green-ing-extractivisms-chile-s-mining-e",
-    "externo": "https://doi.org/10.1016/j.exis.2025.101618"
    },
    "instagram": {
     "estado": "pendiente"
