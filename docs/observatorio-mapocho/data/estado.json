@@ -1,13 +1,11 @@
 {
- "ultima_verificacion": "2026-12-29T12:05:18.859163+00:00",
- "nuevos_en_esta_verificacion": 3,
- "detectados_ultima_hora": 11,
- "publicados_ultima_hora": 1,
- "total_items": 1001,
+ "ultima_verificacion": "2026-12-29T13:05:19.604330+00:00",
+ "nuevos_en_esta_verificacion": 6,
+ "detectados_ultima_hora": 6,
+ "publicados_ultima_hora": 3,
+ "total_items": 1007,
  "consultas": 25,
- "consultas_con_error": [
-  "Mapocho site:gob.cl: HTTPError"
- ],
- "cobertura": "parcial",
+ "consultas_con_error": [],
+ "cobertura": "completa",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
 }
