@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-29T07:05:23.557870+00:00",
+ "actualizado": "2026-12-29T08:05:22.606612+00:00",
  "items": [
+  {
+   "id": "e88a22c61fd2",
+   "titulo": "Mujer recibe perdigón en medio de marcha ambientalista contra contaminación del Mapocho",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQY29CSmRxbmZRSWNkVEEyWXJXWjFWcC1PRW1QX1l4RzZoemNhcWFjYXNic3pwY1RkbG1DbVFnSzJVVnU0UDdqcVJJN3JST29OQk9YZkNuQWl5Q0xKQ0RwTGM5RVRpajkyYm8xeTRiODlqVGdzMEFDWW42eTVmeEIxYl9GZlFaOW13OVlNRmsyMkZBZjU5eUZmazE1M0xNS01kbldfb1lwMEc3cHdjQW43NV9lY0IwTEZGcERVRURpSF9ZR2Vf?oc=5",
+   "fecha": "2026-12-29T06:29:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T08:05:22.606612+00:00"
+  },
   {
    "id": "7f65ea4106b0",
    "titulo": "La cuarta manifestación por la contaminación en el río Mapocho acaba con incidentes y desmanes en Santiago",
@@ -1268,6 +1279,21 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-28T20:10:37.883431+00:00"
+  },
+  {
+   "id": "a4a2af8683bc",
+   "titulo": "Gobierno presiona a Anglo American para acelerar las reparaciones a agricultores afectados por la contaminación del río Mapocho",
+   "medio": "Diario El Centro",
+   "dominio": "diarioelcentro.cl",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNLTlOUFRQNFpnWjdSUi1EQS1HV05aX09OME9JMUJpc0FfcDNjNGh3bDU0MG54QnFPUVhYX3l2N0gyTlM2MmxwRmg5eUhSNmQyaDlmOEJpWnVfQ1FIMnhJV0JyRUdmd2VqT1ZJQjRnNFNCSFZnQU55RGp0NDFPZ1h5S2FqZ0RWZVh2RzRIUlFBbGNCUDgzcnlVeGVOM05KTkE0NFVwMU90Zk5QeXV2OWg3aHVSbTdEdlFiRW4xQ2dkYjg2ZnNRaEtRVzNoUHk1NEowZlVfbGRoUDVEaFU4VUk3dVpmaURhd3Q5eEZLTlk5YUxwTE1mM2VRa2s0Z1RUQQ?oc=5",
+   "fecha": "2026-12-28T12:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-29T08:05:22.606612+00:00"
   },
   {
    "id": "2cb5d1cb44ed",
