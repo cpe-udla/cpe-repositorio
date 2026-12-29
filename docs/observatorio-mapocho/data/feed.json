@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-29T03:03:56.817883+00:00",
+ "actualizado": "2026-12-29T03:10:27.518464+00:00",
  "items": [
+  {
+   "id": "f280fc995e09",
+   "titulo": "Ministro Mas reconoce que continúan las filtraciones de material al estero San Francisco: “Es una mínima cantidad”",
+   "medio": "Puranoticia",
+   "dominio": "puranoticia.pnt.cl",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGhkOXRwbDZiVUZaZ1BVXzVqa25GeWFUMGp0NkZvcVlvTFd2ODNET1VVWm9DazNIR0NJZWpPaURBNm5CY2ZLVE9uM2xsNEJwMVZVTnVsVy1nSkNPeUFHUHBJOEVhQXJsSTA2cFBvTzJFcklBS1JZNWNONUFGU3ZvSGJ3c29JcTN2TVJlc1FfTnRiVnBabXJLTW85Rmkzd1VORjRUMDlYbGlmaHRrSmRV?oc=5",
+   "fecha": "2026-12-29T02:47:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T03:10:27.518464+00:00"
+  },
   {
    "id": "e687f4076219",
    "titulo": "Anglo American reconoce que continúan las filtraciones: afirma que no afectan al Mapocho y descarta nuevas descargas",
@@ -82,6 +95,20 @@
    "visto": "2026-12-29T01:05:24.938180+00:00"
   },
   {
+   "id": "fc800f71e926",
+   "titulo": "Vecinos de Villa Alemana se suman a manifestaciones tras derrames en Los Bronces de Anglo American",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPc0t2cTN1Q1VJMlQzc085cmEyUjRZX203cXBDYWlmemJXTklTR2RndHdKYVIxdjFoQjJTUHA5aWFVOE9qVEVmdHU5aVBDWWF4bmdGYW05R0g0RVlzWEMwUzQ0eFlnaERBeGNoMjhEMmRNMmlXemFWcmNKOGNXOG94eDJNeGVQdGItcWc2bkdpTTVhUjlOV3p2TGVGeDZsM0VHd01sSkJ6dzM2aXpoVmRTZ190U3ZLRDA0SXdFcGV0Y1ZkYWJ5WlZIUFBRM1k5RTBVMTV4ZGhvQW91VUZTb1J5c3dkVTZUaXJfQkl3SUxJeUo3Zm5ZZE1ya2pJaWlJcERGQVRGUFlvZzlhYTBwSVE?oc=5",
+   "fecha": "2026-12-29T00:15:34+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-29T03:10:27.518464+00:00"
+  },
+  {
    "id": "97843333a5ad",
    "titulo": "SMA constató en Los Bronces la ausencia de barreras contra derrames exigidas desde 2007",
    "medio": "Revista Digital Minera REDIMIN",
@@ -120,6 +147,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "8fbd2473da93",
+   "titulo": "Anglo American detalla obras de contención en Los Bronces tras filtración en las últimas horas",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNSWx3Z0xFTE9yRGRKeE51NkhNUl9tUDhZcnVJSnU4NkRSMjhfdFBDZEFyNE1PWVEtZXlRdnplS25YSF9Eam9EbUN3NjNJQWtzR0FIdzBzamdlMGJQSU5nS1dITjNCUHRGS0lSMXI4VTc2dXJ1MXMtVGpkQ3lrRTN2N0JMUUstU1dQY1gzUjdtb1hwSGZoSTQ4SDNLMFcxMTZTeWc5RGVNekNXZHNTWjkyME9fSUhzaG84S1lKSDR1SnE4MmtNVTIwMTZxTU1hYlBJLXFPanU1di1DZzgxNXlReTVSaVFjdDZBLXBIR0xFX3lfcG1ROEhnWE51dkVNaWpueVVWRmF5RnF4X2FLUkk5Tw?oc=5",
+   "fecha": "2026-12-28T23:52:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T03:10:27.518464+00:00"
   },
   {
    "id": "56b3a27e8cdf",
@@ -514,7 +554,13 @@
    "ejes": [
     "politicas"
    ],
-   "visto": "2026-12-28T21:05:43.353916+00:00"
+   "visto": "2026-12-28T21:05:43.353916+00:00",
+   "versiones": [
+    {
+     "titulo": "Mas admite vertidos al río San Francisco, aunque asegura que se trata de “poco material”",
+     "visto": "2026-12-29T03:10:27.518464+00:00"
+    }
+   ]
   },
   {
    "id": "e130698b4c5a",
@@ -616,6 +662,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-28T21:05:43.353916+00:00"
+  },
+  {
+   "id": "863433651a9f",
+   "titulo": "Presidente Kast se reúne con comité de expertos mineros que asesora al gobierno en la emergencia de Los Bronces",
+   "medio": "Ministerio de Minería",
+   "dominio": "minmineria.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeUNoTUkzT0VKcjBFYVdkY3dDYThia3Q3Nk1zUGVLd3RUOTV0cDJNejVRTHNFRzE5VnpIUEpYQzczNHktYzB5cFVDcGttVEhSbjgwWFB5ZEtkaHU5TGN1cUI2bmNiMmE4WWwtY0dVbkpFWUhGRkwzWEtaVEVxcHM2UDdDYUNDb3lPSGlPaExla0h4enhiZ0ZTaTFhNjRsb19lMGJzcURVdU9FYUoxWHphWllEWWdfcHJJWG92UzV4RW9fckZsNWs0N0FQWGxveWJNU2hFTWVZVnJia3Y5MWdvWmJfNFY?oc=5",
+   "fecha": "2026-12-28T20:20:04+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T03:10:27.518464+00:00"
   },
   {
    "id": "8d39b8076020",
@@ -5362,6 +5422,19 @@
    "visto": "2026-12-24T13:28:37.971808+00:00"
   },
   {
+   "id": "e9892f4da2c9",
+   "titulo": "Seremi de Medio Ambiente califica como \"desastre ecológico\" la contaminación del río Mapocho",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaXVockU0TmNrV0dzZjFYWHpaTE12bXBEQjNJUGgxSnpqb1JUWVhGVnpCZkZ4a0RUTDRnSm9TN3VqbDZqa000TS1vdzItVGpPaEV0elJwWGN2c29HeHBWZy1BRmdjdVVTalNnYjVPZlczS09JTjI1QnV4N01pMk5LU2dKNnFXTjJmTUhzQkNCcmZVMXhvY0hOUjZvTGtyT1RfaDhEQ0p0SF9kQW9ZZ3dyN0FOb3NQT0MxTElV?oc=5",
+   "fecha": "2026-12-23T21:32:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T03:10:27.518464+00:00"
+  },
+  {
    "id": "7bcf92108d92",
    "titulo": "Tita Ureta muestra su nerviosismo al confesar que se bañó en estero afectado por contaminación del Mapocho",
    "medio": "Ilustrado.cl",
@@ -6653,6 +6726,19 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "0e8457d0d7da",
+   "titulo": "CPC exige celeridad y reparación a Anglo American por la grave situación ambiental en el río Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPbzBPTEpscUJtdU1iU1l4d3FIVjNuSzFCQnBxUzBWN0lfbktub3dQaGp4YUdUMjZQZE9DUExqelRLS1N3bjdWUFNyNWsxYlNraFE4RUFsZExBZTBFUnBUcEVqT21vWEZQX0xJSXJrdmRDblU1Vl9JR0tJaTJUbWtraUVwVnhzQURFeUZ5YlZYYVNVbTdEbEwxQ0FhczBqVzNrQko1UjlpRWFjcWpMREFTN3NLaTVrWXZMOURSRVhHMmZCRFVNM1htTkYzQ1lldVhaeEZpVnh5Zzd5Wmllc3MzTFdCVFFfbVFnMnJ0RlZuNGhYMjVqZE1nSDB4d2ZUNENkZ3FpazFKLXVKX2piY1Mw?oc=5",
+   "fecha": "2026-12-22T23:26:45+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T03:10:27.518464+00:00"
   },
   {
    "id": "b99ba1e3bc0d",
@@ -8323,6 +8409,17 @@
     "politicas"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "532e9e540a0d",
+   "titulo": "El Mapocho no puede neutralizarse",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMHM0N0lRMHE5YUZJSnhMc1NZRF91Mzh4cTNNdHpqMFJrWFRrS2ZtYkxnaC1sQ0tNdWQ0NjBibmwxT2JBMnJYcktFdEk5ZnZfVU9fMGZmNW12WVJTNVU1ODJCdlNsS0VoSWtiSk1uemVmODVTeEFTdGI1UERDaGM5RHNoWl81c3BkbnNYNEZXeHpoTnozWkgtNnJ3Z0JBZmoxSXc?oc=5",
+   "fecha": "2026-12-22T03:46:52+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T03:10:27.518464+00:00"
   },
   {
    "id": "d9bf29c31df2",
