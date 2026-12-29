@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-29T0905",
+   "generado": "2026-12-29T12:05:18.859163+00:00",
+   "novedades": 6,
+   "slides": [
+    "historias/2026-12-29T0905/slide-1.jpg",
+    "historias/2026-12-29T0905/slide-2.jpg",
+    "historias/2026-12-29T0905/slide-3.jpg",
+    "historias/2026-12-29T0905/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Ministro Mas por filtraciones hacia el estero San Francisco: “No ha habido modificación de los índices”",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcDdQdTNNcUtCMHIxbjZHdkFhNzVzQ3lialc2U0MwNkdQNDh5ZmtzUXJZLXpncVRoZjYzTjJhWmtqNGo0MGo3UmtTVzRzaDJxZWpVdllpMWJyMU9JMW12VnVNZ2FBZ29qcnBMR0IzOVAzbmRzNmhZLUI4Y1BIVHljU3JTSGh1VmpwUHRSN2ZPd29nR0VPVW9aazkwZzFaSjBlTmZvMW1fWjdqMFg2WHpkMVV0UDhpNG12eVBJNHllSWh3d0ZTdlR2dy01Z3VpWnBEQ3QyRWJHNmFUU2hy?oc=5"
+    },
+    {
+     "titulo": "Siguen abiertas 19 bocatomas y no hay nuevos derrames en el Mapocho",
+     "medio": "SanCarlosOnline",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlhiajNzNkQtSDI3aWhQRlVBd2FBSndueE9GN0gxQjFlb1EtdTdHZlpKeDRFQk0tZmZVdUoxZ2RSbklxOXVKMUUzeXhLaHl5UC15WDRKZ3NmWEh2cjJQZVNWX2VoSlpLdTJhS0hfeUZ5T3hQWWpTZ29OOFdFd2JFenlHWU9OVGxY?oc=5"
+    },
+    {
+     "titulo": "Contaminación del río Mapocho: manganeso 56 veces sobre el límite",
+     "medio": "Renovables Verdes",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTklEWGhXc3RRSk5ERGNlNTFvaGZBZVUzMTB4Yl9kckN4Vi1odGJFX0ZyTm95VndRQThxczdBTTJFaEF0OFZvdFNaNlQ1WkQ2MDFJYUdjRmQwXzZvbmRrb09ZZC1ib3ZvSkFfeHg5S2FlLTd0LV9LbFNRWi04UFBpcmdVYWFuZk51TUtzWTlCWDhTOGctcVlPMHFaSF9jR0pBRUZFdmVkLU53Q2hleldtd3lZMkhoTXJWZmJfVjFEUWRqbVNQcDNyRkt5dkJlYUhKM1lPT1FmRGRoODMxTUE?oc=5"
+    },
+    {
+     "titulo": "SMA identifica al menos 17 derrames en Los Bronces y exige extender el monitoreo hasta el río Maipo",
+     "medio": "Canal 9 Bío Bío Televisión",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSzJOWV9IVVhSaDVZTW1qb0YySlBrdGhSeWtwb2hycHFxVzZTQ1V4VWtaUGVpVjU3WFF6dWpGcDREc2N2TnNrVG1kYXV2N3Njb3VxR3Y3Z1NPUFA1aG5wU1kzOVNNRDVadEx3bnFzaXJqeVlOUzFZU2lJWHBCYU9qYk1FUV9oU2U4d3A0VWp4cEFiZGZTN0VLM1lpN015XzNrR293eEpQT0lEdGU4eElpSUZaVEZvNDhXNUctX2dyWmthUkZJdGF6Nmw2VFdzRDhOSEE?oc=5"
+    },
+    {
+     "titulo": "Superintendencia ordena ampliar monitoreo tras detectar 17 derrames en Los Bronces",
+     "medio": "El Reporte Diario",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOajFpTUFha2xndnZSS1R4R3NGSzM1TkRCa0xfLUFRam9aNXBVZXNqRjQwcGpjMm4xWUl6cml4cEdzMGEtUVFXOXhmV0JSMThFaUkxSENyLWRhV0t6Z19Td3U3ZThOZDlONTNuX1ZLOFNQSVZJMUpxOHVjV0dBcHpsQV90UU5MdXpNb0RjbjAtOTlzNENINGxFNXNraGZSbUdUUmFMLXJORW05ZVVzU3R0Z2xzbFdRRW1Jd0FJZ0pBQzRFUHBZWDhlYUZUN3dUOFZScHhKUQ?oc=5"
+    },
+    {
+     "titulo": "SMA detecta al menos 17 derrames en Los Bronces y ordena ampliar monitoreo hasta el río Maipo",
+     "medio": "Atacama Noticias",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGlEM3k4RGlaanFXUnJUMUI3S2N4b2xPeW93Z3psNThCRzd4MlVXUEhIZjJPZ1NFUXMwc19FTVU1Q0NGY3JHaFEyM0R4VjY5X29ZcWdEdDN0QUhvSGxmaTlDbjZGeUJzWFdSZ2ozenRGOVN3TmJIV0YyQ3lUckFwRENTbEQyVXdhWjhFV0lWc0R6QUxMVXV6NXpnb1ZDbUhma1JiZUF4TUxFRWZyWEtWNXlxNDhEOTlkUEU0dlI4VFN6TEJ1TjNHUTFGaGlDTUhkWXc?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "politicas",
+    "titulo": "Exploring the contradiction in the ethos of urban practitioners under neoliberalism",
+    "revista": "Journal of Planning Education and Research (2024)",
+    "url": "../publicaciones.html#pub-41-exploring-the-contradiction-in-the-ethos",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-29T0605",
    "generado": "2026-12-29T09:05:34.573973+00:00",
    "novedades": 1,
@@ -2233,60 +2287,6 @@
      "18111731963197074"
     ],
     "fecha": "2026-12-24T18:55:53.517208+00:00"
-   }
-  },
-  {
-   "id": "2026-12-24T1506",
-   "generado": "2026-12-24T18:06:10.723702+00:00",
-   "novedades": 26,
-   "slides": [
-    "historias/2026-12-24T1506/slide-1.jpg",
-    "historias/2026-12-24T1506/slide-2.jpg",
-    "historias/2026-12-24T1506/slide-3.jpg",
-    "historias/2026-12-24T1506/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "En vísperas de Navidad, niños, niñas y adolescentes entregan al gobernador Orrego sus sueños para Santiago y piden recuperar el río Mapocho",
-     "medio": "Gobierno de Santiago",
-     "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPRS1aZFhfUVhkWWdXS1hUeUlKNEwtckdLZmRZd2NCeDRFMmZQRjloZWk2NGRmLW5HNHVFTV9xRVJVTG1BSC0teVgxNlZSWDdkWElKaVJVYkhjNWJxblBtTU1rbVdrSWpMYzZuVnZUbFRDLVNwV2FaTHdPZ25JTlFyTVpYQVRmQjlVb2lKU3pNUXd0eHdZS1pFOWVYN3E3cmE0SFFOSHh6WXJOSUxkT2ZaaWpES2ZhRGd3cUFfN3dWUG16OUppM1VyYTQzNGR2ZXY5elZWNldNSW00R2gxaEhZZ29MajBheGVwUVBIZjQtM0hOMzFKdVVwakVrT3BVeW0wdW5KZkItbjV6VzA3b0E?oc=5"
-    },
-    {
-     "titulo": "Contingencia ambiental en el río Mapocho",
-     "medio": "MMA – Ministerio del Medio Ambiente",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVTJpZUYyUjlPTXdtTk5QazFsTkxmRHdVNkk1SEFoZ0tDSU9UZ2pqdjZnbGVfa3RsVm96c0NpX09DN1JjRDdUQ3B6M0J1UGMtY3dxQ1RWT3BIYXdwZnpYZ1pOb1QzTUh3eEc1QUNqN1IyOEZiRkVVMmJhYlc3aDkycTdZdGJyM1FWbGlVV3VuVmZhNHYyNTVwRmljZXV3c0JEQTdUVEFFSm5kalFyTFJ6eEdQZ3ZBSmE2cVFUMGRzMWRHUXBQZG9kNnBfT19rQlBMWnd6TDl2V0lnQWJPM0x2bk54S1pwXzhC?oc=5"
-    },
-    {
-     "titulo": "ISP aporta sus capacidades técnicas y analíticas ante la contingencia del río Mapocho",
-     "medio": "Instituto de Salud Pública de Chile",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0tXV2xhV0d2dHE4a0dMTHhzVmFqaC13bWRxYkprR2JkTFA2enpBZURiZTdsZVZBVjF6R0lQUHFISkVYaWdVeGY3U0lDSjRUdW8yRW85UUZMYk04ZlRrclE5MFY0Q0ptelJwX19Wa2loTlFkWEZGaVNxcFdmMVFpV0N1cWd0QllReFdiRjZWX1pBak9pcmc3ZkowellpZG1meHJ4cnFvSnBYR0RvNXcwNy1Wd1NmVUVmUlpn?oc=5"
-    },
-    {
-     "titulo": "Anglo American admite que estima las descargas al estero San Francisco sin mediciones directas",
-     "medio": "El Desconcierto",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZzhMVkJMX2NnVVFQdWFoaENzUGxGUmFLSXBLTmtGdmw5U1JrNGtNdjg1bWRZRlZaRTkzQXc4YlhiZ29fY2I0R29VemFLVUlCU2NMcXBpZEhaRml6NHdKSm11QXZXYzhwVG5GMG9OMTRlYmhpelJCU0JRLXpPRlZ0SXRDTUs5Z2VoUkRTb0YxWGxNLTFMd1NvY1pLa1p1UlNYNEtDYlFhY25ucGUzWGs0UV9ncXNJandLY3FFa1JMRWIzLVZCV1E5S1pUaHV6YzNkcXQ0RDdKTQ?oc=5"
-    },
-    {
-     "titulo": "Análisis CR2 | Contaminación del río Mapocho: ¿qué nos enseña el caso de Los Bronces sobre la resiliencia urbana?",
-     "medio": "Centro de Ciencia del Clima y la Resiliencia",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObklyeXRRQk5LemxTcllyelhPZ3N0OC1RWldURG5XZWdUeWJCa2RoclRiUlZuM0RwT3Q2THg3dTJUZFZLTTktaW02anphcFRsY1pQWFBMd1ZvejZ4dFFoNjRsZm1mZGNZWUtLRk4wRmVhQzgtOXFYSnpLbnJrOThfR0VyMWtzZEM5QWV1LU9tX3diMnhncnNFRVQzSGNMUjk2Q1NsTW1LZWxDazBfM25KTmVqckE1TmlRUHZRQ2FCMEt5bVYzNklB?oc=5"
-    },
-    {
-     "titulo": "Frente Amplio presenta recurso de protección contra Anglo American y cuatro ministerios por contaminación del río Mapocho",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMkk2dXlPc2tYbld3X1hPN21yYU9YLUp0bEh5SUxva185MXVYN0lyRVVVc2VmY1piU1RzZ0NXczlkUW5oUXFGbzU4SnlHYlRGbFhBQTlnX2d3Z1N0UzVYSlFlMC1TcThFOG9lVkxrZG9WMEZqanlwTVFkZFdBQ1hsY1g1c05GT3V6ekRnOGRYVGIwdFhPY2xXWVNhVkZVbElCanZDbGtzdnREOTF1a0dxcldFeS1PaDhsbkhib0swZXIxOUl3VllZVmphdnlodi0tUzl2cE9SWDRwNVNIX0tWNVJGUWZEdHZaU1NWbzJ3?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
-    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
-    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
-    "externo": ""
-   },
-   "instagram": {
-    "estado": "pendiente"
    }
   }
  ]

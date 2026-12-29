@@ -1,12 +1,12 @@
 {
- "ultima_verificacion": "2026-12-29T11:20:46.361474+00:00",
- "nuevos_en_esta_verificacion": 2,
- "detectados_ultima_hora": 8,
+ "ultima_verificacion": "2026-12-29T12:05:18.859163+00:00",
+ "nuevos_en_esta_verificacion": 3,
+ "detectados_ultima_hora": 11,
  "publicados_ultima_hora": 1,
- "total_items": 998,
+ "total_items": 1001,
  "consultas": 25,
  "consultas_con_error": [
-  "Mapocho site:uc.cl: HTTPError"
+  "Mapocho site:gob.cl: HTTPError"
  ],
  "cobertura": "parcial",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T11:20:59.540318+00:00",
+ "actualizado": "2026-12-29T12:05:30.681662+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -880,6 +880,12 @@
    "huella": "11fdfdbb195bb88ba641c6bed0893e3a2896f7cafefedd7bbe219cc40cb9b22d",
    "original": "https://radio.uchile.cl/2026/12/25/agricultura-identifica-a-36-productores-que-deberan-eliminar-18-hectareas-de-lechugas-tras-derrame-en-el-mapocho/",
    "revisado": "2026-12-28T18:05:45.393553+00:00"
+  },
+  "24ec5600cd4e": {
+   "copias": 1,
+   "huella": "7b459927fce12f52dd46060bc952db9ad6de06fe615e87577ac0798c2e6b319b",
+   "original": "https://www.theclinic.cl/2026/12/27/el-mea-culpa-de-chomali-por-comunicaciones-del-gobierno-ante-contaminacion-del-rio-mapocho-puede-que-el-dia-uno-no-hayan-sido-las-mejores/",
+   "revisado": "2026-12-29T12:05:30.681662+00:00"
   },
   "25249325fd1f": {
    "copias": 1,
@@ -1819,6 +1825,12 @@
    "huella": "54de862089ded5bbf7490e71c5701742ca1983d5b38a16987836647e4d505e74",
    "original": "https://www.ciperchile.cl/2026/12/28/radar-28-12-26/",
    "revisado": "2026-12-29T09:05:47.644679+00:00"
+  },
+  "4f53ade0baf1": {
+   "copias": 1,
+   "huella": "577d28262707e81aac3db68117fe7687541fd3d8d2c33c44a54c469b83cad4bf",
+   "original": "https://www.latercera.com/nacional/noticia/ministro-mas-por-filtraciones-hacia-el-estero-san-francisco-no-ha-habido-modificacion-de-los-indices/",
+   "revisado": "2026-12-29T12:05:30.681662+00:00"
   },
   "4f75adf1425c": {
    "copias": 1,
@@ -5339,6 +5351,12 @@
    "huella": "18184b9b28c50b3a0d2e0040b5273a5fa9ec8f7bc865fe092209808d57aacad5",
    "original": "https://www.t13.cl/noticia/nacional/hierro-arsenico-acido-componentes-del-nuevo-derrame-cuenca-del-mapocho-19-12-2026",
    "revisado": "2026-12-29T03:06:46.899426+00:00"
+  },
+  "dce159bc1167": {
+   "copias": 1,
+   "huella": "098b53818e824d9705aacb969e315ebf50474ad6c138bb9df9c6c8eb1324701e",
+   "original": "https://www.redimin.cl/gobierno-descarta-por-ahora-declarar-estado-de-catastrofe-por-la-contaminacion-del-rio-mapocho",
+   "revisado": "2026-12-29T12:05:30.681662+00:00"
   },
   "dcef3fbae444": {
    "copias": 1,

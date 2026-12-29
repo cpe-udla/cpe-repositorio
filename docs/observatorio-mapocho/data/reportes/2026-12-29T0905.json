@@ -1,0 +1,70 @@
+{
+ "id": "2026-12-29T0905",
+ "generado": "2026-12-29T12:05:18.859163+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "politicas": 3
+ },
+ "items": [
+  {
+   "id": "4f53ade0baf1",
+   "titulo": "Ministro Mas por filtraciones hacia el estero San Francisco: “No ha habido modificación de los índices”",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcDdQdTNNcUtCMHIxbjZHdkFhNzVzQ3lialc2U0MwNkdQNDh5ZmtzUXJZLXpncVRoZjYzTjJhWmtqNGo0MGo3UmtTVzRzaDJxZWpVdllpMWJyMU9JMW12VnVNZ2FBZ29qcnBMR0IzOVAzbmRzNmhZLUI4Y1BIVHljU3JTSGh1VmpwUHRSN2ZPd29nR0VPVW9aazkwZzFaSjBlTmZvMW1fWjdqMFg2WHpkMVV0UDhpNG12eVBJNHllSWh3d0ZTdlR2dy01Z3VpWnBEQ3QyRWJHNmFUU2hy?oc=5",
+   "fecha": "2026-12-29T11:24:48+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T12:05:18.859163+00:00"
+  },
+  {
+   "id": "dce159bc1167",
+   "titulo": "Gobierno descarta por ahora declarar estado de catástrofe por la contaminación del río Mapocho",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWVRneEpCWkJ6cUU4bXhzbGI3NkhCVFZGQUk1OXptX3Z6cjA1X2xqTXNzeU11T1ZrelpYckNzR0VLVUQwOVRIZTY4VmFhYjhEUlhIdC1KcGp2aWlvalJndXZSbzhqUVFxYmdPNTJJM0k4eHM5ZWRVTjN4ak9YZkRrZzFSdUNQam4wQVBWWTlWbDNJM0J0T2JmNk5kWmNhUTJzWDhrX29tamphUVJyTDlyd2NDVFlYVG15?oc=5",
+   "fecha": "2026-12-29T01:38:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T12:05:18.859163+00:00"
+  },
+  {
+   "id": "24ec5600cd4e",
+   "titulo": "El mea culpa de Chomali por comunicaciones del Gobierno ante contaminación del río Mapocho: \"Puede que el día uno no hayan sido las mejores\"",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQenRqNUlzbFpuaFNhMU5BZDBoRjJSNjdtTXJQcUdZSmZBMExiVXF3NzVJcDZ0NFRBWmNHMnFDekVtTnlmUmUzVHQySlJRWGdfb0paR0t6VGZkbG84NFRVM05Zd1R1NHJMNTFmcURzemdOemk5dDBHUWRvTm0wME95Wm5ranZvSHRXZ2FRU210TG9zeFhVZlZlYndDeVhiY3pVc1dmejBiOThCdGgtM1M3VlZyaVo2cTdLbm5LSWhIejE0dkoxOTU0UmRHdy1DWWlHMDd4YzJFaXB0d3lKaFdTY3BDVlJpY1dlYm8tWFR3WVRpd0tHbzNia1VJR2o0YW1YazZsMA?oc=5",
+   "fecha": "2026-12-27T16:37:34+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T12:05:18.859163+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
