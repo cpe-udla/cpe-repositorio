@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-29T1505",
+ "generado": "2026-12-29T18:05:41.674838+00:00",
+ "total": 13,
+ "inicial": false,
+ "por_tipo": {
+  "Comunicado oficial": 2,
+  "Noticia": 8,
+  "Universidad": 3
+ },
+ "por_eje": {
+  "politicas": 2,
+  "extractivismo": 3,
+  "vulnerabilidad": 2
+ },
+ "items": [
+  {
+   "id": "fcea93c971ef",
+   "titulo": "Gobernador Orrego convoca a más 100 expertos para elaborar Plan de Recuperación Ambiental del Río Mapocho",
+   "medio": "Gobierno de Santiago",
+   "dominio": "gobiernosantiago.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTjZVUC1PYTFPWVpJVlk1QmFyVkpCYXpiNjNCeUhBRjdqRDhqZTFDdklwT0NoN2YyVU40Sk95cktsUGp4SS1xcDFtMXRrYkNfYWlOR0VNczVScTBuZE90a0xmcEdQNTVHRXJpbmR5Vll4OGZIODdkdUszM0doUDJPMkJxTjc3Z2tsUFV6RkV1VFQyUThxR1lDNmRYR1V4cUNnZ0tjWmtLUVRtSVN6X3JUSDJzUEdTaUd6aHk4WURBZ3VMSTVUa0lHdUFUbDhzSzc4YUJqczdUV1NlcldzNXQzZGN5WQ?oc=5",
+   "fecha": "2026-12-29T17:45:04+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "deda32206561",
+   "titulo": "Ecoansiedad: cuando la crisis ambiental del Mapocho irrumpe en nuestra vida cotidiana",
+   "medio": "portalredsalud.cl",
+   "dominio": "portalredsalud.cl",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYndvOFpMeS1FelJ1MXJmamNTaUdTUUhTV0hobnZ1S3d1akx0am5EeVQ2SkRGRzI0d2NxY0ZHWm4xaVAtb3hPQlpiMHRIMV9Uck91MURTamt5T1N4TFpwLXpZa1kwZ1lKOFk2VlZCNjRYcGVzUkdKWWlJQzg5dUp1cUJfTGh0Q09aU3F4bXJKaTBmRkxVV0tuaF8zY2NfZm5oMnBuRGRQbTVJM3lrZVVtLXRWSC1Nc2hmV1VKMEZTNA?oc=5",
+   "fecha": "2026-12-29T17:37:58+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "515fbd30acf6",
+   "titulo": "Pese a evolución positiva del río Mapocho, Aguas Andinas no pondrá en marcha seis plantas detenidas desde crisis de Los Bronces",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTjZHeHB1bkNVZS1wVTRsTFlwc0l2SG82TkJ4c0lKX3ZpdEhCcXVUeDROR1lwYmREbzVEZ1daMFBKb3dGM0wxbEsxaVFvSW9pTTVuLXRIRkVVWW85bjIzVnZKWGsyS0VPeVN4SGwyYnppclAzVUVMRmE2UlJZeFR6Y0NNQk5UbDFITkUta1RZalhHWk5hSmFtNFpNbXFRX2N1UDluTTVfS2hmRG92WnUwOGZjY1NmZlcwZTktMEdGalFFMmtkLTFtNWVtb1NkZXJGSzNVdXFlM2dUVlVlVGNLLXhoM2lzN2QxM0JrNldlbjNVeTBLVjRhakVNcVFMTlHSAaACQVVfeXFMUDUzV0hHMi15cHNEazlhcXRDR3ZxY0I2UUZIeTUyN25ONkdVY2NZYXFnSm90LXRpbzhsYURPcUZkY3E5dmpBZVFWQTlPS0lGMUUxRW1ybFVGb2p6WXVfTkR4dTNJRmpSSUxlQy1lc0huY05rcGNBb3BjdmlkWldTS25NU1dTSEJFYlFmNzBEYUZ3RWk0LTFnZ1NoS1czeXN1RXIwcVRzWkpEUWQzZjNMWGFRdm1zQTY1a2xUU0ZhRjBBOTVIUWs5OGEwejVzdFNiU0VZQlFlTkFSQlNlRjlRSG14b0I4MngwOGtSbTFqQXlkRk1Nc0V5b2NGX01DTWg4LVRRYWVEMHV4LWVKWGhIbnRxVm0tNnBuc1FQeFl1ZU9E?oc=5",
+   "fecha": "2026-12-29T17:27:15+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "6c5f32374c5f",
+   "titulo": "Contaminación del Río Mapocho: Una crisis institucional y no solo ambiental",
+   "medio": "Crónica Digital",
+   "dominio": "cronicadigital.cl",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY3hGaVQ5dlp2czNldjJjVkF2ZERkYWw5aEVfWUhnOE1QTVh5cWVJLWxuZ2hXeUgzSVhVd2J3emtra0J2WC1iYmNWTk9JX0ozeDRfUmhKOTU0YnJBaG5kWTBkRndIenFRQ2p5djY4MDViNmJwQ2RzNzFOcmxTTDNIWGNSbjV1S2pWclp2VjZtbUVMaTJPTmhBM2pwUGxhNmpxNWZJ?oc=5",
+   "fecha": "2026-12-29T17:13:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "7a5dfeb94088",
+   "titulo": "Minsal habilita plataforma de datos intersectoriales, estandarizados, con la calidad del agua del río Mapocho",
+   "medio": "Ministerio de Salud de Chile",
+   "dominio": "minsal.cl",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTkRHM1VwUDNIZ2p2cl9fbUc2TTZHVEloVV9iSHdycFJMRUVuS0JscEZ0QkVjZEl5Q3BXd0dMTW9OakFxWU1id2JSbFJOdDRYQ3NUbnV2REtydS1KeVplWlJlYnRDTzIyYW9qY1N5WTRMa2lfSFV3RDFHc2huRk44QU1vTUU3c0RwSHdjZ2tQenJ5RENHYk9XZDVuRlNHbC1DQzY5N2ZpM2J2YWo1R0RlZlp3cGFPUlFiVmFmWHNIMG5odlk5MC1QanRR?oc=5",
+   "fecha": "2026-12-29T17:12:52+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "91ce921f854b",
+   "titulo": "Anglo American Sur aumentó sus ganancias un 379% antes de la crisis ambiental del Mapocho",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRmotaS1nQkZ2Z0RvU1d3ZDUwUkdVVlRQTlVWWnlJek1iR0dWRUY5MDY1c3pMQlRaTXl3ZFFRWjBZLTR1MHFmcTVxdjJBM1Y4Nm1mXzhaMVBTcERlQXo2WGhvektyMXRUQmZwN0p2QkM1THRwRDBSajJPXzhuQ1dJZExCRFNnU0g1aDdvb2xuTHB4VWJab3F2aURxblozcVRyWDc3ZXY2LXVEZXRzcU1sMlFENDgyY2FhdWVKeFBUc3N1TmdjUThUbDNBUGoyNDd4NVE3LTRxZVo?oc=5",
+   "fecha": "2026-12-29T17:03:49+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "30f3941b4310",
+   "titulo": "Minsal lanza plataforma de monitoreo del río Mapocho",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVm9aekNmbDdadWhMdFZQcUdSd0xEaW1ZRWxpY3N2VTY4MjNIc3A2eUN2VG5NanZNYUptUGNvMEh5a2ZaTXRpaEFoVERubWFQZ1ZXMkVpalpkVFZSeWJhRE5wZVVHUXYyWjc0d0JaY2VCeUlZVVNja2xrUzNGcHZQVlBZVUNSTThHbDNMRF9MQUl6aEV1djktdHpQMG1rQkU0SkpQcUlSM1pwOVBqdzdPbXpMS0pIVUtybFBmd2xScnRQMEJIcTFDaHl5QnNuYl9HRmZEZGl0NFpnYTVN0gGMAUFVX3lxTE1XZlVuV3BiUHZYSmdGZFAzR1FQeDhZZkhhYVk3cG9IVWo4YWxPU3U1ZlZ3MVdiMU9jVmFSUmlaS2lYZ2xNTzRscFIxeENBYmJUYWNzUGJocnFqaDhrRDFveTFzS2F0ejItOXVQSmtIUGh3YjJFTGRIU3UybUlETk8xMFlTdWlkLVhvUlJo?oc=5",
+   "fecha": "2026-12-29T16:40:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "25c969421c2e",
+   "titulo": "Contaminación del Mapocho: agricultores siguen sin fecha de indemnización y catastro no estará antes del 15 de enero",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOMFV6VUNzWENtX0FzdDVrMy0xMG51N0U2MGxjUm1WTWh5ODlzVTJaMmhpT1FXN0xicnhoQzlyTzNJRjBsM0pnT3RFM0o4ZFMtNFcxbWtSTGZDbHQ4dmx4QkhGZXZ0UmlQOHRpUzNNTTdFQzhEN0c4STdTODEwck5sdlZnWFpmRDR5QWtWZjR5aGFJSVpNQ2VxcklYZ2VmNU9DTkpHdzRrUEpPeW10VWc4bUtFUVdpY2lzdUI1RkY3R3MxZmcxYVZPVVQ4OGZOZ0tzdlkySGhIQVVfVHNWaHFKY0tZUEF1akc4N0pN?oc=5",
+   "fecha": "2026-12-29T16:24:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "b758acb6516d",
+   "titulo": "La cifra registrada en el Mapocho que aleja el riesgo de racionamiento de agua en tres comunas de Santiago",
+   "medio": "Radio Concierto Chile - Sólo grandes canciones",
+   "dominio": "concierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM2tXOFNKbElOQkhMZ01VWF84MldTXzI3RndTZ1RBMHlYMjJoNFpiekl4VE1wcWJCdVQwSGwzX1R5RlJ1NURHUEM2Zm9RdmdLMmxWZ29sS0w0Q3ozejBKNFRsUU1HZmhqcjVHbTBQcWctNGhqejdUUy01WXN2X1l5WUNzUXhPNkV5d2hkc2RuRld5cFBMNHM3MWNQd1pRdzhMaGRFOUlDR0hOWENvUXU5Ukw5Umllb3Z0RjAzVTdVcVJZbzdYLW05RmozdzFHUGYtRy1rZWxEONIB3AFBVV95cUxOc3NQR1NmcXJ6SnlpTzVRY3NvOEdSRkR5ZW1Gd0E3aDJrNFRoQkZiakhRM3BsMC1ZdDN4SFRnVlBQVnJWdElwQlNiRjNlNzdYQXlsZkROVzJHanZBUHhPVlhUV1lyeWotSzhFTmZPTTlaaUJLM3B5UVlQX2VyTVhueVQ0MWVieE5kZkNtR2dDWWlpZTlFaUdFVzRERnR0UHpHZzF1TXZmN2pzd2xNOVMxcHRPc1RqUkx2MWtlU2ozRGdMTEpkWEE0Yk5nc0hYNjhXQjhMNmQwT0Y5TlUw?oc=5",
+   "fecha": "2026-12-29T15:31:39+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "657a850b74a2",
+   "titulo": "De los telescopios al río Mapocho: el sensor creado en la U. de Chile capaz de alertar vertidos contaminantes en menos de cinco minutos",
+   "medio": "DAS - Universidad de Chile",
+   "dominio": "das.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQR1N4S2xGcVVPcjF4eXhHZlNwVW03OUYxOWxrX1UtdlJvLUxpQ0poTGJDRkdLTGwxV2NlZjNmQ0hrcjBvdk1ub3NDTDBJaG9GRzVnUWRIV0JjUVM2VWY2R3V6TlhLRl9nZG0xTmc5WjZ6Q0ljbTk0U1Rtb2VkQ0xXRjlGdF9zSjd6cEJsNlNpdUx5czBvOUFpUnBrSUhPcG92TVpCMlJXd2xVVENuaGItRXVBSzAtOWptUkUzbFV4NkJfYloxSjlNMU40MDBzYk1OZF9FWUxpU2d0emJRQTFMc09rWE4yWGEtRS1Fag?oc=5",
+   "fecha": "2026-12-29T13:20:11+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "3e6ad8063e5c",
+   "titulo": "Autoridad evalúa revisar acuerdo entre Codelco y Anglo American ante posibles sanciones a Los Bronces por contaminación en el río Mapocho",
+   "medio": "laconexion.cl",
+   "dominio": "laconexion.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQMXc0WHRZWmNZeGVGRjFucnJKSUFKcUdlYmFMUTNDdjd3N1pwSTBoYUI2amFjWHlxd0Z5dVZ4Rk1zT25GOUVnd0hFdUYwbFZDQks5bGZnaDg0WU1xdVhUU1IwX2R0X1NNTlc3SUFiRDR1ZEhOSktLTkpKZTJOVlpBd3ZiRVVTV3J3Y3oweU55SEV6REdVUGg4NHo4ZlM4NWJqenZzNDZxdGdmYVkzamp3RTI1OTRVSWY0d05hdVhWTUFvdkFGWFVYR0xFbjRodXdWNzVNYVBoXzZ5YjYyeG1Zenphc0lXb0ZGTTdFYV8tU1JFUQ?oc=5",
+   "fecha": "2026-12-28T10:40:34+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "992cbf25d65d",
+   "titulo": "Humedal urbano río Mapocho",
+   "medio": "Pontificia Universidad Católica de Chile",
+   "dominio": "uc.cl",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05d2ZJMWRWTXFTRGZ4SUF5a0VmeFVuSjc1Z2pPS25NbV9TbVdXS29oS2N2M3ZOSTVnMVVueWlyZkxIT1Z3RHRmS3JNWTBROHBpYlJXZWVMMWQ5SVgxOFdHckNFS2NzU2xjVmdCdkVKcjc1Z0pONjBR?oc=5",
+   "fecha": "2026-12-24T08:00:00+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  },
+  {
+   "id": "6b93bbce8680",
+   "titulo": "Contaminación del Mapocho: Implicancias estructurales, legales y ambientales",
+   "medio": "Pontificia Universidad Católica de Chile",
+   "dominio": "uc.cl",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUkdHV21zaWN0WTZYdGRNNXY2aHNuaDdYUGgyOGZCWWQ2VV8temtCUG5yZmp3TUZjT1hDWW5XSy1JVUZwOVd3UXNuajh2bThlMUdiNkdFZnVmbjlNbFkwdTE1eFJPVEhrb0hCelFYUm0yRnVJam1VRThmQXFkNGlod2ZrWjZvM0FXRGNfREFJalFibXBwN0w4SlFYT2xlcS02MWctWEI2SXRIeHgxUUprT29JTTVnY0RXN01VWQ?oc=5",
+   "fecha": "2026-12-23T08:00:00+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-29T18:05:41.674838+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
