@@ -1,0 +1,178 @@
+{
+ "id": "2026-12-28T2205",
+ "generado": "2026-12-29T01:05:24.938180+00:00",
+ "total": 10,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 9,
+  "Universidad": 1
+ },
+ "por_eje": {
+  "extractivismo": 8,
+  "politicas": 4
+ },
+ "items": [
+  {
+   "id": "a9f005d484f6",
+   "titulo": "Actualización Los Bronces 28 de diciembre de 2026",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1US1VEanFDSTRib2NQb0hUYU5HWk42aF9nd0JhY2VDMmxtaFQwYkFibi1vd29tVjl2UkxZQjhtbHdUbmxfajU4QmVCbVJQSkNNRksyUjJNQUxBTjlDVjM3YnpyVVk0cnFDM1dtQW9wMTBwLVFja1NzOVMtWEk?oc=5",
+   "fecha": "2026-12-29T01:02:53+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "447da2559dc7",
+   "titulo": "Ministro Mas descarta nuevas 'descargas operacionales' desde Los Bronces, pero reconoce 'escurrimientos remanentes'",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN1Z2b0Rfa0ZlTGY3VzJXamt3bWU4U3dqTFBhM2dpam5WTEpFVzJLVUc0T204aEIwczN2cmVIMUZYZUJzM3FqUThIek1MSE11d2l1bEZZS3FkMzZzVkJxV1FWWG1KbmJTVW8wdGttVXlhbTdqMUtHN3Q3UXZoalhseUE2cVNfcXFVRFBudmZjbEN5Tlp0aE5BaUdDdjZZNW1LMmtmUnAxaXJHV1U1OVNHbmVtYk5HV0szVFN4Ujl2UWU0d3dPNVVGUzAyRlh3Rk50NWs2MTZTV2l0bGPSAeABQVVfeXFMTkNGb2lqaHZKRjFyVlNHWlBTSDdpZ0k5S09qM3JBdGdleHRSN0tocWwtMkhjaS1xRjBRRVpVTEFIRVQwZ2x4OWhINHJma25jWmJoNmMtbU85cGRQUng3TEtoUDJDbEVlVy1fRzJvWEVZa3k1TmM3VmNPODlyNXczT2FWQ012dXkyX3RZZEt4WkRUSVZPRnFGTUhydjZFN3J2U2FPX2I1SFpWNVpPS1dGTGxuRnkzV2VES2hXSkp4QVFJc3VpTXpLU1lsVmRYeUR6cXJyWEdnMHFtTmdFZ2t1Nnk?oc=5",
+   "fecha": "2026-12-29T00:30:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "b8882372670e",
+   "titulo": "Los Bronces: Mas aclara que no hay \"nuevas descargas operacionales\" y atribuye filtraciones a \"remantes\"",
+   "medio": "SoyChile.cl",
+   "dominio": "soychile.cl",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTlExMzdDM0N4QkhfU3U2Q0wxQ29XckRpbzFFSjhkd0ZoRFQ1TlhYWG1yS3BUeUFPQ1oyMjFmZjJ5SFlxRWpXM2Nna3ZQS2tTTS1pUGY3RUp1ZEFsYU1kLVFBVXR4aFFvQmpRcmZ5cTJMWF9fZk56TDB4V2YyMUVEQnJkWWlMY1NTZS1KVERyeEl6SnNUWkxfZ3JKUnEzcmhHbTRhcg?oc=5",
+   "fecha": "2026-12-29T00:20:28+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "97843333a5ad",
+   "titulo": "SMA constató en Los Bronces la ausencia de barreras contra derrames exigidas desde 2007",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajlHMlZXS1BXSU02cFR2YUkyQThVbFBfTTYwQ3FkQUx1eEp3eWlpRnRHc0ZNWF83bkwzSGtQNDRJeUZVR0Qzb3pyRkZydEN3eTk1YWVkcFlmaXNDcG10b0JFZGxCcUVHVDZKNTJrYlNQbjlHQWx3bUI5YXp1UGlJTG9JaEhEY0x4dk0yNnRCdVJRUUNZZy1qTVZta2oySEswODFuak00MWp3OXZ2bUlj?oc=5",
+   "fecha": "2026-12-29T00:05:49+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "4db94d066f00",
+   "titulo": "“Todavía filtra un poquito de material”: Daniel Mas reconoce continuas filtraciones en el estero San Francisco tras derrames en Los Bronces",
+   "medio": "Publimetro",
+   "dominio": "publimetro.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNekNPWGlMZm5qNGpwNG1xa1daSkNma0FDUXhraldua3I1c0lDVG45M3NtTEZ4enMxVjJZakU0RFViSHRNTGNOSi1USWpYdlRRNktKUW4wckF3MElBTHhkNS10bzZSSW1WcVFxMmFBeDdtMGsxdXJtaEU0VlVteC1HOWFyVnRPazhvQW5pV2N1eVZUNm1DamZic1EyeU1KNWZINXhMbmRSY3NCT2VuZTk2ZDBvT0Z5VG54eVZEd2ZQcmppSUFrWWtzSllJVXo1bUgyWUZmeGtyd1BGcHBPRGc?oc=5",
+   "fecha": "2026-12-29T00:01:33+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "56b3a27e8cdf",
+   "titulo": "Anglo American suma 33 recursos de protección en su contra y más de 20 querellas tras contaminación al río Mapocho",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPbnNYOFFXcWRVZU12Mk54WUhiQnhXaDdHN1JJQmNGcE1Rb1k2eFZMczIzREZTX0RsMHBmQ3NGeU01UUZOLWk2NEJVd1QtM3l6UFFQQ09QNHpuYlFBTUxUNGRhblJFN2tsWURpYkNMVmVya3p3RTlfeFNzaEl6a2hQWF95c09ZS21vblU4WDZUNW5EanFRZ29OVzh4c3FGWm5aUzBxZlpkd2k1ZzBQMWtwZ19tMGhFSHdPdEg1aUpKenBtNkhlZmJGdDFrUGxkeFRyQUdQRlhQU0xoMXNnTnNmN29abDYybEI3RUxmSHZFONIBkAJBVV95cUxObEpkSTdJSlFJQUxYUEJucG01ZGJ4NVIxd1hDZ1Vya1RiTzg5aVJ0ZG1VUlJpVE55UTdRWVdsYzBPR01IOTBqN3g0SWszR1d6QmVvLXhWTHZpejBPZ0NvakRjWHNSMVNqYmhqb3Roa2lqTEVkMmF1U29GMzRZTUtBWllyU2QxeVFwYVFMUExXUlNYc09ZS1BPNDJoemVSYjIyYXlESERkOVFsemtyZjVtbUtmX2E0MVNNSzZpZWxZZzJvRFAwb2V2alptZ2dfeWZWZWUzR09kWHRibFVVMXY5c3ozaDlWVUY2cW1KMW9abTdxVlpTMGhJZ1I3cFlTNlBjZGQtR21kRVRlUkNLeXotcQ?oc=5",
+   "fecha": "2026-12-28T23:46:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "d87a8b67e39e",
+   "titulo": "Anglo American por filtraciones: “Los volúmenes no han tenido impacto en la calidad del agua del río Mapocho”",
+   "medio": "24horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTEpUS21aLXZEbXZkSU83X1BQMVJ5R0xJdHBXd204MzJBdXdvTzNnQW5JM3k1TDZKRm1vQlFVOXFYbG1SOW5qWUJKZlNtWGw1ZlZUZ2c0SVB2UE9LUG9sSXBwYkhIUjVyVVVRZFBHZFNVaUU5bGluZkVjWUxLNlptbWs1T3hud1poRHRaNHI5S1Y1MHF5MU1VNVNBQzh3MUExUy1hVVlWVVltWTJCVmFjZ3I1YnVBTV8tTi1NM0pjSFnSAcYBQVVfeXFMT2FHQmpHOTIyeWpJTkNmQnBQcHA2al93TUJ0dHlJZFpDWGtnMVFWSEJWOV9xQkpmNGJmUGgxTzNsZDZ3UlR4RGNWeHFTNnBBVW03N0VQeVhYSHYwbVJ6bzRwM01KYUl5ck1KN1RyNGR2NHp3RkFuZzlpRkktVXVYemVhcGdSMkRKX1JMRUhhUTZXQlYwZkJOVmJKRjByU1E3UnZpVHVTcWhYNEJrWnlWa3VKeHY5dkVoT3dLUWJYUF9USzZrQWhn?oc=5",
+   "fecha": "2026-12-28T23:29:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "d1f1c2da6dce",
+   "titulo": "Análisis de la emergencia socioambiental en el río Mapocho y exige medidas sanitarias precautorias",
+   "medio": "Escuela de Salud Pública",
+   "dominio": "saludpublica.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUmcyU0VRTEtIc2FQTU9nd0NWLVluODU0ZGNHWmtTREdONjlORlU0QW9xQUx2MWppZTltdC03TkxkV2RzbmlJRERwNWEzbElab0ZuYThvSnU3T2dwV09GbE1PZjJqbXNYMkU1NTRlMEp4NWRKUE1teXBvY0xDTk0tYUNNSUdvTmJmU3pYR094ZE04TmpiMjNvWFI3LTJmMi1yTzlsY1g4UHZzM0VzejBEN05B?oc=5",
+   "fecha": "2026-12-28T22:20:15+00:00",
+   "tipo": "Universidad",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "975831de3718",
+   "titulo": "Pese a estar clausurada, Los Bronces reconoció otro derrame en el Mapocho en Navidad",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb2I5R0pycGExS29QNkRHSExEVm9lZldZM3VyVU5XazZTeXd0c3VCUmJ4SEMzYWFjMlgtU1dXaU0xaE1aTmJSdW1EaUozX2J6R3FYMjdrOHFqVE52WkpXY3RDb1BSZmljYkczbFIycG80T0xERENqOHZ2T1ppdXJZcEd4blVkcUExYjF1N2tDUnVoYXlLWDVRalFHR3ViaTJGZC15eU9DdVBUby1RVGRxMmU5NWJWS3AtY2dtczIxd2I0TFRMdVN1Y1dTbHo1SWIybUZBRnhKTmEtamhNcUE3Q19DdFdmdlVWdjlIM9IBjAFBVV95cUxNczd1MzlqV09JdE83RnlQTFptbmZJUC1raVozaHIwTlJqYmFsZ254QmxzT0xSUWJ0SDY0eElfWFF6V2ZscHg5X2Zabm1TS05lNjdKV2hwT0dxWk1DNjJLVjdMVW1rV3dySUNZUmtDV0V1VWY1ZXltUmxKMUtPVFEwQkRRMEtlQmI2UWlBbQ?oc=5",
+   "fecha": "2026-12-28T22:10:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "b8d0511d5453",
+   "titulo": "Contaminación del río Mapocho: Denuncian muerte de cisnes, patos, peces y tortugas en Club de Golf",
+   "medio": "El MorroCotudo",
+   "dominio": "elmorrocotudo.cl",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZXE0Qmo2U2ZaWnZaTFZib2hINjhSM2RoVU1vZk1XQVdscU1xYkxvNG1QOXVmMjBxSEtCT2pxS09UZW95d1FPZE9HWU1WVDVTc2RETDZiSnNfT0cyTkRFalpUNndTYnd6eTAtUEphT3UwTW9TMjRfYWJMUXJ1bWdxRWgzb0NWNnFsTEU2UExrVmRmcXJITTQ0VEVtY2xpd1RBdGs0clNXRWJFQjZnNTB4U1lMUm00bHlubTNnRzZPcXE0bWRqaHhqdA?oc=5",
+   "fecha": "2026-12-22T21:54:32+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-29T01:05:24.938180+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
