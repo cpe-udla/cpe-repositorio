@@ -1,0 +1,119 @@
+{
+ "id": "2026-12-30T1605",
+ "generado": "2026-12-30T19:05:24.958110+00:00",
+ "total": 6,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 4,
+  "Universidad": 2
+ },
+ "por_eje": {
+  "politicas": 1,
+  "extractivismo": 2
+ },
+ "items": [
+  {
+   "id": "38c1b191cd34",
+   "titulo": "CHILE: Emergencia ambiental en el Río Mapocho - Sitrep N°3",
+   "medio": "Naciones Unidas en Chile",
+   "dominio": "chile.un.org",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV19VYVNMOHM3czBtVm4yZ3AwMEZ0U3BuSTJ2Mjl2dWJQSVVKUEF4aHdmTzc5MjhLMUNCV1ZJdzVkdVBlYjFxQUJSQnBmd0VYZ2tMVkxYTUpMWmV3N0M4NG5yOFVkWGRxSTZTcmNLb3AwUjBMWmlGbHBQZXVYU2puNUVIOUV4MzFkQmZ4QXM4dmdWS3lEdlR2MmxmU2c?oc=5",
+   "fecha": "2026-12-30T18:57:34+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T19:05:24.958110+00:00"
+  },
+  {
+   "id": "d8cb397c09a2",
+   "titulo": "OLCA presenta recurso de protección contra el Minsal y la DGA por reabrir las bocatomas del Mapocho sin demostrar que el agua está libre de contaminación",
+   "medio": "Radio JGM",
+   "dominio": "radiojgm.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPelppLU1LSE9kN1p2bVpDYVdMVThaMVFIY0lBUTg5YUdIZThCaVVDcklQVllUUVM0MXJHejZFbjNxYTlId3RVZnphdVNzZkx0RS1XMU16eGQtdUFzaGRQUDFOcjBrT1A4T1hnVUd1V3lGbVJLbUtURzZqLWdkdEpvVXRpNTJieG9ObXlDcXQ5eUpMTkNLdHVhQjZlTnhxNjNmODRTYW1RQ3FrcG9zTjdSUEhmaEI5Vm95ZFRVYXhNVUFRR0RnOXBWcDJzNWx6R2Q1LU9Td3g0aFFBZEZuXy14TFZ5aUhOSmg2eUUtVVhRRUJGVy1qVE93ejZLYmZQeFdfcEQ4bFJYblFLbmZVLXc?oc=5",
+   "fecha": "2026-12-30T18:43:42+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-30T19:05:24.958110+00:00"
+  },
+  {
+   "id": "7a0afec21078",
+   "titulo": "Del río Mapocho al mar: urge vigilar nuestra costa",
+   "medio": "Radio JGM",
+   "dominio": "radiojgm.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS0w2WDhaZVFSYTFUbjVNR2I2QnduZE5sR0p1ZEdra3dWakI1YjZuYkd6T09kV1FHMVRWZmtnOFgzSEYxRXotR1k1aGFWTVdza3NSdWVGOF80YnlVWnIxTFRCQjNVZWxpem93dTNQa2tPWGpIZE42Sk5mNEVfWFlvb1JrNA?oc=5",
+   "fecha": "2026-12-30T18:32:15+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-30T19:05:24.958110+00:00"
+  },
+  {
+   "id": "5cde2a3e0814",
+   "titulo": "Anglo American anuncia fondo de US$100 millones para apoyar a afectados por contaminación del río Mapocho",
+   "medio": "El Periodista",
+   "dominio": "elperiodista.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWk93XzgxNVhrai11aHdGQ0lvcGZ2Y3daUWVkS2lBdklxYjRPUVMza1ZVc2ExdHpRajd4U09hNVNIRVVpQUxLUTZUMkQ4QjhQbGhxUkZoSlgtSF94RXVsZ2RSTkdOZmVDeWozaXJjV1k4ZXdXYVZBNmdkVVh2TkpJRDJyV0lRRk1MZ0htX0kzWksxZ2t0aE5IVTJhUWc3UDhCYTdmY0VMcnNwUUR5OEl2WVR0RVA4RUNiTmtKb05NM0I2el9IcDhvVlEtM3NibThfa3gzRURPcng?oc=5",
+   "fecha": "2026-12-30T14:48:32+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T19:05:24.958110+00:00"
+  },
+  {
+   "id": "828936d72ac8",
+   "titulo": "Plantas que absorben manganeso: la oportunidad de la biotecnología frente a la contaminación del Mapocho",
+   "medio": "Portal Minero",
+   "dominio": "portalminero.com",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSDJ5TXdGdFJTMklGemxySklaWHh3R3JyNWJ3MWtCbTVFOTdCSWdnVUlKSm9JUWVPZXNIald2UThZS3F0M0YtaEdQcGN3LURzelJYVEVjbi1EaFlTZUtUMWNyeUZ2SWItU2pOYlo4c0hPTGF2Z0ZzM0paVG5CT3p5RVJqMWdhdW5PN1BtNkEwSk9Eemc3Q2d2NXhpazVoYVRMcVEtMWltR2g3ZkR3VWJ1WHhtS204LTRvWmlKdnU0LUVQd2IxZkYyeHZDNFVmWHA5eTB6WjBPQlRtUQ?oc=5",
+   "fecha": "2026-12-29T15:47:18+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T19:05:24.958110+00:00"
+  },
+  {
+   "id": "3dc6224671d7",
+   "titulo": "Crisis del Mapocho: Tecnologías de purificación de agua surgen como alternativa para consumo",
+   "medio": "Tierramarillano",
+   "dominio": "tierramarillano.cl",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMk4wejNCVkI2Y19JWTVhb0JIT3hWb0FhdFFpZGg4SDFaS3ZlMnlwVmEzZWJIU04xWVB4M0VmQXhzSFRLbmd3S2VqekRRbll1NkZvWUhqU0YtZmIwZ2R5MUs1Y2VuSHVRRlNDZkhQSHVjVUJEWWNUU0FpdlNSQk5YeVN2QlEyWGl0R18zeUpXeGo5N2tvS3hFd2Z1RnFSdlV6cWo2TURpZ2s4eHh2cXZYYU5yUHo3YXFIU21uUkNyUXZ6Q1FWVWpCTXd3?oc=5",
+   "fecha": "2026-12-29T11:07:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T19:05:24.958110+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

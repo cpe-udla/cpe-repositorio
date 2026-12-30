@@ -1,6 +1,16 @@
 {
  "reportes": [
   {
+   "id": "2026-12-30T1605",
+   "generado": "2026-12-30T19:05:24.958110+00:00",
+   "total": 6,
+   "inicial": false,
+   "por_tipo": {
+    "Noticia": 4,
+    "Universidad": 2
+   }
+  },
+  {
    "id": "2026-12-30T1505",
    "generado": "2026-12-30T18:05:23.040697+00:00",
    "total": 6,
