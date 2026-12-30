@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-30T0105",
+ "generado": "2026-12-30T04:05:41.703417+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "d80e92077369",
+   "titulo": "Orrego y manejo de la emergencia del Mapocho",
+   "medio": "pulsoangelino.cl",
+   "dominio": "pulsoangelino.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY0M3RXdXcGpDVzBzRTRmcFVhYUE5M3JqYk1CSDRLN0UzZ0tEWVBfcS1lWldmU296MTRBYUcwc0hacS1oSVdFNDB2TkY4dWxIenVSLXlPekFsaXBiN0NvSFBtRVdGR0NfR0hxelRvMmdkZTI0aE9HR3pkRU9xUU9LcGpYbW5fcXhfUWUxY3ZzQ01aVlFmamVuRkxPQVF2TkpjVWlyaEdmbXZJQQ?oc=5",
+   "fecha": "2026-12-30T00:08:50+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T04:05:41.703417+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
