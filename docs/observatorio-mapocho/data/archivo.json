@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-30T19:05:24.958110+00:00",
+ "actualizado": "2026-12-30T20:05:22.963519+00:00",
  "items": [
+  {
+   "id": "a7abb4af8c07",
+   "titulo": "Autoridades de gobierno activan mesa intersectorial “Una Salud Cuenca Mapocho”",
+   "medio": "Ministerio de Salud de Chile",
+   "dominio": "minsal.cl",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRDJfaTNycGU0UDd6cFFhZGZHVWgxRDBjTGZUdGVpcDR4eGhmc04zbGdvTTZ6MmtiM25wU1dXOHBjWlBLY09hWWVvblloZzlTaHhqRUo0MlNZSHJteHkybDBmMHRZLVB6cW4wS2xRb1hJVTdncGVBSmtIU3dTZjB3M2JFb1RqMXRYN0hoN0VXdHlCa0VDRVZ5SWtwX0JfLXZa?oc=5",
+   "fecha": "2026-12-30T19:46:05+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-30T20:05:22.963519+00:00"
+  },
   {
    "id": "38c1b191cd34",
    "titulo": "CHILE: Emergencia ambiental en el Río Mapocho - Sitrep N°3",
@@ -320,6 +334,17 @@
     "extractivismo"
    ],
    "visto": "2026-12-30T14:05:23.865237+00:00"
+  },
+  {
+   "id": "6d71b2744843",
+   "titulo": "La amenaza invisible del río Mapocho",
+   "medio": "Radio Nuevo Mundo",
+   "dominio": "radionuevomundo.cl",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tQXU5NmZpdGRMRGlFQWwtc3lSNE1rZXdpVFpvNGxnV25ndU0zckNVX0VVMmhpYXpOLTY1a2MzSkdaVzdfLVdsSjRvOEhXckNTLUxMdjdKVTdFd210MkIwMmFSQU9RbTk2ckJfNjVVV01GQmVuRk5IUXl5bkU?oc=5",
+   "fecha": "2026-12-30T13:02:38+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T20:05:22.963519+00:00"
   },
   {
    "id": "9806abe24580",
@@ -3225,6 +3250,20 @@
    "visto": "2026-12-28T15:05:39.254687+00:00"
   },
   {
+   "id": "f3170ef3fb69",
+   "titulo": "Balance de ministra de Salud por río Mapocho",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPejgzVGctRUcwVk9mVTItU2w0MzFDZmFnN2dKRWV5NmlVaGRHVFhaeE1JUE8ya2t0dUJ3czJqNEZiNFJkNGVfbktQbmdtMTI2YTJUcnZrZUlpaHFseUpaOEEwWlBNbmRYZWlqOHEtbUdNSUtvQTlWZDhEeWVvYUh2LVpieVNXOE1Bd09lUVFZLUEwaE4tcW1CRUxOV0JRTzhsNkVTYkowaw?oc=5",
+   "fecha": "2026-12-28T14:41:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-30T20:05:22.963519+00:00"
+  },
+  {
    "id": "84ef9f3e2a8f",
    "titulo": "Contaminación del Mapocho: Comisión especial de la Cámara Baja inició su mandato",
    "medio": "Cooperativa",
@@ -5167,6 +5206,17 @@
     "extractivismo"
    ],
    "visto": "2026-12-27T00:56:47.832400+00:00"
+  },
+  {
+   "id": "d4afb23e1868",
+   "titulo": "⁠¿Hasta cuándo? La pregunta que el agro aún no puede responder sobre la contaminación del Mapocho",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORkNITVdzQk9aNzJEeTBnVnRBNmduNFRubmtsWW5LTmMyYm1MNGVHUDE5Yi1fTFdqODN3Q3dJMmxWeUMxbGl6SGtmTkt0RzJ2OU5YUVQ0OGpJZmZEVi1EOHN2djQzZE5STzl3RW1jZmMxOTVGaHdmSmRLNkNNcEY5aWtLLXJablhjc1MwSEI3WjdFS3RHM0YtckIzWjJPTnRfMnE2dm9JZlNOaDNpM1llWElhOXJ6Z2U5cjZTXzhYV0JlR2MyX0dZeU1PWWVqNnlIOE1uX0dxRWZSdVA3eVHSAf8BQVVfeXFMTWdWNk5uV0VrZ3NjLXhTeERWV2hBWHFyVEZQOUNNWDBnaHU0VjkzdFB2bzRBVDFXOFItUEQtOHBYS0o5d3RiMWUtNzZwWmViVmQ1U1p2SEdfdF9qYjR0Q21zcTVWaE5IRHpJTWdIMy1ORHBCUGlINm9aYjJzQUJyQ1d5ajU2MWxWbmZhX3JBb283NktHZGdySFAxUEpUR1c1Tk1zNnlaTktpTUVSbWVZX19HaFBpNVFlMWNHVV9EUFFzT0RldC00WDZvT0lSeG5nOEY3RjJDc0NsZ1htMUg2NDBseXhHRTdUelFDWGNtZWFja1dtaEU0NDFoc3E3bnFV?oc=5",
+   "fecha": "2026-12-26T10:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T20:05:22.963519+00:00"
   },
   {
    "id": "d1477825c15c",
@@ -7476,6 +7526,17 @@
     "politicas"
    ],
    "visto": "2026-12-24T16:39:20.814939+00:00"
+  },
+  {
+   "id": "397798bb2a36",
+   "titulo": "Desastre del Río Mapocho: Solicitan a la ONU que el Reino Unido Rinda Cuentas por Violaciones a los Derechos Humanos en Chile",
+   "medio": "elciudadano.com",
+   "dominio": "elciudadano.com",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNd3ZSOTZCeEVmR3V1SzJQdWFPdG92Ymo4VmRCb09UVEIzemNZUlV2akFUeVljbE1ITk0zVVBiY2w1b1hhZzBHMFB5YnliNzBXbC1rVkJwcG9wRzkxMjF5dHZ1UzZOMkJJR2Q3ejF5bWx0SFVrLWlYQjYyZTVXVXJkcXVKNGhpS2hPZmMtWFhmSjIzdEpXZlNoTHgwRzQtTm93RU53X0UwU3YyZDlqVmZDZk5lNFB0UnkzT2FOdF83NTBhTmxScDJ1ZU5idVE2U05WV3NuWVhYNGkyRXB4eWc1ZzFveUgwV0NacnoyQWJWMlN2STZtY0RIckd4M3dleFU?oc=5",
+   "fecha": "2026-12-24T12:24:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T20:05:22.963519+00:00"
   },
   {
    "id": "9ffac324f244",
