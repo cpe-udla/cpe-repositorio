@@ -1,0 +1,132 @@
+{
+ "id": "2026-12-30T1105",
+ "generado": "2026-12-30T14:05:23.865237+00:00",
+ "total": 7,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 5,
+  "Universidad": 2
+ },
+ "por_eje": {
+  "extractivismo": 3,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "4d56cd5209ae",
+   "titulo": "Aguas Andinas mantendrá seis plantas paralizadas pese a disminución de manganeso en el río Mapocho",
+   "medio": "Reporte Minero",
+   "dominio": "reporteminero.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUlNmeW5HOVdGeTh1a0pUbmFCdkxHYlRaclZYQ0FJUFBvR3RGeWRZV0dzUnFBeDNtVHNaV202Z1hzVjhWUDZZNnBlX25nVWVwTW9FN2dvRVU1N1B4b0Vic2c3dWJadTR4Uk9DTmhJSTRtdHFVQTRUdm5XX0JodFJlTW42Y2RvMlNpaGQzNlVlMzZXTW81dFoyRFVheFBNYVU2bE55Mk10eVpRSVRMRF9kTzJVa25PUlduNE5fNFNxLXpGWEtjWEhLRXlvMHU0OS1DYkRzWGhka0pVZHdNMzZSbUVCSUhKU0E?oc=5",
+   "fecha": "2026-12-30T13:23:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T14:05:23.865237+00:00"
+  },
+  {
+   "id": "9806abe24580",
+   "titulo": "Conversatorio \"Derrame de Los Bronces en el río Mapocho\"",
+   "medio": "Facultad de Ciencias Físicas y Matemáticas",
+   "dominio": "ingenieria.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa1Z0QXJVVFVjSTcwdTlJbjRVQ1p4VW5aQjBnZ05Dd3lfZmh6endObnV6QjFWM0haZC1JR0owZXd4NHkwdFhMR2xsbHlaSWJ2MklXSkZUQ1JjY014WlVpRXJ5OGlIaXpsbHIzckNLVE1yNDZYeWx2WmliZngyVGtqdzIzT2R6UWUzb1lIR2NmNjJESS1BbXVMTzdlSmtldw?oc=5",
+   "fecha": "2026-12-30T12:45:01+00:00",
+   "tipo": "Universidad",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T14:05:23.865237+00:00"
+  },
+  {
+   "id": "7f13af432116",
+   "titulo": "Chile: miles protestan por derrames de residuos mineros en el río Mapocho",
+   "medio": "France 24",
+   "dominio": "france24.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd1hnYVhNS3ItSlJnblZMclByZGN0S1RITjBSRnRjU3phVzdmQlFRMjhwemcxNHdFVUlSQnB3Zy1xWmlQOVAzU1VUQzBqdU43TnhPdjRlVkxrZ2t6dTJLcWRMcHB3NWJWX1EydWRFY0x1a3FCN2pYUnJySjM3QUdLTENkeFVVMDdETWZiZUxJSE84RVZoeWQzdndnaEZRYS1kVXFnNkpMRmpNTUs0bFBESGN0YnFPcTV3aVEteg?oc=5",
+   "fecha": "2026-12-29T23:01:08+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T14:05:23.865237+00:00"
+  },
+  {
+   "id": "e1fddd0925ce",
+   "titulo": "río Mapocho archivos",
+   "medio": "palabra pública",
+   "dominio": "palabrapublica.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LS20zclh6ZXpNZ2x4WmFUT1QxZVBWcXFjX1diT1FJQU9DZjg3X3g5Ykh6czdKMXBISGdkdWNITV9weUFxWk5Gb3lvM0hwMEEtbUlPUVNZa0t2aXN3Wmc?oc=5",
+   "fecha": "2026-12-29T19:23:28+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-30T14:05:23.865237+00:00"
+  },
+  {
+   "id": "bf26070264d1",
+   "titulo": "La Fiscalía investiga el caso de una mujer herida en el cuello con un proyectil durante una marcha por la contaminación del río Mapocho",
+   "medio": "EL PAÍS",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPekt0STdIN0tYV0dRUHU4ZG9EMzJ5OGxBMVI4QXktMnZoLXNhRHc2ZGZmSVI4X3FxbzRVYjRIQVljZ0E4dlpsQlUzYllJWlAxakhUX0tMV1RoWWZQLVlTVlRSYmRyN2FtcUFIN2paUEZvYmJIZFU2QUlXV3BnRVU4eDM3V3planBoVGVsLTZLVElOOWhnNkhZb21KOXV1Q3hYWEQtYWxoOEs2VnJxWnloUlJ5RUpmUXpTWVo3QnhOOXdOUWFfY1RpR0VZMGQ1eWlHT1hUdkJ3R1dXRmN3WkNQVzRVM2FvQUtKbEx2T296elA2YUtDY3JWSjM4LWZLOWxFUEFVY3BPWdIBmwJBVV95cUxNanJKUkR5bER2LXAxZ01MRmNQYjlBdVpoamhNNTd4NEpaRzUzcnBFeDY5UXJ1Y3V4aW5kVDFjWjctUmwycjFJZHJ0RC1oc0kwN2xQNXplSTNNbWFtT1RpLW1sMEJtdmQyT0RMRm5Kb3dNeFhSLXBNWEYxSTBlbHNYTTRSa1FZajlYU1ZOSW4wRW9NZUpaVjdvTEVINGtKRlVXLWgyWndDWjd2M3VXMzV6dGtuTzB0cGVCck9HbnRtRVZNaWp4ajdwak1OTFI2VmdsZnRBeHJ5ZnpHNm5NcnFlUC16UTRxNHZUeTJiUG5IRUdZUFc4VlJad0dsMG81YUtVa1d4NjJBYnFpVC10eEs5UTJ6SUoxbk5NVzI4?oc=5",
+   "fecha": "2026-12-29T16:48:49+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T14:05:23.865237+00:00"
+  },
+  {
+   "id": "4f0655e55faf",
+   "titulo": "Consecuencias ecológicas y sanitarias por la contaminación del Mapocho",
+   "medio": "reporteagricola.cl",
+   "dominio": "reporteagricola.cl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1k4OUJKejBNUVluLThIM0ppRk5sNVd2X0tFbUNMQ1FJQkJDeFdueUs2cEJJbmM0N2EzSE1UT2lkb2piRUM2THBRMVd0TW5XZmRtbnN5dVplOFhQWXMzc3JibG83M0FQUXprcjJoSVRSY0hFX1BFRHZVd1lCZ1FYeGFfdWNRUDVLRDdZMVZQaXV1Sy1nRjVNbWpva2xCVUlWZWVjclJqdC04M1ZqTnJCMkItdEQ1ODA?oc=5",
+   "fecha": "2026-12-28T13:38:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T14:05:23.865237+00:00"
+  },
+  {
+   "id": "312c48fe500c",
+   "titulo": "Anglo American recibe premio ONU por transparencia en plena crisis ambiental del Mapocho",
+   "medio": "Reporte Minero",
+   "dominio": "reporteminero.cl",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbjc4YjFPeDQ3X1VBc21tNkxmMGkxQnkweGN5dnNPWU14WFU1X05ibG8zdGdZbDl6My1OQ080UGU0bXFGS0hWdzVuVGJKeGcxYU5pMm1NOVlCYkZ6WFJFNzFiMjR1T1ZOZ0hhS0JqNUdUOGxTREFoc2JfUTI2dm9yYVRuc0swbnhvb0RTdkdGbEhDX1hMcUhqUk9uTE1rc0Zrc1Bjb3NET0dJWEZE?oc=5",
+   "fecha": "2026-12-24T16:30:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T14:05:23.865237+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
