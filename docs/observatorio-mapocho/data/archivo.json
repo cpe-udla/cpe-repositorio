@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T16:05:31.542606+00:00",
+ "actualizado": "2026-12-30T16:18:10.463304+00:00",
  "items": [
   {
    "id": "b62da79b9163",
@@ -131,6 +131,19 @@
    "visto": "2026-12-30T15:05:25.769465+00:00"
   },
   {
+   "id": "05a131f7d0c2",
+   "titulo": "Crisis del río Mapocho: Anglo American anuncia “fondo de ayuda urgente” de $100 millones de dólares a afectados por descargas de contaminantes",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUF9LdzVQODhiQ3k4QmpnYi1rRFAzMXF5emctZ2JIU2lvenJjZnJPV2tnLVlHUVZtYjY5YUx3MHFTdUp5Qm0wVzVMbjU1ZDdUbkZmMERLMUhaeVVfTm00SV8tcFhCT1FtVVd4RmJ4LU56MUJ4eXJQazFfVnVFSTR6YXBhYk1NaXRPdTJiU0E3Q1ltbHBHLUV3QWo5dzRYNHNsMlBsb2pHd2ZUVkVsRFFZTWtTbk9aUURibzRWeFFfWTZScnNHWUpWcVNwdEZYVDRXWWVN?oc=5",
+   "fecha": "2026-12-30T14:42:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T16:18:10.463304+00:00"
+  },
+  {
    "id": "34667b4ef3c0",
    "titulo": "Anglo advierte que sedimentos podrían reactivar contaminación en el Mapocho y mapea 62 mil hectáreas",
    "medio": "BioBioChile",
@@ -209,6 +222,19 @@
    "visto": "2026-12-30T16:05:31.542606+00:00"
   },
   {
+   "id": "4bd70efdaf39",
+   "titulo": "BioBioChile revela nuevas filtraciones de ácido al Mapocho pese a las obras de Anglo American",
+   "medio": "AgroLatam",
+   "dominio": "agrolatam.com",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUUotUXRITVJiYXZ2TTlLUW9yUWZiT3J5Q0JJa0dtNThqUi1OdzB3MXJfYU5RU01ZOHBweW5vdk5TbU1LRmlJX3RZbkNMbmVVRnBLN2NIei1KamVKUFJhMjVTYVpCWW5mWXhaSWRyUUZ0LW93R1BvUTRNYWFJeko5U0dvVmJEU1dkcFh4bElRVGFhMUNkNmRtX2RRaDVoc3JDRzl5dVN0MFdBUHlMZUpCanZUc2hPb1RQeXNJQjBOMnJxSE1vVlpxOHBfbWppSlptcGUzd050R0ViS2c?oc=5",
+   "fecha": "2026-12-30T12:37:16+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T16:18:10.463304+00:00"
+  },
+  {
    "id": "36de2a438cec",
    "titulo": "Académicos y académicas de la Universidad de Chile trabajan en el Plan de Recuperación Ambiental del Río Mapocho",
    "medio": "Universidad de Chile",
@@ -218,6 +244,17 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-30T13:05:22.841489+00:00"
+  },
+  {
+   "id": "7eec5562ed3d",
+   "titulo": "Contaminación del río Mapocho: el daño que amenaza a los animales y a todo el ecosistema",
+   "medio": "Mestizos Magazine",
+   "dominio": "mestizos.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxON25ySXBxenZ6YmQ2ZGppRkl3Qm8zZ2dIcGZIcVE4NHUwVWJFaFluZHdFckItQ2RZVExFUjdZSnM1ZDJJU2xPQjZZVGxqVFBSMTl4Rk5KcjY1NmRVd29DMDBpTHJJZlhIYm01WTJUOEdTc0xmUGJCbmJKMTZpNnRZTHBodFpUZ0RrVkgyMkRKVG1wek80ZjN2bmdfN1BqZFdnaWRwRUZOYnhDb1pXSzBpdFU5bnVuOG56S0lESGdIX25fWHB4WTdCTHB6dVBtdDI0b0VSRkdPUmVFd0VuWWfSAeYBQVVfeXFMT3g1dThhQlpOaW5xSF9GQ1RfQUcwSDFkS0hwR2VxbW1yV2hKSHBkSDk3SnRjTDluNFMzdEstQk5LVkNhQVN0cHhzMHF3MmZVb3M1bXVZSVhDQ0hSTF9RZ3pKQjBQRUE3dFQxZGRyUVJNbU00R0tlb2Y5SkdsOHYteG1NT1c0bHlHRjBRbjhPN0JZNVg0ZHlHMUh6SDlDM2ZrRko3MVRDNUh4SzNPWXFlNDhIZ0lLdUVJZW5uSzhQd3o0YXAyUEpHcW1yM3RWOEVXcFRUZjkxZFN1NGFPSWVTMkJyTUpVLXc?oc=5",
+   "fecha": "2026-12-30T12:07:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T16:18:10.463304+00:00"
   },
   {
    "id": "7e38218ffb8d",
@@ -1753,6 +1790,19 @@
     "politicas"
    ],
    "visto": "2026-12-29T03:10:27.518464+00:00"
+  },
+  {
+   "id": "45451fc47a62",
+   "titulo": "Río Mapocho: Metales pesados pueden permanecer décadas en los suelos agrícolas",
+   "medio": "El Siglo",
+   "dominio": "elsiglo.cl",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXNmd0Y5ZGVJNUtaRnc0OU1hb0ZCOFJxTlhJZWk0emV6ZjdiZnZodFZubmx6VHZpMjlNTXRMM2xnY19CSW5tZkRUQ0ZwQm1CMGZ5NXBPVTIxb19MNndkb0g4UldNc0ZGaUVOdzlHZndXUTFZYVJkanI1dXVYQ0RmQWZiR0ZCdFl4bzJ2dmFVNlFxTU00SndoQ2VqdGNrQQ?oc=5",
+   "fecha": "2026-12-29T02:07:27+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T16:18:10.463304+00:00"
   },
   {
    "id": "e687f4076219",
@@ -3424,6 +3474,19 @@
     "politicas"
    ],
    "visto": "2026-12-28T00:05:20.570870+00:00"
+  },
+  {
+   "id": "d8f92e407ae7",
+   "titulo": "Cadem: 89% dice que contaminación del Mapocho 'se podría haber evitado' y un 58% cree que Anglo American 'no se hará responsable'",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQeGttTlAxS3NUV3pENU8wcmRzM3FPYVVhM2Rwb19GTjBaU29LbkdXZ3pWTnhUdmpXTkIxWWoxSTlWR3ZoZVpGUHhVS2xscnpDVkh0RVl3QnFsMGx6dlpmRDk0NHgycXA3MkUydUViSFJkTkRSM2EwSVFGTllSSlhWTTRMcjRBa1VXY2RXd2luV2MtamxuUDdoVTIyZHZ4Q19YTWh5OUtiakF2Z2V1WklOY1FWNDROS3Jjbi1aOHRNNXRfZWFKbGt6OFdObWVMWGVqQkdfUEpLTVpUR24yaGs2UTRkeWwtR1VzR3pRV003dEJUTmRkNkhROER5aXRCQWxUTHfSAYcCQVVfeXFMUDdPOFkxN193amFhRmF4OUJlbTZIc1p4N0xkVmEtLXhFUHVZOGtiNEQwa3U1MFZmZjB4R1pKQnMwMFdSNXVfTnRmN3kwUVl0bFVwb1RWRmdobF9mOHI0b1F1aDVHQjItdndmWUJ3QVptUVp2cHNISzhkemYweGZ2cEltaWZnRWdHazNaeFp0SEY5VDdHQ3RFUDNyOE5JNHVQRzBhRGt1Wm55aEhYbERVTHpuWkNpb3F2cl9oU1ZKUVpwX3JKWHhXRDRwbkhJelpRczg1STF6YWh1d2czMk5GZzFzVW1OMmVvMHBHck9RTDBBbkM0b0hTZDBwUmwtRDlUNEE5OEYzZnc?oc=5",
+   "fecha": "2026-12-27T23:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T16:18:10.463304+00:00"
   },
   {
    "id": "f6c0a954dcda",

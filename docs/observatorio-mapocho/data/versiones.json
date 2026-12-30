@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T16:05:44.866266+00:00",
+ "actualizado": "2026-12-30T16:18:23.467054+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -170,6 +170,12 @@
    "huella": "fb0957722a9539b4e605b703ec1ae5a25c9c19f83abf636d60c480ff49dc6a35",
    "original": "https://fau.uchile.cl/noticias/248986/el-mapocho-como-cronica-de-una-negligencia-estatal",
    "revisado": "2026-12-30T15:06:18.815248+00:00"
+  },
+  "05a131f7d0c2": {
+   "copias": 1,
+   "huella": "fa869376e6ae14c694d253ef2c2eb941a34f8c61666992b3c41ab27187d49ce8",
+   "original": "https://www.cnnchile.com/pais/crisis-del-rio-mapocho-anglo-american-anuncia-fondo-de-ayuda-urgente-de-100-millones-de-dolares-para-chile/",
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
   },
   "05c55770a62d": {
    "copias": 1,
@@ -441,7 +447,7 @@
    "copias": 1,
    "huella": "c19ee3cd81b1051b017c2e8b56716528925140109f59c069e217c32c10ab56b5",
    "original": "https://los40.cl/2026/12/22/se-puede-recuperar-el-rio-mapocho-director-de-greenpeace-chile-explico-que-deberia-ocurrir-tras-la-contaminacion/",
-   "revisado": "2026-12-29T16:05:37.956591+00:00"
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
   },
   "0f0d003f4c50": {
    "copias": 1,
@@ -564,7 +570,7 @@
    "copias": 1,
    "huella": "1700d9bc1647077be67e86b22ba5eb12bfd464bd0bceffcd507aadc0214135ec",
    "original": "https://www.tvn.cl/noticias/anglo-american-dice-que-los-bronces-freno-el-domingo-sus-descargas",
-   "revisado": "2026-12-29T15:05:40.867866+00:00"
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
   },
   "13d56c11e7b3": {
    "copias": 1,
@@ -1180,7 +1186,7 @@
    "copias": 1,
    "huella": "d9e6a23453f6d53634ada530fb0e018cfc51b09f8489a7b43ab44cc522fb05fa",
    "original": "https://www.teletica.com/bbc-news-mundo/mapocho-verde-grave-crisis-en-chile-por-derrame-de-metales-toxicos-en-rio-de-santiago_423581",
-   "revisado": "2026-12-29T15:05:40.867866+00:00"
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
   },
   "2bd4098e4835": {
    "copias": 1,
@@ -1394,7 +1400,7 @@
    "copias": 1,
    "huella": "76a5938dd88615815337bd4bd25e2d7934e5d0ebca682c2fd2bf06b404b4ad73",
    "original": "https://www.cnnchile.com/pais/contaminacion-en-rio-mapocho-santana-ps-pide-que-cozzi-rn-se-inhabilite-de-cei-debido-a-que-fue-abogado-de-anglo-american/",
-   "revisado": "2026-12-29T15:05:40.867866+00:00"
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
   },
   "33505f78bee0": {
    "copias": 1,
@@ -1948,6 +1954,12 @@
    "original": "https://visionuniversitaria.uc.cl/universidad-y-sociedad/uc-conforma-fuerza-de-tarea-ante-la-emergencia-en-el-rio-mapocho/",
    "revisado": "2026-12-30T00:50:19.049663+00:00"
   },
+  "45451fc47a62": {
+   "error": "URLError",
+   "fallos": 1,
+   "original": "https://elsiglo.cl/rio-mapocho-metales-pesados-pueden-permanecer-decadas-en-los-suelos-agricolas/",
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
+  },
   "4605bd4c616f": {
    "copias": 1,
    "huella": "a491b8bcc7c28730c824d53ec10c10f877170eab092cae5978f0802394027e34",
@@ -2072,6 +2084,12 @@
    "fallos": 1,
    "original": "https://www.france24.com/es/minuto-a-minuto/20261228-chile-cierra-por-tiempo-indefinido-una-mina-de-anglo-american-tras-un-derrame-t%C3%B3xico",
    "revisado": "2026-12-29T17:05:44.231034+00:00"
+  },
+  "4bd70efdaf39": {
+   "copias": 1,
+   "huella": "6a08d4bfb9b95f20bd4cb9e7a2c56f120a3d2bb3efb9ddf47890f147cc48fdb4",
+   "original": "https://www.agrolatam.com/chile/actualidad-chile/biobiochile-revela-nuevas-filtraciones-de-acido-al-mapocho-pese-a-las-obras-de-anglo-american/",
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
   },
   "4bd8bf1f5d65": {
    "copias": 1,
@@ -3676,6 +3694,12 @@
    "original": "https://www.tvn.cl/programas/buenos-dias-a-todos/actualidad/mapocho-supera-16-veces-el-limite-de-manganeso-para-riego-los-resultados",
    "revisado": "2026-12-30T00:50:19.049663+00:00"
   },
+  "7eec5562ed3d": {
+   "copias": 1,
+   "huella": "5b5a708dc3c9e8d9c29aac1c8cf9431fba4dd8181a2b3d034f628fe612408acc",
+   "original": "https://www.mestizos.cl/actualidad-animal/2026/12/30/contaminacion-del-rio-mapocho-el-dano-que-amenaza-a-los-animales-y-a-todo-el-ecosistema.html",
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
+  },
   "7f13af432116": {
    "error": "HTTPError",
    "fallos": 1,
@@ -4525,7 +4549,7 @@
    "copias": 1,
    "huella": "bf7c241e675900139cff0431b8c036211540e92ddb1b0cf7eb7c9f3a5c372683",
    "original": "https://www.meganoticias.cl/nacional/539193-ministerio-medio-ambiente-anuncia-tres-medidas-impacto-descargas-los-bronces-rio-mapocho-21-12-2026.html",
-   "revisado": "2026-12-29T15:05:40.867866+00:00"
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
   },
   "9af571f4bce9": {
    "copias": 1,
@@ -4573,7 +4597,7 @@
    "copias": 1,
    "huella": "83297a0d2197e0d3545d1cf5f28838d5742ebc5e4b417b0725971fedcc65fb8b",
    "original": "https://www.lajornadadeoriente.com.mx/puebla/derrame-minera-anglo-american-contamina-rio-mapocho-chile/",
-   "revisado": "2026-12-29T15:05:40.867866+00:00"
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
   },
   "9d4cd1207e06": {
    "copias": 1,
@@ -6303,6 +6327,12 @@
    "original": "https://www.24horas.cl/actualidad/nacional/anglo-american-por-filtraciones-los-volumenes-no-han-tenido-impacto-agua-mapocho",
    "revisado": "2026-12-30T00:05:48.236201+00:00"
   },
+  "d8f92e407ae7": {
+   "copias": 1,
+   "huella": "58c5cc0f8e92b18b05a289d17397e9fd27cc1e37568e251ded0a9d36bb8db152",
+   "original": "https://www.meganoticias.cl/nacional/539580-cadem-contaminacion-rio-mapocho-gestion-gobierno-jose-antonio-kast-anglo-american-agua-potable-medioambiente-dcv-27-12-2026.html",
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
+  },
   "d94671b7978f": {
    "copias": 1,
    "huella": "c1638df7ac6d4e2f65db3e31abed1c606c8cb8f27b6028aab5d9bfcc430c82f4",
@@ -6410,7 +6440,7 @@
    "copias": 1,
    "huella": "39b78da9ffe8a4e28b127310b7b3aa8f1103aeec49ff6a7539f15a91c5b5da51",
    "original": "https://pulsoslp.com.mx/mundo/chile-demanda-a-anglo-american-por-contaminacion-del-rio-mapocho/2121411",
-   "revisado": "2026-12-29T15:05:40.867866+00:00"
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
   },
   "db26dac71201": {
    "copias": 1,
@@ -6652,7 +6682,7 @@
    "copias": 1,
    "huella": "e391c6b8caf62eee4d790b243f10698265d9b4608482deed797f5ece60adca84",
    "original": "https://www.tvn.cl/noticias/en-plena-crisis-del-mapocho-alto-ejecutivo-de-anglo-american-falto-a-cita-con-ministro",
-   "revisado": "2026-12-29T15:05:40.867866+00:00"
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
   },
   "e2f177c5518f": {
    "error": "ValueError",
@@ -6754,7 +6784,7 @@
    "copias": 1,
    "huella": "85682a4835015a35b4e96192eb4503e94f135b1ec1602be243f03150e7f1a2d9",
    "original": "https://www.t13.cl/noticia/ex-ante/nacional/los-bronces-las-advertencias-del-permiso-ambiental-2007-complican-anglo-america-21-12-2026",
-   "revisado": "2026-12-29T16:05:37.956591+00:00"
+   "revisado": "2026-12-30T16:18:23.467054+00:00"
   },
   "e833e7511db3": {
    "copias": 1,
