@@ -1,6 +1,45 @@
 {
- "actualizado": "2026-12-30T17:05:24.431338+00:00",
+ "actualizado": "2026-12-30T18:05:23.040697+00:00",
  "items": [
+  {
+   "id": "0f5393dc8e90",
+   "titulo": "Anglo American anuncia un fondo de ayuda de 100 millones de dólares para los afectados por la contaminación del río Mapocho",
+   "medio": "EL PAÍS",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTWVfQTlRQXpSUGx6eEZqd25QSUJuM1FXaWVtOVBzT0JUMnpobWo2Zk9ieElFQktmSkM4YXZzYnpyY2IzeE96YmJENU1yVEplNC1zRjJwTWhvQVJRdHdEdDhGZWtRenJRWVFkb0VCRkx1QkU4TXhfbFRoVFMtajl5b1NsTFBweGx4dFpTZ1hxaHRwQW8zT0k0YzV4MVZJZ2pxdHVuZ3l3OTZhcWFkSmlYSmJlV2tBamtFaWxVUHJfbTd4X2VYM0dRTFQxNnZtV21veXItYXJ0MjIxaVJuRFVGcjJOWElDTERVcXI4X3hPeTdHNmtacm930gGLAkFVX3lxTE1uYW5aUUdDbnloVUVvVXg4elU1QUUyVVY2YkhoZF90b1d1TkRpcXQxOU5sU2g5WmJCQl9kb3R3RkdXWnN6T1hxWExxTnBQbldWaU40UXVrc1ZVbHFXdk1kM2FoaUVFR2h2a0pWalkyaW9zVUtNU2Zya2tkMUdRS3pacWk3RXFaZzc1eHJUb3R3SHZOb0hjSGdKcDB1ZWZXdHZMMTdEMlB0ejNtc3gwUkg3WHNvbVZsS2k5WUNLam1vUndVYklBZzJ0WTlEZnhJN2pqYlFtX1RVa3NRRGlvdTdsTHdtLVRYYnJ4VVJPeFUteFU4a25MOHlBY1NYaTJZWkNNTmpjcnNfVVNhNA?oc=5",
+   "fecha": "2026-12-30T17:51:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T18:05:23.040697+00:00"
+  },
+  {
+   "id": "ddf848267efd",
+   "titulo": "Los Bronces: superintendente hizo lobby para minera de Anglo",
+   "medio": "Ex-ante",
+   "dominio": "ex-ante.cl",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NOHVLUWRsX0tYMVRvNHdWNGFfZDgyM3pyWjJxN01lc3VWUS1jY2lMdy0weEpPcXQ1blFZLWNOVU5hRGR5empQaTJzSTk1bDlGQ3lJUTdBeno1RlpPamRpTXBqMjZpS3BjcTk1eXEtRjM3UVFy?oc=5",
+   "fecha": "2026-12-30T17:42:45+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T18:05:23.040697+00:00"
+  },
+  {
+   "id": "d71712ab1760",
+   "titulo": "¿Cuánto vale contaminar el Mapocho? Anglo American pone sobre la mesa US$100 millones",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc0hGcHJJd1BaODJuYl9SYTZlendvdm16TGxXNVBtZ1ZyMTFYTHlwMmJPNEdlVWlLbUwzNEY2RUxSNTVGaUU3WERtUXE3cjJpOTJtN0dDQkhtdnlSTUE5SDNsYjluTkhvYUxxSGZRR3ZVNTdWRk5McTNPVWQ2cWxHUXNDczltQ3hMUkVUTVViZVlLaXBwLUdmSS1oOGswODVIN05wQlhFZktFb0Q0SVU3UHBKR3o5bWlBMjd1VFNzdU9jRVNudXJQamxXMTMyUjZj?oc=5",
+   "fecha": "2026-12-30T17:32:20+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T18:05:23.040697+00:00"
+  },
   {
    "id": "583a0031e4de",
    "titulo": "El plan de Los Bronces deja la restitución del cauce de Pérez Caldera para una segunda etapa",
@@ -2428,6 +2467,19 @@
      "visto": "2026-12-28T23:05:23.442130+00:00"
     }
    ]
+  },
+  {
+   "id": "895480c3196f",
+   "titulo": "Crisis del Mapocho: Gobierno descarta estado de catástrofe y Orrego pide evaluarlo",
+   "medio": "DUPLOS.CL",
+   "dominio": "duplos.cl",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNems0VU83cy1pcl8tVlF2dDNUUU5NZmJ5ZU82OUlvbDV0YnZ6Wmtwczd5ZExycl8wZW9lU092aXJQQ05sZ1NZRUkzV3I4NlpzYm44VmtWVmEzZjRtYzlyMzZLWGlPRUY0ZFRNOEJRcTlmSEY1TjBlM3NiazBHdmhIYkdpdE9ZOEJ5dWJ6aFFvdm56YVdMZE4tY0dSWk1iNFNXOEE5b0xMVDE4c240UVF5TXFLeXMtUWVMYXk3SA?oc=5",
+   "fecha": "2026-12-28T21:15:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T18:05:23.040697+00:00"
   },
   {
    "id": "0bb0cfe1de24",
@@ -8261,6 +8313,19 @@
    "visto": "2026-12-24T21:00:30.610744+00:00"
   },
   {
+   "id": "626cdbe66b0b",
+   "titulo": "Chile cierra la mina de Anglo American por el vertido tóxico en el río Mapocho hasta que cumpla con las medidas de seguridad",
+   "medio": "Clarin.com",
+   "dominio": "clarin.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRTdiNFBZTlYwZ2xkUFlpNTNQT09KWU9laFJZZ3VFV29JcHNsbDB4Z1NWM1YwSHFTT1VJUnJEOUQtMXlpSm9pYzNsUWUyczNLd1o3VHJGYzA3M3o0eGZmRUtvMmVpeU9qUEltcHNKNHRBclZ4QnlEM0o5Nlk0dUpPeXlMZi0wUEwzLUp6bE1JemQzY0FOanhGN3pnZHptWmhhVDRrUUpEZ3ZDOTFLOFp5TllFTmZsaUY0bkpSVjZySjR0R21Gald6TDI5Zw?oc=5",
+   "fecha": "2026-12-23T20:24:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T18:05:23.040697+00:00"
+  },
+  {
    "id": "0f920c6b11a0",
    "titulo": "Chile clausura las faenas de la mina Los Bronces de Anglo American por incumplir las normas de seguridad",
    "medio": "EL PAÍS",
@@ -8390,6 +8455,17 @@
     "politicas"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "e4e2b42cbcb8",
+   "titulo": "La contaminación del Mapocho y la incertidumbre de no saber qué llevar a nuestras mesas",
+   "medio": "Conadecus",
+   "dominio": "conadecus.cl",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV29oVE1WMU8xZm9BdFprSmVXTU9tNEk4ZDZSUFFWMXd0bVVKblpXUHhWQUhHT25qTWpCdGdZamZDVzd0cnUyY3FnUzdNSnRRdHlVbTdBaXZDc1hJSzhEUTkzb3JxaENhWXVYeldMT3pHT1JDUDZlQUFIQm1GeFd5b3l1bE9WUW1wZFV4WnhXbkstdGdwZlVFS0NzZlhPc3hXSThNLVdaWW5FVEpFM1lsX1V6TQ?oc=5",
+   "fecha": "2026-12-23T19:25:17+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T18:05:23.040697+00:00"
   },
   {
    "id": "1203d8594e35",
