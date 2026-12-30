@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-30T0205",
+ "generado": "2026-12-30T05:05:44.516275+00:00",
+ "total": 2,
+ "inicial": false,
+ "por_tipo": {
+  "Comunicado oficial": 1,
+  "Noticia": 1
+ },
+ "por_eje": {},
+ "items": [
+  {
+   "id": "44d9d963d0cf",
+   "titulo": "La contaminación del río Mapocho",
+   "medio": "Ministerio de Obras Públicas",
+   "dominio": "snia.mop.gob.cl",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1tT01fNldseGRFdHZrODBYNUQxajZTaTZHRTR5cFNhUlQ5SFJfeW1UajRxRkJSM0R5c2k2RVh6YUtTYWhWNWU5bk5ORC1WWmJMSi1OZUF2b19jaW5XYTREaE9n?oc=5",
+   "fecha": "2026-12-30T00:37:27+00:00",
+   "tipo": "Comunicado oficial",
+   "ejes": [],
+   "visto": "2026-12-30T05:05:44.516275+00:00"
+  },
+  {
+   "id": "d718999da56e",
+   "titulo": "A Latife Soto le aparece preocupante carta tras predecir contaminación del Mapocho hace meses: lo que viene es peor",
+   "medio": "La Cuarta",
+   "dominio": "lacuarta.com",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNbDJIQ2U4ME5QRHgyQjVMck50eVhtQkJFa0RZTVh4a1NIaTF1RUhKT2xZTnlqVVBTNEpPaUlhU0toam8wLTNUZ2c3VDV3V1lIT1BiLTBCaFExZHFGd2VrVVUtSjdPaUhOazlKR2x6NldkQlhCc1pHMDVHczZwZFNRaUhZMlVKN3lGQURJY3MxTVh0WnhGZmZSV1pHd1JBN1NDdEZTSUdXNXVpamZfMXpXMlZWbDhjYjNRRkFzRHM4YzAxZXJaT1JPMUkxU3gyLVZPZ0ZKVzNEaW9GQkpuNDVRQjlDZTBDZDVkNi16UDF1ZThqNE3SAZQCQVVfeXFMUC11Zk52T0M1RHhxenFuOWZiVTFnaEdlX3Y4SnJqYzdLZkhoLVJPRngyU1Fpa1A1UGluRHBLbWNOeGxvblVfZ0drWHl6ZWlURklWNFFGbC0zalRtOUNacjlQUWhmSkhGdVBHX1FWOVlLTGV2ZEZXZ0JOeF9XNWZLbkNjRkZwWkNLU2NBMGc0TjEybF9TYlRZWlV4b3JuX2tYNlZIZl81NlB0dXJad2Fqc0VYNDZqVEpjMVBfQ3dUWEdDeUk1NjdDUXRxcVFmcWVMX1N6T2hWSEdfSEJxdTlQYTh3YUJvckJtV0tmZlZEMENtNUlTRzRwdXAxQ095ejZnSXBTOGtyQzVjb2xCbHVQM2ZyZV91?oc=5",
+   "fecha": "2026-12-24T13:14:10+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T05:05:44.516275+00:00"
+  }
+ ],
+ "lecturas_cpe": [],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
