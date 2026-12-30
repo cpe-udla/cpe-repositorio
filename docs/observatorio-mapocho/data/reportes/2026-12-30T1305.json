@@ -1,0 +1,190 @@
+{
+ "id": "2026-12-30T1305",
+ "generado": "2026-12-30T16:05:31.542606+00:00",
+ "total": 11,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 11
+ },
+ "por_eje": {
+  "extractivismo": 6,
+  "vulnerabilidad": 1,
+  "politicas": 6
+ },
+ "items": [
+  {
+   "id": "b62da79b9163",
+   "titulo": "Descargas de Los Bronces al río Mapocho mantienen alerta sanitaria pese a disminución en las concentraciones de metales",
+   "medio": "home.doe.cl",
+   "dominio": "actualidadjuridica.doe.cl",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeXVuMkdXWXpOQ3g2dnJrMlRKdlRUVUM5bkY2NmxFWG91R0dRaklCbmhuZFU4X1BzOWJsOTBOeDJmcHBHRTBrQkdKVEpPbTRndldhemE1SlkxbWVmUW96WDdXcXlMRnpHV3h1eC1ZdHdZelJkWmxhLTAxbGF5QjVmZGhoRHR4aHZUVDkzemtKdm9iQTRCcXhmVEU3cmd6QmFKSi1fdEhsT3RzWnR3QU9IWU8tLUpkWXdkLXhYaHVOQXYzeHQyTV95N2E3bmdzaFVuSG5JeFFYeC1WMTlkMF96SzdYYTZnZVFzM0E?oc=5",
+   "fecha": "2026-12-30T16:05:02+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-30T16:05:31.542606+00:00"
+  },
+  {
+   "id": "7e5d6af788bc",
+   "titulo": "Minsal abre un portal con mediciones de la emergencia y datos históricos del agua del Mapocho",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNemdTMHpNbEQ2MWxWWHdZb09wbENFd1ZKaENpT2pxWWVXcUpyRFh4Mm1fUm9LM1VQMHpxR3ZfQjB6TXJ0MXJMNklqMFNmaVUzQ29IdmJ2cC1lMWhDVmJmS1ltYUVFdVR3a2xYdzN6VDQ0QU51MjBJOWxNU0VwN2tEQk9BaHcyWUYwRF9sLUhzVW5PRlZKaWEzQXVZUkFnU0NXRGItSzBJay1tblJVdlRBSEVKZXoteTg?oc=5",
+   "fecha": "2026-12-30T15:58:54+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T16:05:31.542606+00:00"
+  },
+  {
+   "id": "a39b451ae64c",
+   "titulo": "Anglo American anuncia fondo de US$100 millones para ayudar a los afectados por la contaminación de río Mapocho",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUzF0ajhsUlZQU2F2OGI1VU1FMktHUUc2RUJ3YlplQzhYVzFkOUFzeW1QbkZiQWR0SDhfNmtIQ1BGdFBMZXFVNVZlTHp4UGRqWlJBM0JfUlFhNEkxR1liSW9sbEtaTmNZemo3Y2dpazlCa0o1dk9hSWZWZUt3dUFLaDBDdUtRR3pISlVIVDRmMlRhZzNzX1F0T3BSUkNsRnQxMmVfaWlZRzU1WnJqMER1U2RYYlJwT09lTXNSUVFDRXgwR180SXp5aGlpS1RJOUYyY0ZaWHpVZDdXcl9NOU02RQ?oc=5",
+   "fecha": "2026-12-30T15:52:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T16:05:31.542606+00:00"
+  },
+  {
+   "id": "31df67a08e90",
+   "titulo": "Ministro Mas asegura que infraestructura de Los Bronces “debiera operar de buena forma” frente a deshielos",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVWdmQlJJbzdaTFllbjBiT0xEWnhQRVdRTDVCREVRYzZ2enNCN1Vuand5R3BhR2FndlVxY3NYZDFDSVdQbVV2dkxXd3R1aFpoaFJaRlBIejI4bEJPd3oyX1JYRDlqYnFoTmxvcThJbXExaUlrZDZCcUJ1SnE5T21JRHE5bkl6REZiSmgzX3hTWGhfTGFJanRjbmt2Nk9VTlJ3OGNEQWV6TGU4elRTVXltUW1aR09Tb0tqM2hLLWN1dVZpUUJuajBVWHhpeWNiREFpYkp5eldENA?oc=5",
+   "fecha": "2026-12-30T15:39:43+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T16:05:31.542606+00:00"
+  },
+  {
+   "id": "a404b14bdfff",
+   "titulo": "Anglo alerta que los sedimentos podrían reactivar la contaminación del Mapocho tras mapear 62 mil hectáreas",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "dominio": "canal9.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeVJTalNOZERuUGR0UnFlN2hxRGdac3Q0OHRiRi1LRXdWeVNRUXIwYmVabTlyNnVxUmdtMjFWSHQxQ1dwb3psMlp6Y3l1Qk1DUDhNbXozMWctdWtoX0lXS2RmdU96aF9MVE9uNC1seTlrc1ozTTEwMW9QNXNKQTY1QzdGekVGeEFVNm16QTZMQzBiN1pJRkxRQllUY1AyWHIwUVhDUG1OUXB6c3Jmb1hxV04xTzMwMWIxZFRRZlZmVEtzWWtxbGdiSWRmcUlNYXhLR2xEaUZUM3RfVnc?oc=5",
+   "fecha": "2026-12-30T15:14:51+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T16:05:31.542606+00:00"
+  },
+  {
+   "id": "7047b5251e02",
+   "titulo": "Chile descartó que residuos mineros que contaminaron el río Mapocho hayan afectado la flora y fauna local",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQ3lkZjZPS0tRb3pqbG9OOV9ZS3JxTkZ4TUlmNnNZQklxVDg1aktLUVhJTWhmQnd6X1BoUWZ3U0FsVVhib3NJUFZac0hGUWZCQ0xvVmdNR0gxM2k5bWZHZGZiSzdEdmg5NmZKUlRTY2s4cXJQNVMzMkRKcDZEOGZCTXJQQjBQakgzNUdtM05NZGU2VTJMU1o2SzRfQXNUbk52VDU2YU52dFZQWjBlNlFlSmJBelZsVFVZUjNlQVZzZDRrM01xUDZCeW9zUjdPMC1GNGZTMHBXWjFsOWs4cWFOMVF6b0Nkd2hCX2VhQ0FpWnJBMFF2aTVB0gGSAkFVX3lxTFBWTXZQT1UzbkU0U3o5Ylh2LUNyaGhBSUlISElXRnZzVVFnazM1cWRUWXBteThrNmxsTmxQRnVjendYc2tPSmdRcGdVdU5zcDlWVzI3M0RJaUZTcXQ4M1lLeThoYTFuZnFBVEl3Uko1Y3hQTmRnNExGZmF6allDb1VsSzNxd3h3bHgxdl9ibWppWmlOd0dNcjktMVRQMmNoREdsLTdpcmUyQ0JKUnVhaExkYzU5VFFUZ1VnWU1TRW9LU1Z5QVhNa2tzcTgzS0pUTlNObmhxQnF6UTl3Zi1uTk5iZ1RNYVlNc1JMNVREN3hLbmlITS1nZS03QWp1aU5zcDJtb2JyVjJtSElPaDRBNjRKMXc?oc=5",
+   "fecha": "2026-12-30T15:04:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T16:05:31.542606+00:00"
+  },
+  {
+   "id": "525a1f8984f6",
+   "titulo": "Anglo American anuncia fondo de 100 millones de dólares para afectados por los derrames en el río Mapocho",
+   "medio": "La Cuarta",
+   "dominio": "lacuarta.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQWWM3VkM4WUllbFA2N3NXa1F6cVh4S1JiMXhJWHhuT25tZW5CcFVZaWMzakpLb3hvdTZjbVFDakwyQW9BQWEzLXowUTFMY2ZwTU5abHV3SWZfbXctbU8xdkRycjE5WU90Z2N2MFREU2NzaVB5X1lTWHFpRlVBSFRBY2MxMUtrWmp4RW94Y1BHcnRmQmt2Sk9ROHR0SHh5R0ZtY1B1VzcteEdycDIzLU5zNkttbjU2TEdVRlBDa0lSY21fX3ZEY3dFNFE2ZndhaWtFa2pudHc0ajc5WFloVVHSAf8BQVVfeXFMTThMZ00zVEVUdFYybGVVWE12Nk96cUtaMTZudklvSTgyVEdFbTJKM18wRlJvXzJhSWxxd1NoaU15UmJmVVJzcEZLX2ZXLXN4M3VCMWYxUTd3Rk50RmRWRS1UMFR4VjA3bkNBNm9KelJUNlNyM3FEcXoxTzRUQnA3c1hZZGxQMkY2YURaWmxGQktIa2ZoOXQxU1NnVmp1Qm1BaFZSdGpZSzlNYVNEajhZaWYycUwyWDFHZnhTSGZHM3VUSjJqc3M4T1h3U1ZocnRtMGJjZnd0YzhLVVJ3RlpFbnBWamh6cVNzTmJTOTRNOEtvREVxdHFPdzM3MTJqZG5v?oc=5",
+   "fecha": "2026-12-30T14:50:42+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T16:05:31.542606+00:00"
+  },
+  {
+   "id": "bb36a5e5611d",
+   "titulo": "Gobierno descarta racionamiento de agua por emergencia en el río Mapocho: Manganeso se mantiene bajo la norma",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZHdwY0VxYkk0UTZ6WWxTbjhpLUcwd1BtRkVCUHdNRW9EQ2I3RnduLXpvYkdTeFdoSmtwUEl3Q1B2eHdRRXBQS2JzVC1NVmtNcnZjbE8zdVpubGdSVVFvRndOMTVLTEo3czVSVFFJbDk4Q29tTjgwcWlnSHBDVWt4S18yV2lsaGNtUTZ2VVlSRXc1WkZYTEpGRHNrWkV1RFRuVUlacFpNZ2VGTlQwM1piemdyZHhHQkRHTnhkd1BrYjJ5aUFOel9tV0phNWJYN0s5NGlPWjVZV2pNMHlTOFdEV9IB5gFBVV95cUxNZ3NneldKYmlsblMwdWYxRk9MQnRyRUVuMy1qU3hOVHRPOXhOZDVuZVhUc2NCcXlDUlB0QVJHdjdMNHJTcTN4N0NOZk9aRDBtTThrTVkwa3FjMVlTV0xkZklYRXNoTlp5MndLLWNPTndFR1ZIaXdkRXZLeTBMQkNwcllNTXJJUnY4MkVvQWQ0NHdpTHJLR3BrQThyeTgxS3FPdnNENENVNUFMZ0dlU2poal9wajFHdm90STJYT3BJOUJOdTJMdkdYWVVLelFYcVZKTVBkdThYUjZQZXJrSURLZlY1aG16Zw?oc=5",
+   "fecha": "2026-12-30T14:08:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T16:05:31.542606+00:00"
+  },
+  {
+   "id": "ab33ab599294",
+   "titulo": "Ministra Toledo y situación del Mapocho por Los Bronces: “Desconocemos en este momento la profundidad del impacto”",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNMHVCd0lldDlGTVRiYXF4QkhzMXBNMWtHVjdyT2NQVFVUQ05JS0tGODk4NEhRT2ZULTd2Y2JRcTk5eFdSa3JONHd4d3AybXc4amVucnNMcWxVMEc0djBEdGppdkZiR2hEVnJ2MFktNjNFRUxjUjRZNjVzMzJOUVlyWU1jZEVISzQtWjdpSDNGSWY1WkFERzVRd0xiRHg3N0FaNDduTjA0ekc3V01WYUZXMXgwR1hRUkt3YzBsSml4T2RUSEtGYkZxZ3NidFA1U0Y0RmRsM0JnWXl2dDZvd3dqVVRrbWw5dER4WW1r0gGMAkFVX3lxTE8xZVpnVkhqTEFnMmpqakdTTC1mRnNJclJLZDI0aE9vREtwRXMyZ25zcTRQbEZwbmxEU29Fbmx1THJqVk1xaHdhSTJsb2ZDME1EZFlwaDRWWjFFTFBKZXFMVkhENm9DRmppTk1UNEhlem54RVFBWDdrSzBxQ0F6dDYzNFVOZ2hlTzVqSkNhSVZTaVBBSktlaFd4cDZTeDFmdHFXaURZaFBaeUZoMF93bGJNZ3hrd3VmUHFwNXNNSG9ZdWJEQVdKcXNtTURMQUducGFoMmUwdml6SVNDb0FXTFFfY25fbzNrOGFGUFVYcEM3ejFMLTgzVl9reldRRmp1dlhhY19YWVZwcGo2WUw?oc=5",
+   "fecha": "2026-12-30T12:38:52+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T16:05:31.542606+00:00"
+  },
+  {
+   "id": "6eba71e4c966",
+   "titulo": "Propuesta de Boric para contener emergencia del Mapocho abre nuevas divisiones entre oficialismo y oposición",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPNGtCNEdlOHU0YnpQY2piNmhRYUt6dndFOV9sTktudllLNENGZ0lkTDRuNzZXcUZuMkZrMEc0M1p3VV9tY1RDczhwZHBuUUM2MHp1UFNmZ1NnTmpMcEZXNmNsTWdhTkNfMDVnRU1RLUY2anNOS09fME9fMTVvV2lKUjY1elZINWpWNUZJTnF4SnZPRWhWeUJmSXNkVWRxREg2RFI3RWllVlJKRkFBWDRCbi0wdnlUNzVseWxxVG9rQVJBNGdGMUhGaUpCNUdCZXpsb0ItOW1ibVI5bDVjREozVk1oVlNiY1XSAYgCQVVfeXFMTW5xVzh5S3VTY0ZlR2dpQmpGeG1TR3JGY3BaempISklFd0F1aXRLVDJvbFAzekk4RUlhWnNqOTgwZ2hIV08zNWV4UVRaMmNybUlCOG1aY1I3aFRHaTlqR0NJS01menl5MEtXa3JNeUFHc0pteG95US1DMkZfYTlBZUFHQzh2Rm5XUmc4bm1mMndEYUR1MlJOQVFHTWd4RFdVSUV3eW9XNXNPZmpOM3Zka3ZYYkMtd3hkajlzSENoTGI4TjJQYnFBRVZVUEVOQnp2bU02YjZhTFZXZU1tOS03SzJQdUo2TlQ3RHVDNl9VWUFNdldJR011MFlmNXZ5YVcwRTg2ZmpRZzVC?oc=5",
+   "fecha": "2026-12-27T20:49:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T16:05:31.542606+00:00"
+  },
+  {
+   "id": "b7921afef120",
+   "titulo": "Gobierno anuncia reapertura de 19 bocatomas del río Mapocho, pero mantiene restricción para comercializar lechugas",
+   "medio": "Ex-ante",
+   "dominio": "ex-ante.cl",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE10b1E4eU1nY01JLW9fdkxNVEhfT3V6WGxVYkpiUVkwVkRkQy1uS0pnMmJ0ZW9rRUZzX0ZKYlJYVEdmSXBMYVRCUVJhZDRrT0tuS3AzckppUGhOcVFjWFBycTN3RXBpeTQ0YUp0dlQ3d1ppWnpxYjFlVEln?oc=5",
+   "fecha": "2026-12-25T23:47:05+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T16:05:31.542606+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
