@@ -1,6 +1,41 @@
 {
- "actualizado": "2026-12-30T09:05:21.514659+00:00",
+ "actualizado": "2026-12-30T10:05:24.493161+00:00",
  "items": [
+  {
+   "id": "9b426b79237c",
+   "titulo": "Pablo Camus, historiador: “Es doloroso que el saneamiento del río Mapocho se haya tirado por la borda de un momento a otro”",
+   "medio": "EL PAÍS",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNNUFXcklZRXJKV0d2dUpyalpTTU9ZdDc3X3dDYnJYN3l2N0Q4MTJfM25QRzRCdi1YZHJMT0tLOWNrOEJadGxMaU5INUZZLVl3dFVQU29iUmhNaFZfT0RZUTVJLVktQVV2ODAwanlTZVFDOC0zUF92c25tT0kyUl9sMy1UbW14VjV4MmZuY2h6V0VpOEF5TkU0U21PeXVIbUFsSWZqWVhlbDZIeVpKUzlsTlcxcjd5d2xlVzlXbEtWZFpoZExtaVZRNkpaVGVxUzBNY0Rmd3RzWVJ6Q3pCWkc5dlgzWWVJOUZJZTRXV19jSmdtUdIBhgJBVV95cUxNQ1dQTFJUYk9VSWw5eUF0LWgwVjN3N2lpUUJqSUtiQ19SeWhjU0l3YkRqblBFRzhQLS0zYlk3Smh6ZHhWTnR3UXREWk1qelJ3NWgzN1h4NlRkb1o2QmU3QXdEa01DTkZJMzR0dVBFNTZzMEdaSnlyZE5MZi1hSUFCSUNHT3RnN2tMUVQzMy1lYTNOUHNSMVlWZHVBc19nRHpfdkhwZjlheExZSHE1azk3Sld4Q2Y5WUlQNTlnZlFFY2E2dFUtaGRZMEpJT2toWVRPNlNPS09YRFBQa3ZOM3FpY29vNzZRUWQ2SmJvVXJBNGJJZEhzSDFtejEySnotRFVTU3NpLV9R?oc=5",
+   "fecha": "2026-12-30T09:30:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T10:05:24.493161+00:00"
+  },
+  {
+   "id": "b615a6c0bb28",
+   "titulo": "La contaminación del Mapocho pone a prueba al Estado chileno",
+   "medio": "EL PAÍS",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUV9tbThqRzVCNG9uQlZNM3NiMlBjYUpNcXpDNzFxU0pwM0FzQzZxVElLbHZmU3dQeUJnWW04NzVYb3F5MmotTm1FN252ZXo0RjVNYUpSVDBhTDFaZXpLV2hQVzk1ZmFCNHFaN2p1SlV5bThEUnN6VlQ0dDY0SFZsdUpRRm9wUXAzZ25TT2RwYTMzd2JhXzJYQV8zV3BJYTNlZDR1QTQ4Rl9UaEhMLW1J0gHDAUFVX3lxTFA0ZHRGcU85SC1Ca2h1U3I2cWxZNVRjUHIyLVNPbnVnMndYWVZ3MEkxSFRFRlJHMWNJanMxZ1ROLUxSbWtpSW5DUmRwc3dITy1IWFhSQkc5RllKbF9yVEc3WjlyZndIaWtOeFJSME8yRVNWTjBnYjNaV2QyS1I1dzNPaFlVQmxya3lzOVpuZVRIaU5MdlRnUEd5cWk0SGNxeXNFLVY0YXdaT0ZPLXR3dUFJWXNDakhsWjdnSTRuRktlNWdjQQ?oc=5",
+   "fecha": "2026-12-30T09:30:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T10:05:24.493161+00:00"
+  },
+  {
+   "id": "ef7afc326e1d",
+   "titulo": "Los Bronces dejó US$ 8 mil millones en dividendos y la multa que hoy se menciona no pasa de US$ 14 millones",
+   "medio": "Interferencia",
+   "dominio": "interferencia.cl",
+   "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/los-bronces-dejo-us-8-mil-millones-en-dividendos-y-la-multa-que-hoy-se-menciona-no-pasa-de%22%3ELos%20Bronces%20dej%C3%B3%20US%24%208%20mil%20millones%20en%20dividendos%20y%20la%20multa%20que%20hoy%20se%20menciona%20no%20pasa%20de%20US%24%2014%20millones%3C/a%3E",
+   "fecha": "2026-12-30T09:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T10:05:24.493161+00:00"
+  },
   {
    "id": "69c5c777dbc4",
    "titulo": "\"No debieran haber circunstancias anormales\": Pavez no prevé nuevos episodio de contaminación en el Mapocho ante aumento del caudal por deshielos",
