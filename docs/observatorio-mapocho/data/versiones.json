@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T16:18:23.467054+00:00",
+ "actualizado": "2026-12-30T17:05:36.765569+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -45,6 +45,12 @@
    "huella": "cdc267b0b994544364dc1d6becdfc0e97e482492ae3e993d15450fba09d49f0f",
    "original": "https://www.t13.cl/noticia/reportajes-teletrece/contaminacion-rio-mapocho-anglo-american-solicita-mas-plazo-para-cumplir-medida-29-12-2026",
    "revisado": "2026-12-30T15:06:18.815248+00:00"
+  },
+  "01d0a6155962": {
+   "copias": 1,
+   "huella": "ee93645f13976d48d2234a80ff32a0f7b9c5c49f2a48d14c9b1e581a4f794f8a",
+   "original": "https://www.theclinic.cl/2026/12/26/los-ojos-del-mapocho-el-ingeniero-que-aprendio-a-leer-el-rio-para-su-padre-ciego-y-hoy-lo-ve-contaminado-por-anglo-american/",
+   "revisado": "2026-12-30T17:05:36.765569+00:00"
   },
   "0248f3c9741b": {
    "copias": 1,
@@ -1676,6 +1682,12 @@
    "original": "https://www.t13.cl/noticia/nacional/anuncian-reaperturas-todas-las-bocatomas-del-rio-mapocho-25-12-2026",
    "revisado": "2026-12-30T00:50:19.049663+00:00"
   },
+  "3b8d29b51ad9": {
+   "copias": 1,
+   "huella": "bf4f1fc27dd08b8f07d7fc266aae3fbcf262a3e55cd8e44151cde6caafc4c732",
+   "original": "https://www.meganoticias.cl/nacional/539511-ministra-de-salud-levanta-prohibicion-venta-lechugas-contaminacion-mapocho-26-12-2026.html",
+   "revisado": "2026-12-30T17:05:36.765569+00:00"
+  },
   "3ba30106cc21": {
    "copias": 1,
    "huella": "7e3f229afa011ebea7fd48a3195875c608c3c5b82838657e8bfebbc1c48d895f",
@@ -2073,6 +2085,12 @@
    "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/23/alcaldes-de-comunas-afectadas-por-contaminacion-del-mapocho-definiran-plan-de-contingencia-conjunto.shtml",
    "revisado": "2026-12-30T10:05:37.391303+00:00"
   },
+  "4afd78584683": {
+   "error": "HTTPError",
+   "fallos": 1,
+   "original": "https://www.elmorrocotudo.cl/noticia/ninguna/de-donde-viene-el-agua-benedictino-empresa-responde-tras-viral-alerta-por-contaminac",
+   "revisado": "2026-12-30T17:05:36.765569+00:00"
+  },
   "4b5e77b88bdd": {
    "copias": 1,
    "huella": "8e1e768673c3c0f4792d1be57958b684a4a5d720c2d75f575572071cf5fae177",
@@ -2125,7 +2143,7 @@
    "copias": 1,
    "huella": "5123094a70f54e76f482805ab47996d5efcffe02bf0abd462336e8285b568579",
    "original": "https://www.reporteminero.cl/noticia/noticias/2026/12/aguas-andinas-mantendra-seis-plantas-paralizadas-pese-a-disminucion-de-manganeso-en-el-rio-mapocho",
-   "revisado": "2026-12-30T14:05:36.408676+00:00"
+   "revisado": "2026-12-30T17:05:36.765569+00:00"
   },
   "4da3feeac9f4": {
    "copias": 1,
@@ -2533,6 +2551,12 @@
    "huella": "4f55cdc4305d2f103860b30ee9038de6e056cc0d986fae0db3be12f3c99e0a43",
    "original": "https://eldesconcierto.cl/medio-ambiente/colegio-medico-verduras-contaminacion-del-mapocho-tenemos-una-gran-preocupacion-n5465135",
    "revisado": "2026-12-30T00:50:19.049663+00:00"
+  },
+  "583a0031e4de": {
+   "copias": 1,
+   "huella": "a648107af9b01275d4f1bc6d191fe48a334561934f5b699d2a9eb51113131db2",
+   "original": "https://www.redimin.cl/el-plan-de-los-bronces-deja-la-restitucion-del-cauce-de-perez-caldera-para-una-segunda-etapa",
+   "revisado": "2026-12-30T17:05:36.765569+00:00"
   },
   "5897a4f12eea": {
    "copias": 1,
@@ -3832,6 +3856,12 @@
    "original": "https://www.elmostrador.cl/noticias/pais/2026/12/22/mapocho-68-organizaciones-exigen-maximas-sanciones-a-anglo-y-apuntan-a-la-clausura-de-los-bronces/",
    "revisado": "2026-12-29T21:05:33.952369+00:00"
   },
+  "846f6774e4a3": {
+   "copias": 1,
+   "huella": "2002ec4d187b415697c39c90b6001ecf4c9599eb17ef7822a41e64da3b6314ee",
+   "original": "https://eldesconcierto.cl/medio-ambiente/de-chanaral-el-rio-cruces-los-desastres-ambientales-que-recuerda-la-contaminacion-del-mapocho-n5465322",
+   "revisado": "2026-12-30T17:05:36.765569+00:00"
+  },
   "84ef9f3e2a8f": {
    "cambios": [
     "2026-12-28T19:05:33.779966+00:00",
@@ -3843,6 +3873,12 @@
    "huella": "2b94d9e30bb5c59b25509843cec020d925bbd0bf76685154fd6ce9dd8aefe2e1",
    "original": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-comision-especial-de-la-camara-baja-inicio-su/2026-12-28/113503.html",
    "revisado": "2026-12-30T12:05:37.267461+00:00"
+  },
+  "8522c037a48a": {
+   "copias": 1,
+   "huella": "83454e934081416b9d2cd0dde1205f9f409150846a163b22bfb35ccc549cbce1",
+   "original": "https://www.adnradio.cl/2026/12/30/fiscalia-indaga-a-los-bronces-y-busca-acreditar-dolo-y-actuacion-deliberada-por-derrames-en-el-mapocho/",
+   "revisado": "2026-12-30T17:05:36.765569+00:00"
   },
   "852744cdf0c0": {
    "copias": 1,
@@ -4257,6 +4293,12 @@
    "huella": "4c74edfe4923499d6f5c1d432e32825b26973f0f9fd41d5c5e4ac4dc3fe15357",
    "original": "https://www.t13.cl/noticia/nacional/talagante-advierte-agricultores-perderan-toda-su-siembra-por-contaminacion-del-20-12-2026",
    "revisado": "2026-12-30T05:05:56.840325+00:00"
+  },
+  "923df2e0bcd9": {
+   "copias": 1,
+   "huella": "aea2b4311b35c2b2f135ca1c178dc5f7b2da05c36d354def5223a38ccbc1ff4a",
+   "original": "https://www.wsws.org/es/articles/2026/12/30/pjci-d30.html",
+   "revisado": "2026-12-30T17:05:36.765569+00:00"
   },
   "925a329f36f9": {
    "copias": 1,
@@ -5579,7 +5621,7 @@
    "copias": 1,
    "huella": "fd5f94cebcb81b59fc686ce49c0eb409c84d98abdd3c491dc02e6989c528312f",
    "original": "https://elpais.com/chile/2026-12-29/la-fiscalia-investiga-el-caso-de-una-mujer-herida-en-el-cuello-con-un-proyectil-durante-una-marcha-por-la-contaminacion-del-rio-mapocho.html",
-   "revisado": "2026-12-30T14:05:36.408676+00:00"
+   "revisado": "2026-12-30T17:05:36.765569+00:00"
   },
   "bf2ddb9663cd": {
    "copias": 1,
@@ -5688,6 +5730,12 @@
    "huella": "f7255192407b53ae81df6774351bd82261462b737393c42dae0a77b95c159065",
    "original": "https://www.chilevision.cl/noticias/nacional/gobierno-informa-que-nivel-de-manganeso-en-el-mapocho-alcanzo-su-punto-mas-bajo-desde-inicio-de-la-crisis/",
    "revisado": "2026-12-30T16:05:44.866266+00:00"
+  },
+  "c2deb2744f2e": {
+   "error": "ValueError",
+   "fallos": 1,
+   "original": "https://radio.uchile.cl/tag/emergencia-en-el-rio-mapocho/",
+   "revisado": "2026-12-30T17:05:36.765569+00:00"
   },
   "c2e3e9b76945": {
    "copias": 1,
