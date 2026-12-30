@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T00:05:23.611293+00:00",
+ "actualizado": "2026-12-30T00:50:05.148749+00:00",
  "items": [
   {
    "id": "2008541bee85",
@@ -13,6 +13,19 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-30T00:05:23.611293+00:00"
+  },
+  {
+   "id": "9af571f4bce9",
+   "titulo": "Anglo American pide extender hasta fines de enero el plazo para cumplir con medidas para contener crisis de Los Bronces",
+   "medio": "El Dínamo",
+   "dominio": "eldinamo.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNmFvekJUb1ZHQlBKT183SjhrZ2VzS2V6alFhSTZSQmg1US00c0h6TDFRNERPU01aREdKVDg3ZWRELWdKSnI4NmFITlhrSEw0OGdUVjFMNVJkS0NnQVRFOFk4WlduelF1MDJyNlRIVVhVWFEwUmxCM1N5VnZYdVVhZXVSYjRXem04UzBkM2pSQ0JwU1NFbVoxVjRzeDhBcEM0eDRxWFB3cV94TDZTbE4xbDdHbEQyMHQ0SHJGS2ZlMmZLa1h1Zl9YLXdMSWxOcjBYeEM1aXI5eXYxZDUxcUN2RGxVaWxLRDNITEwtVFBwLVAydw?oc=5",
+   "fecha": "2026-12-29T23:16:54+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T00:50:05.148749+00:00"
   },
   {
    "id": "bfb7691dd7de",
@@ -6322,6 +6335,17 @@
    "visto": "2026-12-24T13:43:53.622237+00:00"
   },
   {
+   "id": "b58da74b5389",
+   "titulo": "Contaminación del Mapocho: Las dudas sobre la seguridad de las frutas y verduras",
+   "medio": "Chócale",
+   "dominio": "chocale.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeFVBak1OQWdXY0NMVjkxNi1JUUpBVGcwRjBQT3RmMEJlS21NSlROUlYzSGNkVXF5emxTZExaOU5hZjlPbzlraVcyTmFETUZveW55QjBRWjFZSHIzNkwwZ0FpRjhzMkFUOG1jRk44MEVOMFJhV0R1VDJsMEdYaVR6UnlENHJ4UTFJcHFEaFpueG13ZXJkdW5qMnFRQUE1eUQzd3JweTMwcGVOYzQ?oc=5",
+   "fecha": "2026-12-24T13:21:59+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T00:50:05.148749+00:00"
+  },
+  {
    "id": "7ed2e58a2a3a",
    "titulo": "Mapocho supera 16 veces el límite de manganeso para riego: los resultados del ensayo de Buenos Días a Todos",
    "medio": "TVN",
@@ -7492,6 +7516,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "3f823a7fd7e8",
+   "titulo": "Kast suspende su primera visita a Rapa Nui para monitorear crisis ambiental en el río Mapocho",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNFRLeFpCSU8tdFVIdWJPTURoRjBZU3I1bWhXTktBWVJPX3pId0I0aERfMnU0dlVLVHgxRnJwcmFvMzI3YVc4amEydmJMYjlIaG85NUkxWXFDYUVTYy1iUUgxbUtwT3V6TDhQZkNzeXRwdjBYVHpsS2JvWnF1cEp1UjdzTWJVSlg4eDhHbzUtaXFaZThaYS11bGlrZ3lVWmNYeGxTLTlpR0hmckZ0R05pV0FFd3VLX21jcy1PNWprV2tuUk1lSGlmQjdSR3FpUdIB0wFBVV95cUxNNlBEWnhxdDFzVnBzaUhhVXlWOGRtTFoyWndabTZRYzBGdk5sMWhCamRmd1plRHozN0RVejZveVJFUG1mN3ZUbjNVRndlVHNmTnplaFhIQjRZSWhLblhrUmk1a3A4elBEdDZVTUVKcFlYY3RUemU4MW5MLVRmTjlhMVVJQ05JR3ZGa21HRG1Pal9uRF82QVJNMDM5SnYxWFdUcWJLeTQ2VG9wQ1Bfb001SVhzUTZrS0ptY25iaktlbXJKZ3NjT2tmVVhFbU5uNEpHVzRR?oc=5",
+   "fecha": "2026-12-23T19:14:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T00:50:05.148749+00:00"
   },
   {
    "id": "d94671b7978f",
