@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-29T2305",
+ "generado": "2026-12-30T02:05:21.887609+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "extractivismo": 1,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "74d651451480",
+   "titulo": "Un análisis satelital de la PUCV apunta a un llenado anómalo en Pérez Caldera en 2025",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGdsV3NUNnJxZDM3Wk1pR2FwUklTeS1tTFp1N0k0bWRkRFV0UUNGQWJ0UnZ6UTh1NU9Mb1hxNEtmRElQT3I0LVBJMlAzajVscWdFUWp4OG9NRkg4c0tXTXczMC15UDVYdmxoUEc2RFhRTFlSamdTeWNSNUd1UEk0ZlhKY0NXdjBPU1lCRW1UbXVlTVRHSHJJQ2VhX0RzaVZiNThkaE5jQmpheFJq?oc=5",
+   "fecha": "2026-12-29T23:43:59+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T02:05:21.887609+00:00"
+  },
+  {
+   "id": "a667f8518bd1",
+   "titulo": "Aguas Andinas mantendrá paralizadas seis plantas hasta garantizar estabilidad en el río Mapocho",
+   "medio": "El Dínamo",
+   "dominio": "eldinamo.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUlVmZ001N25XWVBYcnVHNGZxTWVERUI0ZGlNTllVYXBoMHZYcmNPd0NHbHkteGljNjdUMU1xYmU1bGNHdGZfdDA1aldWMERodHBVSC1FUUhWVXhVTnEtSy1LV2ZWWVhmX0VzVnpScFlXeUNER0V6VGN5dVZVaW1WTTljM25EeEFTZndmTmt4RDNEUmtkWTdldTZ0LTZQd1lVeTQwRjFtQ21helZhVWw0NFBqalZUVFB5LTVyeTl4ZVJWNHRZVUdVcXVLUngwNG1rWlc1cQ?oc=5",
+   "fecha": "2026-12-29T23:42:15+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T02:05:21.887609+00:00"
+  },
+  {
+   "id": "15c290064579",
+   "titulo": "Superintendencia establece que contaminación del río Mapocho en 2025 también provino de Anglo American",
+   "medio": "CIPER Chile",
+   "dominio": "ciperchile.cl",
+   "url": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/?utm_source=rss&utm_medium=rss&utm_campaign=superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american",
+   "fecha": "2026-12-29T21:39:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T02:05:21.887609+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

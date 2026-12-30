@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T01:05:39.537596+00:00",
+ "actualizado": "2026-12-30T02:05:33.484810+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -591,7 +591,7 @@
    "copias": 1,
    "huella": "d28963e724439d3713ac36e43de292853eeaaf22090a5661c3d8a1d27e1f7ea7",
    "original": "https://accdis.cl/contaminacion-en-el-rio-mapocho-alertan-graves-riesgos-para-la-salud-infantil-y-la-seguridad-alimentaria-tras-derrames-mineros/",
-   "revisado": "2026-12-29T23:05:31.977241+00:00"
+   "revisado": "2026-12-30T02:05:33.484810+00:00"
   },
   "1483218fcd4b": {
    "copias": 1,
@@ -649,6 +649,12 @@
    "fallos": 1,
    "original": "https://tele13radio.cl/article/martes-29-de-diciembre-anglo-american-descarto-nuevos-eventos-de-descargas-de-solucion-al-estero-san-francisco",
    "revisado": "2026-12-29T22:05:35.157756+00:00"
+  },
+  "15c290064579": {
+   "error": "ValueError",
+   "fallos": 1,
+   "original": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/?utm_source=rss&utm_medium=rss&utm_campaign=superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american",
+   "revisado": "2026-12-30T02:05:33.484810+00:00"
   },
   "15e8bd36cb16": {
    "copias": 1,
@@ -1694,7 +1700,7 @@
    "copias": 1,
    "huella": "859135b4c42104311e7a9270c250c870a665e7556a5234ff9d617f5b71f915ef",
    "original": "https://www.resumenlatinoamericano.org/2026/12/29/chile-imponen-nuevas-medidas-a-mina-los-bronces-de-anglo-american-tras-derrames-en-el-rio-mapocho/",
-   "revisado": "2026-12-29T23:05:31.977241+00:00"
+   "revisado": "2026-12-30T02:05:33.484810+00:00"
   },
   "3f6fa399fd69": {
    "copias": 1,
@@ -2556,7 +2562,7 @@
    "copias": 1,
    "huella": "62463852786d1466cbbd531c83b41ec83bdd9d513275f5356dd221be1d014c0a",
    "original": "https://puranoticia.pnt.cl/nacional/ministro-mas-asegura-que-ya-no-hay-filtraciones-desde-los-bronces-hacia",
-   "revisado": "2026-12-29T23:05:31.977241+00:00"
+   "revisado": "2026-12-30T02:05:33.484810+00:00"
   },
   "609f0209742d": {
    "copias": 1,
@@ -2811,7 +2817,7 @@
    "copias": 1,
    "huella": "d9ceb7bc1d765105b1a216efbed2022dd3c25a447bfd9d9bb3481121dd799878",
    "original": "https://laderasur.com/columnas/opinion-que-podemos-construir-en-el-mapocho-lecciones-del-rio-cruces/",
-   "revisado": "2026-12-29T23:05:31.977241+00:00"
+   "revisado": "2026-12-30T02:05:33.484810+00:00"
   },
   "6ac21266b0e7": {
    "copias": 1,
@@ -3103,6 +3109,12 @@
    "huella": "2978ddb2fb3b4c547f83623c3d9202838cccfaa9584986688410accbe29e62d7",
    "original": "https://www.radioancoa.cl/categoria/nacional/mapocho-siss-confirma-calidad-del-agua-y-persiste-alerta",
    "revisado": "2026-12-30T00:50:19.049663+00:00"
+  },
+  "74d651451480": {
+   "copias": 1,
+   "huella": "4774f04b7c33612c2a196b88c00dc56804770f8e9dfdfb4d32a9e464d28a59ef",
+   "original": "https://www.redimin.cl/un-analisis-satelital-de-la-pucv-apunta-a-un-llenado-anomalo-en-perez-caldera-en-2025",
+   "revisado": "2026-12-30T02:05:33.484810+00:00"
   },
   "7548dcc42fbf": {
    "copias": 1,
@@ -3783,7 +3795,7 @@
    "copias": 1,
    "huella": "189c4ae7add537d4d65ff50f9469fe6c2ff7575847e9bcf34eff46455b3973cd",
    "original": "https://www.elmostrador.cl/noticias/pais/2026/12/29/registro-inedito-en-faena-los-bronces-confirma-que-emergencia-no-ha-sido-superada/",
-   "revisado": "2026-12-29T23:05:31.977241+00:00"
+   "revisado": "2026-12-30T02:05:33.484810+00:00"
   },
   "8a2269b601b9": {
    "error": "ValueError",
@@ -4602,6 +4614,12 @@
    "original": "https://www.larazon.cl/2026/12/28/ministro-daniel-mas-confirmo-que-persisten-filtraciones-desde-piscinas-vinculadas-a-anglo-american-hacia-el-estero-san-francisco/",
    "revisado": "2026-12-30T00:05:48.236201+00:00"
   },
+  "a667f8518bd1": {
+   "copias": 1,
+   "huella": "61e802d229db0bec5ffd21efb91021cf6f776106c85d55490e3114d49f84de06",
+   "original": "https://www.eldinamo.cl/pais/2026/12/29/1-aguas-andinas-mantendra-paralizadas-seis-plantas-hasta-garantizar-estabilidad-en-el-rio-mapocho/",
+   "revisado": "2026-12-30T02:05:33.484810+00:00"
+  },
   "a6ae7e91352a": {
    "copias": 1,
    "huella": "db62707a941d86ac306a468a577ec36532afea501dd6c1574a4f24b8ae257b1c",
@@ -5267,7 +5285,7 @@
    "copias": 1,
    "huella": "bb98ffa6a909cdc42f6b83e3e17818bb0aed18bc65f24967fdcf5ed7c9f94501",
    "original": "https://www.ciperchile.cl/2026/12/29/radar-29-12-26/",
-   "revisado": "2026-12-29T23:05:31.977241+00:00"
+   "revisado": "2026-12-30T02:05:33.484810+00:00"
   },
   "bfc175981106": {
    "copias": 1,
@@ -5483,7 +5501,7 @@
    "copias": 1,
    "huella": "2f69f26df4bdc5356c3909632870004c8d1a8405c44962fe5e6e966b9f8678e5",
    "original": "https://www.redimin.cl/tribunal-autorizo-detener-los-bronces-por-10-dias-frente-a-los-30-que-pidio-la-sma",
-   "revisado": "2026-12-29T23:05:31.977241+00:00"
+   "revisado": "2026-12-30T02:05:33.484810+00:00"
   },
   "c754fbeef7a6": {
    "error": "HTTPError",
@@ -6468,7 +6486,7 @@
    "copias": 1,
    "huella": "a4bfe484871b8df0380d044ee2199c37ea872b99c07579296274cd41c3f4d810",
    "original": "https://www.nuevamineria.com/revista/los-bronces-gobierno-constata-avances-en-obras-de-mitigacion-y-refuerza-monitoreo-del-tranque-perez-caldera/",
-   "revisado": "2026-12-29T23:05:31.977241+00:00"
+   "revisado": "2026-12-30T02:05:33.484810+00:00"
   },
   "ec2d29bbe55c": {
    "copias": 1,

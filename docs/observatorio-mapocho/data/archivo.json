@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T01:05:24.561406+00:00",
+ "actualizado": "2026-12-30T02:05:21.887609+00:00",
  "items": [
   {
    "id": "2008541bee85",
@@ -13,6 +13,28 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-30T00:05:23.611293+00:00"
+  },
+  {
+   "id": "74d651451480",
+   "titulo": "Un análisis satelital de la PUCV apunta a un llenado anómalo en Pérez Caldera en 2025",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGdsV3NUNnJxZDM3Wk1pR2FwUklTeS1tTFp1N0k0bWRkRFV0UUNGQWJ0UnZ6UTh1NU9Mb1hxNEtmRElQT3I0LVBJMlAzajVscWdFUWp4OG9NRkg4c0tXTXczMC15UDVYdmxoUEc2RFhRTFlSamdTeWNSNUd1UEk0ZlhKY0NXdjBPU1lCRW1UbXVlTVRHSHJJQ2VhX0RzaVZiNThkaE5jQmpheFJq?oc=5",
+   "fecha": "2026-12-29T23:43:59+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T02:05:21.887609+00:00"
+  },
+  {
+   "id": "a667f8518bd1",
+   "titulo": "Aguas Andinas mantendrá paralizadas seis plantas hasta garantizar estabilidad en el río Mapocho",
+   "medio": "El Dínamo",
+   "dominio": "eldinamo.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUlVmZ001N25XWVBYcnVHNGZxTWVERUI0ZGlNTllVYXBoMHZYcmNPd0NHbHkteGljNjdUMU1xYmU1bGNHdGZfdDA1aldWMERodHBVSC1FUUhWVXhVTnEtSy1LV2ZWWVhmX0VzVnpScFlXeUNER0V6VGN5dVZVaW1WTTljM25EeEFTZndmTmt4RDNEUmtkWTdldTZ0LTZQd1lVeTQwRjFtQ21helZhVWw0NFBqalZUVFB5LTVyeTl4ZVJWNHRZVUdVcXVLUngwNG1rWlc1cQ?oc=5",
+   "fecha": "2026-12-29T23:42:15+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T02:05:21.887609+00:00"
   },
   {
    "id": "9af571f4bce9",
@@ -148,6 +170,20 @@
     "politicas"
    ],
    "visto": "2026-12-29T22:05:22.096679+00:00"
+  },
+  {
+   "id": "15c290064579",
+   "titulo": "Superintendencia establece que contaminación del río Mapocho en 2025 también provino de Anglo American",
+   "medio": "CIPER Chile",
+   "dominio": "ciperchile.cl",
+   "url": "https://www.ciperchile.cl/2026/12/29/superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american/?utm_source=rss&utm_medium=rss&utm_campaign=superintendencia-establece-que-contaminacion-del-rio-mapocho-en-2025-tambien-provino-de-anglo-american",
+   "fecha": "2026-12-29T21:39:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T02:05:21.887609+00:00"
   },
   {
    "id": "d9ae068e2428",
@@ -5021,6 +5057,10 @@
     {
      "titulo": "Codelco perdería cerca de US$ 36 millones de ingresos por la paralización de Los Bronces por un mes",
      "visto": "2026-12-25T19:05:20.271489+00:00"
+    },
+    {
+     "titulo": "Los Bronces: Codelco dejaría de percibir US$36 millones",
+     "visto": "2026-12-30T02:05:21.887609+00:00"
     }
    ]
   },
