@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-30T1205",
+   "generado": "2026-12-30T15:05:25.769465+00:00",
+   "novedades": 8,
+   "slides": [
+    "historias/2026-12-30T1205/slide-1.jpg",
+    "historias/2026-12-30T1205/slide-2.jpg",
+    "historias/2026-12-30T1205/slide-3.jpg",
+    "historias/2026-12-30T1205/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "“El manganeso no lo absorbe la planta”: Stegmeier abordó riesgos para los cultivos tras contaminación del río Mapocho",
+     "medio": "Radar BioBio",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMklqYWRoM2VSc29LQURwVnJWODZ2S1dTUWVzbTVpdW1HRkFKbndZWnBadmhVemIwNHgyY05mNzhNMlZRa2o0UXVLOUMyQ0c5djg5M01EWUdNel9sa1VZYWF6dFRZTF9mMm9FTFYyWXhKck95QTNOSGhmMnVHOUx0dV8wWWh0UW5HX3lSNXlicGY3M0w3LW9nTG52UVRPS1RSTko1YkFydkNSQkowYzhZZmRRMFhnQTRjRG9RUDlrYkRJaUM3QzVZR0RxTnNsVU9XNFRSNWJIZ1E4cWxIb1NXdi1JeW5DMlRHZGtpS1Z6cw?oc=5"
+    },
+    {
+     "titulo": "Anglo American anuncia fondo de \"ayuda\" por US$100 millones para afectados por emergencia del río Mapocho",
+     "medio": "Universidad de Chile",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQzd5MENua09YdUFRdkdnVWNhbWxXUWtCcTkxbnBOTFprNDRhVnZUZ0o3dGg4QkJ2bE1aUjBPLWJFSzFVVHJ4MmJQb1B4MUpUdXNlQWtWTXF3dFdFdXI3aXFySklNTm5pQ0xod09RMUZJRzVSVEEzM0lCazRaejRjRWVWREY5WEtnNy10Nk9MWXlrMEo0WWdvWFNfbTRoMVc3eXlsRWpVeWkzZDJQc1FvaU5sZnl4cy1YQzhtXzQxQzluRmx0RUZrUW5UdlppRUQtSjRWSw?oc=5"
+    },
+    {
+     "titulo": "Anglo American anuncia fondo de US$100 millones para los afectados por el derrame de Los Bronces",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUkROZWtSQzYwSDdrbFltYjBxVlJYSzZpWEFsTVFiRGZjaEgybU5IbmtBSG15TzhuaEFwUDRtTjJmUW1nbDBQUGVxYmdpMU9LbXFIOEYzdG94ZndSQW5oU2JCM21mdWNRWHlnZ1lONmZ6bjB6dG1SUVBteGkyV09SQmcwaGRROE9md1pYSXJtakFmWDgwU200VFhQNUczbHZlRWN0Uk9MYjN1SnQ1WTJyTU5DREE0WXpwWVNzUE9lWGxaT3NWT2RBSWdYX0h3RFJwUGc?oc=5"
+    },
+    {
+     "titulo": "Anglo advierte que sedimentos podrían reactivar contaminación en el Mapocho y mapea 62 mil hectáreas",
+     "medio": "BioBioChile",
+     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNklsdjA1Z3JJVTF5UHE3VmJOLVRCT0lqbkF5TlZlT3F0VVBCd05COERRa1JvMWQ2N3Y1SzFmUTNfazVhejEyQU5EdmU3Y3ZVdUxVQm9kdTNKMjA2M01lWTdKRFNvM1h6Ny1CR2tCVVhSSS1wLXZLV2daR1Zkb0ZWYXo4T3haODFFN3ZISUE3RnR5LUN6cXROVGJaRHd6aC1XVVR2NnJSa1hpQWpPaDFIY1IzMkNFY0NvNmo2bzRlQ0kwRWlHRm5rQ2ZhQWswcnhobUM2UFd3RUtQUUVsWU9SRFZOaEk0c1c3UEo3WmpTdHJzUy15SU1LTzlsMnM?oc=5"
+    },
+    {
+     "titulo": "Corte de Apelaciones rechazó tramitar recurso que pedía a Anglo American costear ayudas por contaminación del Mapocho",
+     "medio": "El Desconcierto",
+     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOZkgwck43VmwyR1JUMGE5aGRkMWpnbXFvb2ttRzhUQVBta2t6Zmt5UGFqUFpBQ3I0akhzTm9XZGV4ai1kQjVqY3VpemVWZmFncDB5UXVGZ181cG1IZC1NTUR6dFQ0c3dqZXVYemNYMWZNbmhCSzRQUDFhNHczMVI5M2lBNTdZTmN1dkdBNEpVNVhxcGsyenozQUlmYUtUcHMxOElhb0JvRUREdFZvMmlGVG5PY1lxTkpvakRnYndlbnJKcjJQNmdUcURVdWlpdEtQN1cyNi1OaG8tWGJQMEgzSS1RQ2dWMUJYclNNQjR1OA?oc=5"
+    },
+    {
+     "titulo": "Aguas Andinas mantendrá seis plantas paralizadas pese a disminución de manganeso en el río Mapocho",
+     "medio": "Reporte Minero",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUlNmeW5HOVdGeTh1a0pUbmFCdkxHYlRaclZYQ0FJUFBvR3RGeWRZV0dzUnFBeDNtVHNaV202Z1hzVjhWUDZZNnBlX25nVWVwTW9FN2dvRVU1N1B4b0Vic2c3dWJadTR4Uk9DTmhJSTRtdHFVQTRUdm5XX0JodFJlTW42Y2RvMlNpaGQzNlVlMzZXTW81dFoyRFVheFBNYVU2bE55Mk10eVpRSVRMRF9kTzJVa25PUlduNE5fNFNxLXpGWEtjWEhLRXlvMHU0OS1DYkRzWGhka0pVZHdNMzZSbUVCSUhKU0E?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "El capital en la era del Antropoceno. Una llamada a liberar la imaginación para cambiar el sistema",
+    "revista": "AIBR: Revista de Antropología Iberoamericana (2024)",
+    "url": "../publicaciones.html#pub-40-el-capital-en-la-era-del-antropoceno-una",
+    "externo": "https://doi.org/10.46661/rec.10326"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-30T0905",
    "generado": "2026-12-30T12:05:23.901224+00:00",
    "novedades": 4,
@@ -2250,67 +2304,6 @@
      "18008957733043805"
     ],
     "fecha": "2026-12-25T18:07:41.494736+00:00"
-   }
-  },
-  {
-   "id": "2026-12-25T1205",
-   "generado": "2026-12-25T15:05:22.610040+00:00",
-   "novedades": 8,
-   "slides": [
-    "historias/2026-12-25T1205/slide-1.jpg",
-    "historias/2026-12-25T1205/slide-2.jpg",
-    "historias/2026-12-25T1205/slide-3.jpg",
-    "historias/2026-12-25T1205/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Gobierno entrega nuevo balance por emergencia en el río Mapocho tras derrames en Los Bronces",
-     "medio": "Chilevisión",
-     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQd0FYM3ZJOVgzbTJxNXloRklyVW5JNVotU0V6a3RoQ3JIME9FaHlOUUk2VU8yT3dPLUg3RGZEZm56R0ZzUmVSRktsYXo4eXUzYW11MHFRVWNJb3JwUWpvb3VUQUU4SmxSekFrYlFhSG9lYWFlWnh6SjVaY21adGNSeTR4bEppeEdxay14S3RkNUFOWVVJMHhCWkZ1eHhMU3ZFRWt4NlFEUDlIT2tBZ1MxNFZoUEI1aWlIQUxzeWJrT0JjckF2YVRvY0tZZzNmTTRsbTRiVQ?oc=5"
-    },
-    {
-     "titulo": "Actualización contingencia en Los Bronces",
-     "medio": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyVFhONDdxQ0FMOTZwbEdTUDY1Zk9tbEZEbFJ4MzRrV204eFN6X00tLXZEYUhtdG8zeHFWNTFaUGxGOEUwSkYzLTZ3RTVzNU1qanFINC1rU1BVQjQtaVZHSU85SDNqUEtHaFludUV3SVgwdw?oc=5"
-    },
-    {
-     "titulo": "Contaminación del Mapocho: Gobierno reporta caída de 98% en niveles de manganeso y descarta nuevas descargas",
-     "medio": "Radio Agricultura",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQc1Q2S3JEUXFOc3FjYkRmSEk4UTc2OUh1UlZxVmZtVDV0cWZ4UER6Y0txU0lybDgzTGZmZXVzdThwS2dmQ1VtVUJ6TlB2WW9aSE1CLWhjcVNUQWxveTZJS3FOTzZrYzVIQWd5S3hvdjRwQjBiNDVzczZDUXhVX041RC1ZNS1ydmJqUlZjT3V2OTNQd3lPTjRSZmVlSk1XZU1Tc3c?oc=5"
-    },
-    {
-     "titulo": "Río Mapocho: proponen usar aguas del Maipo y laguna del Parque La Familia para mitigar contaminación",
-     "medio": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORDJtcGRNTFJIWlpsNHRGTjNKMHNpVXhiWHdmd1BjVGl3Z040cjVnNWh0YnhLTDNfQlNIUWdFSUlZUkM2NFFvNmc2TDRpVEZKRU9GU2JjQUdzSWtqZGd5VXpyX1VDMzdxekNVZVdVcnpDODNLUU1ZaXhlRWd4b2Y3MzZMbE1EQjhEaGNmN3RLUzdSOXdZTkFWUzA4ck5xQkNlb1RjWm95ZW9DeExUbmJoU0xXZi12X3psd3RJSEpmREJVUTlJaUIxNWxBalZra1pud2I1ZnpYa1BFYVHSAfwBQVVfeXFMTjNmMmV5MWlvbUdFQy1MbTk0YlBNV3NDRng2OGo0Y3M4bVpHYV83SktqVDZHQ1lBZ25uUTktbk1VaU05VURGRHE3eE1PaDBTcEMxaWtoWlhUd2liak9OTnVncE1Fd3g2LVExOTZzRmw2UkxoUFlEZnkwZFZwZXNGZlNDZWRvSDg5MFdLakJjc2VoaGdQTkZoNEVYdVE2X1RIVW0yY1dHWExSWkR1YzUyaHBZSjRpbHVtZkw4cmhRNHdzVTZlZmphcmw1LTRNMTczNHNQQkhsMGhOUFhleHhoaDR6MkdNekF5eHd0b3picmEzc0wtTWZYRmswclVj?oc=5"
-    },
-    {
-     "titulo": "Estudio detecta altos niveles de manganeso y otros metales en el río Maipo tras derrames de Los Bronces",
-     "medio": "Chilevisión",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMTFHOENLM2lEZ2Rtbll2T1JzU2QwYjlnd3F4OEtzT3huMzFLRkdvNUNPMWZlaG9WTG50Q1lzY3hvN3lyY0NYbDVQWjZRczUwQUpQNHZ1ajZMWU55LWZ5Z04ySWdVY2xNZEU3ajR5dlczMl9mZVlrVFBrbnZNQXBla3ZEQmsyREVxekVfYlFaNVZhamZ2TjN3YTk3Q2NuT3pmSlZFVjFNV0FKM1NzdmQ3c1NIRTVSSEsyczk5QkhLRkIzUlNkSWl3ZHhfRmVIb3JUcklqdFg5Zy1hSE9yU3pycjlBcw?oc=5"
-    },
-    {
-     "titulo": "Ministra del Medio Ambiente recibe ayuda de la ONU por emergencia de Los Bronces",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRk9EbTAxdDE4dWk3R2lFck05ZmFOWWo2bk1WcDN5UGpWcVFIbndpUmdQbnd1SDRieFJrN3JYOFR3MHFWOUxEcmJJVDc3ZzJlVmVZOEgxUGxJTVJBSWJJYlFxRFJ1cWIyTEJsUGhzWFRyRW5jM1cxZDkxTF9KSENISGtfWUdUa2FJa29YX2NNMUpManp6OXF0NGxBLWg3eXZZZ3NZeGJoRVlLVzh4WkRnNlE1V1ZaM1U?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "El capital en la era del Antropoceno. Una llamada a liberar la imaginación para cambiar el sistema",
-    "revista": "AIBR: Revista de Antropología Iberoamericana (2024)",
-    "url": "../publicaciones.html#pub-40-el-capital-en-la-era-del-antropoceno-una",
-    "externo": "https://doi.org/10.46661/rec.10326"
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "17971359831235889",
-     "18048354509703500",
-     "18668614891020924",
-     "18110553929552404"
-    ],
-    "fecha": "2026-12-25T15:07:45.373219+00:00"
    }
   }
  ]

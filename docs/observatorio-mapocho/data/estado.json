@@ -1,13 +1,12 @@
 {
- "ultima_verificacion": "2026-12-30T14:05:23.865237+00:00",
- "nuevos_en_esta_verificacion": 7,
- "detectados_ultima_hora": 7,
- "publicados_ultima_hora": 1,
- "total_items": 1165,
+ "ultima_verificacion": "2026-12-30T15:05:25.769465+00:00",
+ "nuevos_en_esta_verificacion": 12,
+ "detectados_ultima_hora": 12,
+ "publicados_ultima_hora": 5,
+ "total_items": 1177,
  "consultas": 25,
  "consultas_con_error": [
-  "\"estero San Francisco\": HTTPError",
-  "Mapocho site:minsal.cl: HTTPError"
+  "Sernageomin: TimeoutError"
  ],
  "cobertura": "parcial",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
