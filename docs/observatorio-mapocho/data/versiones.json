@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T06:05:34.793033+00:00",
+ "actualizado": "2026-12-30T07:05:32.392115+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -712,7 +712,7 @@
    "copias": 1,
    "huella": "0c7164f0ae719bf7adc622c4b39f09f569b6161133e583e8d53beca4da76bb18",
    "original": "https://g5noticias.cl/2026/12/24/puede-afectar-tu-salud-seis-dudas-que-deja-el-manganeso-en-el-rio-mapocho/",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "181d57bdaa61": {
    "copias": 1,
@@ -1500,7 +1500,7 @@
    "copias": 1,
    "huella": "d5777f0428231392e2d5fea45bdb51ca358595b02a721954106c4e14bf661960",
    "original": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-obligo-a-cerrar-preventivamente-un-sector-del/2026-12-24/184457.html",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "37f2ab8a6f2a": {
    "copias": 1,
@@ -1578,7 +1578,7 @@
    "copias": 1,
    "huella": "fe4d89d9b7991b7126f694f880816195d21808c5fa8b994785caf80518814005",
    "original": "https://estapasando.cl/nacional/anglo-american-calculo-al-ojo-sus-derrames-en-el-rio-mapocho/",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "3a4408275e95": {
    "error": "HTTPError",
@@ -2570,7 +2570,7 @@
    "copias": 1,
    "huella": "9a2f88be4ba71719fd04e9e2c75d71d583d6453dfa5f12314e3b5c3d45f3515a",
    "original": "https://estapasando.cl/politica/subsecretaria-de-salud-descarta-contaminacion-del-agua-potable-tras-derrame-en-el-mapocho/",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "5f144af3bc11": {
    "copias": 1,
@@ -4533,9 +4533,9 @@
   },
   "a27341258ad1": {
    "error": "ValueError",
-   "fallos": 5,
+   "fallos": 6,
    "original": "https://www.soychile.cl/valparaiso/sociedad/2026/12/25/977423/los-bronces-rio-mapocho-maipo.html",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "a2d01fc419c5": {
    "copias": 1,
@@ -4850,7 +4850,7 @@
    "copias": 1,
    "huella": "4f1ff5e2289cbb4ab4df3e1925316af214fbfb16d549cfe80c6e1524a7418c7c",
    "original": "https://www.canal9.cl/episodios/2026/12/24/sma-mantiene-paralizacion-en-los-bronces-y-advierte-a-anglo-american-delito-por-incumplir-medidas",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "adaf2fa6fdbc": {
    "copias": 1,
@@ -4970,7 +4970,7 @@
    "copias": 1,
    "huella": "f387f3252df3c84bb4bab18d347d89d042dca9e6fe7fb3648126f0ff73fd8597",
    "original": "https://chile.un.org/es/328114-chile-emergencia-ambiental-en-el-r%C3%ADo-mapocho-sitrep-n%C2%B02",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "b28616894e75": {
    "copias": 1,
@@ -5713,6 +5713,12 @@
    "original": "https://www.radioagricultura.cl/noticias/nacional/anglo-american-confirman-estabilidad-fisica-del-tranque-perez-caldera_20261226/",
    "revisado": "2026-12-29T16:05:37.956591+00:00"
   },
+  "cdb7a6515cfd": {
+   "copias": 1,
+   "huella": "98f34454d83e373cb519aa00ec74a6435b22a8d405df2a3297f209feeb031a4a",
+   "original": "https://puranoticia.pnt.cl/nacional/ministra-toledo-defiende-las-medidas-tomadas-por-contaminacion-del-rio",
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
+  },
   "cdcc3d7f4c3c": {
    "copias": 1,
    "huella": "60996b6e794bab95d7beaaa30618981284f2535727f79b3c9271d762ee18f35c",
@@ -5720,10 +5726,13 @@
    "revisado": "2026-12-30T03:05:34.111259+00:00"
   },
   "cddcb8700e95": {
-   "copias": 1,
-   "huella": "d331cefb3f1bb267bbac2c529e541ece54009351bfc138cb77d2fbf998788815",
+   "cambios": [
+    "2026-12-30T07:05:32.392115+00:00"
+   ],
+   "copias": 2,
+   "huella": "a9886d86011d072d8e890d6f93cb260455269dbaf3491d80f885cae10aad134c",
    "original": "https://www.24horas.cl/actualidad/nacional/colegio-medico-recomienda-consumir-verduras-congeladas-contaminacion-mapocho",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "cdfd1dc26b00": {
    "copias": 1,
@@ -5776,7 +5785,7 @@
    "copias": 1,
    "huella": "7e20207649eb067d3a4efb0199db530521d823d3b9fe1bb2d4b48385290af585",
    "original": "https://www.latercera.com/nacional/noticia/gobernador-orrego-por-contaminacion-del-mapocho-creo-que-todo-el-mundo-aceptaria-un-estado-de-catastrofe-por-la-magnitud-de-la-crisis/",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "d09cfb1589e4": {
    "copias": 1,
@@ -5900,7 +5909,7 @@
    "copias": 1,
    "huella": "55fb3e59dfa02508b6113ec366f0f13e554c723073e6d7e38b775af0de279347",
    "original": "https://adprensa.cl/los-bronces-informa-que-detuvo-las-descargas-al-estero-san-francisco/",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "d3b08376a2a6": {
    "copias": 1,
@@ -6104,7 +6113,7 @@
    "copias": 1,
    "huella": "c2e6bbdce6faac7e08705d8c2a430965883fea1491c19bd2e3c1cd2aea036331",
    "original": "https://www.canal9.cl/episodios/2026/12/24/riesgo-persiste-en-tranque-perez-caldera-los-detalles-de-la-clausura-de-operacion-en-los-bronces",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "da81fd823d9d": {
    "copias": 1,
@@ -6283,7 +6292,7 @@
    "copias": 1,
    "huella": "7b1f5308d832e50b6987f05febcba96683f592ca0fa9896040ec8e7a96be34ee",
    "original": "https://www.achipia.gob.cl/wp-content/uploads/2026/12/Minuta-Tecnica-N%C2%B014_-seguimiento-de-los-riesgos-agronomicos-y-de-inocuidad-evento-Los-Bronces.pdf",
-   "revisado": "2026-12-29T06:05:41.555514+00:00"
+   "revisado": "2026-12-30T07:05:32.392115+00:00"
   },
   "e129bc47e96f": {
    "cambios": [

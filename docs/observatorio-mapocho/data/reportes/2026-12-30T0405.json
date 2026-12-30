@@ -1,0 +1,44 @@
+{
+ "id": "2026-12-30T0405",
+ "generado": "2026-12-30T07:05:19.934398+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "cdb7a6515cfd",
+   "titulo": "Ministra Toledo defiende las medidas tomadas por contaminación del río Mapocho ante posible acusación constitucional",
+   "medio": "Puranoticia",
+   "dominio": "puranoticia.pnt.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbm5taUVNdG8yNE50M1U1QlpJOHdkSDkydVVyNURCRklmN2tVaVdiektMMjhTcEItY09hcEg0cDN0bWs5QjVCVngwUE50VWtlMElKUmhCYUZ0eXI4emVIdHBCdEdEYk52M3hRbE1nc1lNVVhxQk11TjVnaS1ubWFjMC1IOE5Jb051dGhJZHJXVzdSTmJOdEloYmVETWU2bWdaYlJMa25McC1vZw?oc=5",
+   "fecha": "2026-12-28T16:59:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T07:05:19.934398+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
