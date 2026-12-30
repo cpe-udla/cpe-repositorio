@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-30T1805",
+   "generado": "2026-12-30T21:05:48.192765+00:00",
+   "novedades": 8,
+   "slides": [
+    "historias/2026-12-30T1805/slide-1.jpg",
+    "historias/2026-12-30T1805/slide-2.jpg",
+    "historias/2026-12-30T1805/slide-3.jpg",
+    "historias/2026-12-30T1805/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Tras la catástrofe ambiental de Los Bronces: Anglo American anuncia fondo de US$100 millones para afectados",
+     "medio": "El Observatodo",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ210NDJoYm1ES01QalhESnV0UXJxQl9wSDcxbXNVemdLdnlxQVJlLWJPcVMyYnFpekNfTGFsN2ppRFl0ZENlVFQ1T1VETEY1VmQwRkVoZk5pa3IzNElVcFFmd3dXRWhzZ0I0M1QxZ3lFdnNPVENDbXY4YUNDR1g3Q29kb1RJZENMQXJKNjBJZlRjRHFVTi1FMjVaWHJMZXRwZFZ6aUdCYnBwYkZPTTc1cExkVGdobGpuSUZEUG1hYkdqTE9jYWEtaA?oc=5"
+    },
+    {
+     "titulo": "Ministra Toledo admite que Gobierno desconoce alcance de contaminación en el Mapocho",
+     "medio": "El Periodista",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWt5NHlhWFlyRlI3YnJzVXFwaUNBNWZobkMtYVFrLUczREVHa2NueGtCVnJER1BPeExST0duUVVYanMzRGtTVm0zaDc4ZGhMLUhfMUhGUE5LNWtNNGxZTkxSN21zT1RVY2JJZWdXMjFPTjZSYV9WSWg1SkNwRy1EcVlscm9aNzNDZmhRVkFjNTJtaTFNcW84OE9BaG1EZEU0WEN2Q1ZLVWlNaG5mLWhZOWJEWTJjQ05MSmUxWlFR?oc=5"
+    },
+    {
+     "titulo": "'Empresa estuvo en rescate de los 33': Anuncian llegada de máquina de 'última generación' para monitorear tranque en Los Bronces",
+     "medio": "Meganoticias",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ1BaY2tQNGM1d2RXcUxNYmpDZ0w3TkllaGhWWC1tM2lORWkyRjd4OUlEaHNUVDBxUzFjR001TjcxRklHNXI0ODM1TXNiV1h4OHkyOE5tVTJFRjVlU1p1di1yZ1hVa1h0bzRxWDljX2R4RWlSblpuTGZDVkVSNEVndTJIdXdHZWJIQUNFUTlLMnJTa1Q0akI0MUU4MHd4RnF0a19lM0dVMkVIWkVEblR0bU11S1NTV0l0U01TUnllcm9DQmtmZTg3dHo1TS0tUUdRc1VXMEV30gHbAUFVX3lxTFBhYmRmNktXbGNPeWZuSVpza2doV3luMHNjZFBfU3hTZjA4OHFqWm90QlotUHpoam5Tbmg2SnMtb2RaWjFLQkp0WE40WXFRYk1MU0loLUVtT25fdDhZR0VJeF96b0xiZlZGTFdndEZEUVJHSWNZbF9pUjFRNHp1b2M5R05RTzNJWUlGbF84WC1WcFBWRkNsekJYcHBITU1mTUNKMHpVLWpfQUJWUzVXZjRNSXkzY1M5UGVrZTdmQ3M2a0tta0hXTDdMTVhNRlJXMVhYWU9HSWdEbmtqOA?oc=5"
+    },
+    {
+     "titulo": "Autoridades de gobierno activan mesa intersectorial “Una Salud Cuenca Mapocho”",
+     "medio": "Ministerio de Salud de Chile",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRDJfaTNycGU0UDd6cFFhZGZHVWgxRDBjTGZUdGVpcDR4eGhmc04zbGdvTTZ6MmtiM25wU1dXOHBjWlBLY09hWWVvblloZzlTaHhqRUo0MlNZSHJteHkybDBmMHRZLVB6cW4wS2xRb1hJVTdncGVBSmtIU3dTZjB3M2JFb1RqMXRYN0hoN0VXdHlCa0VDRVZ5SWtwX0JfLXZa?oc=5"
+    },
+    {
+     "titulo": "SNA responde al anuncio de US$100 millones de Anglo American por el río Mapocho y exige reparación integral",
+     "medio": "ADN Radio",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOelNmanptRWlGcXFoVzdpRTV0bmVXcVFyZ1padVZVMUN5Z0s1aENBeDIzb0w5VGZsNXAzYkJmSi1sOHFsRVpMV3Y3MU1TVzNscnVHdXI1VE1sMU9xVjZZZ3Q2REJvaFlQLUJQUzB4ekNva01IVloxYlpWcU9lY05DSkdhUldYclk3cUx5SjM4WG80VFFVQ25ZbFRFajJLdmROQXlOa2hCX0RPVUFkNHBlcGNpd1VqY29Xc0I3bVVWTzRPRi0tSTg4aUo0MDZyMGxBUnNLSWZLeFNUZ9IB7gFBVV95cUxOZl9yMVBEWERCYVhJV3JldXdBVkkwbUlERnA5X3N4SDNuZG92SmtsbzVfd0dlMzlRS0JaMGtfYzJNNFlNWjNxb2g0UzYxQjktZ2h6d2U3djhZV1hzQ0k5TVFxTEs0YUJTM1V0LXdCRG1qanQ0aW0teERoaGdjYTRlaUVWME80QzJFN3hDTk41clBialptOFQwVGQ0S1B2TEFaQ2k2eUlBRllTZGtXSzR0VDJYamIycXJOWV9JU3hsLWdGcjhpQUxzaWpKQjQwajVMLVZaZGlYTHRQS0t5dk5qNE1KV0poZzNCb05iMGR3?oc=5"
+    },
+    {
+     "titulo": "CHILE: Emergencia ambiental en el Río Mapocho - Sitrep N°3",
+     "medio": "Naciones Unidas en Chile",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV19VYVNMOHM3czBtVm4yZ3AwMEZ0U3BuSTJ2Mjl2dWJQSVVKUEF4aHdmTzc5MjhLMUNCV1ZJdzVkdVBlYjFxQUJSQnBmd0VYZ2tMVkxYTUpMWmV3N0M4NG5yOFVkWGRxSTZTcmNLb3AwUjBMWmlGbHBQZXVYU2puNUVIOUV4MzFkQmZ4QXM4dmdWS3lEdlR2MmxmU2c?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "politicas",
+    "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+    "revista": "Revista de Arquitectura (2026)",
+    "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+    "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-30T1505",
    "generado": "2026-12-30T18:05:23.040697+00:00",
    "novedades": 11,
@@ -2255,67 +2309,6 @@
      "18138948529773118"
     ],
     "fecha": "2026-12-26T00:08:16.542830+00:00"
-   }
-  },
-  {
-   "id": "2026-12-25T1805",
-   "generado": "2026-12-25T21:05:33.219848+00:00",
-   "novedades": 6,
-   "slides": [
-    "historias/2026-12-25T1805/slide-1.jpg",
-    "historias/2026-12-25T1805/slide-2.jpg",
-    "historias/2026-12-25T1805/slide-3.jpg",
-    "historias/2026-12-25T1805/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcXdmNEVGWDd0RlhjYXNHMzFHLVl5Rko0QWs5NWRSQS1BQzg3UmhXa1JMTXZLTVRwbklXYklQNnUzM3YwU2gxNHoxTEo0N0FXcmVTWkZJVlBvcWZlQVdNVHdqYXIwaFVFN0Ywd3oxdFpWOU44MG51OE1uLWp6dlVxaHVvbHF3LUNLTHB1RmctanB4NzlNMzFJcVVjSXhFcFEwTFZ6REhhcWxIcW9VOF9Hd0d6NU9aQkZJNnhIRTBMZnlvSlQxalJfMjUxQVkyYkZqNDhtVEdjMlduME5OS3huZFdUQVJHNnF1?oc=5"
-    },
-    {
-     "titulo": "Lechugas regadas con agua del Mapocho: qué dice Salud",
-     "medio": "Portal Red Salud",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fNzdjQmJtVXJ4blRQWXdWVXlIODJyZGhGLS1YTTEtYzJqeXNydVo3dXFwQmMtLVZqUVRPTnlaUEh0YTA0Y3Zwc0FBWHNUVjhUZVV5Ump5MHoyM19RYkZiUXpxR3luX044TmlXVDVmcEZfbEVJT3R1M3pubG1sYzQ?oc=5"
-    },
-    {
-     "titulo": "Metales pesados y acidez extrema en el río Mapocho: académicos UCHILE alertan riesgos severos para la fauna y la cadena alimentaria",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcFBEWUMzdlN2dWcwVEx4VnNXTVZ2MmN1bnZCUEppbjJTTzZ3aGp5Wng5bk5NcFlwU280SllIR1N2SnV0cFN1TVE2eFJ6bTZhZnBIZS1Fejl3R19CbFFXTXE5WXBmRFp3VzZQOUlFNEtCOFNPNmhxTlZpUGw3YlZfQ1FSMkdRRWdPUF9MQTRoRVZ3dE5ReWlBSWFqTF9FbkljNG9NQ2pKcUtOX2ZVUzA0SGpkUUQ2Q3BqYnVtTWg4bXlaS0pGVFhzSi1YS3ZZWUVPRXhlelNGLW9nM3J3QlBxa1JtN0E3bzBkenNEQU9VSWJ5by0yWFVJS3dn?oc=5"
-    },
-    {
-     "titulo": "Agricultura identifica a 36 productores que deberán eliminar 18 hectáreas de lechugas tras derrame en el Mapocho",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOFJNd3RRTmxXNjhkc1dkNDNnX2ZhOGpZR1NuRUExTkxobmVoSmxybmFWOEFEUERteE9NTzRWeUFCTjlwd0h0aGU4WFVZOUw0cW1MQjIycEpmXzc3MlVMY2JDVWwtSU5PeU9DS0ZfVmZ4VkdlUXAzWlozdXJvT09nSkROWVYtV05tQ0lWLVlUcl9EYXJzcmRaaUlJZnB2a3RZc1hNU21KcWI1QXZITmNnMmdHWkp0N3VaRWwxTlp4RnE2TVJ1aVR1VmhralpveGMyTWhGRDhJT0ZXVHVEa3ZQd3hB?oc=5"
-    },
-    {
-     "titulo": "Los Bronces: INDH ofició a 8 servicios del Estado para cautelar DDHH de afectados",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbGtWSDVYVnJiYjFiWVk5bUNLMFZGNC1lcTVGckZncWtId0dnYms0LUVoeFpTTm5zVktnbzdFdm1jVVBoVFZtLWJQbThacHo4RVNOa2RxTFd6WnJvWjVjM2NkVlJSQ1p3b0NBakhQbXhWeEY5bmttUEp5bmVILWJrX1NlZ0dvV0p0RVhHX2Q1c0VxVEpLcTMwNVlOaExqTWphRlpOejV0N01ydGJ5RVZrTGo1bXpEXzA?oc=5"
-    },
-    {
-     "titulo": "Manganeso en el Mapocho baja 98% y reabre la 1.ª bocatoma",
-     "medio": "Portal Innova",
-     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10UkZMcEZ2cDd1MnI3MGc2amV6ZlJVck91MndrSFc4RVBOemRlb0tlYW8yOGZTZHlxbG53X25ScXBQVGRfVDMxTnBQVFlabkExREtUZDFva0ZfT2VYNkNvRnpVTVpnYU1ORkNNS1JfaWtWQzh5TUZZ?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Extractivism",
-    "revista": "Climate and Development (2026)",
-    "url": "../publicaciones.html#pub-7-extractivism",
-    "externo": ""
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "17922629283264135",
-     "18104154743667432",
-     "18106035083191163",
-     "17910573168352244"
-    ],
-    "fecha": "2026-12-25T21:08:03.720023+00:00"
    }
   }
  ]

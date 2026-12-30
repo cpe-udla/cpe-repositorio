@@ -1,6 +1,46 @@
 {
- "actualizado": "2026-12-30T20:05:22.963519+00:00",
+ "actualizado": "2026-12-30T21:05:48.192765+00:00",
  "items": [
+  {
+   "id": "4cc0b6cc43a4",
+   "titulo": "Tras la catástrofe ambiental de Los Bronces: Anglo American anuncia fondo de US$100 millones para afectados",
+   "medio": "El Observatodo",
+   "dominio": "elobservatodo.cl",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZ210NDJoYm1ES01QalhESnV0UXJxQl9wSDcxbXNVemdLdnlxQVJlLWJPcVMyYnFpekNfTGFsN2ppRFl0ZENlVFQ1T1VETEY1VmQwRkVoZk5pa3IzNElVcFFmd3dXRWhzZ0I0M1QxZ3lFdnNPVENDbXY4YUNDR1g3Q29kb1RJZENMQXJKNjBJZlRjRHFVTi1FMjVaWHJMZXRwZFZ6aUdCYnBwYkZPTTc1cExkVGdobGpuSUZEUG1hYkdqTE9jYWEtaA?oc=5",
+   "fecha": "2026-12-30T20:37:30+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T21:05:48.192765+00:00"
+  },
+  {
+   "id": "80e45f893810",
+   "titulo": "Ministra Toledo admite que Gobierno desconoce alcance de contaminación en el Mapocho",
+   "medio": "El Periodista",
+   "dominio": "elperiodista.cl",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWt5NHlhWFlyRlI3YnJzVXFwaUNBNWZobkMtYVFrLUczREVHa2NueGtCVnJER1BPeExST0duUVVYanMzRGtTVm0zaDc4ZGhMLUhfMUhGUE5LNWtNNGxZTkxSN21zT1RVY2JJZWdXMjFPTjZSYV9WSWg1SkNwRy1EcVlscm9aNzNDZmhRVkFjNTJtaTFNcW84OE9BaG1EZEU0WEN2Q1ZLVWlNaG5mLWhZOWJEWTJjQ05MSmUxWlFR?oc=5",
+   "fecha": "2026-12-30T20:29:51+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T21:05:48.192765+00:00"
+  },
+  {
+   "id": "6805d1ee4155",
+   "titulo": "'Empresa estuvo en rescate de los 33': Anuncian llegada de máquina de 'última generación' para monitorear tranque en Los Bronces",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ1BaY2tQNGM1d2RXcUxNYmpDZ0w3TkllaGhWWC1tM2lORWkyRjd4OUlEaHNUVDBxUzFjR001TjcxRklHNXI0ODM1TXNiV1h4OHkyOE5tVTJFRjVlU1p1di1yZ1hVa1h0bzRxWDljX2R4RWlSblpuTGZDVkVSNEVndTJIdXdHZWJIQUNFUTlLMnJTa1Q0akI0MUU4MHd4RnF0a19lM0dVMkVIWkVEblR0bU11S1NTV0l0U01TUnllcm9DQmtmZTg3dHo1TS0tUUdRc1VXMEV30gHbAUFVX3lxTFBhYmRmNktXbGNPeWZuSVpza2doV3luMHNjZFBfU3hTZjA4OHFqWm90QlotUHpoam5Tbmg2SnMtb2RaWjFLQkp0WE40WXFRYk1MU0loLUVtT25fdDhZR0VJeF96b0xiZlZGTFdndEZEUVJHSWNZbF9pUjFRNHp1b2M5R05RTzNJWUlGbF84WC1WcFBWRkNsekJYcHBITU1mTUNKMHpVLWpfQUJWUzVXZjRNSXkzY1M5UGVrZTdmQ3M2a0tta0hXTDdMTVhNRlJXMVhYWU9HSWdEbmtqOA?oc=5",
+   "fecha": "2026-12-30T19:48:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T21:05:48.192765+00:00"
+  },
   {
    "id": "a7abb4af8c07",
    "titulo": "Autoridades de gobierno activan mesa intersectorial “Una Salud Cuenca Mapocho”",
@@ -14,6 +54,19 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-30T20:05:22.963519+00:00"
+  },
+  {
+   "id": "8412a5c46c4f",
+   "titulo": "SNA responde al anuncio de US$100 millones de Anglo American por el río Mapocho y exige reparación integral",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOelNmanptRWlGcXFoVzdpRTV0bmVXcVFyZ1padVZVMUN5Z0s1aENBeDIzb0w5VGZsNXAzYkJmSi1sOHFsRVpMV3Y3MU1TVzNscnVHdXI1VE1sMU9xVjZZZ3Q2REJvaFlQLUJQUzB4ekNva01IVloxYlpWcU9lY05DSkdhUldYclk3cUx5SjM4WG80VFFVQ25ZbFRFajJLdmROQXlOa2hCX0RPVUFkNHBlcGNpd1VqY29Xc0I3bVVWTzRPRi0tSTg4aUo0MDZyMGxBUnNLSWZLeFNUZ9IB7gFBVV95cUxOZl9yMVBEWERCYVhJV3JldXdBVkkwbUlERnA5X3N4SDNuZG92SmtsbzVfd0dlMzlRS0JaMGtfYzJNNFlNWjNxb2g0UzYxQjktZ2h6d2U3djhZV1hzQ0k5TVFxTEs0YUJTM1V0LXdCRG1qanQ0aW0teERoaGdjYTRlaUVWME80QzJFN3hDTk41clBialptOFQwVGQ0S1B2TEFaQ2k2eUlBRllTZGtXSzR0VDJYamIycXJOWV9JU3hsLWdGcjhpQUxzaWpKQjQwajVMLVZaZGlYTHRQS0t5dk5qNE1KV0poZzNCb05iMGR3?oc=5",
+   "fecha": "2026-12-30T18:57:52+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T21:05:48.192765+00:00"
   },
   {
    "id": "38c1b191cd34",
@@ -184,6 +237,19 @@
    "visto": "2026-12-30T16:05:31.542606+00:00"
   },
   {
+   "id": "8f5fd6cbf527",
+   "titulo": "Crisis del río Mapocho: Gobierno descarta Estado de Catástrofe y asegura que situación está bajo control ante deshielos",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdE54R2UtVk5lZHhwUTNfM2wtNDhsRzV1dU1YVzVXaVFPaHl2ZmxhLVI3dG9XUUc2eXotak9JeVpBRklGNWRPQmNKeUc1cjN4ekswZFlLN1E3R1ozYS1MQzJuMnB2RGFheFhTaGpjYzYwMElBS3VCWjlha0plSmFSVW4tZUcycDFkTzhobExCcEs3dWdqWERZYVRWajFPUklpd21lY0NWdWc4emVSN3piVVNBRlJ5STJJdTJrVlFuVzI3amF4ZEtkNk8zMU9sd19CRURCNm0xaDFuazRpeGRMN3RGT1J2NGcwckHSAf4BQVVfeXFMT2szYkhEd1hzUHg5VXZyUzAtZG9hQTlOWlJIeHY5ZnNpaXZWQUNLNEEtbFJlMDFrNWRKRXFxOVh4ZE9wWjdGSlZ1bTlQbE9fSm81bWZtTUo5RzBhLTVzcndCX1FwamVST2RHWk9uWWFhenJNdUV0UkZlcU5mbVVZa3ZLOTF4M29nY2pQbzFpcU9WWU5hMWJlTUMydGc3S2w5TjVNSmx5cHJVdTdYQjhQcjVQU2dpcEt1eUJJM0NYN2NZSXFheUt6TzV4OEhvQ2FkOXlGazUyMlBWc3VfZnlkWGFWNEo3T25GYmtMMHF5STFKWVliaTZaWXFoU04tT2c?oc=5",
+   "fecha": "2026-12-30T15:26:21+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T21:05:48.192765+00:00"
+  },
+  {
    "id": "a404b14bdfff",
    "titulo": "Anglo alerta que los sedimentos podrían reactivar la contaminación del Mapocho tras mapear 62 mil hectáreas",
    "medio": "Canal 9 Bío Bío Televisión",
@@ -193,6 +259,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-30T16:05:31.542606+00:00"
+  },
+  {
+   "id": "fdd9fa9dfa8d",
+   "titulo": "Anglo American anuncia fondo de US$100 millones para afectados por contaminación del río Mapocho",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdnllQ19lY1dRdG5jNVhCUTRQZ0o1RjhvTTdGYmxzcXpmMV9QVnlUc25CNTBRYWxmVFZlWFVFTUtsV1dXdmxvMy1ta1g4SUdxZ01nRl9Kb0xIRFdTS3BFeWR5bm5BQ1g4cmV4a3BLbWVMb21zZmRjQjdrT1dCMm9WcHhtNERfMFQ3alZMUHJmbHJOMGtDSU5HWm5pTTJVM0xicnNBX041ZU1WMVVEVGtPclI5MWVKUlE5SGx4Y0g1dVZHS3I4Rk1JS2RQONIB3wFBVV95cUxORklZbnNZVmh0a012QVpvY0lwSWw0alZLeEtwYjBncXRiX1J1M24xclRPQVpRa1ZKcDJmelhqSnJWNmNjOTFLNU1oVVdGZ2NwYzJ0ZFRYZzhkWmd6U0FhTHdiTnhLbEpIalhoU2wzaEU3NXN3UzlacDQzMXJHS2xZWGI2MkdvYUg1aU5sVlIzTklmSzVSOTdkTVRLNWJmWEt6ejIxcFA0NGtZcjgtNGdMSGZEeVRNdy0yZkVwZnpldWpXNWQ5SW9zTlFwczBQRmQzR3hPMEJKY0JrY1k4bFhz?oc=5",
+   "fecha": "2026-12-30T15:08:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T21:05:48.192765+00:00"
   },
   {
    "id": "7047b5251e02",

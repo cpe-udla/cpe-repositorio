@@ -1,12 +1,12 @@
 {
- "ultima_verificacion": "2026-12-30T20:05:22.963519+00:00",
- "nuevos_en_esta_verificacion": 5,
- "detectados_ultima_hora": 11,
- "publicados_ultima_hora": 1,
- "total_items": 1218,
+ "ultima_verificacion": "2026-12-30T21:05:48.192765+00:00",
+ "nuevos_en_esta_verificacion": 6,
+ "detectados_ultima_hora": 6,
+ "publicados_ultima_hora": 2,
+ "total_items": 1224,
  "consultas": 25,
  "consultas_con_error": [
-  "Mapocho site:cde.cl: HTTPError"
+  "Mapocho site:tribunalambiental.cl: HTTPError"
  ],
  "cobertura": "parcial",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
