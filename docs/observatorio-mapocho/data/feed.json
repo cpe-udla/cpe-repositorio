@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-30T12:05:23.901224+00:00",
+ "actualizado": "2026-12-30T13:05:22.841489+00:00",
  "items": [
+  {
+   "id": "36de2a438cec",
+   "titulo": "Académicos y académicas de la Universidad de Chile trabajan en el Plan de Recuperación Ambiental del Río Mapocho",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNX3dsMXRkVjJSWGxKS1NFVVJDRmVoUmxaV1RUUG5JSkg2Ukk3UnhWZHBmQ0JPNVhvLWpJLU5xeEgtckNsR2NwUmJ3QjdsTkx5eVFNc2ZoemZlUXNMYmo2WGNGRlRiVWpKR1NVM19GVkVjUHhrREVGRU1pSTNYcVAwVmJXaXQ4Q3lKRlE5MmhiQTBwUWNZbklsbkZIbFo0dER6STAtd2ljYmJ1dkcyTmZDclZDZFhoSjBTaXJRRDdnNHRTcU92ejk1dk5XazVUbjRjT21CUjNVRDRvQWwzZEZYN2h3?oc=5",
+   "fecha": "2026-12-30T12:22:36+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T13:05:22.841489+00:00"
+  },
   {
    "id": "88fef0851b30",
    "titulo": "Chile: contaminación del río Mapocho sigue inspirando desconfianza en los consumidores",
@@ -1302,6 +1313,17 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-29T13:05:19.604330+00:00"
+  },
+  {
+   "id": "c93757d3f45d",
+   "titulo": "Nueva plataforma busca recuperar el río Mapocho",
+   "medio": "Clapes UC",
+   "dominio": "clapesuc.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcjhkYzk4SWpHLVFJUlJDVUx5Y0ZBcEd5WG9oRkdDMWt0aUFxQlpORWNGWWg2MlhlVzN0ZEhLUzVNUG1tdkRYOXFPRjNjcjBoTXNwRVRqVVc0VExlTFNjN1FGNWJoeC05NTRJNGl4X20yc2RqekRZT290VF9JRnQxQlVYeFFuamY0?oc=5",
+   "fecha": "2026-12-29T10:50:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T13:05:22.841489+00:00"
   },
   {
    "id": "172dbd31d1cc",
@@ -2693,6 +2715,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-28T22:05:21.045463+00:00"
+  },
+  {
+   "id": "d19efedda5a2",
+   "titulo": "Gobierno descarta estado de catástrofe por contaminación del Mapocho: “No aporta a la solución”",
+   "medio": "Chicureo Hoy",
+   "dominio": "chicureohoy.cl",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc1BweUNDYnBkTVJBYTBZUzc3R2JpSkliZGRMb29MZFd0b0hXN3Q4S0F2eTdTUkFaQmJFUzRGWGRFbjNSRHBxcGR6a2lpNElmV0FJLU1LYmVsd2IyNUU2bWtiZTBzbV9fUlhMV2EtVWktR2dhMjhXbEM0ai1mY1RuNHdaT3NvVHBYMkJLVUR1SFRiRVU4Z1dGaXktVVBBUXg2ZXhiM19pQVQ3dUlKbm9ReEZTdkVEQ3ExYjJDNDNldlVhSGFHNXZOdw?oc=5",
+   "fecha": "2026-12-28T14:30:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T13:05:22.841489+00:00"
   },
   {
    "id": "9f844e67b9d8",
@@ -4381,6 +4416,20 @@
    "visto": "2026-12-26T14:05:23.197930+00:00"
   },
   {
+   "id": "2ab99e38b339",
+   "titulo": "Emergencia por Los Bronces: ministro Mas confirma que \"se levanta prohibición de venta de lechugas\"",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPT2NNUHB4UURFdjRkWDFxUk82azhVVmdRYXYtdG9OMUMwdXhhUDU4ekNINEl1OG0xUXZIeWVwOHM0bHQtd0dZdDYyaFlKUldDSU9VenVsaEMxMW0zNVFaWlM1dzFhZ1l3MlZoZlQ4YXVlU3dLV3JMSVpPelltOTVRaHlQOGhDZTdCbGRCWmFYWXNqU0pnZEJRSThYVGZMUUdxN2pvUEc5RkRRYjFacERWZmhFZi1xdFRYNDlBdVZJaGFmMDhaMHJ6cDdHT2U5SEg4VnZ0eTBPMW1jX2ZYZU8zQnhwSEZNQ0QtYjN3cU9VOThWalVqZ0Nz?oc=5",
+   "fecha": "2026-12-26T13:05:09+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T13:05:22.841489+00:00"
+  },
+  {
    "id": "f8de4dd14547",
    "titulo": "Gobierno reabre bocatomas del Mapocho pero mantiene restricción de venta de lechugas",
    "medio": "Universidad de Chile",
@@ -4455,6 +4504,17 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-28T03:05:48.397870+00:00"
+  },
+  {
+   "id": "74226af9ad4f",
+   "titulo": "Lo del Mapocho no fue mala suerte. Por Carolina Erices",
+   "medio": "Ex-ante",
+   "dominio": "ex-ante.cl",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE10ZnFNT09DaEFoNGlKTUxpcm5MRkwyejdWX0FKUDRNNFpiRGJFSGNhVE4zUlpsRWJTeHY5Nko2T1F3Qjh6Y3NxVGpzTVNpY25LSV9xb19DaENObDJ2SU5oMzJ6NWZIaG5ZR3NSVEJ4Ylh6QzlUclA2aUdGNmo?oc=5",
+   "fecha": "2026-12-26T11:50:11+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T13:05:22.841489+00:00"
   },
   {
    "id": "c03e241c7bf1",
@@ -4796,6 +4856,17 @@
     "politicas"
    ],
    "visto": "2026-12-26T00:05:32.610140+00:00"
+  },
+  {
+   "id": "4bd8bf1f5d65",
+   "titulo": "La alerta del río Mapocho y los desafíos ambientales del Biobío",
+   "medio": "Ciencia en Chile",
+   "dominio": "cienciaenchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZlp5YmNVQzNRYm5VdmQxNHQ3ZFBPNFpFeHRpZzY5M2ZPU1BNa2FpSWdaMlNEZFc0dWt2VDRzVXFJb2dMQ3QtdlZUcFVNV3dlUHJtWVg2ZFN5c1oxZnNqS05IRlRhbk51Ny1LM0J1LXNqVHJpV3B0UlRvdERjTzN4RXI1cGphOHM4djVvY0dKQWdrLU9LWTcxVlh3?oc=5",
+   "fecha": "2026-12-25T20:47:46+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T13:05:22.841489+00:00"
   },
   {
    "id": "76357c24ca12",
@@ -7859,6 +7930,17 @@
     "politicas"
    ],
    "visto": "2026-12-26T16:05:30.799896+00:00"
+  },
+  {
+   "id": "1a039c6da987",
+   "titulo": "El Mapocho también llega a nuestra mesa",
+   "medio": "Diario Usach",
+   "dominio": "diariousach.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTmFfNWZsVGhMV0kxaElWQm1idERfdExKV1hjMGZEZGwxZjEya05IbWotWnFoS1hlWkVER3JacXFLM0hHYWRoSWtsSWNzR25KbTZiQUF4LVpPNWNwVGg2c3hNbDVQLVdIRjNwM01HT2VkYkxybE9XU1Z5Rjd0dmtOY0dvb1djNmNRcHJz?oc=5",
+   "fecha": "2026-12-23T18:40:05+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T13:05:22.841489+00:00"
   },
   {
    "id": "da81fd823d9d",
