@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T11:05:24.167489+00:00",
+ "actualizado": "2026-12-30T12:05:23.901224+00:00",
  "items": [
   {
    "id": "88fef0851b30",
@@ -11,6 +11,20 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-30T11:05:24.167489+00:00"
+  },
+  {
+   "id": "3079248dbbe9",
+   "titulo": "Crisis del Mapocho: Orrego compromete recursos para evaluar daños y anuncia acciones contra Anglo American",
+   "medio": "El Dínamo",
+   "dominio": "eldinamo.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONXNmbFh4ZXdXWUdiWE4wc0NYNkpxeFFoSTZlam9ieXZGcGZFdm9kQk9xei1FVWFJWkh5T3hRcE83ZWxLQTFzdEI0NWU4QjQ1OHJ2eW9weXIycUJwRjBGZ2lRc1pXM2hYVV9TX1h2WVdmVlJNejJ0UHFoUXNtdmJVZHNfVEtFVVlDenZEY0tYZWY4OWdYRzl1T3YyTFJHZU5PQkdqOTc4WThnZ0lVS1A1X2h0MEtZMmk4STg3ZEdLVHJJUlNnX0Z1MWhJaUwxUWZSTVNibjNKV28ycm1zemdB?oc=5",
+   "fecha": "2026-12-30T10:04:06+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T12:05:23.901224+00:00"
   },
   {
    "id": "9b426b79237c",

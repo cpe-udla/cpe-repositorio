@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T11:05:37.426130+00:00",
+ "actualizado": "2026-12-30T12:05:37.267461+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -155,9 +155,9 @@
   },
   "0545b14cfd6d": {
    "error": "HTTPError",
-   "fallos": 3,
+   "fallos": 4,
    "original": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/un-informe-de-2024-en-poder-de-anglo-american-concluyo-que-el-incendio-de-una-subestacion%22%3EUn%20informe%20de%202024%20en%20poder%20de%20Anglo%20American%20concluy%C3%B3%20que%20el%20incendio%20de%20una%20subestaci%C3%B3n%20que%20abastece%20la%20planta%20donde%20comenz%C3%B3%20la%20crisis%20%E2%80%9Cse%20pudo%20evitar%E2%80%9D%3C/a%3E",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "056ea18d2c3a": {
    "copias": 1,
@@ -267,7 +267,7 @@
    "copias": 1,
    "huella": "742cd93ce3b7acfae2b8624eb6385e3692b9393ffacee63fee1bbb92ff7cd1dd",
    "original": "https://eldesconcierto.cl/actualidad/gobierno-desmiente-anglo-american-hasta-anoche-tarde-seguia-flujo-descarga-al-mapocho-n5465136",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "09e579ed308c": {
    "copias": 1,
@@ -323,7 +323,7 @@
    "copias": 1,
    "huella": "19b62f1c9271efabd09053ae59b8712519e5feef0d483259e0997a778eb6bbe7",
    "original": "https://eldesconcierto.cl/medio-ambiente/cadem-76-prioriza-la-proteccion-del-medioambiente-contaminacion-del-mapocho-n5465274",
-   "revisado": "2026-12-30T08:02:19.365803+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "0b48b41e2458": {
    "copias": 1,
@@ -455,9 +455,11 @@
   },
   "0f920c6b11a0": {
    "copias": 1,
+   "error": "HTTPError",
+   "fallos": 1,
    "huella": "86d8f077cb942eb76d786f07db14d07600f645da69199c83438e7da547d27f08",
    "original": "https://elpais.com/chile/2026-12-23/chile-clausura-las-faenas-de-la-mina-los-bronces-de-anglo-american-por-incumplir-las-normas-de-seguridad.html",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "0f924e603a3a": {
    "copias": 1,
@@ -590,7 +592,7 @@
    "copias": 1,
    "huella": "d28963e724439d3713ac36e43de292853eeaaf22090a5661c3d8a1d27e1f7ea7",
    "original": "https://accdis.cl/contaminacion-en-el-rio-mapocho-alertan-graves-riesgos-para-la-salud-infantil-y-la-seguridad-alimentaria-tras-derrames-mineros/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "1483218fcd4b": {
    "copias": 1,
@@ -716,7 +718,7 @@
    "copias": 1,
    "huella": "218d978c797e58a61ceeeabf42bf77dfc9113254e13e4a155aa3b1eba5e5db6a",
    "original": "https://www.radioagricultura.cl/noticias/politica/crisis-de-los-bronces-orrego-apunta-a-transformar-el-rio-mapocho-en-un-ecosistema-protegido_20261229/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "1845878acd1f": {
    "copias": 1,
@@ -1122,7 +1124,7 @@
    "copias": 1,
    "huella": "339f8383344ea1807d1bfe21d837e437a3ad0a40c235d688f4981ac6eebae23e",
    "original": "https://www.t13.cl/noticia/nacional/contaminacion-mapocho-ministro-mas-donde-ira-agua-extrae-tranque-perez-caldera-28-12-2026",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "299fe4988d6b": {
    "copias": 1,
@@ -1152,7 +1154,7 @@
    "copias": 1,
    "huella": "ca1b55adfdd32f81d0f1ff868c59b38266e66bfbb9954effede5359f6e829973",
    "original": "https://radio.uchile.cl/2026/12/28/alcalde-de-penaflor-por-calidad-del-agua-tras-contaminacion-del-mapocho-no-podemos-tener-ninguna-seguridad/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "2b7e8d7d715e": {
    "copias": 1,
@@ -1240,7 +1242,7 @@
    "copias": 1,
    "huella": "70e1d76a6ad52229c70623ce47b4b9dd9ca37daa03e7f4163917414de9a70b90",
    "original": "https://www.chilevision.cl/noticias/show/tita-ureta-revelo-que-se-bano-en-estero-afectado-por-crisis-ambiental-e-hizo-potente-llamado-necesitamos-respuestas/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "2e1d8571d6ad": {
    "cambios": [
@@ -1265,7 +1267,7 @@
    "copias": 1,
    "huella": "324d4b79c590f1a2de067321de6da2dff6c1cd2f1777c1ef9a3be4bd9206b5b8",
    "original": "https://elpais.com/chile/2026-12-25/el-rio-mapocho-un-mes-bajo-contaminacion-toxica-la-crisis-ambiental-que-golpea-a-santiago.html",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "2f9adeb4e9a7": {
    "copias": 1,
@@ -1284,6 +1286,12 @@
    "huella": "87c161bc4cf038e30d6bdeff73c73087de8740108d3478be07990c0d7adf57dd",
    "original": "https://www.ciperchile.cl/2026/12/21/cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de/",
    "revisado": "2026-12-30T01:05:39.537596+00:00"
+  },
+  "3079248dbbe9": {
+   "copias": 1,
+   "huella": "b03e6497cd936261b79c860bb673e9df4399575fdba948ebce00805124166e2b",
+   "original": "https://www.eldinamo.cl/pais/2026/12/30/crisis-del-mapocho-orrego-compromete-recursos-para-evaluar-danos-y-anuncia-acciones-contra-anglo-american/",
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "308e2ae5ee12": {
    "copias": 1,
@@ -1310,7 +1318,7 @@
    "copias": 1,
    "huella": "7f008d34dad43e6fe8ee07c81a75b210278583c0f0a39e432d16a08cb999792e",
    "original": "https://eldesconcierto.cl/medio-ambiente/anglo-american-reconoce-que-filtracion-acido-al-estero-san-francisco-persistia-navidad-n5465272",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "314a5b687f57": {
    "copias": 1,
@@ -1435,7 +1443,7 @@
    "copias": 1,
    "huella": "b8c0011e538cd03ffc5a75f9b0de61eb1eedbe2733db3440bc334da607fc841e",
    "original": "https://www.bbc.com/mundo/articles/c65yy5nexkxpo",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "35fe831984f1": {
    "copias": 1,
@@ -1471,7 +1479,7 @@
    "copias": 1,
    "huella": "a06180bae70f6673de05ef592e63581a1a7363bb01b01a58c7325977d2b7dd94",
    "original": "https://enfoquedigital.cl/crisis-hidrica-en-los-bronces-anglo-american-admite-filtracion-persistente-de-acido-al-estero-san-francisco/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "3743bde43dd9": {
    "copias": 1,
@@ -1570,9 +1578,9 @@
   },
   "3a20e6c0917a": {
    "error": "HTTPError",
-   "fallos": 2,
+   "fallos": 3,
    "original": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/anglo-american-enfrenta-querella-paralizacion-hasta-el-15-de-enero-y-presion-para%22%3EAnglo%20American%20enfrenta%20querella%2C%20paralizaci%C3%B3n%20hasta%20el%2015%20de%20enero%20y%20presi%C3%B3n%20para%20compensar%20a%20los%20afectados%20por%20el%20Mapocho%3C/a%3E",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "3a4197c36057": {
    "copias": 1,
@@ -1598,10 +1606,10 @@
   "3a74f67f69fd": {
    "copias": 1,
    "error": "HTTPError",
-   "fallos": 2,
+   "fallos": 3,
    "huella": "10898c9f860d106412d3a1ccf1bed7eab73d649617d5ca1a9df998a91085228a",
    "original": "https://www.elobservatodo.cl/noticia/sociedad/contaminacion-del-rio-mapocho-por-que-las-plantas-de-agua-potable-no-pueden-elimina",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "3aa79cfba1d6": {
    "copias": 1,
@@ -1628,7 +1636,7 @@
    "copias": 1,
    "huella": "7e3f229afa011ebea7fd48a3195875c608c3c5b82838657e8bfebbc1c48d895f",
    "original": "https://www.latercera.com/nacional/noticia/sernageomin-y-sma-afirman-que-continuan-filtraciones-de-acidos-desde-los-bronces-y-explican-medidas-para-detenerlas/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "3bc05ec20952": {
    "copias": 1,
@@ -1666,16 +1674,16 @@
   "3c7fa73b93b6": {
    "copias": 1,
    "error": "HTTPError",
-   "fallos": 7,
+   "fallos": 8,
    "huella": "8be3e06466648ad54740c0eba29579c59e40213e5570be03a9e75da32644afcf",
    "original": "https://www.gob.cl/reportemapocho/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "3d006f0f38c2": {
    "copias": 1,
    "huella": "9c9862822624af78a7814f6e59136c80474e245e707bdaa1426ec558c5dc72b9",
    "original": "https://www.lacuarta.com/chile/noticia/gobierno-descarta-declarar-estado-de-catastrofe-por-contaminacion-en-el-rio-mapocho-no-aporta-la-solucion/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "3d2769a242e9": {
    "cambios": [
@@ -1720,7 +1728,7 @@
    "copias": 1,
    "huella": "859135b4c42104311e7a9270c250c870a665e7556a5234ff9d617f5b71f915ef",
    "original": "https://www.resumenlatinoamericano.org/2026/12/29/chile-imponen-nuevas-medidas-a-mina-los-bronces-de-anglo-american-tras-derrames-en-el-rio-mapocho/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "3f6fa399fd69": {
    "copias": 1,
@@ -1744,7 +1752,7 @@
    "copias": 1,
    "huella": "968b7f3d4e1f84478be9a7483c02d1e7ecd6e6c3e7da279157aa3b87def40cb0",
    "original": "https://radiocontacto.cl/2026/12/25/crisis-del-mapocho-camano-impulsa-iniciativa-para-proteger-el-agua/",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "400d317b3366": {
    "copias": 1,
@@ -1792,7 +1800,7 @@
    "copias": 1,
    "huella": "46c546120636ba7118ff1e6fd13934d265a4507584de93a51ad2bc0a3dac8700",
    "original": "https://www.elmostrador.cl/cultura/2026/12/28/mas-de-cien-escritores-participaron-en-encuentro-poetico-por-el-rio-mapocho/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "4224c49d620d": {
    "copias": 1,
@@ -1846,7 +1854,7 @@
    "copias": 1,
    "huella": "f236c5f0c2b1c3041af5d97655b5a8e85c5049220e61bd46bc4dbdc0bb09260f",
    "original": "https://m.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sernageomin-y-crisis-de-los-bronces-ya-no-llegan-contaminantes-al-mapocho/2026-12-28/092933.html",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "43d0bffcff5d": {
    "copias": 1,
@@ -1870,7 +1878,7 @@
    "copias": 1,
    "huella": "c0150647e062281400eff539e3a91b7d3306094289bc2aa2b716f675536d1c30",
    "original": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/28/parche-de-anglo-american-duro-menos-de-16-horas-acido-volvio-a-filtrarse-a-afluente-del-mapocho.shtml",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "447da2559dc7": {
    "copias": 1,
@@ -2001,7 +2009,7 @@
    "copias": 1,
    "huella": "ade78f64a8050e9dc3309b2cc2d73a82f2f26cdf1983ccd3816d5bffa56e6655",
    "original": "https://www.mestizos.cl/actualidad-animal/2026/12/28/lo-que-no-vemos-en-la-contaminacion-del-mapocho.html",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "4a5251a064d0": {
    "copias": 1,
@@ -2061,13 +2069,13 @@
    "copias": 1,
    "huella": "7e5aa9b02a13d232ea471685b0fd0312ce3373ae779b0a23e8781d777ffe8e00",
    "original": "https://elmundo.cr/mundo/crisis-ambiental-en-santiago-contaminacion-del-rio-mapocho-por-minera-genera-protestas-alerta-sanitaria-y-emergencia-agricola/",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "4e0848b64310": {
    "copias": 1,
    "huella": "b2697d8e35beb39457bb047a943ae2214f9ccfd8027ec3639cb34527682fc004",
    "original": "https://www.radioagricultura.cl/noticias/nacional/ministro-mas-resalta-avances-en-tranque-perez-caldera-pero-advierte-que-persisten-riesgos-en-los-bronces_20261228/",
-   "revisado": "2026-12-30T08:02:19.365803+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "4e61c347faa0": {
    "copias": 1,
@@ -2204,10 +2212,13 @@
    "revisado": "2026-12-30T10:05:37.391303+00:00"
   },
   "511fa62e80b2": {
-   "copias": 1,
-   "huella": "245917872adff29c846bd333225f0dee4b98e7c8e58af750554ce09b86277624",
+   "cambios": [
+    "2026-12-30T12:05:37.267461+00:00"
+   ],
+   "copias": 2,
+   "huella": "4adac77cd31f8715d3637b5696b88ae4b689f6fd25dfdd7f12166efa1ad25b66",
    "original": "https://www.24horas.cl/actualidad/nacional/camara-mineria-rio-mapocho-contaminacion",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "515fbd30acf6": {
    "copias": 1,
@@ -2369,10 +2380,10 @@
   "56a6cf595819": {
    "copias": 1,
    "error": "HTTPError",
-   "fallos": 7,
+   "fallos": 8,
    "huella": "fce921bc997ee53efcf95b7aacdd04f18df96b76b6ddda5d3b0328c81322f6b5",
    "original": "https://www.elmartutino.cl/noticia/sociedad/puede-llegar-el-manganeso-a-nuestras-casas-toxicologo-explica-los-riesgos-de-la-crisis-del-mapocho",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "56b3a27e8cdf": {
    "copias": 1,
@@ -2405,7 +2416,7 @@
    "copias": 2,
    "huella": "54cb9058c26cc8042183aa359bf2282846c9da13e74109f0beba0bd579fadbf2",
    "original": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-gore-metropolitano-y-oposicion-piden-decretar/2026-12-28/141228.html",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "574fe010cfc8": {
    "copias": 1,
@@ -2435,7 +2446,7 @@
    "copias": 1,
    "huella": "4b650b3ac854f9accdd9ea8710219189dd65121f5033fb252343333a4e534762",
    "original": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/24/las-millonarias-perdidas-que-podria-sufrir-los-bronces-ante-paralizacion-por-desastre-en-el-mapocho.shtml",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "58a77deb0ecc": {
    "cambios": [
@@ -2468,7 +2479,7 @@
    "copias": 1,
    "huella": "c3ff96f0bdd135158dcfc6d9e21fd99fc0df1f70fdadcf44c2562ae16ead8bc1",
    "original": "https://www.cnnchile.com/pais/contaminacion-en-el-rio-mapocho-presidente-kast-encabeza-comite-de-emergencia-ambiental-en-la-moneda/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "5a27154bcfa8": {
    "copias": 1,
@@ -2543,13 +2554,13 @@
    "copias": 2,
    "huella": "7c51f850f7423d6a902531df73933214de08a2016c6b42d83b861a7be99e148c",
    "original": "https://www.politicaelectoral.com/es/chile/eventos/crisis-los-bronces-rio-mapocho-2026",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "5e37d9acd0db": {
    "copias": 1,
    "huella": "69058aaa7dbddf95e42ec3c0503f4765f60f3de0465d70cf088a7943362fa615",
    "original": "https://www.elmostrador.cl/noticias/pais/2026/12/21/bochorno-del-gobierno-ministros-enmudecen-ante-pregunta-por-derrames-de-anglo-american-al-mapocho/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "5e8e6b0ac5b0": {
    "copias": 1,
@@ -2597,7 +2608,7 @@
    "copias": 1,
    "huella": "62463852786d1466cbbd531c83b41ec83bdd9d513275f5356dd221be1d014c0a",
    "original": "https://puranoticia.pnt.cl/nacional/ministro-mas-asegura-que-ya-no-hay-filtraciones-desde-los-bronces-hacia",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "609f0209742d": {
    "copias": 1,
@@ -2633,7 +2644,7 @@
    "copias": 1,
    "huella": "90dec2ac6c773cdf0da00088db6dbd681cfbbf69cf053878439f16469881323e",
    "original": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/21/duncan-wanblad-quien-es-el-ceo-de-anglo-american-y-cuales-son-las-empresas-duenas-de-los-bronces.shtml",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "62561998ce12": {
    "error": "ValueError",
@@ -2712,7 +2723,7 @@
    "copias": 1,
    "huella": "543a354a0a230e16143cef68c8210de857537f8f7664ded008dbad66114967ae",
    "original": "https://www.diarioestrategia.cl/texto-diario/mostrar/6143835/camara-comisiones-abordan-derrames-parte-minera-bronces",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "64a2e18880ee": {
    "copias": 1,
@@ -2734,7 +2745,7 @@
    "copias": 3,
    "huella": "2d08db109768a86d928001064e27e16db5154b3151a5151a0afed6d563d1628f",
    "original": "https://saludpublica.uchile.cl/noticias/248917/emergencia-socioambiental-del-mapocho-implicancias-para-la-salud-publica",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "66340b64366d": {
    "copias": 1,
@@ -2859,7 +2870,7 @@
    "copias": 1,
    "huella": "d9ceb7bc1d765105b1a216efbed2022dd3c25a447bfd9d9bb3481121dd799878",
    "original": "https://laderasur.com/columnas/opinion-que-podemos-construir-en-el-mapocho-lecciones-del-rio-cruces/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "6ac21266b0e7": {
    "copias": 1,
@@ -2877,7 +2888,7 @@
    "copias": 1,
    "huella": "5d8526b39bde857ddddafa05480a2b5c571640cb6d69606b184b27b3d58275df",
    "original": "https://www.diariosostenible.cl/noticia/actualidad/2026/12/valdivia-se-moviliza-en-defensa-del-rio-mapocho-y-de-todas-las-aguas",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "6b8f3401f3a7": {
    "copias": 1,
@@ -2895,7 +2906,7 @@
    "copias": 1,
    "huella": "703cf3c0e64ddf64df1d1ed68a5fa699ce69191e1bef509f1c5621715daf93a6",
    "original": "https://www.meganoticias.cl/nacional/539225-ejecutivo-anglo-american-cde-los-bronces-contaminacion-mapocho-mega-investiga-22-12-2026.html",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "6beffc36a2e3": {
    "copias": 1,
@@ -2925,7 +2936,7 @@
    "copias": 1,
    "huella": "e16ab84307e78adcc65a7f479e6010a884b30d9d60b841168cea8c4e6ddbf53f",
    "original": "https://www.terram.cl/biobiochile-cl-crisis-del-mapocho-inicia-bombeo-de-tranque-perez-caldera-y-proceso-podria-tardar-70-dias/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "6ceb63f771ce": {
    "cambios": [
@@ -2941,7 +2952,7 @@
    "copias": 1,
    "huella": "e2edf2359cc8520b09e70767aef743d3e6ab3b567a5c2793d68eb425dd88f98c",
    "original": "https://www.latercera.com/nacional/noticia/alcaldes-buscan-maximas-sanciones-contra-responsables-por-contaminacion-del-mapocho-y-alertan-que-emergencia-ambiental-continua/",
-   "revisado": "2026-12-30T08:02:19.365803+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "6d8d8840016e": {
    "error": "ValueError",
@@ -2965,7 +2976,7 @@
    "copias": 1,
    "huella": "354cfb13c08749e10353f8805600af38ba83f20c6ef1fb0d340b5f9e59707a69",
    "original": "https://www.theclinic.cl/2026/12/24/alcaldesa-de-vitacura-emplaza-a-anglo-american-por-crisis-en-los-bronces-que-no-seamos-el-plan-b-los-habitantes-de-santiago/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "6e8a65a2c9a1": {
    "error": "HTTPError",
@@ -3171,7 +3182,7 @@
    "copias": 1,
    "huella": "4774f04b7c33612c2a196b88c00dc56804770f8e9dfdfb4d32a9e464d28a59ef",
    "original": "https://www.redimin.cl/un-analisis-satelital-de-la-pucv-apunta-a-un-llenado-anomalo-en-perez-caldera-en-2025",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "7548dcc42fbf": {
    "copias": 1,
@@ -3240,7 +3251,7 @@
    "copias": 1,
    "huella": "9b07cc121d7171ab5eeb2af8515a9a5bef75fed03156329ba7e3764bef9cdea7",
    "original": "https://www.noticiaslosrios.cl/2026/12/28/organizaciones-socioambientales-convocan-a-manifestacion-en-valdivia-por-contaminacion-del-rio-mapocho/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "770214ebf54d": {
    "cambios": [
@@ -3267,7 +3278,7 @@
    "copias": 1,
    "huella": "1d56f6367bf3d9bbca1478b2d88401f675c8d087f7979ea7048d78ba7ad87c7d",
    "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/28/que-contiene-la-querella-contra-gerentes-de-anglo-por-derrames-al-rio-mapocho-y-que-penas-arriesgan.shtml",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "776fd3a9e2b3": {
    "copias": 1,
@@ -3315,7 +3326,7 @@
    "copias": 1,
    "huella": "fe6cbd86ef038410db72daaef69e343ca54fa65fd1cf17c6f48fad7170eaf307",
    "original": "https://www.diarioestrategia.cl/texto-diario/mostrar/6143462/anglo-american-reitero-descargas-desde-bronces-estero-san-francisco-detuvieron-domingo",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "786fc795df57": {
    "copias": 1,
@@ -3427,9 +3438,9 @@
   },
   "7c53fad44656": {
    "error": "ValueError",
-   "fallos": 1,
+   "fallos": 2,
    "original": "https://www.t13.cl/videos/nacional/academico-uc-riesgo-tranque-perez-caldera-4-millones-camiones-material-28-12-2026",
-   "revisado": "2026-12-29T11:20:59.540318+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "7c5bb751f005": {
    "copias": 1,
@@ -3441,7 +3452,7 @@
    "copias": 1,
    "huella": "8aec9b0e7e50c949dc57adc9f9314bd638a9f87eec9096d0a6c54e64e8819b5a",
    "original": "https://www.canal9.cl/episodios/2026/12/28/gobierno-dice-que-riesgo-de-racionamiento-de-agua-por-los-bronces-ha-bajado-a-su-minima-expresion",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "7c8c71b93c3e": {
    "cambios": [
@@ -3509,10 +3520,10 @@
   "7ddd47b6e690": {
    "copias": 1,
    "error": "HTTPError",
-   "fallos": 7,
+   "fallos": 8,
    "huella": "f6011864c69768b64283b60262cad57f04b9e360c282eeca52779153d854de3a",
    "original": "https://www.elmartutino.cl/noticia/salud/es-un-ecocidio-medica-portena-alerta-sobre-las-consecuencias-de-la-contaminacion-del-mapocho",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "7e27ef2099d7": {
    "copias": 1,
@@ -3536,7 +3547,7 @@
    "copias": 1,
    "huella": "4f26a2bd8ce17a911571d30b48b19c52a988bf212a359a343c6d2b0317c9e1a9",
    "original": "https://estapasando.cl/nacional/anglo-american-admite-que-acido-seguia-llegando-al-mapocho/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "7ed2e58a2a3a": {
    "error": "ValueError",
@@ -3553,10 +3564,10 @@
   "7f65ea4106b0": {
    "copias": 1,
    "error": "HTTPError",
-   "fallos": 1,
+   "fallos": 2,
    "huella": "433703bcc1d8d306596489b6e1df0184c3acd74ba3421cc533951fe43af7e814",
    "original": "https://elpais.com/chile/2026-12-29/la-cuarta-manifestacion-por-la-contaminacion-en-el-rio-mapocho-acaba-con-incidentes-y-desmanes-en-santiago.html",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "7f88c35b3898": {
    "copias": 1,
@@ -3682,7 +3693,7 @@
    "copias": 5,
    "huella": "2b94d9e30bb5c59b25509843cec020d925bbd0bf76685154fd6ce9dd8aefe2e1",
    "original": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-comision-especial-de-la-camara-baja-inicio-su/2026-12-28/113503.html",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "852744cdf0c0": {
    "copias": 1,
@@ -3718,7 +3729,7 @@
    "copias": 1,
    "huella": "90ec2a99b09f47e2b8735e4a17f1837b8fe9bec0a545ae7d568bd227989f3a67",
    "original": "https://demaracordilleratv.cl/2026/12/24/manganeso-en-el-rio-mapocho-seis-preguntas-sobre-los-posibles-riesgos-para-la-salud-y-el-medioambiente/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "85bf7bd52ea3": {
    "copias": 1,
@@ -3738,7 +3749,7 @@
    "copias": 1,
    "huella": "9ee65f4a8feff8c248d8c9b299fe6a3d7effa7367542b95e5670d3857b37da15",
    "original": "https://www.fmplus.cl/categoria/nacional/manganeso-mapocho-cae-22-aleja-riesgo-racionamiento",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "864763204eb1": {
    "copias": 1,
@@ -3853,7 +3864,7 @@
    "copias": 1,
    "huella": "47f5fc97639ff213a8bcf1e2554cb69aca1c3251c2cf0071072a1e83ce1daabe",
    "original": "https://www.ex-ante.cl/negocios/anglo-american-en-chile-crisis-los-bronces/",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "8974a792f7d1": {
    "copias": 1,
@@ -3868,7 +3879,7 @@
    "copias": 2,
    "huella": "b880dc54c2146c509e400a58eae5945ab3b6fbca55981e692f5986009d0a0334",
    "original": "https://www.elmostrador.cl/noticias/pais/2026/12/29/registro-inedito-en-faena-los-bronces-confirma-que-emergencia-no-ha-sido-superada/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "8a2269b601b9": {
    "error": "ValueError",
@@ -3910,7 +3921,7 @@
    "copias": 1,
    "huella": "81b42b5321490fd1d08f666cea42396bdd5e18191bd4677a55a4d266822aad23",
    "original": "https://www.tiempo21.cl/crisis-de-anglo-american-gobierno-exige-responsabilidades-y-minera-arriesga-cierre-de-los-bronces/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "8c667463c8fe": {
    "copias": 1,
@@ -3922,7 +3933,7 @@
    "copias": 1,
    "huella": "c65ba5948d209810ab03b7bcf449c89b0d77a51d501d7f85db76ec23765028ec",
    "original": "https://enfoquedigital.cl/anglo-american-reconoce-ante-la-sma-graves-fallas-instrumentales-y-descargas-estimadas-al-estero-san-francisco/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "8c9bc9c67a90": {
    "copias": 1,
@@ -3940,7 +3951,7 @@
    "copias": 1,
    "huella": "aee116c5a96bf6d20227f0b5c3ae75a8dd96a633ddb1be52fa7c2057f2fd85de",
    "original": "https://www.minsal.cl/ministra-chomali-anuncia-plan-para-la-cuenca-del-mapocho-con-enfoque-intersectorial-para-proteger-la-salud-la-seguridad-de-los-alimentos-y-el-medio-ambiente/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "8cf8da2a6b9c": {
    "copias": 1,
@@ -3985,7 +3996,7 @@
    "copias": 1,
    "huella": "c149cc0454f0ba84c465a9585288dc75a8085122ad7b3e2b8db89e37033a2b63",
    "original": "https://www.meganoticias.cl/nacional/539469-contaminacion-rio-mapocho-apertura-bocatoma-compensacion-a-agricultores-afectados-video-25-12-2026.html",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "8ede0b36c977": {
    "copias": 1,
@@ -4127,7 +4138,7 @@
    "copias": 1,
    "huella": "e3e2c49699d1b9152bac3914c1ebb6bebd7cea180f6025c822ffb35718428638",
    "original": "https://www.t13.cl/noticia/nacional/ministra-salud-pide-no-comercializar-lechugas-regadas-surcos-rio-mapocho-24-12-2026",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "92bd727970fd": {
    "copias": 1,
@@ -4375,7 +4386,7 @@
    "copias": 1,
    "huella": "0772716f9028109c023b73e5f205285b929bc6021ac9da849c6c4a5a4329fbe4",
    "original": "https://www.canal9.cl/episodios/2026/12/28/parche-de-anglo-american-duro-menos-de-16-horas-acido-volvio-a-filtrarse-a-afluente-del-mapocho",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "9ace6552c3d7": {
    "copias": 1,
@@ -4465,7 +4476,7 @@
    "copias": 1,
    "huella": "4098fd885a8ce5fe97f453b2f55703a7686dd9d899820bfd1af6dbf5b6a49cc6",
    "original": "https://www.publimetro.cl/noticias/2026/12/28/niveles-de-manganeso-en-el-rio-mapocho-aleja-el-riesgo-de-racionamiento-de-agua-potable-en-la-region-metropolitana/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "9fa88c37528f": {
    "copias": 1,
@@ -4481,12 +4492,13 @@
     "2026-12-25T22:05:39.307806+00:00",
     "2026-12-27T09:05:53.836712+00:00",
     "2026-12-28T10:05:33.475140+00:00",
-    "2026-12-29T10:05:38.574316+00:00"
+    "2026-12-29T10:05:38.574316+00:00",
+    "2026-12-30T12:05:37.267461+00:00"
    ],
-   "copias": 8,
-   "huella": "137135abc79a06b9aa66184cb26c86375be8bbb6a0ce626368b748102421df10",
+   "copias": 9,
+   "huella": "e660731b4c5fc6a88eac137291fe6bb2f49b6157fad39906d084024f690c02ea",
    "original": "https://www.eldinamo.cl/pais/2026/12/24/derrames-en-el-rio-mapocho-anglo-american-confirma-paralizacion-de-los-bronces-por-otros-15-dias-habiles/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "a024e89983ec": {
    "copias": 1,
@@ -4521,10 +4533,10 @@
   "a12caf3048a7": {
    "copias": 1,
    "error": "HTTPError",
-   "fallos": 2,
+   "fallos": 3,
    "huella": "011fa1edb7a08c705b975e00a4007421af8067f8d89e21ab0abf0e3fdb4e3c3a",
    "original": "https://www.elrancahuaso.cl/noticia/sociedad/contaminacion-del-rio-mapocho-por-que-las-plantas-de-agua-potable-no-pueden-elimi-0",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "a1a1ac691dc1": {
    "copias": 1,
@@ -4569,7 +4581,7 @@
    "copias": 1,
    "huella": "3c8eec061ceba0aa50a21f1ddf7c70f6175ebb0b412ee515142ad8cd775da582",
    "original": "https://www.infobae.com/america/america-latina/2026/12/23/chile-ceo-mundial-de-anglo-american-declara-en-calidad-de-imputado-por-contaminacion-del-rio-mapocho/",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "a33eedc29a00": {
    "copias": 1,
@@ -4683,7 +4695,7 @@
    "copias": 1,
    "huella": "519223aaaed1f4ebd16a89f89538d7a35dc925143a79039e1bd86db29665bad4",
    "original": "https://www.t13.cl/noticia/nacional/gobierno-rechaza-declarar-estado-catastrofe-por-contaminacion-al-mapocho-28-12-2026",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "a61622465b07": {
    "copias": 1,
@@ -4701,7 +4713,7 @@
    "copias": 1,
    "huella": "61e802d229db0bec5ffd21efb91021cf6f776106c85d55490e3114d49f84de06",
    "original": "https://www.eldinamo.cl/pais/2026/12/29/1-aguas-andinas-mantendra-paralizadas-seis-plantas-hasta-garantizar-estabilidad-en-el-rio-mapocho/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "a6ae7e91352a": {
    "copias": 1,
@@ -4746,7 +4758,7 @@
    "copias": 1,
    "huella": "991172639125f829c038063971d8975d484e7d857e445ca696929ad35c3c027b",
    "original": "https://www.t13.cl/798063-fb",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "a90d74604ade": {
    "error": "ValueError",
@@ -4776,7 +4788,7 @@
    "copias": 1,
    "huella": "da838ddfdfdc4069eadd646dfca7b431884ede7be51d43f92494aaf5a6820698",
    "original": "https://www.usach.cl/news/consecuencias-ecologicas-y-sanitarias-la-contaminacion-del-mapocho",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "a97ceee7a2b2": {
    "copias": 1,
@@ -4806,7 +4818,7 @@
    "copias": 1,
    "huella": "72f2a581032f90be764aea9b1acc635fc8b9729734455f7dadbb902706c5904c",
    "original": "https://auroranoticias.cl/actualidad/esperan-estabilidad-aguas-andinas-mantiene-paralizadas-seis-plantas-a-pesar-de-menores-niveles-de-manganeso-en-el-rio-mapocho/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "aa9c4796900a": {
    "copias": 1,
@@ -4824,7 +4836,7 @@
    "copias": 1,
    "huella": "46df24629ce88e9acdd786d9a4909e9040fd211d0d2b1ebb7b6a271a02230ed2",
    "original": "https://www.latercera.com/politica/noticia/derrame-en-rio-mapocho-oposicion-critica-gestion-del-gobierno-en-medio-de-la-crisis-pero-se-aleja-de-idea-de-ac-a-toledo/",
-   "revisado": "2026-12-30T08:02:19.365803+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "ab0eca2a0b21": {
    "error": "ValueError",
@@ -4944,7 +4956,7 @@
    "copias": 1,
    "huella": "48b1011fc98e51b81d8f52044f31bb87781fa8f849d63b7c5915cc50b3bdc25e",
    "original": "https://www.biobiochile.cl/especial/bbcl-investiga/noticias/articulos/2026/12/23/ni-las-sanciones-la-apuraron-21-anos-sin-resolver-el-drenaje-acido-de-anglo-american-en-los-bronces.shtml",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "af51e598c6fe": {
    "copias": 1,
@@ -4956,7 +4968,7 @@
    "copias": 1,
    "huella": "ec03d1942619fc88a155bb168d91560b2188ba15b69488506d6dc3d2c8fa4141",
    "original": "https://radio.uchile.cl/2026/12/24/desastre-en-el-rio-mapocho-u-de-chile-pone-sus-capacidades-cientificas-y-tecnicas-al-servicio-del-pais/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "afc67385cbe3": {
    "copias": 1,
@@ -4980,7 +4992,7 @@
    "copias": 1,
    "huella": "fec187213f394e4de8dfa11fcde49989e39f96599394a53201a6da5b069dcc7b",
    "original": "https://www.nodal.am/2026/12/chile-miles-de-manifestantes-exigen-el-cierre-definitivo-de-la-mina-los-bronces-operada-por-anglo-american-tras-los-derrames-contaminantes-que-afectaron-al-rio-mapocho/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "b0ca735688ac": {
    "copias": 1,
@@ -5249,7 +5261,7 @@
    "copias": 1,
    "huella": "102dde988e12635dc00aa8b610d785956875409ae6f7d057b84832bdb7a0ddee",
    "original": "https://www.perfil.com/internacional/contaminacion-de-manganeso-en-el-rio-mapocho-en-chile-cuales-son-los-riesgos-para-la-salud-a50-aEUvw3I294rh",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "babcf0504f07": {
    "copias": 1,
@@ -5273,7 +5285,7 @@
    "copias": 1,
    "huella": "c591a799ccb9ced00a94135c88c033e3bebbf9cc302892cacadf29e803af0116",
    "original": "https://reportediario.cl/2026/12/24/anglo-american-admite-que-calcula-al-ojo-descargas-hacia-el-estero-san-francisco-ch-c020efb4b46154ae",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "bb05b10cbb3d": {
    "copias": 1,
@@ -5387,7 +5399,7 @@
    "copias": 1,
    "huella": "bb98ffa6a909cdc42f6b83e3e17818bb0aed18bc65f24967fdcf5ed7c9f94501",
    "original": "https://www.ciperchile.cl/2026/12/29/radar-29-12-26/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "bfc175981106": {
    "copias": 1,
@@ -5603,7 +5615,7 @@
    "copias": 1,
    "huella": "2f69f26df4bdc5356c3909632870004c8d1a8405c44962fe5e6e966b9f8678e5",
    "original": "https://www.redimin.cl/tribunal-autorizo-detener-los-bronces-por-10-dias-frente-a-los-30-que-pidio-la-sma",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "c754fbeef7a6": {
    "error": "HTTPError",
@@ -5681,13 +5693,13 @@
    "copias": 1,
    "huella": "5688adab0ab0e27992b8cda6785e316f4a30a17665b2e287c795440cade0d296",
    "original": "https://ucvradio.cl/news/gobierno-refuerza-vigilancia-en-los-bronces-con-puesto-de-mando-y-confirma-ausencia-de-nuevos-vertimientos/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "ca7aeefc7534": {
    "copias": 1,
    "huella": "76efe893ef2edeb1755c7c479f498fb0716d823520bccfef894d36c5f93d1949",
    "original": "https://www.latercera.com/pulso/noticia/anglo-american-anuncia-que-los-bronces-estara-paralizada-por-15-dias-habiles-mas-y-wanblad-confirma-apoyo-a-los-afectados/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "caadecfb3e97": {
    "copias": 1,
@@ -5705,7 +5717,7 @@
    "copias": 1,
    "huella": "f236c5f0c2b1c3041af5d97655b5a8e85c5049220e61bd46bc4dbdc0bb09260f",
    "original": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/sernageomin-y-crisis-de-los-bronces-ya-no-llegan-contaminantes-al-mapocho/2026-12-28/092933.html",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "cbea5e188582": {
    "copias": 1,
@@ -5774,7 +5786,7 @@
    "copias": 1,
    "huella": "f81fd8dcd87154d6ba8a6ffac386d63ffd09431fbdab824d8587d88af6482ae6",
    "original": "https://adprensa.cl/proponen-cambios-al-diseno-de-multas-y-fiscalizacion-ambiental-tras-emergencia-en-los-bronces/",
-   "revisado": "2026-12-30T08:02:19.365803+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "ce8b740cf3fe": {
    "copias": 1,
@@ -5819,7 +5831,7 @@
    "copias": 1,
    "huella": "91245d4ad7a7357597986f3ac62f96b386a707392771f43a68bd687cd9c8e049",
    "original": "https://electromineria.cl/los-bronces-tranque-perez-caldera-a-un-metro-del-rebalse/",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "d1092c1202e4": {
    "copias": 1,
@@ -5901,7 +5913,7 @@
    "copias": 1,
    "huella": "6d9c09d04052110a7b485d6185e574193f35589c0f274919a6f4b4ff82a0ab69",
    "original": "https://radio.uchile.cl/2026/12/25/emergencia-ambiental-del-mapocho-tribunal-ambiental-refuerza-medidas-cautelares-tras-derrames-de-anglo-american/",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "d30ba2eac1b6": {
    "copias": 1,
@@ -5913,7 +5925,7 @@
    "copias": 1,
    "huella": "1bf1c0232b32fd127b848b616a0eadedc6f545b500387d2adfa8de16e8c81e75",
    "original": "https://www.latercera.com/pulso/noticia/segundo-tribunal-ambintal-decreto-de-oficio-medidas-cautelares-contra-anglo-american-por-la-crisis-ambiental/",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "d314af7ad34c": {
    "copias": 1,
@@ -6012,7 +6024,7 @@
    "copias": 1,
    "huella": "099c85054afbb060fa2fb17748af96a1de95987bcc393a87b7dc5878b2bee147",
    "original": "https://www.elmostrador.cl/noticias/pais/2026/12/21/crisis-del-mapocho-mas-reconoce-que-emergencia-no-esta-contenida-y-advierte-posibles-cortes-de-agua/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "d6f280c70b7b": {
    "cambios": [
@@ -6089,7 +6101,7 @@
    "copias": 1,
    "huella": "b24db41de8636c2f0c8fde0eeee058036bbd2a462732816b60ad070696f7b171",
    "original": "https://eldesconcierto.cl/medio-ambiente/emergencia-el-mapocho-el-millonario-castigo-que-enfrenta-anglo-american-y-el-peligro-nuevo-derrame-n5465207",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "d9aa0525b918": {
    "cambios": [
@@ -6129,7 +6141,7 @@
    "copias": 1,
    "huella": "f512de002953bbb0e9cca25f9ede899bc1a9b0f7a39f08ce293b8c7b20833654",
    "original": "https://www.infobae.com/america/america-latina/2026/12/28/chile-presion-a-anglo-american-para-reparar-a-los-agricultores-afectados-por-la-contaminacion-del-rio-mapocho/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "da4cf10c2eae": {
    "error": "ValueError",
@@ -6168,7 +6180,7 @@
    "copias": 2,
    "huella": "337083d0c8487de2e231e8bea6bbd791055844ecb4f2524c7e18b0f8c055a0a6",
    "original": "https://www.latercera.com/nacional/noticia/las-dudas-que-persisten-sobre-el-tranque-perez-caldera-y-la-amenaza-de-los-ultimos-grandes-deshielos-cordilleranos/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "db0606095a65": {
    "copias": 1,
@@ -6270,7 +6282,7 @@
    "copias": 1,
    "huella": "94cc6a71947027ccc6608704a8077146b7e70d545053b4050e1ec1e16aa81d0c",
    "original": "https://loncocheinformado.cl/2026/12/28/mapocho-descenso-manganeso-bocatoma-san-enrique-28-diciembre-2026/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "dfdc7a5b76c0": {
    "copias": 1,
@@ -6418,9 +6430,9 @@
   },
   "e31540376506": {
    "error": "TimeoutError",
-   "fallos": 3,
+   "fallos": 4,
    "original": "https://www.elnuevoherald.com/noticias/estados-unidos/article318662783.html",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "e317c601b9fb": {
    "copias": 1,
@@ -6444,13 +6456,13 @@
    "copias": 1,
    "huella": "ec98222383b30a2fee0573a9bd128bfe100b6c2d82afcbe26c4373e22186c758",
    "original": "https://www.t13.cl/noticia/espectaculos/no-sabia-estaba-contaminado-tita-ureta-revelo-estuvo-punto-banarse-hija-estero-24-12-2026",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "e3656bf8d357": {
    "copias": 1,
    "huella": "52686b276ed77590faf92effedd52602e34a3dbaf13eccd1399f4423d45ac60b",
    "original": "https://www.reporteminero.cl/noticia/noticias/2026/12/fiscalia-cita-duncan-wanblad-imputado-anglo-american-mapocho",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "e4275dc63e7d": {
    "copias": 1,
@@ -6492,7 +6504,7 @@
    "copias": 1,
    "huella": "3116bbfc6a314d8bf62ad3480ca3687c97dd9a29cb45aed79798e2b5211c6a1c",
    "original": "https://eldesconcierto.cl/opinion/el-mapocho-contaminado-seguimos-hablando-permisologia-n5465181",
-   "revisado": "2026-12-29T11:05:34.361547+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "e7b4d26b053f": {
    "copias": 1,
@@ -6504,7 +6516,7 @@
    "copias": 1,
    "huella": "dfe04c28f41c8f2cb3acb47e8274676330bf75a9ec04a4a965790560b3c043e5",
    "original": "https://www.latercera.com/pulso/noticia/mas-le-dijo-al-ceo-de-anglo-american-que-se-perdio-la-confianza-en-la-compania-y-habla-de-un-primer-acuerdo-de-reparacion-para-los-agricultores/",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "e81e561ecf1a": {
    "copias": 1,
@@ -6623,7 +6635,7 @@
    "copias": 1,
    "huella": "a4bfe484871b8df0380d044ee2199c37ea872b99c07579296274cd41c3f4d810",
    "original": "https://www.nuevamineria.com/revista/los-bronces-gobierno-constata-avances-en-obras-de-mitigacion-y-refuerza-monitoreo-del-tranque-perez-caldera/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "ec2d29bbe55c": {
    "copias": 1,
@@ -6796,9 +6808,9 @@
   },
   "f19f658ced16": {
    "error": "HTTPError",
-   "fallos": 2,
+   "fallos": 3,
    "original": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/olca-presenta-recurso-de-proteccion-contra-el-minsal-y-la-dga-por-reabrir-las-bocatomas%22%3EOLCA%20presenta%20recurso%20de%20protecci%C3%B3n%20contra%20el%20Minsal%20y%20la%20DGA%20por%20reabrir%20las%20bocatomas%20del%20Mapocho%20sin%20demostrar%20que%20el%20agua%20est%C3%A1%20libre%20de%20contaminaci%C3%B3n%3C/a%3E",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "f1d50acfbe78": {
    "copias": 1,
@@ -6873,7 +6885,7 @@
    "copias": 1,
    "huella": "6b6a6e3e0f83cd0178fe21af6c39e7bf7842e94e7c788d0bf84bc997b1d82e65",
    "original": "https://portalredsalud.cl/2026/12/28/plan-una-salud-cuenca-mapocho-minsal/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "f3cd861e9303": {
    "copias": 1,
@@ -6915,7 +6927,7 @@
    "copias": 1,
    "huella": "5e6ba591c6cd2749da645b96108caa59678fea1eac1eb7164d1156dab429bf76",
    "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/22/anglo-american-desmiente-a-la-sma-e-insiste-con-que-los-derrames-al-mapocho-terminaron-el-domingo.shtml",
-   "revisado": "2026-12-29T10:05:38.574316+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "f59eb7014a92": {
    "copias": 1,
@@ -6949,7 +6961,7 @@
    "copias": 3,
    "huella": "7478622ecbda203e3c78a7851d223f27babca40cb04a9a62984df41092545e60",
    "original": "https://www.portalminero.com/los-bronces-activan-bombeo-permanente-en-tranque-perez-caldera-y-avanzan-medidas-para-controlar-emergencia-ambiental",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "f63b40398614": {
    "copias": 1,
@@ -7166,7 +7178,7 @@
    "copias": 1,
    "huella": "7324d8d715057a1dd61f3ef661110d1c4e4babeb6fc5beaeae1b6447a8605630",
    "original": "https://www.latercera.com/pulso/noticia/anglo-american-compromete-fondos-de-ayuda-a-afectados-por-contaminacion-en-rio-mapocho/",
-   "revisado": "2026-12-30T09:05:35.363627+00:00"
+   "revisado": "2026-12-30T12:05:37.267461+00:00"
   },
   "fdd4c110c4b4": {
    "copias": 1,
