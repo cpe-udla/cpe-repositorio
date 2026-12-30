@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-30T22:05:43.176562+00:00",
+ "actualizado": "2026-12-30T22:14:22.894384+00:00",
  "items": [
+  {
+   "id": "0d8b92f694ad",
+   "titulo": "Mina Los Bronces: ¿porqué Codelco está en silencio?",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONHpCcnVWd2M2M1pDLU1CQXpHMm11M3RxM0FSSFRjV3IxMGlEV2REY0RMS0p5NFM5dEpTaDcySVc3Y0JrWl8zcDJIOXdkWnhzcHR0eXJtNHctclRxSjRmYUFUbllsN0Q1VzUwVldIdDhQTzJnQW1NeDVHU1g1Q2xFeGlaMXA3NnRMRkZQMQ?oc=5",
+   "fecha": "2026-12-30T22:09:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T22:14:22.894384+00:00"
+  },
   {
    "id": "e8060ab9ad61",
    "titulo": "Diputados investigarán contaminación del Mapocho vinculada a Los Bronces durante el gobierno de Boric",
@@ -705,6 +718,17 @@
    "visto": "2026-12-30T03:05:20.580273+00:00"
   },
   {
+   "id": "f4fd9ea74f85",
+   "titulo": "Aguas Andinas mantendrá detenidas seis plantas pese a mejoría en calidad del río Mapocho",
+   "medio": "Chicureo Hoy",
+   "dominio": "chicureohoy.cl",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLTNESFQzNFlDSXdfaDByWFgtTTJiVXB6WUpicloxR1hxSnR4T1VuVVJpem4yX01OOVdBZmRpRnpHWjVnd1Zhc2RqRWxhM3hmeDlwcDBwX2dkcFdLeWcza19XbTFEWXU1TG9CZFYwLU9FVTV1dlJXekYxeklhbDlfZmVUSFdJNllrTjVFbWhxZDdBSUszbzZFYVFlZWlBQmdiTnBtb1NFU0JxTW1PemZsSThmbWNJb2hXd0QyRUtxMDB4YWV3bmc?oc=5",
+   "fecha": "2026-12-30T00:56:34+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T22:14:22.894384+00:00"
+  },
+  {
    "id": "44d9d963d0cf",
    "titulo": "La contaminación del río Mapocho",
    "medio": "Ministerio de Obras Públicas",
@@ -1343,6 +1367,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-29T21:05:20.615964+00:00"
+  },
+  {
+   "id": "68684c5897c1",
+   "titulo": "SMA formulará cargos por contaminación del Río Mapocho ocurrido en 2025",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQ1R2b2J5VmdBLXlNZF9RV1ZQdEVlUzktWGZwT21iajlBaGRtQXZRRFZxZ3YxbjJMdldaSUYxTnhkZ2VocU5zT185OGRrbmt3eWNjN0Ixd1ZNWGNUVEtzWDJfQ1pGMDlhZHRwOFV3S1ljbnJ2YXpKZEZRTTlIY1MyR0YwTUs1d1dXa3ppNlNwa0tzWFhIUVRnVzUxazFaR3ZJMy10c2FkUGU3UWxVbF9PYl9NVF8yRUV1OURid3hfMm1NZFhjZElTVE9PS0tCLVRNcGhvMkZ6VmJERjhjbEFFV29EMmVQZnd4MDU0ZTliYUFJdkNTc1HSAYwBQVVfeXFMUGRweExKMElHbFFiZmZrdUlmSkdZdGFHYzdrSFpBMXU1WGNvb2llX0IzQWc2WmhwOTZGeFhNSm1DU1hoUFhDRmo5ZndJd0dnTlJHR2RXQW5mbXJhbjJnTVNiUDNZdWQ3c1R1bVJ4TENTRDNnU0sxd2N2c0w5MGg4SVBTcEU5VTNQeVNUMzU?oc=5",
+   "fecha": "2026-12-29T17:39:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-30T22:14:22.894384+00:00"
   },
   {
    "id": "deda32206561",
@@ -6240,6 +6277,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-25T16:05:19.229573+00:00"
+  },
+  {
+   "id": "7381029dc422",
+   "titulo": "Gobierno asegura que Anglo American deberá pagar por daños al Mapocho: sigue paralización",
+   "medio": "Nuevo Poder",
+   "dominio": "nuevopoder.cl",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUWFMYWtnMGNzYnFxNkpEZkNSVUgtQ0MzcmxyalB0dk5LTDZPWm1aa1lobGpOSHZQTU1TUUVLYnFULVQxZG5OWTRZVmQtMVRlY2lQM3pJaHVpdG9PaTdoNlM4LWNPTnZMenNWU05DSWRZcjJiWEthZGV6R1JOdTVXZ24zUE8zdW1td2VmS0tDOXZRSGw4WXppcDRGak95dm1YVVV1WnREMlZ1QWFsTjVCVkZXT2R2dw?oc=5",
+   "fecha": "2026-12-25T13:30:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T22:14:22.894384+00:00"
   },
   {
    "id": "73c7a4a61e86",
