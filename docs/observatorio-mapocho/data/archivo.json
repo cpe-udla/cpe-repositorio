@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-30T10:05:24.493161+00:00",
+ "actualizado": "2026-12-30T11:05:24.167489+00:00",
  "items": [
+  {
+   "id": "88fef0851b30",
+   "titulo": "Chile: contaminación del río Mapocho sigue inspirando desconfianza en los consumidores",
+   "medio": "RFI",
+   "dominio": "rfi.fr",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNb25RM1pJbWxQNnJNY3NzVVZEb2owa1h5NEJQWnZueTR1UmIwcjZobWo0TGtLNnNNb1MyYnB3WXdVNHNZNWo1eU83eUlqZm9NVzBSaDNfdXIzRDBjMmV5YVVJZ0UwUVNNS2J2LUg5WlZCZnhEc1FwZmMwak81WVRwbVVrdmFvcXgwSnFmc3puQ0N3dmxhdHIxYVBGU094U2g0Z3dCdEhENldrWWtuV2l0RzQxYnpXWkxtUjRXeWJFelcyNWJKdXBVZVlMNEIyanF4R21kUUN6RQ?oc=5",
+   "fecha": "2026-12-30T10:26:21+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T11:05:24.167489+00:00"
+  },
   {
    "id": "9b426b79237c",
    "titulo": "Pablo Camus, historiador: “Es doloroso que el saneamiento del río Mapocho se haya tirado por la borda de un momento a otro”",
@@ -5895,6 +5906,20 @@
    "visto": "2026-12-28T11:05:20.776043+00:00"
   },
   {
+   "id": "4ece1d3f03de",
+   "titulo": "Invocan Ley de Seguridad del Estado: Gobierno se querella contra Anglo American tras derrames en Los Bronces",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYlZXaUczRU9jWUtyRTdMR2ZkbE8yZkVsaFRKeUlfd21yV1RITDF1a3doWk1FaTkyd0NNRWZlRDZCZXRQX0NJNng2Zl9Xb1J3c2xxQ2pxdnlqX3FDRXgtT1U2UHVVNDNkX1dGX1hDUWtfUGVCOGhPZTRJeldhVlU4TTBfM01sRE9FWHkxbGh4SmRoaGFHdkhrXzgwU19TeHVjVWhnVWo5Zm1sUVI1T1lST3BUSnZQS1BraTEtVTY0QWJZVWNnSXhGemY5cWpiLUJzaHlmLVRRZGJoZw?oc=5",
+   "fecha": "2026-12-24T17:06:28+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T11:05:24.167489+00:00"
+  },
+  {
    "id": "da221b1ae166",
    "titulo": "Frente Amplio presenta recurso de protección contra Anglo American y cuatro ministerios por contaminación del río Mapocho",
    "medio": "Universidad de Chile",
@@ -8028,6 +8053,20 @@
     "politicas"
    ],
    "visto": "2026-12-24T13:28:37.971808+00:00"
+  },
+  {
+   "id": "795efe3927b4",
+   "titulo": "La contaminación con manganeso en el Río Mapocho en Chile genera preocupación por efectos en la salud",
+   "medio": "www.examedia.com.ar",
+   "dominio": "examedia.com.ar",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zSTJMVFdHd1BPWklCLUUxMHA1XzFjNE1XT2dVaVlPQlVwS0dYV2pHR2JGSWFJY3g4eXZDdHlLUzBGVElycnl1VDR4dzBmU0xYRndEU25UUjRwaTNhc2c?oc=5",
+   "fecha": "2026-12-23T15:27:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-30T11:05:24.167489+00:00"
   },
   {
    "id": "9ebfcb1ccfb9",
