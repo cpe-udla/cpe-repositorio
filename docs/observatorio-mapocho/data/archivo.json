@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T00:50:05.148749+00:00",
+ "actualizado": "2026-12-30T01:05:24.561406+00:00",
  "items": [
   {
    "id": "2008541bee85",
@@ -40,6 +40,20 @@
     "politicas"
    ],
    "visto": "2026-12-29T23:05:20.514471+00:00"
+  },
+  {
+   "id": "9d589e38fdb3",
+   "titulo": "Ministra de Salud advierte que agricultores del río Mapocho \"tendrán que cambiar de rubro\" si el agua no cumple la norma de riego",
+   "medio": "TVN",
+   "dominio": "tvn.cl",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUGRDcWhXQlhnYWZEMEF6NzY1QmVlTWNsVmJCd2hsTDdKQkc2UUQ3Q2xFbGVsUFJjUG5vR3IxX1lCM3lYaXlTQXVvaU9NRTREVXhXdjRLaGZaYVNvQjVxaUVLdDktbnUtNHVOV2k4TnVFWTZlVERjWjJvVDNpX3VYWnlNNEl5WUhlTVpxcTZVVHpKSDc4WDdSNzFaUVpLUURS0gGmAUFVX3lxTFBiX0ZzdmlEaVZ0blpTaFBXbkpLVUQ0VHg5U0EtaHhFcnU3bHJWSWotNmdqSUJTQlJoTTkwTnNLdW9mVEZRWHdvMmQ3MXQ1OFh4WUk5bU54blRWZ0RKSzVPRDBHSnZjc2s1MkRMZE1HWExGVUJRcERwNG1nUUtSS0h2U3FzdFo0R1JHNjV0R2ExQXRrcUZmdHAtR2tRTlc1c2diMGVoanc?oc=5",
+   "fecha": "2026-12-29T22:57:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-30T01:05:24.561406+00:00"
   },
   {
    "id": "603bffcf52fc",
@@ -3109,6 +3123,17 @@
     "politicas"
    ],
    "visto": "2026-12-28T14:05:23.560379+00:00"
+  },
+  {
+   "id": "e0e08455ddb3",
+   "titulo": "Congreso Futuro: El impacto de la contaminación del Mapocho en territorios alimentarios",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX0QyTHZwYjBLbEZsX2hMT3l2LXYwS2huMUZ6VlBiSDRCaVN6ZWlKSHppcWVkaWZ1MElNOXBYNFk1ZEZaTnFFYUxpQnBMZFdDSzBXRjlyYWt5RVBNYXFvbjlWT2xydWcwenFFT1k4UjVfcDU1N25JZ2U5d01YNl9ua0lGMlNpMldPZzdTOEJWcmduZ1RQdEtBRVE5Y2t2ZC1ERW1FaGNGU3d4TkVNVGlQeVN2QU02bC12OGJrREU2VmV5YzAwZ3JuRWRQTEF0UGREN0h6Z2I3WFlqYXRZZm9vVTZLdndMUml20gGMAUFVX3lxTE1UOUxoMHhrM0FfVHBadURpdGl4dXR3TzI3X3lhR0h5V2tjZmtoeVB2am1Fdi1tLVAtVVF0NmtRbGF4YXRIdEZ5THUwc3B1R3RfM1pHcjBqOERHNDlzUTFPWDdTOVpXeXBmUm5VcTV6bHdfN1E5RVVmNDFvNzFoRFZEczlGZ3BKNXhKVWtP?oc=5",
+   "fecha": "2026-12-27T15:52:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-30T01:05:24.561406+00:00"
   },
   {
    "id": "3bd6b77f14e6",
