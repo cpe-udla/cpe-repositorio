@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-30T02:05:21.887609+00:00",
+ "actualizado": "2026-12-30T03:05:20.580273+00:00",
  "items": [
+  {
+   "id": "181d57bdaa61",
+   "titulo": "Crisis de Los Bronces: Orrego apunta a transformar el río Mapocho en un “ecosistema protegido”",
+   "medio": "Radio Agricultura",
+   "dominio": "radioagricultura.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNnllZm1fRHpsNmt5X2VQY2JSRzdkRENTVkNpU2xkYTU5WC1VSVVYR1Q3TjJtTDFMem5sbnlYN2R1Ym9jZnhKYjRKclNxcjdwbEVIRzhtUWtUWTNxSzQ3TEhmZmp6MDZNOWFFUnV6dXVlaHJKa2FESDZCNDRkS3JaMGxHblBuNlNsNld3T3E3M0FMN0FWZmVCNF85WnRlQ04ySEl2U3hkN1lFY3BLVVNDR2NXQU9KTGNuMHNadWpwa1lXbjBFT3dCU1VEdi1yWFkzM0Y2Qi1lblBLRzduMnE3RzBFMDJ2UQ?oc=5",
+   "fecha": "2026-12-30T01:45:14+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T03:05:20.580273+00:00"
+  },
   {
    "id": "2008541bee85",
    "titulo": "Senapred anuncia más vigilancia en el tranque Pérez Caldera pese al bajo riesgo informado",
@@ -251,6 +265,19 @@
     "politicas"
    ],
    "visto": "2026-12-29T21:05:20.615964+00:00"
+  },
+  {
+   "id": "aa7567c0db96",
+   "titulo": "Esperan «estabilidad»: Aguas Andinas mantiene paralizadas seis plantas a pesar de menores niveles de manganeso en el río Mapocho",
+   "medio": "https://auroranoticias.cl/",
+   "dominio": "auroranoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTTN3UElLUXI4S1NicmRZSXBUWVRrV3VEYUZwQzNzQjZIc1N3NzVWbjVZSXF5SzdObmtIQld6VUFhOTl6Uml2akZXWGdlQ1F1SDdYamhJbXNlc19SczBzb2FncmpoVGZTZWE2eTFZWDN5SEk1X0x6MGF3RkZEU0pFbFMtNmdvVmFTZmU2UjVza2xuU2JGMHlPTGhrdlBDTzNyVWJEcEl6MGJlV0Z2Z0xDbVFRRXdSVXNPSzY2Y2JBVXRWUjFmb2ZkZDNPbGU4TUJGYWJMUVhjYXB0RWl4akMtTjNucm1tY1l0VVllRjd0RWo5ZlNma1E?oc=5",
+   "fecha": "2026-12-29T20:24:08+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-30T03:05:20.580273+00:00"
   },
   {
    "id": "7eb71c37d572",
@@ -581,6 +608,20 @@
     "politicas"
    ],
    "visto": "2026-12-29T21:05:20.615964+00:00"
+  },
+  {
+   "id": "3ba30106cc21",
+   "titulo": "Sernageomin y SMA afirman que continúan filtraciones de ácidos desde Los Bronces y explican medidas para detenerlas",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQWpCMWZSRGZ2eGtFVXROVFFsREwxRmNOTDJ5OWx5eHZTMlZXOWUzSHRWbmItcjh6YkZTaWVpTHYxeHQ1RjNjUjJNRFNDU1EwZVVNWW5sWktEVS14QTFwUnJaQ3JsSkM5bkFyTjlFcWxUSlJLeTBxazBObnk1VmVZcFduSnlOOFpYYzA0aTBxMG54SkpjYjQwRjVFSE4wellNT0pJZnlib1dFVmNsWktsS3NOaElUYTcxOUJHMHlEdk54amppTkFuR2lfVEhncEVGM1c3Q25ZcUI1MkNGN3gwbUV4Q3JsMWVNb3VzVGFiel_SAZICQVVfeXFMTjJST2RLcG9wRUNYLWtOSlFQWi1DMkpabVlWV25Vc3NuUHFPa3lsc3JhM3AzZnhndEVYeVNhRXp5UDFYRG4yVThSem4weXl4LUxqeGNCd3lzOC0tX2pzTzNhNUUtNzBVeHl1YzZONnhueDh6Umw4T3BtcGxMbmhOZVJ0WmhYV3NlTFgzX2kzZkhXaXdvYkUySTBGeDNQQVctM05Pa0w3LVZ4d1p6M0hBUWdJdE83SkdoUHQ4NVQxOGZyaVRGZVh2VlZ3WjVJdzVyWmNSZGFUWEhDMTZtSkZfbllVaTVpUWtGUzZabm9XZUpYb2c0a1M2aUN3em95bDFGSDlVZ19NOHIxbF8zVFdjb0NKdw?oc=5",
+   "fecha": "2026-12-29T17:18:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T03:05:20.580273+00:00"
   },
   {
    "id": "6c5f32374c5f",
@@ -3450,6 +3491,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-29T15:05:26.820880+00:00"
+  },
+  {
+   "id": "b9655fa2cdcd",
+   "titulo": "Tribunal Ambiental extiende paralización de Los Bronces por contaminación del Mapocho",
+   "medio": "Chócale",
+   "dominio": "chocale.cl",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2FzR21BNUt1aktHa2NJS3BTN1FhUl9rVFpjem5kX0FRMWZub21WRUZBTlJtc2pZWGpFQlN4b1owTVVqU3g3Yy1tbldkUzhPYnA5NGNISmZJdXZBa3ZURjlFY1lQX1lvTllTYnFMa3U2OG9HSThVUlJTLXJJdEZTb3I3X3g3aWhhQURqdDRGTlVFX3IxX3o0MjRtVGl5Y1VhalNNU0xLUXJVTGJQSVluZDVPRQ?oc=5",
+   "fecha": "2026-12-26T23:02:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-30T03:05:20.580273+00:00"
   },
   {
    "id": "d69d7cb1c499",
@@ -8230,6 +8285,19 @@
     "politicas"
    ],
    "visto": "2026-12-24T21:00:30.610744+00:00"
+  },
+  {
+   "id": "6fd28ed2d884",
+   "titulo": "Contaminación del río Mapocho: 10 pruebas que los agricultores necesitan reunir para reclamar una indemnización",
+   "medio": "Portal Frutícola",
+   "dominio": "portalfruticola.com",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1McUs2enBJX2xXUkF2UF90eThLRWFxZDhMR2tqOEVvZUwxa3g0R21HUUU5bUFocmRDcXBydFllbmkzN3UwQWgtOFdXTEVDeDZZOU54YUNxSGhZNS1CSWpSYl9fMWhaaUVTNUx5Y0ZDTG02NUR0RUk2QWNWV0dKVDg?oc=5",
+   "fecha": "2026-12-23T12:45:28+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-30T03:05:20.580273+00:00"
   },
   {
    "id": "3c7fa73b93b6",

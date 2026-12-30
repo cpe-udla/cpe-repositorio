@@ -1,6 +1,50 @@
 {
  "historias": [
   {
+   "id": "2026-12-30T0005",
+   "generado": "2026-12-30T03:05:20.580273+00:00",
+   "novedades": 1,
+   "slides": [
+    "historias/2026-12-30T0005/slide-1.jpg",
+    "historias/2026-12-30T0005/slide-2.jpg",
+    "historias/2026-12-30T0005/slide-3.jpg",
+    "historias/2026-12-30T0005/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Crisis de Los Bronces: Orrego apunta a transformar el río Mapocho en un “ecosistema protegido”",
+     "medio": "Radio Agricultura",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNnllZm1fRHpsNmt5X2VQY2JSRzdkRENTVkNpU2xkYTU5WC1VSVVYR1Q3TjJtTDFMem5sbnlYN2R1Ym9jZnhKYjRKclNxcjdwbEVIRzhtUWtUWTNxSzQ3TEhmZmp6MDZNOWFFUnV6dXVlaHJKa2FESDZCNDRkS3JaMGxHblBuNlNsNld3T3E3M0FMN0FWZmVCNF85WnRlQ04ySEl2U3hkN1lFY3BLVVNDR2NXQU9KTGNuMHNadWpwa1lXbjBFT3dCU1VEdi1yWFkzM0Y2Qi1lblBLRzduMnE3RzBFMDJ2UQ?oc=5"
+    },
+    {
+     "titulo": "Senapred anuncia más vigilancia en el tranque Pérez Caldera pese al bajo riesgo informado",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMFV1bWZFUVBONVR6SDFKMU11aTNlanZFNzRPN3ljMGNYWC1XWFBrYjROem9fQzZhMDl4Ql9hVko3Rk9qOURqQmFmbTFwX1RiMUN2OFpEVTNOM1VVYkgxa3NEeFd1MmRtRGxsWFdiSnloV1lMWWV3WG5QM2lwYlUxd0RrQ2l4WTJpSk5fYVJONVpiMEw2YXRMWktmcTl2V3Fvc014RHVVZnZaWE9BbEVyckRB?oc=5"
+    },
+    {
+     "titulo": "Un análisis satelital de la PUCV apunta a un llenado anómalo en Pérez Caldera en 2025",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGdsV3NUNnJxZDM3Wk1pR2FwUklTeS1tTFp1N0k0bWRkRFV0UUNGQWJ0UnZ6UTh1NU9Mb1hxNEtmRElQT3I0LVBJMlAzajVscWdFUWp4OG9NRkg4c0tXTXczMC15UDVYdmxoUEc2RFhRTFlSamdTeWNSNUd1UEk0ZlhKY0NXdjBPU1lCRW1UbXVlTVRHSHJJQ2VhX0RzaVZiNThkaE5jQmpheFJq?oc=5"
+    },
+    {
+     "titulo": "Aguas Andinas mantendrá paralizadas seis plantas hasta garantizar estabilidad en el río Mapocho",
+     "medio": "El Dínamo",
+     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUlVmZ001N25XWVBYcnVHNGZxTWVERUI0ZGlNTllVYXBoMHZYcmNPd0NHbHkteGljNjdUMU1xYmU1bGNHdGZfdDA1aldWMERodHBVSC1FUUhWVXhVTnEtSy1LV2ZWWVhmX0VzVnpScFlXeUNER0V6VGN5dVZVaW1WTTljM25EeEFTZndmTmt4RDNEUmtkWTdldTZ0LTZQd1lVeTQwRjFtQ21helZhVWw0NFBqalZUVFB5LTVyeTl4ZVJWNHRZVUdVcXVLUngwNG1rWlc1cQ?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-29T2105",
    "generado": "2026-12-30T00:05:23.611293+00:00",
    "novedades": 11,
@@ -2255,55 +2299,6 @@
      "18482937784142769"
     ],
     "fecha": "2026-12-25T06:08:09.527905+00:00"
-   }
-  },
-  {
-   "id": "2026-12-25T0005",
-   "generado": "2026-12-25T03:05:21.913936+00:00",
-   "novedades": 1,
-   "slides": [
-    "historias/2026-12-25T0005/slide-1.jpg",
-    "historias/2026-12-25T0005/slide-2.jpg",
-    "historias/2026-12-25T0005/slide-3.jpg",
-    "historias/2026-12-25T0005/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Los Bronces sigue sin poder extraer soluciones del tranque Pérez Caldera: Gobierno mantiene clausura pese a avances operacionales",
-     "medio": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVXIzR0hrOThOZWVsS2JYYWZ2bkxCSHJQUi1hUEpMaC1yMC1SR0h3ZTJIeDZKMXZJbVF4NHdOQkhIXzhjVk1FRXQ3ZkRXRU1qRHNMdWZyenBsazYzTmpONEdZY1FISXhzUlVJMWhraGJpSTNLUG9IZzdOS2wyV0N2Q0twN3BUUHBfNHNycjQwZ1BCcHdScmdZS2RMemQ5T1BKWXhrU185dHVqT0Z3QWhaZ2hUOTFWdFlwRVlhbTgxWkcyWlU3cnFBTFdQZnFyMllNMnU1MzNIVGJSb0VCUW83ZVFhNFduZw?oc=5"
-    },
-    {
-     "titulo": "MEGA | Académica UNAB aborda la emergencia por contaminación del río Mapocho",
-     "medio": "Noticias UNAB",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQWpXSXRMV0RvSzl6Y3RWa0x4UHkzZ05UemFTaUxWNWJLQXY5YV83ZnVuTldkYnB2Y01uLUMydjJHb011dzF5QW5ubWIzVWV0T0ZqV3FES3dSN2FRdXJscW9BN3BsTnVoYVlSMjNuVExwNE1GUFNRUWxwblgxejUyd0FKaFdyd0pncUlBMDJEYllWczlzLXJ4OEJBSXpIUHFBWGc?oc=5"
-    },
-    {
-     "titulo": "Tribunal decreta de oficio medidas cautelares tras vertimientos de minera Los Bronces",
-     "medio": "Tribunal Ambiental |",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaGFibW5NOWpXN2N2dmMwU19NWHNXdGI5b2lWeElWc0dzYU5fV2RjY01CNHJoazFHTDNDaFlpbDdZbHFWT0NVcG9IZEo3NHNvMWoxcmJTcE1RdEVVbm1UMTdaYkFBeWhQNzdKLUphVjBtQkgzVUVnQ1ZPQ0hIdUg3djlpeXpYV2FTRkdyTVFoTlExMldVRFY1Rng2dUhRdmFRTHMzODBRajVLd1V3dnBUcFJLRDVHdw?oc=5"
-    },
-    {
-     "titulo": "activa respuesta para proteger a personas en situación de calle ante emergencia en el río Mapocho - Ministerio de Desarrollo Social y Familia",
-     "medio": "Ministerio de Desarrollo Social y Familia",
-     "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMzl3MXR6QWhjZG5nUkp5bVA2OWtyb0VVQkljRzZYeHFrZzJmR2Q0X1E2ZUhXd1RiUG5CMlRpc28wd09qaktyaGdUMkg3RHJTVmNVdVhwV1dxU0JDUno0RkJITlJwV1ZtOWdCNVdjRVFEUGtUUlI0VnVBclpGSHlPVXUzS29OcG0tUURiZ1FEeFRXdTB1N2F5NTZNcE8weGc5RjB5RXd6YXJKSW8weGNJWEcyNEg4ZXc1ZTJaYXZCdno1SlhDOEFnT3dBUWx4enZrLVM3dEg4aXlnWlFqeG8zZGJRV2FTMHdQVzFFUENFc3VScGMxM19BVVZmSQ?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
-    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
-    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
-    "externo": ""
-   },
-   "instagram": {
-    "estado": "error",
-    "motivo": "POST 17841414527909833/media_publish: HTTP 400 {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El archivo multimedia no está listo para publicar; espera un momento\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_id\":\"A5rX2SkjVd7AJ9AdMJM7Be2\"}}",
-    "ids": [
-     "17934234087433239"
-    ],
-    "fecha": "2026-12-25T03:07:02.034003+00:00"
    }
   }
  ]
