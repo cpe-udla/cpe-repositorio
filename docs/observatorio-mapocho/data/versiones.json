@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T08:02:19.365803+00:00",
+ "actualizado": "2026-12-30T08:05:33.517260+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -2833,6 +2833,12 @@
    "huella": "4d31ba9b8e7d11a1626bc39e2b989df933ad127b99de915423abe629f30d8fac",
    "original": "https://www.24horas.cl/actualidad/nacional/contaminacion-rio-mapocho-agricultura-agronomia-lechugas",
    "revisado": "2026-12-29T15:05:40.867866+00:00"
+  },
+  "69c5c777dbc4": {
+   "copias": 1,
+   "huella": "e89c32d7f73b4deed5ba7152740ecafe9f017cdc1faffe99d2905aef0f2650b6",
+   "original": "https://www.theclinic.cl/2026/12/29/no-debieran-haber-circunstancias-anormales-pavez-no-preve-nuevos-episodio-de-contaminacion-en-el-mapocho-ante-aumento-del-caudal-por-deshielos/",
+   "revisado": "2026-12-30T08:05:33.517260+00:00"
   },
   "6a7b0ad9ae37": {
    "copias": 1,
@@ -6112,6 +6118,12 @@
    "huella": "0f88228498834752f77f78e6a2f79f32f97787b8f7a54b466653e6caaf622d5c",
    "original": "https://www.elmostrador.cl/noticias/pais/2026/12/23/los-26-dias-de-silencio-de-kast-frente-a-la-crisis-por-las-aguas-contaminadas-del-mapocho/",
    "revisado": "2026-12-30T08:02:19.365803+00:00"
+  },
+  "dae63178fce0": {
+   "copias": 1,
+   "huella": "dfa8cb831e4032ede23500bea8f542ac6721bd573bee8d051d3743f59f4bc299",
+   "original": "https://www.chicureohoy.cl/actualidad/en-bicicleta-y-a-pie-masiva-movilizacion-por-las-calles-de-santiago/",
+   "revisado": "2026-12-30T08:05:33.517260+00:00"
   },
   "db02d7042fc5": {
    "cambios": [
