@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-31T21:05:23.141849+00:00",
+ "actualizado": "2026-12-31T22:05:32.945500+00:00",
  "items": [
+  {
+   "id": "8c7bb08697c4",
+   "titulo": "Crisis del Mapocho: Tecnologías de purificación de agua surgen como alternativa para consumo",
+   "medio": "G5noticias",
+   "dominio": "g5noticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVTI5Tlo5OFdyZmEwS1BMSlFhMnRQbjluTGh4dldRSl8taG5WdnpHSW9HX0EtRzBTZFlPTTdGRHlPVUFaSDgwTWRaOHlQeXNGWXluSHQwa0FFRVBTMlcxSDJGUS04c0pVcUtsRHhVVUpTdGNncEw5ZW8yWGVTYzh6Q3hNSlAycTlORy1rSS1DLUZMUUJQNF9vR1V3d3gwWm5jaExvQ2Rub3lNTVBZa28tSjVGUV9BcjNuVWtwcGhDRWkweVE?oc=5",
+   "fecha": "2026-12-31T21:10:09+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T22:05:32.945500+00:00"
+  },
   {
    "id": "dfca6319e873",
    "titulo": "Crisis del río Mapocho se extiende al estero San Francisco: registran 17 derrames y Salud admite no tener trazabilidad de lechugas",
@@ -4722,6 +4733,20 @@
    "visto": "2026-12-28T17:05:25.298603+00:00"
   },
   {
+   "id": "36e2b8c09ab8",
+   "titulo": "\"Igual o incluso mejor que antes de la emergencia\": Ministra Chomali asegura que el agua del Mapocho cumple con los parámetros para el riego",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPdlloTklIbzg1VjRfNWdpR2x0VFBCUEZBTHBoRk9PRzhEdGIyV3lFd1NyNVhXenRkVnR2YkFjTjMzbVpDTXRQWGM0ajF2TzNzUnhyOG56QWV3WVE4dlZRXzVtbERMcFFSUDc2ZEtZbGRPcllweHJiaF9aaFdEMVMxRFk4NHppck9SazI3TFNVMUx6VmFJTEVzRlVnLXI4N0d5Yk1UWEs0ck9fMm5lZTZzTEcyT2RMVXFxRGFwWUVadVk4bi01NGpGVUxUNnRVTDUzS01tTGFkU3pJc3BTZjZiNUdfejFNeVBBbXBKWl8wWGtrNmF5b1ZLQlE1ekhpVkUzcnNBMg?oc=5",
+   "fecha": "2026-12-28T13:17:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T22:05:32.945500+00:00"
+  },
+  {
    "id": "775475c99354",
    "titulo": "¿Qué contiene la querella contra gerentes de Anglo por derrames al río Mapocho y qué penas arriesgan?",
    "medio": "BioBioChile",
@@ -4964,6 +4989,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-28T05:05:35.300840+00:00"
+  },
+  {
+   "id": "f2256eda83df",
+   "titulo": "“El responsable tiene nombre y apellido”: Kast vuelve a apuntar contra Anglo American por crisis del Mapocho y defiende respuesta del Ejecutivo",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQellGcDRKZ2YxSWFrbnR4VjljTG1saHpLWUJob0hNNFNlNXdoemo0ZjNxenE2bXFMS204aWFiQ0dQZ09XX2kzT2E0LTBHdHA4SU0zcEFlNGVMUUdZOXpvSkVMQ2kyNE42dENrdG8zajNiNnBLVGJxOGNMOGJfcEtjeFZBZ0J1VkJucmgzdzRvSlpGRDhiUHFjTi01YkNUWFQ0LTRGbklMS1JkV3ZOWndfVGFhdEVZcE5nOU1GOEhpdkNaVmNWY3ZUaWtSbE9kWkV6OU1HX1NXNTRNbzNqQ2VkN3owdjk3MkxRWGQyN2k4UnZWRFFpLUhzUnIzR0RsMWcwUjgwWEt4OVhfUDdwR0JZYnlTRTJId9IBtwJBVV95cUxOemI2Z21YVTJLYmZITmhRVXFoMzVqNXpnZnozMWlqcGxrMmVRRlcteU1Jck0wMlUyZTZ2TWtubHpQV2tVTHl1RXdSajdvcVZyQmNWQjNJVHNERHk4Wkczb2hZM0NlZGVQRmJjdkpDTUtLNTJmZFpBcXc4bzJLdVRqYk1fUkwyZGk5ZXJSUGV5bEdzSlBzZ1VoUG02YUVSS25qQ3I4eFJRUGZSRlNIQnRFODdaMjZwTGhwYkFSdEdzaXZhaE1ZU3M3LVZULTRGdDJMb0VTREZtcU94X2tuQkNlV1NZY0tzam1VMWV6ZUhoQUlVZ3UzNHJoSXhWc3VGVmEzdEFQQ0pFTGlnUnFNQUhydXZ1Y0NtYmpyZnJaZUpnT0Fxb01jeUIyYnhlR3RqUnFXb1RxNzMtWQ?oc=5",
+   "fecha": "2026-12-28T03:29:36+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T22:05:32.945500+00:00"
   },
   {
    "id": "69692975cc6d",
