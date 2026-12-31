@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-31T1805",
+   "generado": "2026-12-31T21:05:23.141849+00:00",
+   "novedades": 6,
+   "slides": [
+    "historias/2026-12-31T1805/slide-1.jpg",
+    "historias/2026-12-31T1805/slide-2.jpg",
+    "historias/2026-12-31T1805/slide-3.jpg",
+    "historias/2026-12-31T1805/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Crisis del río Mapocho se extiende al estero San Francisco: registran 17 derrames y Salud admite no tener trazabilidad de lechugas",
+     "medio": "El Pingüino",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV1hGWlN3VlFyX05DZloyS2pMTlZjMTRaOHBZTThKRHBNZ25hMkp0dU5zX0xxbTdqbXBJcU5ZbWx6dVJFaEJ2Z1Q4X1RPb00yeUNzczV0dkxSOWVsS1Fwa092WEVKMUE3R3BBcHVJbkdEMG1LRjlHR1FSV0dRRUxHMFlQM0xPTTBKZEdKa085YWV5ams3NWtCcVlkOWlOYzdJQVk1QjlPWTlEWkowZkctRjJvZGgwdW1YdU1GbDZRbkp0QU45MWF4VExnWkd2TU1fbzlYU3JtSGZjLTNkeDZPYklkeE53VDFZZ1BvWmdNTEdjdnVLVzNMazRR?oc=5"
+    },
+    {
+     "titulo": "Emergencia ambiental del río Mapocho: INTA detecta exceso de manganeso en agua de riego y mayor presencia de metales en suelos de Curacaví – La Razón",
+     "medio": "La Razon.cl",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNFptVFBsNTZESV8wZWducXl4Qmpub0dnM2ZURHNrZ3h0MVVXdmtqR0M4RTB1YWdVUEVuM0hsbjRycXhLNlFMcnhJLW1oemtqY2Z1bHlvVFZ0cTBabEdBd1JERDlMd2U5eWRxWHA2QVZPa0tfcm9sejN6cEgzU1AxN1FWR0FKUGRHV0RyOENuV1RpWmR4OW9YajBQNEZXOGQ3Yy0zM0xlRGVkeE1sRDZNODJnV2JWaTNWV1ZXMlQtWjRIdkNVVWlTb1lhbVF4Y0dSLXZpMThqV0FjMVJqcnhneVNqOTkwRDZUdjJBOEZUZnA3WnA4NEptM1RyV3VyZTFQZGc?oc=5"
+    },
+    {
+     "titulo": "Ecoansiedad: cuando la crisis ambiental del Mapocho irrumpe en nuestra vida cotidiana",
+     "medio": "El Heraldo Austral",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHV5QjZLQzNxVmdEWnNJX3dCMzI5dE55X1ZEaURKTGhlN2gtUUlkbGtscmstb2VwazVBSzZVWE15VUktTVdleEZsN0dMNXowNmowZ19tUGp4TWdMYjRzOEN5VS1NUXpBM2E0eGtCY3B0M3BxdFpLSEdtbU54eXJhb2xlSUo0dU02TlVMemlsY2g3YWtyVXRYZC1TMFNHWkczdUhYR09CbkNwOEZ1cDdjQzBxbEM2b0NYMDcw0gHAAUFVX3lxTE90clhiMjNVa2pFZlhaU1pmMTR2UWl1aFFWb3dqdlc0aGpYRkhOWWFGWU1wWUxRb1hsZlJ0MzI0dkVOSkRLSTZmOTBibWhPam1DYzdmaDBzNktkVDVaUEdsdVBXVk5EX2UzdjRPT2pQcnF5VGp6aUowdTZVbmtxc3l4WmFKOUZhSkpKbVFBbU1SNUh2R0JnX3ZpUlpQVmh2dG1TNlV0SFFJMjRaUXV2bzRfWDRBRUVwcThpbGFwdzIxWg?oc=5"
+    },
+    {
+     "titulo": "Emergencia por contaminación del Mapocho: qué muestran los datos preliminares de agua, suelo y lechugas en Curacaví y María Pinto",
+     "medio": "The Clinic",
+     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLTlvRVpxWUlLeVJVWjY4RUU5ZzRvdTA4dC1BbVVoWlJSRHg3X2szUjc0LTJVdTFTaGo2MG5NOUtfV29NX0E3Q2xtWUJlbG9SNEt4V1dEdUh5MlJzTFpraGtNdmVBaC1FUlNIWDEyZ0ExZEl6ajJUZDN1UVV1T19jTW11Rms5cWUxLWVxSVBrNTk4Qk9yR2xlODRDeUFsYTlvaHdmQXV5Nl82dHpyUWNmZzVWaHhQenlsWDZwZHB0MHpkb2I3SWpqa202YVQ3ZHF5b0VDSzE4bk5RMnpRYXE3U2V3b29LTE9LcHE1bU5BN0JGQi0zdVhn?oc=5"
+    },
+    {
+     "titulo": "¿Se puede comer lechuga tras la contaminación del río Mapocho? Minsal aclara si es seguro consumirla",
+     "medio": "Meganoticias",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVWJFZEJaT2RxSUdJUEh4anV2eHFQWms2cWF5d3F2UkpaSi02NkNqa2txaUR6andvVTIxM3Z3Q3hnYUhUYWZGZjJmNTlqQ3Voc2lQRC01TUV5N1E4YjFVcTA1UU4zbUZ3OHRueVEzTlN2OVVYWExlUDZueDRrRXE5dVlKREhzTjRmX2MyV0wyU1FkZF91NWwtQzRCdmFEeFdSdFM5alVRSUsyVmdBLTR2OU5aR3EyY3ZrRXhGT0NR0gHDAUFVX3lxTE41NjdmVHdzdE5PemZVdDh2Y3IxZWl0Ni1qcE56VWRaNWEtbWgzN0JyWkR1YV9EenZWNDRsSm1SWjZadm9XYW9YZkNKM2VIVGc0WnVrTV81bW5EamI1QUV1Ynl0ajdMRHZNaGtlNEtOV25pVG0xcDdpLXRtSUlWdlUyUG1XV3Z4bl9LNzRHY2cxNWR4RDNTcXNuWlZiM3ZpWFNnc1N2LXF4LUUwXzk4X1BkVW90Qlh6Q1JiTG41Y3dhMnRmWQ?oc=5"
+    },
+    {
+     "titulo": "Mapocho: INTA detecta 12,6 veces el límite de manganeso en agua de riego y pide cautela con lechugas",
+     "medio": "El Mostrador",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTE1wT19yY2N1Wm1sOVNCZS1jakZHaEsxSTMya0dTU21kaVdmMTd1dlVPYkE5QjNCYlJwR202Z0NTdTlTZ2dPTnpMU3c3bktlYWgwdnFYUVVvbjdkQjdWNTlOdHlGQ1MybTNlSlhzMWREVlc2TWV1ODF2X0hKd2gtTURreUxKdzZ0U2g1Ull6SjRubWtDTnA0VUtDX25lckZ0SEpOYnVlQkJ6TzlCRmRSTExfZXhUc2kxckFFV3FQYmZBc3JGblhFQXRjd2FSLUh4WWRodkFEZXc2RU56NDNEOGFqd0hmQQ?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "vulnerabilidad",
+    "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+    "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+    "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+    "externo": "https://doi.org/10.55467/reder.v9i2.197"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-31T1505",
    "generado": "2026-12-31T18:05:22.369914+00:00",
    "novedades": 9,
@@ -2245,67 +2299,6 @@
      "17965414110299029"
     ],
     "fecha": "2026-12-27T00:09:24.444634+00:00"
-   }
-  },
-  {
-   "id": "2026-12-26T1805",
-   "generado": "2026-12-26T21:05:41.356326+00:00",
-   "novedades": 9,
-   "slides": [
-    "historias/2026-12-26T1805/slide-1.jpg",
-    "historias/2026-12-26T1805/slide-2.jpg",
-    "historias/2026-12-26T1805/slide-3.jpg",
-    "historias/2026-12-26T1805/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Del Plan de Búsqueda a la emergencia del Mapocho: las controversias que marcaron el 2026 en derechos humanos",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPelMzY1d5cGJCYnMyTVR0bzl1dGhYbUx6U1JydklsZEl5VEd3azh2VFNtZHE4d2RXTVR3bl9xX1lsRmsydmlrdVEzSTVkTGwzTllEOVByS1U2U3lRdHFFZXFfbnNHeGxSMjF1WHh1dlpOMVJyQ0l3VkhoV1Znck9ESldnV0JJZkJtV3h4UFY0dEFQSUJhTC1PY3N1NkhrOGktckExMVhZS0tTcFRFUHpjb0ZKTXhkZmE0WEVra29EWlZFc0NNZVF6VTlYM0dWNWprRjZGVk5SQlRyYTg?oc=5"
-    },
-    {
-     "titulo": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWDUzRnRvbU12UmNTWndzbjlTN0ZyVXM3aHB2cWJPU2cyYVpiQ1RpeFBjQTJCOWEwQmJDODJnSFBvSWllLXA0bmJoai1CREN1MmxOTGdtcl9BdjBHNVRsbFBkaUdqcjBuMzNtVlk2QXlIMjJMQXJZSFhaWll0LUwxdFR4dFgyU0J1OHp4MkRxTUZDcnFHbDRKYUo0MEhLR2ZlMDhaWGlsdFBQYl90Y21FdFU2M3NCNnVSTEVKNm4zTVgzT1pnTGFDOGp6TXc4UQ?oc=5"
-    },
-    {
-     "titulo": "SNA alerta por pérdidas agrícolas pese a reapertura de bocatomas del Mapocho",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTUpYaDFkN3RIYjQwcG9vV1dnZ2Y4V1FYZXVuaFpUMExsNDlfV0pGVVBqc1BjaGlmOGhFU2Q5RHBTSXg2QVEySGhvQW8ycmh5cFJWVG93czRwYjNLWUZSSDRpbV96TTlRbkRya1ZsSUJrSVMza1NVUUliR3B0ZTNnTkoyVmgyQlduZVNJdXNOcGQ1cEZXLUxqVFVaQ2VjaXJBNGxBUU9jVmlxdktmUkNmWFpn?oc=5"
-    },
-    {
-     "titulo": "Ministro Mas llega a tranque Pérez Caldera y militares instalarán puesto de mando en Los Bronces",
-     "medio": "El Mostrador",
-     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOUXNVbXB4czR4RFRielY2T2xsdUtWandWam1oZDdvZU90c2lISzdTdmZvSHI2REk1WmxGX0ZyTDNSRjZCYUxpaVN1Z0Rhbk1tT3I0RWd2T1ZmeUVUQk9UTmpmcUtNYkVxaTNGZHVBajNoZXV1OVhLQmJETHR2SnhjVUZtLXl5dUZfT19OSkhwQndyR3pFVTVWMmRubE84d0V4c1huMElQRmZ4TE92aUlLOUwxcVdDbWdncWV1OVdCaWN4eExTWVk1OXJxYlVRRDdGazk5bFY5MGdUN21rVGxSYm5hTQ?oc=5"
-    },
-    {
-     "titulo": "Ministro Mas inspecciona pruebas de succión de solución ácida en tranque Pérez Caldera de Los Bronces",
-     "medio": "Chilevisión",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNajRRQzFNVFBCTW40aWJ6QUpxdVRGYjBCSTlyWkwyMTA0VktTN3E2N2F2QXh3X25uOHF1QmQwTjBkUG02OUhYQ1lYTUN4d2lkaEMzMGI3WVphMnQ4ZHlvcW9nU2lRTHI3OUpzTnI1QXg1dGt6dlhwRXM1LXZKWTJhVFpfODFwUVNaS2tYZk5XVGtDU3pkcG5TYzNiVUc4bnFxRFRzUDBhUTJReERDVExTNzhWdHZMbkh0d1U5TVdDWDd1c0dDS1ozYm1MNzNuYkcxeXgxRzlWYjVKWk9rYVZRdQ?oc=5"
-    },
-    {
-     "titulo": "Chile reabrió las 19 bocatomas del río Mapocho tras el derrame minero de Anglo American",
-     "medio": "Mendoza Today",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPT3llYWNNRlZ0ZWtqVkpUanFteG9kQ3lzcTg4bzdJZWN4TjdrWERQTWs1REdudU04Sy1YY2ttc0NCTmhEWHpoQ3VPTF9tZVhlMk53LWlETjQ4UmFCT3VDN3VwX21GZDFmVWgtWHJoSUFUb2tGSVNMUFBGeXZ5eWw4M3E3Y1BtYUpVWFVFSHNNRXJZUFZKWWloWnZLaTlBZDAyWTNBS2lDY1FyMmpZQ21uZkUyNWllQ0p0M1dxOTJRNk9ZN19rY1ItY2xkUTLSAbwBQVVfeXFMT3M3M0wtZUpWZEdXYUIzaXh3cmZiWkliVG85eWtVQVQwTFJIaXRhSmZtM3pZS21XWUFPM2x1cVpKMW1qQVdUT2d0ekJBZkNEdFVmNUwzd3p6TDlmZ0JoQ1B5dDNkQnhKZ0o5S1JLeVNFQzZFWmdvZVB6ejhxVG5kSUxjakZYa1VQLTlxVHdmWHpLd1FKNldTeEJSREx4d01oTnpPN21pUlVIV3dkUW1YVE9YYTQtQTdRLWpNZzY?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "politicas",
-    "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
-    "revista": "Revista de Arquitectura (2026)",
-    "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
-    "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "18123521204100913",
-     "17993030871093863",
-     "18101979617660770",
-     "18117895025624236"
-    ],
-    "fecha": "2026-12-26T21:08:15.466786+00:00"
    }
   }
  ]

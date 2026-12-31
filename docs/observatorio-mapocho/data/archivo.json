@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-31T20:05:20.744932+00:00",
+ "actualizado": "2026-12-31T21:05:23.141849+00:00",
  "items": [
+  {
+   "id": "dfca6319e873",
+   "titulo": "Crisis del río Mapocho se extiende al estero San Francisco: registran 17 derrames y Salud admite no tener trazabilidad de lechugas",
+   "medio": "El Pingüino",
+   "dominio": "elpinguino.com",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV1hGWlN3VlFyX05DZloyS2pMTlZjMTRaOHBZTThKRHBNZ25hMkp0dU5zX0xxbTdqbXBJcU5ZbWx6dVJFaEJ2Z1Q4X1RPb00yeUNzczV0dkxSOWVsS1Fwa092WEVKMUE3R3BBcHVJbkdEMG1LRjlHR1FSV0dRRUxHMFlQM0xPTTBKZEdKa085YWV5ams3NWtCcVlkOWlOYzdJQVk1QjlPWTlEWkowZkctRjJvZGgwdW1YdU1GbDZRbkp0QU45MWF4VExnWkd2TU1fbzlYU3JtSGZjLTNkeDZPYklkeE53VDFZZ1BvWmdNTEdjdnVLVzNMazRR?oc=5",
+   "fecha": "2026-12-31T20:10:18+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T21:05:23.141849+00:00"
+  },
   {
    "id": "e596756db6eb",
    "titulo": "Emergencia ambiental del río Mapocho: INTA detecta exceso de manganeso en agua de riego y mayor presencia de metales en suelos de Curacaví – La Razón",
@@ -356,6 +369,19 @@
    "visto": "2026-12-31T10:05:22.395649+00:00"
   },
   {
+   "id": "3205a73f541b",
+   "titulo": "Caso Anglo American: un recordatorio de los Derechos de la Naturaleza",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMF9kUkpqdVkzZk1DYzNfSG91RFM4c05mdE1IRXI5NmhyTDdsMHVZVDBleTN0NHJlaEJqUmczZ01uaVRKODV5UzZoYk1KSEhLMFZ6ekY4UUJySmJXWjVfbGF4UmxoUjZDRUVKZUZJOHVVdEhUNzVkbVg3VExiWUtsZU5aVTJ0cFFHcGl5bzhJeGppcF9TRl9vUzNKclRnRnVSWGh2SFNiUkE?oc=5",
+   "fecha": "2026-12-31T08:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T21:05:23.141849+00:00"
+  },
+  {
    "id": "b83f0d1f48a6",
    "titulo": "Autoridades de gobierno activan mesa intersectorial “Una Salud Cuenca Mapocho”",
    "medio": "Portal Red Salud",
@@ -416,6 +442,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-31T18:05:22.369914+00:00"
+  },
+  {
+   "id": "d3381bf56233",
+   "titulo": "Las protestas contra Anglo American por contaminar el río Mapocho dejan 26 heridos y 29 detenidos",
+   "medio": "EcoAvant.com",
+   "dominio": "ecoavant.com",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLWhWUUk4VXZXVnZ5REtJYUZkRTFIVXU4ZXdsMGVlcGpncDNBVmxheHhoaVJBeGQ5MTRqdnBTWlRkcWwySGdWZDRCa0dSWjRVekp2enZTZDhOUXk1eVIxZTNIVTJtRmJyNUhldlpoM05jRm5Ea3E5aWE5VThwa1lfb0lCdUhRYzkzanRNOFBZNDRtenAyc1lMcXdyUldVMkdmQlNDSEt3eTRjZzNUTGxjc3Vma09sV2JYS3RjSU5tV3J4cDZaOWNwbHp5b29RYmNZWEhLd29XNmZuZ9IB3wFBVV95cUxOTkZaclE0a0JqVXlucml3VTBVaHVlRmFLRU9OLUJCTENjVTlxSW5GcXppQ1VuNGFySDRRZU1HZk9OWlJ4eWtSbnNXeUVxTXl2VTNtSzVSX3M0ZlNfNmxuTkZNTTZwd1owTkZza0tCb3pXaEZUd1B1bVFtQTN4UXlrd2c0YlpfMHUxQkhRLXRxcTNXaGtlNWw3aFJOWkNjV0pNNjVpQ2Z5dWg1VzB6X1FQd3NmQVJJbTVyai12enlrYWtRYVlXTjBmY2JGNWNWQVBfcVBFNkdsRVZPWmx1SFQ0?oc=5",
+   "fecha": "2026-12-31T00:04:20+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T21:05:23.141849+00:00"
   },
   {
    "id": "cabc6982e2ad",
@@ -812,6 +851,17 @@
    "tipo": "Universidad",
    "ejes": [],
    "visto": "2026-12-30T19:05:24.958110+00:00"
+  },
+  {
+   "id": "625116f1770d",
+   "titulo": "Cornejo... por el desastre en el Mapocho, convocan a una movilización por el agua -",
+   "medio": "Marcelo Sapunar",
+   "dominio": "marcelosapunar.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQeGNsZHFuWDAtQ3UwRVZra0hWa21CVDhNVGZaYmxFYVpVcDRLdlg4aHpLeEFVQmhHRVFISTY5WnJzamk4aGlyLUZETXBQVmVLNVVhaWVvVnZYX2NIZk4ydkhsNWk2TnVxMzYtV2tTWWI5VWhYTWU2WG0wSW1RLU05elI3UXhRQzNYdldVOHhzRGM0UnU5cUs3UjNpajZSSWp3NEVRNGNTSU5CbVVuYnhueVI3VQ?oc=5",
+   "fecha": "2026-12-30T18:01:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T21:05:23.141849+00:00"
   },
   {
    "id": "0f5393dc8e90",
