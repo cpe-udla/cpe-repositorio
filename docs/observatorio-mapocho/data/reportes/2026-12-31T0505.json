@@ -1,0 +1,84 @@
+{
+ "id": "2026-12-31T0505",
+ "generado": "2026-12-31T08:05:49.182394+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "extractivismo": 2,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "ba8fa49e1902",
+   "titulo": "Anglo American compromete ayudas a afectados por contaminación del Mapocho",
+   "medio": "La Discusión",
+   "dominio": "ladiscusion.cl",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWGltbDhyWF82UGNLeDJ6a3FlQUpUOTdyWGJIVFRVX2xudVZpbnBIcnVSZFJIUXVsYTlwNDlrOHI5d2Zib1V1MGtkT2dxQ05SUFEyZUVFXzJnWk1RbG43QUE2ZzNZaHdpU3J3SExoU2MzVUNOREhSbWU2bTZVVm85a0ViTWhBT21XVWxuaXlRYXl3SUFOVkFhVEUzMy0ta2s?oc=5",
+   "fecha": "2026-12-29T11:50:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T08:05:49.182394+00:00"
+  },
+  {
+   "id": "3f6ecd07bc24",
+   "titulo": "Río Mapocho: levantan prohibición de venta de lechugas",
+   "medio": "24Horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYjl4QUNRREw4TGI4ZG5UN0l1X3ZSRTZOVlNmaXlYSmQycUlVMG5KdXU5bzRXZzR6elFGNlNxOV9vWkx2LVlrYVFIajlwWlZuSm1MQnc4UjRqVGN5aUVDLUtzbTBJSDM2MUkydVNCRVppTzFUbFdOcUlyTWQ1eVhSMlRyZ2FTRVZYRTVjRFdtSER5a3Bx0gGaAUFVX3lxTE5VNnh3X0FXQXJWV2UyZC1lTi04UExqNlVFV1F1Y2NXZmVBSmxFOUo2TFdNSVFISHRMMHNRRDB0WmxlTUpWMDdVSG1ldzViYjJUbXg0NE5lbnhBV1RKR1hLakl1MjhQN2ticUk3MTZ0Njd0LXNCTURvNTkxVTFOOGRvWTlOeWk5WXBvOGsxbXZLZHBQTldnNENrUVE?oc=5",
+   "fecha": "2026-12-26T13:33:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T08:05:49.182394+00:00"
+  },
+  {
+   "id": "089b83fd7d2b",
+   "titulo": "Gobierno solicita suspender venta de lechugas regadas con aguas del río Mapocho tras detectar cobre sobre la norma",
+   "medio": "El Día",
+   "dominio": "diarioeldia.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONm9xcDFYQ1NvRDNmOHdXZjZnRkZULWUyS1RVVzZzSGFUWVQxaUE0ay1sT2o0V0w5UlRobzZldGFFdVB5bnN6LWR5MFM4QWtZNkNTcTcwMkpUUS1xaHRELS1Ua29ISzVGdGNvYXF3ZHpQdFJaUUFqTzlXX19femsxNFN2c2RyVC1QUFd1UVFfcUlxbTQ5Q21LZV9LallwUHNnRnZIMUR0SmsxWERwNE1xQl9WQkFSYkhtTlJ2QXNjcmtHTW5mdGRiNG9NQWl4aUE5VWk5dkZFSDRvTEdzeFc2WHVtQloxU3hNZHJFZg?oc=5",
+   "fecha": "2026-12-24T16:30:09+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T08:05:49.182394+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

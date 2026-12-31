@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T07:05:21.174404+00:00",
+ "actualizado": "2026-12-31T08:05:49.182394+00:00",
  "items": [
   {
    "id": "b83f0d1f48a6",
@@ -2302,6 +2302,19 @@
     "politicas"
    ],
    "visto": "2026-12-29T16:05:24.451630+00:00"
+  },
+  {
+   "id": "ba8fa49e1902",
+   "titulo": "Anglo American compromete ayudas a afectados por contaminación del Mapocho",
+   "medio": "La Discusión",
+   "dominio": "ladiscusion.cl",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWGltbDhyWF82UGNLeDJ6a3FlQUpUOTdyWGJIVFRVX2xudVZpbnBIcnVSZFJIUXVsYTlwNDlrOHI5d2Zib1V1MGtkT2dxQ05SUFEyZUVFXzJnWk1RbG43QUE2ZzNZaHdpU3J3SExoU2MzVUNOREhSbWU2bTZVVm85a0ViTWhBT21XVWxuaXlRYXl3SUFOVkFhVEUzMy0ta2s?oc=5",
+   "fecha": "2026-12-29T11:50:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T08:05:49.182394+00:00"
   },
   {
    "id": "3f75a48c871e",
@@ -5702,6 +5715,17 @@
    "visto": "2026-12-30T17:05:24.431338+00:00"
   },
   {
+   "id": "3f6ecd07bc24",
+   "titulo": "Río Mapocho: levantan prohibición de venta de lechugas",
+   "medio": "24Horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYjl4QUNRREw4TGI4ZG5UN0l1X3ZSRTZOVlNmaXlYSmQycUlVMG5KdXU5bzRXZzR6elFGNlNxOV9vWkx2LVlrYVFIajlwWlZuSm1MQnc4UjRqVGN5aUVDLUtzbTBJSDM2MUkydVNCRVppTzFUbFdOcUlyTWQ1eVhSMlRyZ2FTRVZYRTVjRFdtSER5a3Bx0gGaAUFVX3lxTE5VNnh3X0FXQXJWV2UyZC1lTi04UExqNlVFV1F1Y2NXZmVBSmxFOUo2TFdNSVFISHRMMHNRRDB0WmxlTUpWMDdVSG1ldzViYjJUbXg0NE5lbnhBV1RKR1hLakl1MjhQN2ticUk3MTZ0Njd0LXNCTURvNTkxVTFOOGRvWTlOeWk5WXBvOGsxbXZLZHBQTldnNENrUVE?oc=5",
+   "fecha": "2026-12-26T13:33:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T08:05:49.182394+00:00"
+  },
+  {
    "id": "f2330efecbad",
    "titulo": "Acuerdo por US$ 5 mil millones entre Anglo American y Codelco queda en riesgo ante posible sanción a minera Los Bronces",
    "medio": "- CIPER Chile",
@@ -7662,6 +7686,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-24T18:06:10.723702+00:00"
+  },
+  {
+   "id": "089b83fd7d2b",
+   "titulo": "Gobierno solicita suspender venta de lechugas regadas con aguas del río Mapocho tras detectar cobre sobre la norma",
+   "medio": "El Día",
+   "dominio": "diarioeldia.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxONm9xcDFYQ1NvRDNmOHdXZjZnRkZULWUyS1RVVzZzSGFUWVQxaUE0ay1sT2o0V0w5UlRobzZldGFFdVB5bnN6LWR5MFM4QWtZNkNTcTcwMkpUUS1xaHRELS1Ua29ISzVGdGNvYXF3ZHpQdFJaUUFqTzlXX19femsxNFN2c2RyVC1QUFd1UVFfcUlxbTQ5Q21LZV9LallwUHNnRnZIMUR0SmsxWERwNE1xQl9WQkFSYkhtTlJ2QXNjcmtHTW5mdGRiNG9NQWl4aUE5VWk5dkZFSDRvTEdzeFc2WHVtQloxU3hNZHJFZg?oc=5",
+   "fecha": "2026-12-24T16:30:09+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T08:05:49.182394+00:00"
   },
   {
    "id": "7d1c37710968",
