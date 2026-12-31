@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-31T0005",
+ "generado": "2026-12-31T03:05:23.066321+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Universidad": 1
+ },
+ "por_eje": {},
+ "items": [
+  {
+   "id": "6f8fefd1ce3f",
+   "titulo": "Académicos y académicas de la Universidad de Chile trabajan en el Plan de Recuperación Ambiental del Río Mapocho",
+   "medio": "Universidad de Chile",
+   "dominio": "uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNFo1d0oybnJXZllqakVCTXlsaW9xN0dNOXkydjg1ekg4Ukg2V3E4c3J2bHdmLWJ4aExRTHpTZG9TTEZETTM3Vko2NmpiSTFCMlF3cmx0LU9iOEpzdDM1NnJpMmFROG5CUE5ORjhwMnJYdnpVcWctUGtoZUJ6N0tHSEVwT1B3Nl8ybTJnV1B4ZjNsQU5WMVY3RUNEMWNNN0FFR3U2ZmsxWQ?oc=5",
+   "fecha": "2026-12-29T08:00:00+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-31T03:05:23.066321+00:00"
+  }
+ ],
+ "lecturas_cpe": [],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

@@ -1,6 +1,50 @@
 {
  "historias": [
   {
+   "id": "2026-12-31T0005",
+   "generado": "2026-12-31T03:05:23.066321+00:00",
+   "novedades": 1,
+   "slides": [
+    "historias/2026-12-31T0005/slide-1.jpg",
+    "historias/2026-12-31T0005/slide-2.jpg",
+    "historias/2026-12-31T0005/slide-3.jpg",
+    "historias/2026-12-31T0005/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Ante contaminación del río Mapocho: revisa las medidas que adoptó cada supermercado para proteger las frutas y verduras",
+     "medio": "ADN Radio",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNUGhyUWdLYXE3S21XYnF4ckF2QVN4WS1qWmJJUU9FcFdlLXZhaE5tdmJqWWJBeHFpTHdLTS1QUXM0RHdleHFJaHQyVFBnQlJSSXRYLTlxbnBKQTNfTzcxWGhSWC1TLUpxdUZzcElOLXJSWnBqOVRFUW9mS0JZUXhfUzd2akVZZ05HTENKZXpKWmRSVTZQUjNVLUk5SnBuY2dpYTJnbFlCcDA5VU1wX2E3QTdieEZkWDZHX0t0LXFISFNJd3NiS0pMMXRucGM4UmFXalZfeGJ6S3dRVHZrS0FFbmRWNnRrVHZMdWfSAf4BQVVfeXFMT2ZkVGpTV01sSkktSXNKNnBWYkpNYWw1ZG9aTGUwelFhcmlMY3VBZHFqZm4xX3owNUtiTXpYOV81RGZjLWpTamlHZHUtTDFoYUJzcXIxQkRTV0tVSEZOalFlQzhnOXpFNmFLNEdJeHlCVWM5QlNqSGFwMlUweHJhTlIwNjJmdGtRZkI4WTlQRUdxSjZSNWhudE5aOTAwZ2pGZmZEbS1hN295MHlhLXEyNlAtY3YzZDNOVDFsZU5YNGlUR2NwUm9taEMyVWtNaDU4UEQ0V0ZheFBRSDJDS1RiSTBfYmpRd1dNWll0R0F4VzhtY2RTekIxZGZOcHFMRnc?oc=5"
+    },
+    {
+     "titulo": "Exigen el cierre de Los Bronces: Masiva protesta frente a Anglo American por contaminación del río Mapocho",
+     "medio": "ADN Radio",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOHFEdGJEWEJTNmJWbDVvengydld5eWl2RkkyRnlfVm9VTVZjSmE0WTVpRWdpQjJHNjhZREowNk5yUVFpbUlpNXA0dmxuNUhCTkMxVUtuOEQzNEhib0lXYjZwMnl1eWRZcVcwUTY4X1VPdllhcVVpRVJjTXJ4TUR0ajl2WG5Mc0ZsNkd1WlE3Sko4OGlVcnppTC04bFJRdEF3MVUzaV96SkRIT2pXN1BIOVdXMGN1eE5QajJoZUpnc21rNUlpSFRfdHdMOU93V1M2V3NFV1EzcXLSAewBQVVfeXFMTmlYV29rMTVDSENNRktrVk9hb2Z3X1FUVGt0Z3RBS1dxZ2pvMXViUmd6QW9fR3JmMnhVTExJbExxTXIxakg5ZkdjUmlNMUoxQ1lMQ2VwSVpuVjVoN044am9NTldvdGM2dkN5V3NubjN3cHl1RExKaEtxdWRRZS1QMzdfUTZ6dUVsNENZVlVmc2wzRm45eERfQTN5dEJiaHVkWTV6U1BYbk9MZk9EMVk4OWVSeXNTX0VXc3FtYURXV3dpTm5wdnh3aVJRbC13SHprV1FjbHRSZjcyWDlNZlk4T1N0TDU2QlNDdGZ5b3M?oc=5"
+    },
+    {
+     "titulo": "Supermercados refuerzan controles de inocuidad por contingencia en río Mapocho y buscan abastecimiento en otras regiones",
+     "medio": "La Tercera",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQODVZMW5aM080NVJBMmk5QWd5TnZyQmhWdy01NmVmNUlTMm9oejZ6U2JPS0V0c0RCTGhXZWVKYXBmX0ttN2VsRS1MT1VpdVdoMDloMEIxVVl2VkwxUENDRXRuVVhNQUNXUFliRy1tdm1GZGdJMlRneWNGRF8waWFqc2l3VjZHaFVGLWxYWmM4bzhhdEJHRHMtREV2NG9nR0VZT2dlZWJWZlUwWnN0N3hUZzNqODJvUmx3dlRCUTB4dUxQVVRUeU1aaml6cmNhT1VqcGpzSElHYkRZWUd1emdVNzgzY3ZQTGM0RmVVbXFmOTg1bGM?oc=5"
+    },
+    {
+     "titulo": "Alerta ambiental en el río Mapocho: Anglo American advierte que sedimentos podrían reactivar contaminación",
+     "medio": "Publimetro",
+     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYnltYkNZdHZ2cm1hMkhLU3I4T0pzTGh6UFFfNG9kZ0ZXaURYckE5bDJFRXo1eHZUYjJoSXFEcEFhTzI3ZUhMSXpnT0N3MEJjY3Zvb0VqXzk2R0FMOV9RMllseXluQW5ySFg5SDlEbzhkeExBcUttMG4zcHg5RGZTb2lTTHFYV20zTllEd001bXhMTmdRUUctc29FbVFkbmN3Q1dPdUw0S0hWYnRPYVVKZHVQdVk2QmhHcFNFZUU3UnhSbi1MVjhoZ05uM3hNQlMydU14S0lQQ3IxMkMxM0hkMHRfSUplRms?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-30T2105",
    "generado": "2026-12-31T00:05:24.387969+00:00",
    "novedades": 9,
@@ -2265,62 +2309,6 @@
      "18042153854885208"
     ],
     "fecha": "2026-12-26T06:07:41.492196+00:00"
-   }
-  },
-  {
-   "id": "2026-12-26T0005",
-   "generado": "2026-12-26T03:05:25.476280+00:00",
-   "novedades": 2,
-   "slides": [
-    "historias/2026-12-26T0005/slide-1.jpg",
-    "historias/2026-12-26T0005/slide-2.jpg",
-    "historias/2026-12-26T0005/slide-3.jpg",
-    "historias/2026-12-26T0005/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "“Tenemos la certeza de que esta agua es segura para el riego”: Gobierno anuncia apertura de las 19 bocatomas del río Mapocho",
-     "medio": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQzl0LUlHM3I2LXBfV25vbk1mQ05OdWhXbXh0YzcweU5xR1Y4U1Z3T1ltRW5lM0s3MDNnZERmQ3ByUU9GYU4zSTdwZ3ptYmlDaHR0eVhtUlVlR0VoOGN4elg3bWNqdkhZZ0M4eEtnWDJLM2ZPWDR5eVQ0bERBaWxHMzNSc2dYc01USUVxYWxaRlEzdVM2MmhaZU13bzBsaWRyQ1dPUlYyYnZKZGMwYlhYQWxRSXF1ZE51SUY2VDdhdzNEVDZZd0dTUEF5RXJQUzY4M0Z5YmFobGRZZlUwaEs1R05KWThENGRIRWdibllRdDRIUGvSAZQCQVVfeXFMUHZ0SnZsekdGdEVCb2pfd250SnpoSEdFMzlxUTE4X3AxMjBOZ0VqQmJSVVphU0pqRldnUlRpX0x6ZnFYenFfMk9jLTVKTXNTWlZ3YmxpQnFpR1JVcHdIdEJDSlVBQ0dQdlVReDhPY0IzNjY3NFFNSnZjMnBUNXkwVURoNEF2MkR0Y2RqdC12V0lSY2pWVjFwQjgwck1LeUMzc2hQS19jVzVmX0xZdGRUdUNkQnBwMUlMZnN3LXhoV01Wd3RXbmxubE40SXB6aXpuX1lZT3NWdFlfU3J0OEp0dXFBZUZfMmxUZWV2TmxjMlFzVFNJOXgwMDRyMFVFbkpCX1ZtQlR6Wl9oN1FjZm91UUNrSzky?oc=5"
-    },
-    {
-     "titulo": "Anuncian reaperturas de todas las bocatomas del rio Mapocho",
-     "medio": "Teletrece",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHBwRmZJMlQtaGgwWVRYY1lfLUJHSUtyeHJSWUFXbkloaHFDZVdHNG5kX2dNZVlTZEwyTmk3dXhPQzdWVjl1VDJwX2hOYUtlbVVRbWh0V21ndGVfTmh0UWtvLVJzZUpPMzcwU3JpdXpXVWY3OGthTXpYS1pGT1Foam9MVzYyb0ZpZmlRbHVUUm1rV0x5a054VEh4Y2NHNzhIVkxnblZR?oc=5"
-    },
-    {
-     "titulo": "Los Bronces: Gobierno anuncia pruebas de extracción de aguas de tranque Pérez-Caldera",
-     "medio": "Nuevo Poder",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbUxid2l0cThXbHlmY0hZQ1E1Y1ZlWUtDYk41WnAtbXFyZFg1QlZuUkNXeUYxWWg5SjNINjY3N2diV0hwd3RkbDNLRFdjWldsQ3FCWUFCQnhNZDhHbHJhcjZGeXdKZFNNZmhYa0ZyOEdMcFYyNDdzSXRBWGxqako2NFRoRTJYTHBZWGluaXpWSDB3cDdWUXZkRllqN0lPUWhSN0tMOHoyVTJqd0J5S3hJMg?oc=5"
-    },
-    {
-     "titulo": "Anglo American y el desastre de Los Bronces: una crisis de seguridad pública",
-     "medio": "- CIPER Chile",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUThIejlicHpzMnR1WXp3REJ4UGdlMHJnSTZIcF93Z05BRm5jRE4xZlFTOFpBWEdJTENlXzcxMFdQUW56M2NxOUFuTFpwY1Z5U09yMk4wWWlqX011UmxPUUFzdDlaNGRTOUJia19WWTdPZzBQYlVTeTVoNkhUdFl6eFBrN2Rsc25KeFY5RXo5aEVEbEFQYkZaZ3dFZGUwSk9jV3M3RGpiZzl5Y3VtRGp1cndEaw?oc=5"
-    },
-    {
-     "titulo": "Directora de Fundación Terram por contaminación del río Mapocho: “Habrían condiciones para empezar a hablar de ecocidio”",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcXdmNEVGWDd0RlhjYXNHMzFHLVl5Rko0QWs5NWRSQS1BQzg3UmhXa1JMTXZLTVRwbklXYklQNnUzM3YwU2gxNHoxTEo0N0FXcmVTWkZJVlBvcWZlQVdNVHdqYXIwaFVFN0Ywd3oxdFpWOU44MG51OE1uLWp6dlVxaHVvbHF3LUNLTHB1RmctanB4NzlNMzFJcVVjSXhFcFEwTFZ6REhhcWxIcW9VOF9Hd0d6NU9aQkZJNnhIRTBMZnlvSlQxalJfMjUxQVkyYkZqNDhtVEdjMlduME5OS3huZFdUQVJHNnF1?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "politicas",
-    "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
-    "revista": "Revista de Arquitectura (2026)",
-    "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
-    "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "17972507406232832",
-     "18207683338386283",
-     "17890999149505160",
-     "17931452235202306"
-    ],
-    "fecha": "2026-12-26T03:10:31.463162+00:00"
    }
   }
  ]
