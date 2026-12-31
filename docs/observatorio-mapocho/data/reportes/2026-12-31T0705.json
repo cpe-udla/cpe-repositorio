@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-31T0705",
+ "generado": "2026-12-31T10:05:22.395649+00:00",
+ "total": 6,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 6
+ },
+ "por_eje": {
+  "extractivismo": 1,
+  "politicas": 2,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "47a77e1b7c00",
+   "titulo": "Hallan más animales muertos mientras investigan contaminación del río Mapocho",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "dominio": "canal9.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRVczTVlsRzNLRm5ITWFqaVFNcXphZW5PVWhVWnJtTk9WZ3NvbFhCdGxjamhqdkd2elA3am9LSVVKZGZTOTRQM1NtMnIwOUh3R1plaXBtenhKbFpVeFpvVFdVWHk4dGRUc2owMEcxSXBNUWNoY2lyUVZkSTFicnI0ZWVVSEVwQkxpVFM2bDRSZUtTTnBDX0xLVlFYN0dRWUhjc0ZFX3RWeEVnUUJVbDlEUUVmdGVYWHFzZk0wN1NaRzJzWHJEVG5paU9PWU94ckhsdXpHMg?oc=5",
+   "fecha": "2026-12-31T09:30:40+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T10:05:22.395649+00:00"
+  },
+  {
+   "id": "72cde59202b5",
+   "titulo": "Contaminación en el Mapocho: “Esta situación ha afectado la reputación y la confianza en la minería chilena”",
+   "medio": "EL PAÍS",
+   "dominio": "elpais.com",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbW5OTkR0MVJuc2Y2a0k2Ql81eFhwbHFEVkZoYXY4a0NuNWlxaVlGU1kta243X0FzTG10Q3hBTmc2cWZmNmExc2xDT0l0aFJ6RTVBOHJTd2lNeHZRc1o0WVZrSk15cGhxNTJ1bWJQNFpFY2lCV1YtUUl5WnlVa2FEQzhmckNUWUNld1VOSk1RdmFMQS1LZUlzdGJpaExWMUZvVUx2MHVWRmhSMjZVcVo5SzJnSVNrX2JfMHNRd0MzbThYLWFac0prN05rUjRSbDQ5VHVpM3ctclREdE9hQllB0gHzAUFVX3lxTE5xZjN6Q3JyTnJ2YW1XT09WM2puSVBUNkNYRlNFUDZ1eTRIdlpBN2h5d2V4ZlkxVjdvbEJGc0xXV2hob25kNDNiMXdteEhNSEgzd3M1aldWT0dqaEZUMzVjRlFWMWZPSTRzelJwSFlxaEF5b0k4S0ttZlNTaExCcU8tckpuSnRhRFpBQm8yMWt2Njkwa1I1cWRHY0RqSEYweVU4el80RmlRSjdzZlFIWTRaS0Y3YWRkOHd5NzRyNGlZMmdZS2xhdUFEYmc0S3g3LS1VTWg5TW5KcXVCWjAxdHpKTWJETnFMUWlKNlVYbmc0VjRZSQ?oc=5",
+   "fecha": "2026-12-31T09:30:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T10:05:22.395649+00:00"
+  },
+  {
+   "id": "cebc41cd2064",
+   "titulo": "\"Nunca” apoyamos acciones armadas: la explicación de La Moneda sobre Cuba choca con los dichos de Kast y con la versión de la Casa Blanca",
+   "medio": "Interferencia",
+   "dominio": "interferencia.cl",
+   "url": "https://interferencia.cl/%3Ca%20href%3D%22/articulos/nunca-apoyamos-acciones-armadas-la-explicacion-de-la-moneda-sobre-cuba-choca-con-los%22%3E%26quot%3BNunca%E2%80%9D%20apoyamos%20acciones%20armadas%3A%20la%20explicaci%C3%B3n%20de%20La%20Moneda%20sobre%20Cuba%20choca%20con%20los%20dichos%20de%20Kast%20y%20con%20la%20versi%C3%B3n%20de%20la%20Casa%20Blanca%3C/a%3E",
+   "fecha": "2026-12-31T09:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-31T10:05:22.395649+00:00"
+  },
+  {
+   "id": "102846e9d6fa",
+   "titulo": "\"Tenemos una bomba atómica sobre Santiago\": Mañalich por crisis en río Mapocho",
+   "medio": "24Horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd0ljNFlaNUxleGJFaExDWWJPejA4bHlyeVhxWlRLZmo0MDRaMFRLX1dzaFE5SWdmVE13RHlDXy1KRHRWcW5DRUVBRTRxX05pUHdicUxWU3N2cVVqOW93LS03ODIwTXBtbG9HN3NUalNqLUNzMGVhQzdNUzNuQm9yRHF3RGJTc2ZuYWxLXzZCSdIBlAFBVV95cUxOejQ3ZVo5Q2ZyNkNVS0FWLTEzc2V3LWE0ZWMwUlh2RmlpczQ1UmhSc1dZYVJiZkJMMXlTZ0JpX3JjRDUzdTFqMGNPYVJlSnVLM0NtU2VhSDVDbkhuUTNYamtyNm8xa1I1Y1Fvb01mc0pFYlpZejJfWmx0aVBtaVBnSlVZcEJWbUllbEppekhHUS1idXR0?oc=5",
+   "fecha": "2026-12-29T10:51:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T10:05:22.395649+00:00"
+  },
+  {
+   "id": "4edee1b73358",
+   "titulo": "Ministra de Salud realiza balance por río Mapocho",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdGN5NFFpWTg2N194dzNyTmpSZ1J4ZGJJY1AwaGFDQXZRNEV3a2tYbFhDeHVIYk9KekVGUUc3Vmt1dTZXZUZzbXlnY3NYc3ZJZDIwak94Q2pHTExUSGtJcEdYYVBGS1dmSHVvNUpESUlHZ2oxRi1BR3VVMUJsT0tPWXYxN1NiNERsZHVmQlF2ajhKSTA0bkRBRHZ0akFfSXktMFBQd3NhcGhhT2RnVGc?oc=5",
+   "fecha": "2026-12-28T16:01:27+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T10:05:22.395649+00:00"
+  },
+  {
+   "id": "27207a4b1fa3",
+   "titulo": "Crisis del Mapocho: inicia bombeo de tranque Pérez Caldera y proceso podría tardar 70 días",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMkROY3RiLW02dTZHelhhdG5rZVhJZmlhSEQ4VWpaS2tOekV2NDN2ZmdKSWNpSGZHbE42NzF5Qks0MS0yWGRYYzFkazJYZjVYaDhjY1hQQW5zM3p1a3E1TnpWTDNGcXZtUDYwdzFqQTNCVTFfbXRnbUFvVnNCX0xpVkNNd1ZXUGhkUkxCVWI2ZDRzSi1jMVNMaWgzSjZNRERRTXNacmxvWVJNV0ZiSGhnU2syaU5XWTh3WGktRzg4MWJYMkx1NmMxM08yVWJIWklkbXpnU0QzUktPX3RqbHl6aUcxN3lFamZOYlZ4cUxEUEJuWTczd3FDQlRjRThDdjVhWGc?oc=5",
+   "fecha": "2026-12-28T00:37:08+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T10:05:22.395649+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
