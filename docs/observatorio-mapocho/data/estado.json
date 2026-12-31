@@ -1,13 +1,11 @@
 {
- "ultima_verificacion": "2026-12-31T14:05:20.248749+00:00",
- "nuevos_en_esta_verificacion": 5,
- "detectados_ultima_hora": 9,
- "publicados_ultima_hora": 4,
- "total_items": 1305,
+ "ultima_verificacion": "2026-12-31T15:05:22.880084+00:00",
+ "nuevos_en_esta_verificacion": 4,
+ "detectados_ultima_hora": 4,
+ "publicados_ultima_hora": 1,
+ "total_items": 1309,
  "consultas": 25,
- "consultas_con_error": [
-  "\"Los Bronces\" site:angloamerican.com: HTTPError"
- ],
- "cobertura": "parcial",
+ "consultas_con_error": [],
+ "cobertura": "completa",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
 }
