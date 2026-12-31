@@ -1,6 +1,56 @@
 {
- "actualizado": "2026-12-31T13:05:25.545236+00:00",
+ "actualizado": "2026-12-31T14:05:20.248749+00:00",
  "items": [
+  {
+   "id": "8cdb3d76331b",
+   "titulo": "Mapocho contaminado: Una política ambiental deficiente y de espalda a la ciencia",
+   "medio": "Diario Usach",
+   "dominio": "diariousach.cl",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOLWRNMVR6ZGhFSm5qaDMtUzJwSTUzOE01eUp5eXFxbE5LTHYwc25Jd0xLel9kRHZoZ0xJdUZFTWQtdE9zQk9aNERfVjhubnRPd2IwaDhSdkQ3bHA4b1pQYTZFMm92cXFGck9xd1lnTy1MZmtRY3MzUk8xVmlzbGJ3bmlyRjBEWWVIN3VwN2NSLWdMcUVmY3psaDZ3SVJQeFE?oc=5",
+   "fecha": "2026-12-31T13:17:07+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T14:05:20.248749+00:00"
+  },
+  {
+   "id": "c96f2736e30a",
+   "titulo": "Contaminación del Mapocho: Fiscalía investiga posible muerte de fauna en distintos puntos de la Región Metropolitana",
+   "medio": "Diario Usach",
+   "dominio": "diariousach.cl",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLW5Wa3dqUkw1YzBXblZMQVZ2akdiYTFHVXRod1Zia1JaYWNRUHUyVHlsYmprS0ZLWWlscGlBRnlzWGhTRGJoRDUzOFhHU2lHSWluYmFxTEg0cXBDYWdHcEowcy1tQXRQM2ZvTHVna0Nia2xCRGpIV2pfTTRndk4tbUV5cFh6dS0wcFhjN05UNWlFQjcxMlRzTy1XUUpXWTA?oc=5",
+   "fecha": "2026-12-31T13:16:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-31T14:05:20.248749+00:00"
+  },
+  {
+   "id": "dc2800e7f5c4",
+   "titulo": "Proponen plantas modificadas genéticamente para absorber manganeso vertido al Mapocho",
+   "medio": "Cooperativa Ciencia",
+   "dominio": "cooperativaciencia.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZjNJNHYyMGFuYWtNVkE1Y05jR21RMkVISnItNExNdnh1c1AxOWdkWGR0X1hRWlNscFRtMm03aDMzS0VaMHZRZzJVZVZQWXVLeWFPTGVCazVNV3U4dmt6bkI1OHJURVhHUTFyY0xCYW16TjM3YXNnQkpwV2JGRnV6OVJkVTA5amRrUnhHUjJ4OS1rSFZoTVdnQUVsU3piTS1uN3BkRnE4Y21GVV9fTndNTTlkUlc0V0hzeUxob1RyUTZ6UThJdzg2em9rODZQbVF1LXdmbnVaWTVsQWE3bW1Z?oc=5",
+   "fecha": "2026-12-31T13:06:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T14:05:20.248749+00:00"
+  },
+  {
+   "id": "3b9752bed2c3",
+   "titulo": "Los cambios de color del río Mapocho y sus afluentes: un fenómeno que viene registrándose desde antes de la actual emergencia ambiental",
+   "medio": "Ladera Sur",
+   "dominio": "laderasur.com",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOT0MycE5JN0hldGhNeWtwSV9jS2M1NFlEQUVmYlMwVVV0cjVpczVEMTZpRzlTeG1URHh5OUZFY0daV1VESnkzWFh2VzRxMFRPN0JFemQ4dnQtOE5PbThGVFBVdkcxV1V6aHdhYlRxRGR6eWdabEZyN1dEMkpUNXR6UXo1R213d3NNeDdkbnpYOS1PbWlYVUZSWU93dFUtMk9uWW1QeVgtVUNwLURIUjJoY25jME1NMU5tZGstX2ZxZmtuUThwTVFtVG04YUJGbXY4VGdEb3lFVktzOTBGUHphMVJzc2Y2cmJnSHFjYm9ybkZfeW1NVEt1UkMwX1k?oc=5",
+   "fecha": "2026-12-31T13:05:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-31T14:05:20.248749+00:00"
+  },
   {
    "id": "383aa42e93b6",
    "titulo": "James McPhee y crisis del Mapocho: “Tenemos que estar preparados para contribuir también en las fases de mediano y largo plazo”",
@@ -2399,6 +2449,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-29T18:57:41.611701+00:00"
+  },
+  {
+   "id": "ea08b0a0612f",
+   "titulo": "Gobierno lanza plan integral para proteger cuenca del Mapocho tras contaminación minera",
+   "medio": "reporteagricola.cl",
+   "dominio": "reporteagricola.cl",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeHgzZTQyT0ZGYkllSHZhaU14am5lMkRTMHlqaU1haXp6SGs1bTJUXzRNaEo0TEM5SDBTaVZaZkpTUW0wc1NoQzd4Rk9PQXNHVVJocjdEbnJXTFMzQk4ySUYwcFpaakFwdVNuMDB1R2JCLUktSFd6YWZKQjJEbVhrSjB2X0xJR1NNeklnRGlXU3B2Zm1XclVRRnNjR20zTWJ1dnA1ckpKM1QxTTRXOEMxNg?oc=5",
+   "fecha": "2026-12-29T12:24:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T14:05:20.248749+00:00"
   },
   {
    "id": "706a7b95f1f7",
