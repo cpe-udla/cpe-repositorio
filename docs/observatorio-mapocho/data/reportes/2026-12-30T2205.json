@@ -1,0 +1,112 @@
+{
+ "id": "2026-12-30T2205",
+ "generado": "2026-12-31T01:05:26.130453+00:00",
+ "total": 5,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 5
+ },
+ "por_eje": {
+  "extractivismo": 5,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "cabc6982e2ad",
+   "titulo": "Exigen el cierre de Los Bronces: Masiva protesta frente a Anglo American por contaminación del río Mapocho",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOHFEdGJEWEJTNmJWbDVvengydld5eWl2RkkyRnlfVm9VTVZjSmE0WTVpRWdpQjJHNjhZREowNk5yUVFpbUlpNXA0dmxuNUhCTkMxVUtuOEQzNEhib0lXYjZwMnl1eWRZcVcwUTY4X1VPdllhcVVpRVJjTXJ4TUR0ajl2WG5Mc0ZsNkd1WlE3Sko4OGlVcnppTC04bFJRdEF3MVUzaV96SkRIT2pXN1BIOVdXMGN1eE5QajJoZUpnc21rNUlpSFRfdHdMOU93V1M2V3NFV1EzcXLSAewBQVVfeXFMTmlYV29rMTVDSENNRktrVk9hb2Z3X1FUVGt0Z3RBS1dxZ2pvMXViUmd6QW9fR3JmMnhVTExJbExxTXIxakg5ZkdjUmlNMUoxQ1lMQ2VwSVpuVjVoN044am9NTldvdGM2dkN5V3NubjN3cHl1RExKaEtxdWRRZS1QMzdfUTZ6dUVsNENZVlVmc2wzRm45eERfQTN5dEJiaHVkWTV6U1BYbk9MZk9EMVk4OWVSeXNTX0VXc3FtYURXV3dpTm5wdnh3aVJRbC13SHprV1FjbHRSZjcyWDlNZlk4T1N0TDU2QlNDdGZ5b3M?oc=5",
+   "fecha": "2026-12-30T23:57:37+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T01:05:26.130453+00:00"
+  },
+  {
+   "id": "9ce541ef481a",
+   "titulo": "Alerta ambiental en el río Mapocho: Anglo American advierte que sedimentos podrían reactivar contaminación",
+   "medio": "Publimetro",
+   "dominio": "publimetro.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYnltYkNZdHZ2cm1hMkhLU3I4T0pzTGh6UFFfNG9kZ0ZXaURYckE5bDJFRXo1eHZUYjJoSXFEcEFhTzI3ZUhMSXpnT0N3MEJjY3Zvb0VqXzk2R0FMOV9RMllseXluQW5ySFg5SDlEbzhkeExBcUttMG4zcHg5RGZTb2lTTHFYV20zTllEd001bXhMTmdRUUctc29FbVFkbmN3Q1dPdUw0S0hWYnRPYVVKZHVQdVk2QmhHcFNFZUU3UnhSbi1MVjhoZ05uM3hNQlMydU14S0lQQ3IxMkMxM0hkMHRfSUplRms?oc=5",
+   "fecha": "2026-12-30T23:22:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T01:05:26.130453+00:00"
+  },
+  {
+   "id": "f8dd7e6ba19b",
+   "titulo": "Del rescate de los 33 mineros a crisis del Mapocho: Anglo American ficha a René Aguilar para reparar los daños",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSTU0RHZJd29uYXNsd3F3VUlzXy16WnQ2QUdBUThPcGpFblUtWlpFY2VwUlFWSW5SaV9Rc1d4LVdvRzFvSXdlMDdUZDNVUlhoYzhsWDVsZWxneTZDT3M4cWFyck1ZQ0VZajViWUgxS1VaZng2ZUxSZElfMmg4N1E5Q2wxbEFsZnlVT25zekxNNVpzQVFUdk1tY2lkcC1kRld6ZEMxTW13STBBV0ZIX0MySndIbDljWTFVRDNXenJodGRRNmRYSE1vNmQ5VEJIalVfRWhkdzNacllDQzA?oc=5",
+   "fecha": "2026-12-30T23:16:59+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T01:05:26.130453+00:00"
+  },
+  {
+   "id": "eb6e46fbdaf7",
+   "titulo": "Anglo American destina US$ 100 millones a afectados por Los Bronces",
+   "medio": "Gestión",
+   "dominio": "gestion.pe",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMW1CX05vMzJSYzlXajNDOURMaVhtbnRJYkRoenc2Y0phdmJDeU5YWE93QnNJOWM0SnQ5SGhsb0M1ZWI0cWswcUE4eU5NeVJPQjlVLVhpZG9lUWtvb3RJbTBOb3lwSm8tSlc5U0dJUmlRSWY5bVg3bkktdmloZ0RneDNZUGFtSlUwTUlfeW1fNkJjUkU2c1dOQWdGbW1GOHZ1LTFodW9CLWlXQlk5bDlEcDZMSS0?oc=5",
+   "fecha": "2026-12-30T20:15:26+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T01:05:26.130453+00:00"
+  },
+  {
+   "id": "750ba8db2cc5",
+   "titulo": "Anglo American señala que tranque Pérez Caldera se encuentra estable y cumpliendo los criterios de seguridad",
+   "medio": "Ex-ante",
+   "dominio": "ex-ante.cl",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1xeUlSdXA3S2tfMWd1bXdaZ0FOLUR6MmVDV1VGOXl0UHE4OXgyRVJxYjNEc0gtWk55S2Z5WDJPOW05LXp2UlRxdU01RXpzUFdfUUVveHhGSnBlX3FGOVVzNlhYbl9HcnFRQkhVbENoUzJkaEowNUFCNg?oc=5",
+   "fecha": "2026-12-26T15:42:55+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T01:05:26.130453+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
