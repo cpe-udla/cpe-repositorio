@@ -1,0 +1,98 @@
+{
+ "id": "2026-12-31T1005",
+ "generado": "2026-12-31T13:05:25.545236+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 4
+ },
+ "por_eje": {
+  "politicas": 1,
+  "extractivismo": 2,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "383aa42e93b6",
+   "titulo": "James McPhee y crisis del Mapocho: “Tenemos que estar preparados para contribuir también en las fases de mediano y largo plazo”",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZ3VPYjBKRnM5WFpGYTJPUlZPcGszaWZhdUNIU3R1R3ZjU3lKUUpFTU1pbldYalZ0bHBENFQ0cTNPN3ZMQWFfZklrTThNRTVwVXM0amJoUHFXX3dOUlJjNDhrRXNiWVBtMngtOFpFVHR2eU81elJEb203VV9ScVRLQnVteUYybTducVg1Ylp2X2xnSWFWZFVNbExYLW12dkpXY3RmampsbkJ3MzV4T2d0b1lSYnExX0dFaUlwVndYcUJxSjNfY2dpYWl0Mk1nbk9CRi10UnBGMC11Rzh4TmN4ZkRvZTlfeGVYRUxBLTJaUUl2UQ?oc=5",
+   "fecha": "2026-12-31T12:36:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T13:05:25.545236+00:00"
+  },
+  {
+   "id": "a049460eb514",
+   "titulo": "Río Mapocho: un año como humedal urbano, un mes en emergencia",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbjl5UlhodFJBX1RqNG1zNVJzektLVWxPVnVYbFpHTzYxYXI0STNXSDVvRnVWaHI3eEh6R3RIZTVoLUNqWUNpVWk5c3NiOTNjS2hOUE0wbjMyYzlPS2xmNlNkYUlwNUVmd3IxMlhCdTAtZVgwa09GUUYxZVhQcUdEcVRmZmsyTEd3SFE0VnNYOHdpTTI3em55Y0RWQ1ZZZm5heUZHNDU0ZEpxeXpwajdkNy1hX05OS0ExUzF1cGV0aXp5b1E3Y2c?oc=5",
+   "fecha": "2026-12-31T12:06:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-31T13:05:25.545236+00:00"
+  },
+  {
+   "id": "0d60286fd023",
+   "titulo": "Anglo American crea un fondo de 94,3 millones de dólares para apoyar a las comunidades afectadas por las fugas en Los Bronces, Chile",
+   "medio": "Uruguay Al Día",
+   "dominio": "uruguayaldia.com.uy",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNN0tZUlN1Qi1FMDNqY1FGcENCaEFFQ2ZKMjhkU1JpRmZoLUVva28yQmE2R2FJRU5oZmF0ZXpxQWJkeVFwbGwwd3Y1bGgxckFTRFRzalN3Zzk3WXNRemJnSEd0UkJHQjdPNnU2UU9MRUZBLV9VNkxsdkFRVmh1MmU2R2tqMHp4b19XS0liQmduX2ZDR053SVdrNnIwQjA2VTRTb1FpUHp3Q3RzNmM4M0lxQlM1SU5FZXdFNU1fSDJERnFjS0d4TEM0RGNyLUlKMmlmVTdlS2I2ZFRUVUlzdjRyeThKQkY0OUdTZFFJZHg2REw?oc=5",
+   "fecha": "2026-12-30T19:55:20+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T13:05:25.545236+00:00"
+  },
+  {
+   "id": "daaeb187f665",
+   "titulo": "Anglo American reconoce vulnerabilidad en Los Bronces por el deshielo y descarta riesgo en el tranque Pérez Caldera",
+   "medio": "Portal Innova",
+   "dominio": "portalinnova.cl",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjYkM3S1EwZHA1X2xDMUJJYkVXSVE5VndqM0NyNUNvdjMxMUdING53ZFd2NlVVYWluNGFzYkVteHZON2ZmeFQtWDFFNFloTG5zdzBaaXhlSTcwNkxvb1BGeFptbktlTlpvVEJQVlJrcUQwYTdpQlQ2NjBMUkhodw?oc=5",
+   "fecha": "2026-12-24T17:56:13+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T13:05:25.545236+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

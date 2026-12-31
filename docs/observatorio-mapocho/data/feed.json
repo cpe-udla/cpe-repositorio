@@ -1,6 +1,30 @@
 {
- "actualizado": "2026-12-31T12:05:22.872714+00:00",
+ "actualizado": "2026-12-31T13:05:25.545236+00:00",
  "items": [
+  {
+   "id": "383aa42e93b6",
+   "titulo": "James McPhee y crisis del Mapocho: “Tenemos que estar preparados para contribuir también en las fases de mediano y largo plazo”",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPZ3VPYjBKRnM5WFpGYTJPUlZPcGszaWZhdUNIU3R1R3ZjU3lKUUpFTU1pbldYalZ0bHBENFQ0cTNPN3ZMQWFfZklrTThNRTVwVXM0amJoUHFXX3dOUlJjNDhrRXNiWVBtMngtOFpFVHR2eU81elJEb203VV9ScVRLQnVteUYybTducVg1Ylp2X2xnSWFWZFVNbExYLW12dkpXY3RmampsbkJ3MzV4T2d0b1lSYnExX0dFaUlwVndYcUJxSjNfY2dpYWl0Mk1nbk9CRi10UnBGMC11Rzh4TmN4ZkRvZTlfeGVYRUxBLTJaUUl2UQ?oc=5",
+   "fecha": "2026-12-31T12:36:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T13:05:25.545236+00:00"
+  },
+  {
+   "id": "a049460eb514",
+   "titulo": "Río Mapocho: un año como humedal urbano, un mes en emergencia",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbjl5UlhodFJBX1RqNG1zNVJzektLVWxPVnVYbFpHTzYxYXI0STNXSDVvRnVWaHI3eEh6R3RIZTVoLUNqWUNpVWk5c3NiOTNjS2hOUE0wbjMyYzlPS2xmNlNkYUlwNUVmd3IxMlhCdTAtZVgwa09GUUYxZVhQcUdEcVRmZmsyTEd3SFE0VnNYOHdpTTI3em55Y0RWQ1ZZZm5heUZHNDU0ZEpxeXpwajdkNy1hX05OS0ExUzF1cGV0aXp5b1E3Y2c?oc=5",
+   "fecha": "2026-12-31T12:06:19+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-31T13:05:25.545236+00:00"
+  },
   {
    "id": "9195ec33a705",
    "titulo": "Contaminación del Mapocho por descargas de Anglo American: Fiscalía alerta sobre más animales muertos",
@@ -370,6 +394,19 @@
     "politicas"
    ],
    "visto": "2026-12-31T02:50:31.585616+00:00"
+  },
+  {
+   "id": "0d60286fd023",
+   "titulo": "Anglo American crea un fondo de 94,3 millones de dólares para apoyar a las comunidades afectadas por las fugas en Los Bronces, Chile",
+   "medio": "Uruguay Al Día",
+   "dominio": "uruguayaldia.com.uy",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNN0tZUlN1Qi1FMDNqY1FGcENCaEFFQ2ZKMjhkU1JpRmZoLUVva28yQmE2R2FJRU5oZmF0ZXpxQWJkeVFwbGwwd3Y1bGgxckFTRFRzalN3Zzk3WXNRemJnSEd0UkJHQjdPNnU2UU9MRUZBLV9VNkxsdkFRVmh1MmU2R2tqMHp4b19XS0liQmduX2ZDR053SVdrNnIwQjA2VTRTb1FpUHp3Q3RzNmM4M0lxQlM1SU5FZXdFNU1fSDJERnFjS0d4TEM0RGNyLUlKMmlmVTdlS2I2ZFRUVUlzdjRyeThKQkY0OUdTZFFJZHg2REw?oc=5",
+   "fecha": "2026-12-30T19:55:20+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T13:05:25.545236+00:00"
   },
   {
    "id": "6805d1ee4155",
@@ -7564,6 +7601,20 @@
     "politicas"
    ],
    "visto": "2026-12-24T21:00:30.610744+00:00"
+  },
+  {
+   "id": "daaeb187f665",
+   "titulo": "Anglo American reconoce vulnerabilidad en Los Bronces por el deshielo y descarta riesgo en el tranque Pérez Caldera",
+   "medio": "Portal Innova",
+   "dominio": "portalinnova.cl",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjYkM3S1EwZHA1X2xDMUJJYkVXSVE5VndqM0NyNUNvdjMxMUdING53ZFd2NlVVYWluNGFzYkVteHZON2ZmeFQtWDFFNFloTG5zdzBaaXhlSTcwNkxvb1BGeFptbktlTlpvVEJQVlJrcUQwYTdpQlQ2NjBMUkhodw?oc=5",
+   "fecha": "2026-12-24T17:56:13+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T13:05:25.545236+00:00"
   },
   {
    "id": "78ceb7135880",
