@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T04:05:37.225501+00:00",
+ "actualizado": "2026-12-31T05:05:45.467077+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -495,10 +495,10 @@
   "0f5393dc8e90": {
    "copias": 1,
    "error": "HTTPError",
-   "fallos": 1,
+   "fallos": 2,
    "huella": "b18898d6c1a7d99b377f04d803c09e3f9fa70d305fa13d89784f6af43f173cca",
    "original": "https://elpais.com/chile/2026-12-30/anglo-american-anuncia-un-fondo-de-ayuda-de-100-millones-de-dolares-para-los-afectados-por-la-contaminacion-del-rio-mapocho.html",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "0f920c6b11a0": {
    "copias": 1,
@@ -2279,10 +2279,10 @@
   "4cc0b6cc43a4": {
    "copias": 1,
    "error": "HTTPError",
-   "fallos": 1,
+   "fallos": 2,
    "huella": "53cb23f27298364c363ad949ec6c8f230f8de55f4b04d9cad840fd10d4e8fcf4",
    "original": "https://www.elobservatodo.cl/noticia/sociedad/tras-la-catastrofe-ambiental-de-los-bronces-anglo-american-anuncia-fondo-de-us100-m",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "4cf4d49913c5": {
    "copias": 1,
@@ -3121,7 +3121,7 @@
    "copias": 1,
    "huella": "2e5cc515f41d7a47b773e7f22a871dd717cd8d61b6823a9dc09f302cc47670e2",
    "original": "https://www.meganoticias.cl/nacional/539842-ministro-mas-maquinaria-monitoreo-estabilidad-tranque-perez-caldera-los-bronces-30-12-2026.html",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "68060246bd7c": {
    "copias": 1,
@@ -4062,7 +4062,7 @@
    "copias": 1,
    "huella": "4825e1185fcf0a5748b2c5cbf8e701208413dde0a65b0a832a5f98f9a37f1df2",
    "original": "https://www.elperiodista.cl/2026/12/ministra-toledo-admite-que-gobierno-desconoce-alcance-de-contaminacion-en-el-mapocho/",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "80f6ca65bef1": {
    "copias": 1,
@@ -4157,7 +4157,7 @@
    "copias": 1,
    "huella": "c9cb05b06b3fa1e86fc8cca17f15c5bdd4d3726c64410f4f736370cdf368526c",
    "original": "https://www.adnradio.cl/2026/12/30/sna-responde-al-anuncio-de-us100-millones-de-anglo-american-por-el-rio-mapocho-y-exige-reparacion-integral/",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "841ad34029de": {
    "copias": 1,
@@ -4526,7 +4526,7 @@
    "copias": 1,
    "huella": "3e77ff6fffdbd4ae926bb27b7bc2cee488df14fb14ab516ebeca0186b9883c88",
    "original": "https://www.adnradio.cl/2026/12/30/crisis-del-rio-mapocho-gobierno-descarta-estado-de-catastrofe-y-asegura-que-situacion-esta-bajo-control-ante-deshielos/",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "8f8b4a0809c9": {
    "copias": 1,
@@ -4982,7 +4982,7 @@
    "copias": 1,
    "huella": "8d354e1ea200aa071b609e46faceda0b7065d9d22ddfed64f64f65dd67bdb2bb",
    "original": "https://www.publimetro.cl/noticias/2026/12/30/alerta-ambiental-en-el-rio-mapocho-anglo-american-advierte-que-sedimentos-podrian-reactivar-contaminacion/",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "9d4cd1207e06": {
    "copias": 1,
@@ -5787,6 +5787,12 @@
    "original": "https://portalredsalud.cl/2026/12/22/del-mapocho-al-cerebro-los-riesgos-invisibles-de-una-contaminacion-descontrolada/",
    "revisado": "2026-12-31T01:05:40.308549+00:00"
   },
+  "b83f0d1f48a6": {
+   "copias": 1,
+   "huella": "9439905171d8d61d1adcd5823845180f99380230b10fbb11080ba38458ae5807",
+   "original": "https://portalredsalud.cl/2026/12/31/autoridades-de-gobierno-activan-mesa-intersectorial-una-salud-cuenca-mapocho/",
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
+  },
   "b871460887ad": {
    "copias": 1,
    "huella": "b002dcc8a5e81fea0a21d8ae2d6c9cf93a6edcab5cd107635a937d3d56744e9d",
@@ -6379,7 +6385,7 @@
    "copias": 1,
    "huella": "c7c9ab24c22f87a3f6302865131cc6c25e5dfe5374b124526a529d5d33866409",
    "original": "https://www.adnradio.cl/2026/12/30/exigen-el-cierre-de-los-bronces-masiva-protesta-frente-a-anglo-american-por-contaminacion-del-rio-mapocho/",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "cb6556134831": {
    "error": "ValueError",
@@ -6548,6 +6554,12 @@
    "huella": "3de1169956997573d5d0a75fd8ca48907a81a697310cb3045cf0f1d260f2d212",
    "original": "https://radio.uchile.cl/2026/12/20/ministra-francisca-toledo-apunta-a-anglo-american-como-unico-responsable-por-contaminacion-en-los-bronces/",
    "revisado": "2026-12-30T05:05:56.840325+00:00"
+  },
+  "d1ef96f517ff": {
+   "copias": 1,
+   "huella": "9eed0fd23fe115557733c010ee692fe47cd6b4f5e0f0bf004b973451d9214baa",
+   "original": "https://www.eldinamo.cl/pais/2026/12/30/anglo-american-compromete-us100-millones-para-afectados-por-derrames-en-el-mapocho-y-gobierno-responde-que-es-lo-minimo/",
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "d1f1c2da6dce": {
    "cambios": [
@@ -6749,7 +6761,7 @@
    "copias": 1,
    "huella": "db28dd76eb5037908438b7ffb043ae191a204cc044766928157ac6f5e0521d62",
    "original": "https://www.elmostrador.cl/noticias/pais/2026/12/30/cuanto-vale-contaminar-el-mapocho-anglo-american-pone-sobre-la-mesa-us100-millones/",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "d718999da56e": {
    "copias": 1,
@@ -6776,10 +6788,10 @@
    "revisado": "2026-12-31T03:05:37.101405+00:00"
   },
   "d80e92077369": {
-   "error": "ValueError",
-   "fallos": 1,
+   "copias": 1,
+   "huella": "513e9557e7c456cb31e4d44e5e0eef84301bf57074523dfdb9db3762b40dcf9c",
    "original": "https://pulsoangelino.cl/noticia/orrego-y-manejo-de-la-emergencia-del-mapocho-el-gobierno-aparentemente-se",
-   "revisado": "2026-12-30T04:05:54.367404+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "d828eb281199": {
    "copias": 1,
@@ -6998,12 +7010,13 @@
   },
   "ddf848267efd": {
    "cambios": [
-    "2026-12-31T01:05:40.308549+00:00"
+    "2026-12-31T01:05:40.308549+00:00",
+    "2026-12-31T05:05:45.467077+00:00"
    ],
-   "copias": 2,
-   "huella": "64a07363aefdcc9b9fae81bafa697331d2794c6ea37ddcb1354eb560c7bd4f1c",
+   "copias": 3,
+   "huella": "1da5c3939526c0e15cd6e893379c21037b2a6f3002f61749076d5b478d896ea2",
    "original": "https://www.ex-ante.cl/negocios/superintendente-los-bronces-anglo/",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "ddfe6beb4141": {
    "copias": 1,
@@ -7416,7 +7429,7 @@
    "copias": 1,
    "huella": "cf0ef2802ed0b3cd1031e8c5662de4200f7a9a926abf24fbcb3e70aa1da228e2",
    "original": "https://gestion.pe/mundo/internacional/anglo-american-destina-us-100-millones-a-afectados-por-los-bronces-noticia/",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "eb8f3b7648c1": {
    "copias": 1,
@@ -7818,7 +7831,7 @@
    "copias": 1,
    "huella": "972bbae70565629e8fafc5a121ffaf0a55163078097989401a816d14b05f4317",
    "original": "https://eldesconcierto.cl/actualidad/del-rescate-los-33-mineros-crisis-del-mapocho-anglo-american-ficha-rene-aguilar-reparar-los-danos-n5465376",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "f8de4dd14547": {
    "copias": 1,
@@ -8018,7 +8031,7 @@
    "copias": 1,
    "huella": "3e15f2c6040987839fe6ae57dee78024aef8195e1c895df3af16add3f4dd5ff3",
    "original": "https://www.adnradio.cl/2026/12/30/anglo-american-anuncia-fondo-de-us100-millones-para-afectados-por-contaminacion-del-rio-mapocho/",
-   "revisado": "2026-12-31T01:05:40.308549+00:00"
+   "revisado": "2026-12-31T05:05:45.467077+00:00"
   },
   "fde04546a1fd": {
    "copias": 1,

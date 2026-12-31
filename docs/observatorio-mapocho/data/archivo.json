@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-31T04:05:22.360946+00:00",
+ "actualizado": "2026-12-31T05:05:31.544972+00:00",
  "items": [
+  {
+   "id": "b83f0d1f48a6",
+   "titulo": "Autoridades de gobierno activan mesa intersectorial “Una Salud Cuenca Mapocho”",
+   "medio": "Portal Red Salud",
+   "dominio": "portalredsalud.cl",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSWhBSlJvdGMzWEhHVGRiTU51VEk0UFJ6QVctMTd3RldiLUxvMjV6Yzk3dk80ZldJcUQzODlKdjRWdlJJal9uSTBhbnhzakFCc0s2N2RxUlZIZU93M0ttSmdNOUJ2Yk9nNFJuUFVOSnU1MFNvdTJIVTRaNUxEcGZNcGxzdThhZWoyZGJCcTVNR3pyOHFIbFlDZW9DOWd3T3VIYV9nVEM3UUh0ckNUbHZNblVjMjQ?oc=5",
+   "fecha": "2026-12-31T04:51:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T05:05:31.544972+00:00"
+  },
   {
    "id": "11cf983170b9",
    "titulo": "Falla operacional en Los Bronces genera nueva alza de manganeso en el río Mapocho",
@@ -450,6 +464,20 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-31T02:05:42.262488+00:00"
+  },
+  {
+   "id": "d1ef96f517ff",
+   "titulo": "Anglo American compromete US$100 millones para afectados por derrames en el Mapocho y Gobierno responde que es “lo mínimo”",
+   "medio": "El Dínamo",
+   "dominio": "eldinamo.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPSWV2NFhTMVhtMjZZSmJtRUtEczJrVTR5Tk5aNXl4akVfLVFvbmVzcDNaSFp5MjBob1ZYaS1MbEYxZF9UWmQycUNQelNYblFsYVN6dk42UUtPQTdiZHg3cVdCalhXWnNXZnluaU51Tmd3dXJYQ3NaeVhJRmcyMUNOdEtxS3dycGptelphZS0tZGxVNENpTzIydUhZSUk0a2lEQTNPVDFmRWxGdkhMaUlySDZzTTcwVERlZEJnRjN2MTdpX3hRems5OU9xWENyYWs5WDI1Q2JsN1ZzM19JMTZ3blBRdEc3RC1WVUJGYklIb1JvQQ?oc=5",
+   "fecha": "2026-12-30T16:59:06+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T05:05:31.544972+00:00"
   },
   {
    "id": "583a0031e4de",
