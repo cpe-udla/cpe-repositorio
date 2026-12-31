@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-31T0105",
+ "generado": "2026-12-31T04:05:22.360946+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3,
+  "Universidad": 1
+ },
+ "por_eje": {
+  "extractivismo": 2
+ },
+ "items": [
+  {
+   "id": "11cf983170b9",
+   "titulo": "Falla operacional en Los Bronces genera nueva alza de manganeso en el río Mapocho",
+   "medio": "Enfoque Digital TV",
+   "dominio": "enfoquedigital.cl",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPd3hDNWNuRjF3cnBIQXRySDFwd2kwX0VrX0RkZi04dG5lanhOMzQxTlIySWNFa0FpZUN2WVJZQUVoRzk1YTJMUVN6UHJTenN3YTZjYmtHR0lrNldLQ0dEMVFSODd1VzhJZWlWX2xUZ0c0bHRzYllraHZvTlhqYTUxa3ZFcUFFUXZHRXV2WVFzNGFKWFlERlhEdWFJU05HWXNWMUp6Vkgzb0tsakI1?oc=5",
+   "fecha": "2026-12-31T03:06:29+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T04:05:22.360946+00:00"
+  },
+  {
+   "id": "888055bb9f29",
+   "titulo": "Académicos y académicas de la Universidad de Chile trabajan en el Plan de Recuperación Ambiental del Río Mapocho",
+   "medio": "Universidad de Chile",
+   "dominio": "agronomia.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmRsX1BsYVpuQkNJUElock52cTk0YXdKU1hLM1FTN0dDU1dWenlNTExINzEwNGFETlJGOWw5RzRqSU9QS0FmbVNoNUkwOElveHZMQmdFUzJ0Y1BTakM1aDFRMVZvNTVnNTdpWk1QZjZ0cnJjWV9OUU5yRnA0eElXZHVTaXc4WDFuTnp3bTV6dUhMY1I3dV8xR1VKRHp2UnRPcWR5UTZwcnZubElYUHppTGpn?oc=5",
+   "fecha": "2026-12-30T19:17:08+00:00",
+   "tipo": "Universidad",
+   "ejes": [],
+   "visto": "2026-12-31T04:05:22.360946+00:00"
+  },
+  {
+   "id": "597a34a4a271",
+   "titulo": "SUSAN: cómo un instrumento que estudia las estrellas también puede monitorear el agua del río Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOazN0WWpfdld3Mk9qVWdEZlRqWlBaclJsbTdNZEt0ZWVmTkVaWUwxOHVKSFI5bmI0QUNjdHhwVzJnTjVDZUtYMWtuWmNFY1hnWlViaUhnazV0M2JlZ0dwMGhYREhBMWtQeXl4RkExVzFkNDZmNFpfRG41bjdDbE5sYTlEY0VLUExMN0NvOXBqOGw4ajRjc1NHdWdWMDA4ZkdiaXhhVXhUS0tYUlRhRWE2UXAtRnRsT0h3RzQyTDllZ2o4QkZPd0tiaGdLYWZma0ctcFZRQ2tySTZGQWplbkpWT3pjQm5uV1VlUUcycVBYb0dUZVA4U1VsUHVweEQ5dk5icUxVZG9wRjc5clpJNVIw?oc=5",
+   "fecha": "2026-12-30T15:26:20+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T04:05:22.360946+00:00"
+  },
+  {
+   "id": "c317092830a6",
+   "titulo": "Ejército instala puesto de mando al interior de Los Bronces por derrames de Anglo American",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdUttUEt3bWh1ZDdZNnJhMTY3X0pwT3N1dnlTclFndXdSdzVRUWtoVnd2alB4YmtXX0pDN2FfQzEtdDdKUFRsUkhfOTgwVlVlU1pBc0xic3IxUVZSbnlvVTMwQmlXQ1Q5NGRGYzFzMmZEMUNxUTg0NGpVYmVGRHJiWHBtRWY5RDRRRVR3TTJBOHJ3Z2hlLVBUd21mU0RneVJLREpFcDMzcElUd3cyLXA0dlZsUFFKNzEyQ0lfcW5PMnZmOUNZ0gHYAUFVX3lxTE9qUmdrYjNYTUNjb041Y2NJU1NmSGxHNDQ0UDNVcXZ2Q19GZ210d0ZrMDUtN0lGT0JRU0lRNW9QbmRzN2IzVHRhNnliUWZiakJRSi12cnNtQzlrOGJ3eThqQnlmT1pFSy05Yi05SXVQSHVsdTNUcXBLSW42SENDcHFsalJJb2ZqVGx4YnUxRm1CcVFURXVHVFc1TE5CYnRJME5UQV91dkVLUVhYb0tESkw0aWFTRlkxU09RX1JyNEZBZjctVG1kSVVmaUpOdkxpdGxBMlhyWFV4SA?oc=5",
+   "fecha": "2026-12-27T18:46:26+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T04:05:22.360946+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
