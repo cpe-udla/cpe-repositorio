@@ -1,6 +1,19 @@
 {
- "actualizado": "2026-12-31T18:53:22.195206+00:00",
+ "actualizado": "2026-12-31T19:05:20.529833+00:00",
  "items": [
+  {
+   "id": "ef2b8e1ecbe4",
+   "titulo": "Emergencia por contaminación del Mapocho: qué muestran los datos preliminares de agua, suelo y lechugas en Curacaví y María Pinto",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOLTlvRVpxWUlLeVJVWjY4RUU5ZzRvdTA4dC1BbVVoWlJSRHg3X2szUjc0LTJVdTFTaGo2MG5NOUtfV29NX0E3Q2xtWUJlbG9SNEt4V1dEdUh5MlJzTFpraGtNdmVBaC1FUlNIWDEyZ0ExZEl6ajJUZDN1UVV1T19jTW11Rms5cWUxLWVxSVBrNTk4Qk9yR2xlODRDeUFsYTlvaHdmQXV5Nl82dHpyUWNmZzVWaHhQenlsWDZwZHB0MHpkb2I3SWpqa202YVQ3ZHF5b0VDSzE4bk5RMnpRYXE3U2V3b29LTE9LcHE1bU5BN0JGQi0zdVhn?oc=5",
+   "fecha": "2026-12-31T18:57:44+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-31T19:05:20.529833+00:00"
+  },
   {
    "id": "024441f87784",
    "titulo": "¿Se puede comer lechuga tras la contaminación del río Mapocho? Minsal aclara si es seguro consumirla",
@@ -4778,6 +4791,17 @@
    "visto": "2026-12-28T10:05:22.196099+00:00"
   },
   {
+   "id": "91cbc445c73b",
+   "titulo": "El Mapocho no puede neutralizarse - Columna de - Jaime Jansana Medina",
+   "medio": "Opinión - Cooperativa",
+   "dominio": "opinion.cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVWxwQ1g5aWRLTVJHRGtyWkE0UXotdFJCdDVndFJpNl82VkxCc0s0R09HWUZ6NENBbWVDaVdjZU5Od2FFeHd5aU5vOER2eVZSZHMwQmRJT3loWFhVRjRuZlJ6V0VMQVZpOW50MEFqR3BPUmVMZ1BUdUg5U2x2cW5TNE14ODRnYnJLRWlUOGduYnZhUHRMWkIyWE1jdXZUTlR5U1ZuZ0lkbW03bWozZkU0?oc=5",
+   "fecha": "2026-12-28T09:38:53+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T19:05:20.529833+00:00"
+  },
+  {
    "id": "3a20e6c0917a",
    "titulo": "Anglo American enfrenta querella, paralización hasta el 15 de enero y presión para compensar a los afectados por el Mapocho",
    "medio": "Interferencia",
@@ -7895,6 +7919,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-25T02:05:22.935931+00:00"
+  },
+  {
+   "id": "61d47a2299e7",
+   "titulo": "Gobierno solicita suspender la venta de lechugas regadas con agua del río Mapocho tras detectar altos niveles de cobre",
+   "medio": "Diario El Centro",
+   "dominio": "diarioelcentro.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNWUtzbjBtZ2dxMnhpQTdnSjNNNU1EaHNlalN5MFdrMHZ1R0Y0VUhfclhOUzJhY3VoRnVDRllsX2hLdWlhaWlOTUQ5d1Y3VURFUWluLWJ4TmxRS25tenlvamZnSWhKX1ZrakRGbDJFMnFzUmdVcldQdkpaYm9mY3c2TTFRdjZnbjgtalo5dEtvWWNHSnJjMnhRZWhpaEJJTGlTU0RPMThiTXk4WkRmVUhGVEV5Z1dpVk5Xa3NHajVic0RhdmxZV0lUQURYLTYtbWotQzVqMjJhbnRwaDQtOTNsbS1HdWtTZGZFSVU1R3BPYzAyQQ?oc=5",
+   "fecha": "2026-12-24T19:34:27+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T19:05:20.529833+00:00"
   },
   {
    "id": "c5bc074aff79",

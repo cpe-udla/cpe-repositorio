@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T18:53:34.445980+00:00",
+ "actualizado": "2026-12-31T19:05:33.705155+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -3106,6 +3106,12 @@
    "original": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/21/duncan-wanblad-quien-es-el-ceo-de-anglo-american-y-cuales-son-las-empresas-duenas-de-los-bronces.shtml",
    "revisado": "2026-12-31T14:05:33.445649+00:00"
   },
+  "61d47a2299e7": {
+   "copias": 1,
+   "huella": "69944b967891f914e3123c4ceaa93381ac00ca71b530ca22ef81f040a75ef4bf",
+   "original": "https://www.diarioelcentro.cl/2026/12/24/gobierno-solicita-suspender-la-venta-de-lechugas-regadas-con-agua-del-rio-mapocho-tras-detectar-altos-niveles-de-cobre/",
+   "revisado": "2026-12-31T19:05:33.705155+00:00"
+  },
   "62561998ce12": {
    "error": "ValueError",
    "fallos": 7,
@@ -4819,6 +4825,12 @@
    "huella": "e178de2a48ba55ed6d9a4b371deaefd0a5ef72acf03ea368cae325ba25472c25",
    "original": "https://www.latercera.com/nacional/noticia/exministro-naranjo-acusa-negligencia-pura-y-dura-de-anglo-american-por-contaminacion-del-rio-mapocho/",
    "revisado": "2026-12-31T18:05:35.877647+00:00"
+  },
+  "91cbc445c73b": {
+   "copias": 1,
+   "huella": "65231525da51c62242d526b4cc31747a84832afe6f210377ba26a7125f850a32",
+   "original": "https://opinion.cooperativa.cl/opinion/medio-ambiente/el-mapocho-no-puede-neutralizarse/2026-12-28/063746.html",
+   "revisado": "2026-12-31T19:05:33.705155+00:00"
   },
   "91ce921f854b": {
    "copias": 1,
@@ -7872,6 +7884,12 @@
    "huella": "4108bf4380b5f20b0af63f2a8041c7e89d4db6a68a666294c4ce7a825baa9a56",
    "original": "https://www.reporteagricola.cl/noticia/noticias/2026/12/anglo-american-172-mil-litros-filtraciones-bronces-mapocho",
    "revisado": "2026-12-31T10:05:33.521272+00:00"
+  },
+  "ef2b8e1ecbe4": {
+   "copias": 1,
+   "huella": "b4a3361a575791917dfb46d2c07fb97c447c0cc0d79131283439c43da5265361",
+   "original": "https://www.theclinic.cl/2026/12/31/emergencia-por-contaminacion-del-mapocho-que-muestran-los-datos-preliminares-de-agua-suelo-y-lechugas-en-curacavi-y-maria-pinto/",
+   "revisado": "2026-12-31T19:05:33.705155+00:00"
   },
   "ef3471fe552a": {
    "copias": 1,
