@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T08:05:49.182394+00:00",
+ "actualizado": "2026-12-31T09:05:26.058423+00:00",
  "items": [
   {
    "id": "b83f0d1f48a6",
@@ -761,6 +761,17 @@
    "visto": "2026-12-30T23:05:23.424605+00:00"
   },
   {
+   "id": "21428b518a3c",
+   "titulo": "SNA forma comité de expertos para evaluar impacto de contaminación del Mapocho en la agricultura",
+   "medio": "reporteagricola.cl",
+   "dominio": "reporteagricola.cl",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNU09HZVMtUG1od21aRHgyY1VXSEIyd3FfbEc2TFRiWFh2eExKcUF4aEtkLXpvZ0szR1RZVUloV0FKalN4WENBOEltcURaMjBsNy1mUHN4eGl6QXRfU0dQTTBpaVVpaUQ3NC1sNmxpQ3R1WXhOOVhqM2doUC1UUnN6aFVJM3Q2N0ZTd2cxVjVxQkEyYlJkamhkcEEyeGhxU1hGa2JCNkhpcWh4NVFSenVfeWlhdlc2MjdFNnc4a0g5MjMzM0tK?oc=5",
+   "fecha": "2026-12-30T14:11:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T09:05:26.058423+00:00"
+  },
+  {
    "id": "bb36a5e5611d",
    "titulo": "Gobierno descarta racionamiento de agua por emergencia en el río Mapocho: Manganeso se mantiene bajo la norma",
    "medio": "Meganoticias",
@@ -1346,6 +1357,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-29T21:05:20.615964+00:00"
+  },
+  {
+   "id": "4479f8329abd",
+   "titulo": "De estudiar las estrellas a vigilar el Mapocho: el sensor que detectaría vertimientos en menos de cinco minutos",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQcWV5QW1JTFlNZDZtQmdidC1fdU1taTN5U1ZrazJDd25vejlOZ2dhR3hVWFpOd2YteEFHZTZCa2pGM0V6czd1cW9Kbm1rWTNHekVaQ2hpRnpELUtNZnZYeFh3bFlnbkNpaU1fRlpCa0wzQk9QNXdNcTRxZFY1a0VEWWNINm5GLUx0QXhNd1FuQmoweDl6YzBsWlE4eE4tWUl0MF9GQ01jVXVRSnlZU051Tm5JVE9TRGFwbWZUZ2tqaGVvM3BXVzk3WHhJSklfZ25XdG1qbDdPT3BuNG9TVGRv0gHzAUFVX3lxTE5uUWtCaWZIT3VpaGN3blZCUkJWLWY4cnpvY3BwTHBZMWJnTFhNdWFOYmxYbDR6Vm5PMk1aTF9ISUlSTlhKdlRpakZuSkFsNGZSUXJ1QnVLRVQ1LVh1dXJnNkd0bmpEZ3hjRzRZYXlVSnBNYk5ob1Qzc3ZScEppT1lhYzYyZ2R1UFpaNVRpRkl0bUdTOHBsZDRTYVlIQVc1TDhnaFhFUldrSmNmZlplRTRublc2bW9aYmpNTjJzYWlteXNFU0VNSzY3ejIxX3drUXotRkMxMUYzSk5PSG5hUVY5SERqcV80Z2FYVmhSY19pVDZyVQ?oc=5",
+   "fecha": "2026-12-29T20:11:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T09:05:26.058423+00:00"
   },
   {
    "id": "ae6b1bef3a2d",
