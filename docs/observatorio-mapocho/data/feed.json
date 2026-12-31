@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T01:05:26.130453+00:00",
+ "actualizado": "2026-12-31T02:05:42.262488+00:00",
  "items": [
   {
    "id": "cabc6982e2ad",
@@ -160,6 +160,19 @@
     "politicas"
    ],
    "visto": "2026-12-30T22:05:43.176562+00:00"
+  },
+  {
+   "id": "8029d475ef0e",
+   "titulo": "Anglo American designa a nuevo vicepresidente para liderar ayuda y recuperación ambiental del Mapocho",
+   "medio": "Radio Pauta 100.5",
+   "dominio": "pauta.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQTNybXM0OGloVVdTMWJ4c1dILVFRTUM3bllkN1k1LU9BNWl3TVJaUkhKa0xXRk0zYW10TTZGTDdkaWlMT1QzSE92WjRUM0pabnlURXZlZWc5aTBjcFc2aGMwaW5qYWtkd2MxTmdqM3o5SjJ6NFprWkx2Vi1iS0JKZ1huSFhrN2RUSl9RaHFWLUFDbWx5SUgwQXFtbHJwSVNJX1d6cWdmM3ZHaGxqTDZwcEZ4YXQyM25OYUthcTlKSngyZDNXRURpVHlUaHotSkI4TmVpSC1CSWd4YmREbE13SGFHOA?oc=5",
+   "fecha": "2026-12-30T21:05:54+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T02:05:42.262488+00:00"
   },
   {
    "id": "513c78903450",
@@ -367,6 +380,17 @@
     "extractivismo"
    ],
    "visto": "2026-12-30T18:05:23.040697+00:00"
+  },
+  {
+   "id": "d42cc543d7d6",
+   "titulo": "¿Qué está pasando con el río Mapocho en Chile?",
+   "medio": "Euronews.com",
+   "dominio": "es.euronews.com",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV0FyeHREX1BoVVIxOXE5UzRPTGdYdksySWlDaWg3bFZ1MS1ycTgyRy1Senkxb1ZlcFhjM1JqeW4teUY2YXlxMVB2UzRRRkZTTVdYSTVkZXpwcGxHNHhKTllwMzU4dVZzX0w5d292Q3FKSlJJVzZYTjA2RHhYNFlmODhMZTZaQUkxRGpFYi0wZFBra080STlmXzQyZlVSUHliODdXVGtJR3Axekx2ZkFuZE5RS0U2emNkNWRJeGZHcV84cGs?oc=5",
+   "fecha": "2026-12-30T17:00:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T02:05:42.262488+00:00"
   },
   {
    "id": "583a0031e4de",
@@ -6914,6 +6938,20 @@
    "visto": "2026-12-28T19:05:20.763061+00:00"
   },
   {
+   "id": "f9e207f0a487",
+   "titulo": "Alerta por lechuga regada con agua del Mapocho: ¿Qué efectos provoca el exceso de cobre en la salud?",
+   "medio": "En Cancha",
+   "dominio": "encancha.cl",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0xfUDNUMWdaQVhSbHE2bENKSWNZeS13RlRNcUdSUGdPWUdnS245T1dzYUQyaks1R1otZGJWRzhQZ1pxcUlLOVNSRFZvcUs2X3pFZ3I5SzVta3hYeVFZZ2NkSmdhWFByb3NrczVNa2E2bGFEMjhrMzdTTUhnUlNLS0dES2U0UDdjZl9EaFhnek9DRFpQLS0wYnMtWmpBYk45RTZMdXNYb1VvV3dkN3g4MkczeFFIUQ?oc=5",
+   "fecha": "2026-12-24T20:29:50+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T02:05:42.262488+00:00"
+  },
+  {
    "id": "cc7d7a1b0e90",
    "titulo": "Denuncias fauna silvestre que presenta signos de afectación por contaminación río Mapocho",
    "medio": "Home | SAG",
@@ -7388,6 +7426,20 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-24T22:05:34.073818+00:00"
+  },
+  {
+   "id": "0a75fe663011",
+   "titulo": "Gobierno llama a no comercializar lechugas regadas por surcos con agua del Mapocho tras detección elevada de cobre",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQWTZtYkFDYWF4SW53VE5DVl9KdnRFemtFaVMwMnZpYnFTXzB4TkpjVl9WX0xIazY5aE51RXIzcUctSFRhbEJWR0tvRFRZakJlWnJsSXZEdXhwaXJqMUhlLW9LQVk1X0FfSGFZWVBYYXE2QUY1akFBV3lOcXhxOEw1OHEwSnVnc0R4RkJIRW9SOWFxU1phbExtNEQwd2NGNjdLSWdvWU5UNWFEVlNmUWsyR291ekpKSGp4S0JldFJINzNlb1JNWFkzVFlHUUZRTDllMUFCT2Rkb1FQU01UM3RZQldzcHJ2b2lEd0xMLXh0QdIBkAJBVV95cUxNamZETDZxR3VxYW9KcWEyODRhUWZlYnpFalpoZnVpOEhZZWVkLW0zRWktdy1LYlRnY2o3Rndmc3RDWVNNMGhHRkRuUFRRRWZZZjRCMUxFRG1YdENlQnFPNVJjOFpaZHE4aEVBMGljdl9MdGRGUl9WUHZMbkJiU2J3SmhLVjN0MG9IVnZFSHlycUk3QWtmaTVGck5RVGhRSEgyVTB4Sm11akxnRkhvV3BzdWJLc0ZVbUZ2RTZLSk9uY0dYM0MtYjdweGxYTkJFajBObXo4Yk9jckxxNjdEblZ2U2JFX0J1Tms3ZGVhem5sN1hQYWJRMzZLVVliV3ZRQnVvUHh6TXptXzVWUE1zRHFLXw?oc=5",
+   "fecha": "2026-12-24T16:47:05+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T02:05:42.262488+00:00"
   },
   {
    "id": "e10fb3ecc3fa",
