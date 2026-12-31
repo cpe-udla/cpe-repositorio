@@ -1,6 +1,32 @@
 {
- "actualizado": "2026-12-30T23:05:23.424605+00:00",
+ "actualizado": "2026-12-31T00:05:24.387969+00:00",
  "items": [
+  {
+   "id": "48079fbb5937",
+   "titulo": "Supermercados refuerzan controles de inocuidad por contingencia en río Mapocho y buscan abastecimiento en otras regiones",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQODVZMW5aM080NVJBMmk5QWd5TnZyQmhWdy01NmVmNUlTMm9oejZ6U2JPS0V0c0RCTGhXZWVKYXBmX0ttN2VsRS1MT1VpdVdoMDloMEIxVVl2VkwxUENDRXRuVVhNQUNXUFliRy1tdm1GZGdJMlRneWNGRF8waWFqc2l3VjZHaFVGLWxYWmM4bzhhdEJHRHMtREV2NG9nR0VZT2dlZWJWZlUwWnN0N3hUZzNqODJvUmx3dlRCUTB4dUxQVVRUeU1aaml6cmNhT1VqcGpzSElHYkRZWUd1emdVNzgzY3ZQTGM0RmVVbXFmOTg1bGM?oc=5",
+   "fecha": "2026-12-30T23:40:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T00:05:24.387969+00:00"
+  },
+  {
+   "id": "33abd2b05a02",
+   "titulo": "Anglo American anuncia fondo de US$100 millones para los afectados por derrames; desempleo bajó a 9,7%, y Contraloría ordena sumario por cóctel del cambio de mando presidencial",
+   "medio": "- CIPER Chile",
+   "dominio": "ciperchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQNDhWNFZYYVJEbF9SX3dCZ0dwUG53dlUwaDhqMEZJNmhQd3k2VXllWGY4Qm9GbTVISTZpS3psODJZYXI3QVVqQzBlbVAySFh4QWJvbHpoNUVBenE2eWlQNXRMbmVkbGdfMzlCNm1nT2R0THQxaU5yTnlZRE5MMDh0MFZqSXQ1bi1IREZLWTlTTTVfZmJWeGwyVUFhdzV2VXAyWnZ5MnpIR0dNcm0zOTdydU1jSDlUZU03ZkJVX0oxOXc3TTMxV3QzYXVFdWhEWjhWZWlhLWIyUEpDMkpSajhRRnM2UEVyQ2pnU0hSN2pSLWhRMHFJd1NnZXFabF96VDRRQTQwNmdmT1owMFFwa2E4cEdKUWZ6OEdiLVZ1bkZOSDlvcnZ0WmR1UFpnT2hfV1JiZ0ZF?oc=5",
+   "fecha": "2026-12-30T23:11:30+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T00:05:24.387969+00:00"
+  },
   {
    "id": "4604ce773d22",
    "titulo": "“Gravísimo e inaceptable”: COFEUC condena la contaminación del Río Mapocho por Anglo American y exige medidas",
@@ -247,7 +273,13 @@
    "ejes": [
     "extractivismo"
    ],
-   "visto": "2026-12-30T18:05:23.040697+00:00"
+   "visto": "2026-12-30T18:05:23.040697+00:00",
+   "versiones": [
+    {
+     "titulo": "Los Bronces: Ibarra hizo lobby para empresa ligada a Anglo",
+     "visto": "2026-12-31T00:05:24.387969+00:00"
+    }
+   ]
   },
   {
    "id": "108df83733b6",
@@ -258,7 +290,13 @@
    "fecha": "2026-12-30T17:32:49+00:00",
    "tipo": "Noticia",
    "ejes": [],
-   "visto": "2026-12-30T22:05:43.176562+00:00"
+   "visto": "2026-12-30T22:05:43.176562+00:00",
+   "versiones": [
+    {
+     "titulo": "Minsal realiza estudios para determinar los efectos de años de contaminación del Mapocho en la salud de Santiaguinos y evalúa hacer un barrido nacional de los ríos",
+     "visto": "2026-12-31T00:05:24.387969+00:00"
+    }
+   ]
   },
   {
    "id": "d71712ab1760",
@@ -8406,6 +8444,17 @@
     "politicas"
    ],
    "visto": "2026-12-28T15:05:39.254687+00:00"
+  },
+  {
+   "id": "0a46a554559a",
+   "titulo": "\"Le preocupa su lela y todos los pequeñitos\": niño chileno-alemán rompe en llanto al enterarse de contaminación del Mapocho",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0JoZmd5azI0U3JYc3FZVU9PWGhuTnBpb3UxSzkxZm1zSHhIb2N4TEg1ZWdUNnA2bEJpM2pYNHBsR1cxUjFoWExaaThaZG9hYXZJems1SnJQLVBDeGlNR2FuUWxrQlRCazZjOFJsRmRxdW5zNzJBQmxpOTVSeEVCc2JhalhwM3NTbjNPWERTb1FuOURLSEo5SnRPTVJSZDdXd040c2VRdE94QXBTUGx5U3pHM3BRMlRw?oc=5",
+   "fecha": "2026-12-24T01:11:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T00:05:24.387969+00:00"
   },
   {
    "id": "72e3fdbd9722",

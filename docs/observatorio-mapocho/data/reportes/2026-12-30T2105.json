@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-30T2105",
+ "generado": "2026-12-31T00:05:24.387969+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "vulnerabilidad": 1,
+  "extractivismo": 1
+ },
+ "items": [
+  {
+   "id": "48079fbb5937",
+   "titulo": "Supermercados refuerzan controles de inocuidad por contingencia en río Mapocho y buscan abastecimiento en otras regiones",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQODVZMW5aM080NVJBMmk5QWd5TnZyQmhWdy01NmVmNUlTMm9oejZ6U2JPS0V0c0RCTGhXZWVKYXBmX0ttN2VsRS1MT1VpdVdoMDloMEIxVVl2VkwxUENDRXRuVVhNQUNXUFliRy1tdm1GZGdJMlRneWNGRF8waWFqc2l3VjZHaFVGLWxYWmM4bzhhdEJHRHMtREV2NG9nR0VZT2dlZWJWZlUwWnN0N3hUZzNqODJvUmx3dlRCUTB4dUxQVVRUeU1aaml6cmNhT1VqcGpzSElHYkRZWUd1emdVNzgzY3ZQTGM0RmVVbXFmOTg1bGM?oc=5",
+   "fecha": "2026-12-30T23:40:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T00:05:24.387969+00:00"
+  },
+  {
+   "id": "33abd2b05a02",
+   "titulo": "Anglo American anuncia fondo de US$100 millones para los afectados por derrames; desempleo bajó a 9,7%, y Contraloría ordena sumario por cóctel del cambio de mando presidencial",
+   "medio": "- CIPER Chile",
+   "dominio": "ciperchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQNDhWNFZYYVJEbF9SX3dCZ0dwUG53dlUwaDhqMEZJNmhQd3k2VXllWGY4Qm9GbTVISTZpS3psODJZYXI3QVVqQzBlbVAySFh4QWJvbHpoNUVBenE2eWlQNXRMbmVkbGdfMzlCNm1nT2R0THQxaU5yTnlZRE5MMDh0MFZqSXQ1bi1IREZLWTlTTTVfZmJWeGwyVUFhdzV2VXAyWnZ5MnpIR0dNcm0zOTdydU1jSDlUZU03ZkJVX0oxOXc3TTMxV3QzYXVFdWhEWjhWZWlhLWIyUEpDMkpSajhRRnM2UEVyQ2pnU0hSN2pSLWhRMHFJd1NnZXFabF96VDRRQTQwNmdmT1owMFFwa2E4cEdKUWZ6OEdiLVZ1bkZOSDlvcnZ0WmR1UFpnT2hfV1JiZ0ZF?oc=5",
+   "fecha": "2026-12-30T23:11:30+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T00:05:24.387969+00:00"
+  },
+  {
+   "id": "0a46a554559a",
+   "titulo": "\"Le preocupa su lela y todos los pequeñitos\": niño chileno-alemán rompe en llanto al enterarse de contaminación del Mapocho",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPd0JoZmd5azI0U3JYc3FZVU9PWGhuTnBpb3UxSzkxZm1zSHhIb2N4TEg1ZWdUNnA2bEJpM2pYNHBsR1cxUjFoWExaaThaZG9hYXZJems1SnJQLVBDeGlNR2FuUWxrQlRCazZjOFJsRmRxdW5zNzJBQmxpOTVSeEVCc2JhalhwM3NTbjNPWERTb1FuOURLSEo5SnRPTVJSZDdXd040c2VRdE94QXBTUGx5U3pHM3BRMlRw?oc=5",
+   "fecha": "2026-12-24T01:11:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T00:05:24.387969+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
