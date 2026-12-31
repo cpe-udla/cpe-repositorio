@@ -1,0 +1,113 @@
+{
+ "id": "2026-12-31T1553",
+ "generado": "2026-12-31T18:53:22.195206+00:00",
+ "total": 5,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 5
+ },
+ "por_eje": {
+  "extractivismo": 3,
+  "vulnerabilidad": 2,
+  "politicas": 2
+ },
+ "items": [
+  {
+   "id": "024441f87784",
+   "titulo": "¿Se puede comer lechuga tras la contaminación del río Mapocho? Minsal aclara si es seguro consumirla",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVWJFZEJaT2RxSUdJUEh4anV2eHFQWms2cWF5d3F2UkpaSi02NkNqa2txaUR6andvVTIxM3Z3Q3hnYUhUYWZGZjJmNTlqQ3Voc2lQRC01TUV5N1E4YjFVcTA1UU4zbUZ3OHRueVEzTlN2OVVYWExlUDZueDRrRXE5dVlKREhzTjRmX2MyV0wyU1FkZF91NWwtQzRCdmFEeFdSdFM5alVRSUsyVmdBLTR2OU5aR3EyY3ZrRXhGT0NR0gHDAUFVX3lxTE41NjdmVHdzdE5PemZVdDh2Y3IxZWl0Ni1qcE56VWRaNWEtbWgzN0JyWkR1YV9EenZWNDRsSm1SWjZadm9XYW9YZkNKM2VIVGc0WnVrTV81bW5EamI1QUV1Ynl0ajdMRHZNaGtlNEtOV25pVG0xcDdpLXRtSUlWdlUyUG1XV3Z4bl9LNzRHY2cxNWR4RDNTcXNuWlZiM3ZpWFNnc1N2LXF4LUUwXzk4X1BkVW90Qlh6Q1JiTG41Y3dhMnRmWQ?oc=5",
+   "fecha": "2026-12-31T18:36:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T18:53:22.195206+00:00"
+  },
+  {
+   "id": "3bbf4c673dab",
+   "titulo": "Mapocho: INTA detecta 12,6 veces el límite de manganeso en agua de riego y pide cautela con lechugas",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTE1wT19yY2N1Wm1sOVNCZS1jakZHaEsxSTMya0dTU21kaVdmMTd1dlVPYkE5QjNCYlJwR202Z0NTdTlTZ2dPTnpMU3c3bktlYWgwdnFYUVVvbjdkQjdWNTlOdHlGQ1MybTNlSlhzMWREVlc2TWV1ODF2X0hKd2gtTURreUxKdzZ0U2g1Ull6SjRubWtDTnA0VUtDX25lckZ0SEpOYnVlQkJ6TzlCRmRSTExfZXhUc2kxckFFV3FQYmZBc3JGblhFQXRjd2FSLUh4WWRodkFEZXc2RU56NDNEOGFqd0hmQQ?oc=5",
+   "fecha": "2026-12-31T18:12:29+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T18:53:22.195206+00:00"
+  },
+  {
+   "id": "4ad35f343c2e",
+   "titulo": "Anglo American anuncia fondo de ayuda de 100 millones de dólares por derrame tóxico en Chile",
+   "medio": "DW.com",
+   "dominio": "dw.com",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZEZfN1ZoWDR6LVg1MjRKODVyNHpXdk42aTVWZmNYM095WTM2VUhZZEpmdGJ0a1gtS3lDeUU2aXlxajdEMFlFNUFZSTZlUlRHbWlCNG5nUzloVUdoaHFpaUVXZnJ4OUpzckxXMmwtRDRZTDg0RkdkVzUwVXpPTmpodEVLeWdFX2tGWm5fQjlQMHhKd1JoV1VqRDgwZlBOUHNqV2Zaam1EVllnTE5R0gGsAUFVX3lxTE1Sd1QyTXBnWHlCNmZUSjFkOGppR2NsbVlXNzAwbk1HYUlaUS0yOEhNX0lpWkpodm9JX0diSmtwS0d5ckpvUHl5dlYwdEEycy1URENyQzg4cFZOUzhTVDVsNXdFNlRmdHNycTRMQXdHZ1UxY2ZST25sZjExY3FfdlluQWhXc3F2QkRZZE82YlVnOFl0TjAtcXU5M2x4aFFMVERndnRKdmVLS3F0OXM?oc=5",
+   "fecha": "2026-12-30T23:53:03+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T18:53:22.195206+00:00"
+  },
+  {
+   "id": "03cb22ab227d",
+   "titulo": "Orrego compromete financiamiento para evaluar el daño en el Mapocho y advierte que perseguirá a Anglo American",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQTjhpQWhjZ0p5aTh0MHdFLTNJUWtQR09sQk1rQ0EyQ0djcXFwcENqNWN1TU5hdF9OVjZNakFLSWdUWjJ1d3pyOWc0V2lZdi1vOEdmaWNGbGZjdExscng1d1dwb2JhZnBtTGV6TnNCRkdRb0ZjLUkxc1ZfRXJ0Vm9YMnpiWlR6cGo5ZVFOVGZudlpwWlJ0ZU9tY3ZBbzBHbWk4VFpHVFNocnhkNkZYSGlSU2pSOEd3eHEzSUFickJnbDJIYlY1bFp5SHZEdVBGb2lEMjhIQXd5Smh0a0NjSnR6dHdON1Z6VUdEYVHSAYsCQVVfeXFMT2JSdktxdGVVT1FaUXc3bTl4dUlhQmhudHY4SjcxV1lacm1qd2JySFBuci03a0FqM05iRmFfMDN0c1ZQdjhWeUg1M2Zqc3NmWnBaRlRRRUszVlUtbG9KSzNuamdYSFFLXzUzNGJ5SUFVT3Jpc2xEa2d4R3QxSGZiT1JGOVZyQlBmeUp0TmFhZmVjYk9sMlJDUEFMVndtZE1LamJrQnJlZm9HbE5lWEx2WDZYOUxuN3lJTVZSQzdvQnVwczI1aWgyY3VFazNhenlxd1cwdk15UmVfWUVVZkJoakJwQTJvRUdhQnRPc0dZeDVFRjBpR0c3WU1pek9XMUZGTGRQUWNJQ0g3Uzk4?oc=5",
+   "fecha": "2026-12-30T01:46:45+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T18:53:22.195206+00:00"
+  },
+  {
+   "id": "d5b5c3fa530a",
+   "titulo": "Gobierno chileno abre bocatomas de agua y autoriza el riego tras derrames en río Mapocho",
+   "medio": "Infobae",
+   "dominio": "infobae.com",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLThtVVM3RVh6Mk1mMzdZTHl1dXVyNndrRzBIeVFkVUVRZHh6QlpJWTBYSEI4Q1NBRnVqVVpVZkozZTluTUprZkxLc0hoTnNNQ29YanpzNzhyc1NIU0xwWUU3OHp2dDVxclJiZkctU2ltTXYtczBFVGRpaVoxWGJHS2U5a1p1UWU5SDJrbDRjM1pzSEVJSDI1djcyc3IxOF9NWW1va21Mb0pPMHowV2JSTHlLa0tPOHFXOFJCenJRSTQ1cVluZUpQRElfLXVka052TloyUDFpUHrSAfMBQVVfeXFMT2oxbnJoNzBneEdHQjJjcW9aWGJuQWhoMHBOZFBjbkJEQUs1ajJkUlpoQmgxbUdwTG9QMFJPSWFsTmpvN1VtZ0hyMV9BNHVLM3BOY25wY1lNVl9hbEUwdGRIemhBaUQ2RjFTdUgyZ2R0TnYzeWp1bnVDdWxRNlFRQnZBR0RLX0RmT1V6TkVnY1VBWk1ZLWV5b3FPemNFLWZuS3FxMVMwdjktT2xjRVpzV245NlFvc1JmZWN3MUxHUlNaU2tmTElSS0c3Y0l5YVYyS3R2X3NQWDlsS1hzV05kWFpVTFJSbzhOX2JBczJibGJIRi1N?oc=5",
+   "fecha": "2026-12-26T16:31:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T18:53:22.195206+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
