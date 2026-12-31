@@ -1,0 +1,87 @@
+{
+ "id": "2026-12-31T0905",
+ "generado": "2026-12-31T12:05:22.872714+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "extractivismo": 2,
+  "politicas": 3
+ },
+ "items": [
+  {
+   "id": "9195ec33a705",
+   "titulo": "Contaminación del Mapocho por descargas de Anglo American: Fiscalía alerta sobre más animales muertos",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0tjWHRGQ3JVemxuQkpnZXBRREdDYzhPSjhkQ1NlSk5yMXllNGg2d0VSbmtXWjFCNmk3Z0pJajlXYVNZS1h6MkhRQWtQMzRkT0dzOTZMd014QnZxQ3NVNTFJdVZVVk1LRWxCNEhDNEZpMThDWURiZlI5Y1lRVzVjS2ZJb3pXQ0pCVHdNMVhrSFF6dDBMSUNsdlZrZ2V6U3hfUXlWbF9iVkxaSlE3WWlrdHdFYmQ1aDlFcW8zM0hOYnlzbUowVTJiajQzNFZudXhnME0w?oc=5",
+   "fecha": "2026-12-31T11:11:16+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T12:05:22.872714+00:00"
+  },
+  {
+   "id": "19c88b21d152",
+   "titulo": "Marcha por el río Mapocho: Investigan disparo de perdigón contra mujer en manifestación contra Anglo American",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSW4yc0ZJOGNBT1g3VkF0MktQR2hRRDB0dl9wV3NaaVdjSzNhWUo2Z2RhSGNlWnp4RXdUZDNPU0w1RDQyOEF3TVRLYndNTFlpblp1bVZueEdoQU94eTZkbzMxNVB0UVg4WHdUOEQyeGtTX0ljTXVzV184ZWM5cUc5aWdYdzNPTzg1SC1PakYzMHpwc2NlaldyOU5yOHlTTFNGT05ZekthS25UejB2RlJpQ1FuZ0E5elZQTWpLdjNzaDZ3X1ZXQ1duenYyWW5MS3NTVllHMy1R?oc=5",
+   "fecha": "2026-12-29T13:00:50+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T12:05:22.872714+00:00"
+  },
+  {
+   "id": "fcb532917b20",
+   "titulo": "Gobierno evalúa \"modificaciones estructurales\" al sistema y presenta plan multisectorial para enfrentar contaminación de la cuenca del Mapocho",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQb0U2eW5NLUIxc21EcDFzSnpHRk1iN2JmMHhJTXdJWlpEbWlvNUF1cGgxeDNHcFVVMldkWDdLWG9JZjZNcEdmbENQanA4SGpoZHlhU05HR29UeURPWVhQUGQtMFIyX29EeUk5UTZhSXR4cUE4d01LeFZhS2Y1ZHVwckh0RW5pLUk0U0RLeU1xdDU1eXJPdnJpQzdmLUlpT19udngxRmJNZmZDSXJBZ042bGFid3Q4LUFNWTBZOVlvZm9nMjRBM3pZR1ZVaV80bkpEbFllN2lKUmllMnV3QUotekx2YmhMR3hHVjlCazBOZUZhMGxIckFmazRLaGJqYUJ1ZTd5bUZaTkY?oc=5",
+   "fecha": "2026-12-28T19:22:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-31T12:05:22.872714+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

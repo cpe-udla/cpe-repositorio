@@ -1,6 +1,20 @@
 {
- "actualizado": "2026-12-31T11:16:21.274654+00:00",
+ "actualizado": "2026-12-31T12:05:22.872714+00:00",
  "items": [
+  {
+   "id": "9195ec33a705",
+   "titulo": "Contaminación del Mapocho por descargas de Anglo American: Fiscalía alerta sobre más animales muertos",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX0tjWHRGQ3JVemxuQkpnZXBRREdDYzhPSjhkQ1NlSk5yMXllNGg2d0VSbmtXWjFCNmk3Z0pJajlXYVNZS1h6MkhRQWtQMzRkT0dzOTZMd014QnZxQ3NVNTFJdVZVVk1LRWxCNEhDNEZpMThDWURiZlI5Y1lRVzVjS2ZJb3pXQ0pCVHdNMVhrSFF6dDBMSUNsdlZrZ2V6U3hfUXlWbF9iVkxaSlE3WWlrdHdFYmQ1aDlFcW8zM0hOYnlzbUowVTJiajQzNFZudXhnME0w?oc=5",
+   "fecha": "2026-12-31T11:11:16+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T12:05:22.872714+00:00"
+  },
   {
    "id": "21a9c0012fcd",
    "titulo": "Nuevos reportes por animales muertos se suman a investigación por contaminación del río Mapocho",
@@ -2312,6 +2326,20 @@
    "visto": "2026-12-29T14:05:20.721445+00:00"
   },
   {
+   "id": "19c88b21d152",
+   "titulo": "Marcha por el río Mapocho: Investigan disparo de perdigón contra mujer en manifestación contra Anglo American",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSW4yc0ZJOGNBT1g3VkF0MktQR2hRRDB0dl9wV3NaaVdjSzNhWUo2Z2RhSGNlWnp4RXdUZDNPU0w1RDQyOEF3TVRLYndNTFlpblp1bVZueEdoQU94eTZkbzMxNVB0UVg4WHdUOEQyeGtTX0ljTXVzV184ZWM5cUc5aWdYdzNPTzg1SC1PakYzMHpwc2NlaldyOU5yOHlTTFNGT05ZekthS25UejB2RlJpQ1FuZ0E5elZQTWpLdjNzaDZ3X1ZXQ1duenYyWW5MS3NTVllHMy1R?oc=5",
+   "fecha": "2026-12-29T13:00:50+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T12:05:22.872714+00:00"
+  },
+  {
    "id": "635e3b0a464c",
    "titulo": "¿Por qué el río Mapocho cambió de color? La explicación detrás de un fenómeno que no pasó inadvertido",
    "medio": "Ciencia en Chile",
@@ -3561,6 +3589,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-28T20:05:23.401487+00:00"
+  },
+  {
+   "id": "fcb532917b20",
+   "titulo": "Gobierno evalúa \"modificaciones estructurales\" al sistema y presenta plan multisectorial para enfrentar contaminación de la cuenca del Mapocho",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQb0U2eW5NLUIxc21EcDFzSnpHRk1iN2JmMHhJTXdJWlpEbWlvNUF1cGgxeDNHcFVVMldkWDdLWG9JZjZNcEdmbENQanA4SGpoZHlhU05HR29UeURPWVhQUGQtMFIyX29EeUk5UTZhSXR4cUE4d01LeFZhS2Y1ZHVwckh0RW5pLUk0U0RLeU1xdDU1eXJPdnJpQzdmLUlpT19udngxRmJNZmZDSXJBZ042bGFid3Q4LUFNWTBZOVlvZm9nMjRBM3pZR1ZVaV80bkpEbFllN2lKUmllMnV3QUotekx2YmhMR3hHVjlCazBOZUZhMGxIckFmazRLaGJqYUJ1ZTd5bUZaTkY?oc=5",
+   "fecha": "2026-12-28T19:22:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-31T12:05:22.872714+00:00"
   },
   {
    "id": "7a56e0714871",
