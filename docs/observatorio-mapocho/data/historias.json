@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-31T1505",
+   "generado": "2026-12-31T18:05:22.369914+00:00",
+   "novedades": 9,
+   "slides": [
+    "historias/2026-12-31T1505/slide-1.jpg",
+    "historias/2026-12-31T1505/slide-2.jpg",
+    "historias/2026-12-31T1505/slide-3.jpg",
+    "historias/2026-12-31T1505/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Los Bronces: el reporte de Anglo American que muestra que tardaron casi 45 horas en informar del derrame",
+     "medio": "Ex-ante",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYkxXQkdJeURVdEhGcWZ1VFpzVmtTZGNKSVJLSnNZT3J6cG9OY0ZYclhwVW4wazlEWWxEMHZzNlkzd0t6dXRONTdrRFlMNlROMF9JaDhrZWoxellTeTRoajhsLUpqc0d0S0drZ2ZtNDRWcXp0TVluS1pkSkhsVkYwSQ?oc=5"
+    },
+    {
+     "titulo": "Gobierno descarta nuevos derrames desde Los Bronces al río Mapocho",
+     "medio": "Chicureo Hoy",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWF8zelU1TXMtUnNEWW1hdVFHMkhSWlJ5RUxhb3VMTERSbDNDQlFQQWpMWFQ4MG9yRVhmNEh2a3Y0NnZvRHhrdVBsdHVDSnN0MExzZnp1UU42ODRuN1hub1R2X21WTUtBaHNvVGE3SGtSc1diMnpPaXlZVnVJX3RtLXM3QVRiWHRXZElLNUVlLUl6NEFfdFJ0NGp5eklFVWRYdFN0aWcxSXg?oc=5"
+    },
+    {
+     "titulo": "Santiago bajo alerta por vertimientos de Los Bronces en el río Mapocho: ¿Qué lecciones deja para Perú?",
+     "medio": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbnJxR2VFRjYxcWE2TWlsaVlLSXBkSy1oRjBqdURfS0ZFNHNSM1dUS0RBUEVIUHBIaUdBOXpNOW5qRjJpc2JwTDZyQ0huY2QyMnpTMXlYbnoxZ2xpTHRURXJDOFZjMC1yazdwUVo5SkRuMUpGaFJmV3kwbHNaTWhDekFvV2s2NVFfTnNWUFBTc05BVm1CTVhJcUhJb3BuVklBRHB3WDZEMzUxNl9WdkhRV1FwWWQ0c1NPQ09HUmFSRlJKMzh3WU1QcnFpb19kTXNLMkk4VUh5QdIB8gFBVV95cUxQMk9WS2p3V3FabzN5TXBubGZVX19lLUFMSFFJcEppQ0k0SGFOZkREYUpWTXZ2cWJYSl83SjBFSDRTaHFQaG84dXZ1c1ZJOFpuSS16VzhzOVdsekEwX1d5cjFabVBFU2xNRkxuMXBIRjNRdzBLbi1Md0tHRk5yWUVQU1F2eVRWRnJzeC05VE9hQnpVWDdRNVdqX2dlMXdoVURrZ2xGR1lHZjhWal85cENkNG83c1l5eGpIX1NKVWZKazNIeGViYkRjY0Nuc0FhLU5lVEE4M2VHSXhnVlRwRWJYV285RUFtYmxYV0hZUC1vd2o0QQ?oc=5"
+    },
+    {
+     "titulo": "Gobierno pone plazo para entrega de compensación por contaminación del río Mapocho",
+     "medio": "Teletrece",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaWJhLWFubDFGNzhJTzNBZ1lRZk1wdmtJMVpseXJTY19vcVJWMjhIcndReUt5VHR2VWZlcGhfbXhMd0xhSDFiemVfYThueXFiQVFPOUp0bG1fd3IzQkgyUXFscGVLODBpdUZQZ0REYXRjRFhqMW5CME5pREl5bVlJLUJIQnZKdUstUWtXV2ZDZUJCX0NPRXlhdFRLdFNJNGpsNm1nLUVOUWhrNTZxMmZWR21QMlgxY2JmdVJxZEdR?oc=5"
+    },
+    {
+     "titulo": "Dino Bozzi alza la voz ante la crisis ambiental del río Mapocho: «No la vamos a dejar pasar»",
+     "medio": "Futuro Chile",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaW9wMTRpQUQtODFPRGcwZ1E4aktYZTY1Y2hnTnhteF94QzdncF8zN1d0ZlI5SmNzS1JKajRXLU1xSUNISGh3Y3Rrck5iZUNTd0V4QzdERU90dzJSV043cjFKWXYxMWpfZ2xIb0lPaGV0VDZFVjNOZkN4MWEzcnBXU1RONFRoUVpNNnBDOXNJa0FmVlNMUHY4UXBaVFgxZ3JreXBMQmxuV0lRV3ZfOXVkSk1MbHhUaGQ0bGx5RNIBwgFBVV95cUxPSTRDaU1PRlhvcnBtOGQyWHhjdFkyMUxqTWJJQ3E0QU4zUG9QcEtHOEtjSkxlWm9wdzlDRHF3emlqZnUtZVBBMjRzby16TWx5NU5TWEdvWXZXYmpNNlpWMTlsSWtvNGNwQnpZOHN1bWllQkJ2RERNZnpoOXZUdFpoTlhTcDlheFZkcGNxdEs1VmFGSlhma3FOSTVaTGZjSXZZS2U1bG9tXzFIWFdsSWZZM1BxQkdnNUNwcExPcUYzNEQtdw?oc=5"
+    },
+    {
+     "titulo": "La defensa del río Mapocho entre pancartas y consignas medioambientales.",
+     "medio": "El Desconcierto",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONGx2SzZpcXJIbE5KWi1VLVFtS1hXMDdOYzFPMWF0bXJYUFh1SEVXWHp4c2lzNnJfbzVtMklkTU1rSGxyWXpoUHdCdnUyRnlzbmVuSlJQZ0ptOXBTR1o3Y2JWbzRaZXR2b3VPZHU1d0lhRXlCMnZXVVdwNFBRNWVrR0xBeENYX0p1TmpGT1MyU0k3V2VVVGJub2ZIcjlfUXZwdWx0Smo5NFRPVzRSdFpKM0d0bm1ZUQ?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-31T1205",
    "generado": "2026-12-31T15:05:22.880084+00:00",
    "novedades": 7,
@@ -2245,67 +2299,6 @@
      "18117895025624236"
     ],
     "fecha": "2026-12-26T21:08:15.466786+00:00"
-   }
-  },
-  {
-   "id": "2026-12-26T1505",
-   "generado": "2026-12-26T18:05:25.018198+00:00",
-   "novedades": 13,
-   "slides": [
-    "historias/2026-12-26T1505/slide-1.jpg",
-    "historias/2026-12-26T1505/slide-2.jpg",
-    "historias/2026-12-26T1505/slide-3.jpg",
-    "historias/2026-12-26T1505/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Los Bronces: Anglo American defiende la estabilidad del tranque Pérez Caldera en plena crisis del Mapocho",
-     "medio": "Chicureo Hoy",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVW9yRC1KMk5YMFl2TVhaUFpwVWMtN0NIWTBGbDl2V1FSOWxFaG1VazY1NXU4MTVuMXNXYnRBZHJTVHJpQTczRmJiX25mMl9UNTctSjRhY2tRcXN5bjRMaHJPNnQ3aW1PdzlEc1JCcUROczdaSkpQSFpsajBRNmk2OU90QlhRT2dYR0NxTEw0bkgzck5uaG54dGlndXFiUU9L?oc=5"
-    },
-    {
-     "titulo": "Evaluaciones técnicas confirman estabilidad física del tranque Pérez Caldera de Los Bronces",
-     "medio": "G5noticias",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbFpUNElxZGM0VFpMbVRDRDY5MHozdEtnbFNlQkpna1NsUVlISklUY2xOVVpZVXZkRVB6Y2MxdWk5ZzJ0WVItbElmUDgyOGMxd00wSFpHdnk3TnVQTUJEUlY4NklJTWNESWRyaVVIdzl4LXZTZGN6bE5pUUt6elZJU3RPSzFpWGY5aDVYS183WHZjNkVKSHpNb0wwOEFEUnZScng0UHR5T2RFT1oyZnNxRVJKSkZmX0FWWW9aV1J3akZjMkk?oc=5"
-    },
-    {
-     "titulo": "SMA pide autorización para renovar paralización de Los Bronces por otros 30 días",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZFk5SjlEOU83cVlEZWF5Zno4TEZId1pnNndaMWdFOTlxZVY2bG5XWFBlc01PN3p1Nk05enhYY2RnLUxDVlo0bEtaM1dYLWRZZmRGZ2FWOTNhZnNWRTRZbzJtV0R6ZGJXUktuQXB0OVAyejBmanBzeHN1YWNhTHFmNms5NDhwRnd0d2h5NF9PZmRNRUdTSHBOSzhmbjBGNHAtQ2hoM3RTQW9VR3pWZWtPR1prS1ltSEU?oc=5"
-    },
-    {
-     "titulo": "Los Bronces: preparan extracción de soluciones ácidas del tranque Pérez Caldera, ocupado al 87%",
-     "medio": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQR0xZQ2MyblhrWElBcTVXYWg2WC1Nc1NqankyWUZpY19lRDlhd2lyNms1UG8yTDZ6Q0dxWVU0VWRKWGN1VVYwQ19NZHl2WXlrQ1JqRXJjUW50SXYtczR5Q2lPMHUyejdKQjR5YTAwRnpmaDNpRWFkSE9ueFMyc2dTcUZOakpwZ1hBVUc3cGxkakNJTUFCZkVBbjlqZmdjMmxUZG5BTDI2WEktNVRVZDVIVU9oSi1ndw?oc=5"
-    },
-    {
-     "titulo": "Tranque Pérez Caldera será uno de los focos de las nuevas diligencias de Fiscalía y la PDI en Los Bronces",
-     "medio": "Radio Pauta 100.5",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYU9mdzM0b3d1WEJscVhGRzNjaklZSGZyQWh6MVp5LUpLT1oxN0hpN2tmVFduM0NhRWpyZ0NMNlBmQWRQelp4QWJoam8zVEcwMDJaaUNITXUyOHFiMWhQeUZZVFZFeGowN0FYdWx3eXRveFRsRS05S3B1WjlGbkM1X01yU2F4TldjTzFnYkdzUkZpcjVselRaa1p3WHFhVm9abG5ZZ1FIcjROWFpSblA5YjZVUXpEV3Ayejlrcno1UFFWRjV2ZWN6emxlUWVRWnJ4SDRpZ0xaMlY3TjNKUFhYX05QRnhyUFlF?oc=5"
-    },
-    {
-     "titulo": "Anglo American confirma la estabilidad física del tranque Pérez Caldera: aseguran que resistiría terremoto 9,2",
-     "medio": "The Clinic",
-     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPakQyM3ZGTjYyRnNoazVDa1VpV1ZlTHNDVTFYR0U3ZExLeVJHbWs3Q25lNWpxTFR1YVVsczYzV1ozODhJVnBKVUNwMFFOYzIwTE96RmNkSTRqY0gwcEtXc09JT2h0MDZfdUlYV3FLU1h6ZlZVNk5FTnprOVJlWVZDNElvRFotSGt1MHFVZjBRdGw5Q1NZTDB3QVJZQ1lUeWVrV2o4cE5BSW9SUVMtMC1WSWZxajdlUjFpdGFRa0puUWtCRzhDTnFKUkVzUzYtUEVNZGJsamUyb2lhSXMtSmc?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
-    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
-    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
-    "externo": ""
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "18083278865740661",
-     "18115272763899484",
-     "18152729212575409",
-     "17972260464255097"
-    ],
-    "fecha": "2026-12-26T18:08:40.490537+00:00"
    }
   }
  ]
