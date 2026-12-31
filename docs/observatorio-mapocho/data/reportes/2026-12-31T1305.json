@@ -1,0 +1,152 @@
+{
+ "id": "2026-12-31T1305",
+ "generado": "2026-12-31T16:05:23.084342+00:00",
+ "total": 8,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 7,
+  "Universidad": 1
+ },
+ "por_eje": {
+  "extractivismo": 7,
+  "politicas": 3
+ },
+ "items": [
+  {
+   "id": "9da2c028dbd6",
+   "titulo": "Laurence Golborne por crisis en Los Bronces: “Genera un daño horroroso al sector minero”",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWnBaZHg1NWQ0b1BYMlZLQU9od3BtWkhraF9BeFpuQUZveWI5YVBWX1E3ZVFZak9OMVVMOGtNUWRRaEVnOEg2UUdFTVhINFlJTzhWb3FOaWhRN1VEYWhyS29pdGlWcDNuTzhxdDgzakFBaE1UYUw0M3FkMEpzQVpRcFBCYkVEd2dVcWdEVlEyZ1I2M09ud09sNDUwNC1YamRhRnFvRHVYM1hCa3lmMmFoY3EyZG1NX0p6WUtzUzZ3?oc=5",
+   "fecha": "2026-12-31T15:24:41+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T16:05:23.084342+00:00"
+  },
+  {
+   "id": "9959b1372ab6",
+   "titulo": "Derrame de Los Bronces: el Presidente pasmado",
+   "medio": "- CIPER Chile",
+   "dominio": "ciperchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdldNM21DM2hKYldZUDcyS2F2QW9ZUTh0NlBPOVBXOXByYWlYeTFPVHM0and4S3lTWjVMSS1BU0lFZFlzVWtIeHdyT0x6UmNnSjFKX1AyRzlyX3VBRm01YkpGaklHMHdlVjl1Q2Y3bmVrWFMyZzk4R0VZVUNNMndkMXlxUUZOVFJTNFE?oc=5",
+   "fecha": "2026-12-31T15:14:54+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T16:05:23.084342+00:00"
+  },
+  {
+   "id": "10fc5bee9408",
+   "titulo": "Conversatorio \"Derrame de Los Bronces en el río Mapocho\"",
+   "medio": "Universidad de Chile",
+   "dominio": "uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUXJxVm5fYVVwMndncktpa1d2U3Bid0NHc3hxdzNQUllmdEttUkxBTlVydmpKY2Y1Mm5DU0VoZDhBcFl6NTlWcFVPQjBDS3pQT3NXb1p1OWxBc1prX0dlMERVYndvdHVFbk8tUzJxWkdpS3RxVjJPcG9CbW1GVDlraUZRMnJtVnlPM3RjVlRMQQ?oc=5",
+   "fecha": "2026-12-31T01:42:41+00:00",
+   "tipo": "Universidad",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T16:05:23.084342+00:00"
+  },
+  {
+   "id": "f3216920db2c",
+   "titulo": "Fiscalía incauta correos de 15 altos ejecutivos de Anglo American en investigación por contaminación del Mapocho",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTlMxODBSamM1cm8wSUVwTzhlWUJqV2phTFJWa3pINXJMbmFRbXl1em1XSGM0bDBvVXExY1NfRTBOTEV5bTNPaEJhNm5LbWotZmpaU2dFN2FheWJUMDJHRG5idjBLWkx4MkJKTTRKOEZpZUJzT3VrOUxISGIwSE90Q3NBdXFROFZiR1FILXpzcmIwU0RGajJxQ29pMjgxU3BYdEFzZTB6S2JIVjFpNEc2RzFNRTlwX28wVnZnY0pIVkZKVjhKaFdNR1c5d0gwMUxOVFhaeG1lSjBWTG82Tnh0RWxB0gH2AUFVX3lxTE5QTmdyNnhDR1BnZUNodDlGQUFhNmd4YnpscVdxT1FDSU1VaDl3LTNaNkhzUERocm5zT3lRX2QtMVB6dFpYcmtBY1d2NllPU0tVUTlYTTlEUHBLUWJJcksxOFpfWTVkdWY4UmpMRGtaZ0Q4RE90cGlFRzFYWl9tczJNMUUySXdjQWxadUVTWEhCR1h0N0t6Q2RkY2J5eGNiUmdDRGluNWxCM0l0TkdJRmFHZUlRa0toZjFPbEhPZzY1WGdhMjF2UGtiR3MzSGN2NHlLUm1vNjBaT21YS1hWMGhTN2E0ZWs3c2ZnS2thOXJENi02cVM4Zw?oc=5",
+   "fecha": "2026-12-30T19:18:01+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T16:05:23.084342+00:00"
+  },
+  {
+   "id": "ba2bf51106ad",
+   "titulo": "El Mapocho y los gatos de Minamata",
+   "medio": "El Dínamo",
+   "dominio": "eldinamo.cl",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ2I5aDVKc0psXy1FcFF0V1loNmlHUUM1NGpKX0JZN1RiSWI2ZjdzMU9pajMxeS1iSVFZTVFlMGhtdlZoOHZxTkdKMnFfNkExQVNTdkZSaHdpaFVKUHk2Nnd3ZnExQnZWbFIzZEp6S244RXY2eVlJM1NFd0ZVTVV3d2QxLUI?oc=5",
+   "fecha": "2026-12-30T16:15:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T16:05:23.084342+00:00"
+  },
+  {
+   "id": "df908a8fcec5",
+   "titulo": "Anglo American destinará US$100 millones a afectados por derrames de la minera Los Bronces",
+   "medio": "Radio Pauta 100.5",
+   "dominio": "pauta.cl",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQSEktaVZnNUx1UWVwWmJ4Wjdscm0teFVkWnJtX200UFBCZy1sbkx6aEROMzh5ZnJzVG1xMVFsZ2d2c2MwYXhISjZ3U3N1N2pyT2VnRzdpLTVOUnc3c0dOZjgwb0JFUDVzZGxSdnQtLXV4YkMxNlBFREkyWnFwS3RZS2VWb0VVaXpRTks3Q2pxMWszUm9aRnIxVUFGamNqNlBWZUdLZm4yRnVnUWFLSFRZVWdnQ2tZTU9rQllkOFlMdlRaN3YyUTVqZ0xuS21xbHNKOWpR?oc=5",
+   "fecha": "2026-12-30T15:30:03+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T16:05:23.084342+00:00"
+  },
+  {
+   "id": "1b8e8979c112",
+   "titulo": "Los Bronces: comisión investigadora pone bajo la mira al gobierno de Boric por contaminación de 2025",
+   "medio": "Ex-ante",
+   "dominio": "ex-ante.cl",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5jZzRldXZSTDA3d0dwTk1QWk5HSHRzNG5xRXg5RzRYQkdwWURtNFRRYXU4dmdwUl9aMkZ0S08zSFV3WjcxZHo5eXg2ZkpsU3J2RlFpZzR4UVM3aVp0TDlzYVBLTVRwRVNwUFVrazZlUHVsaWJ5eUY4ZG0yM2tNdw?oc=5",
+   "fecha": "2026-12-29T17:19:55+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T16:05:23.084342+00:00"
+  },
+  {
+   "id": "e068987e346a",
+   "titulo": "Los Bronces tiene 10 obras pendientes de 17: Gobierno divide la fiscalización de la mina y el tranque",
+   "medio": "DUPLOS.CL",
+   "dominio": "duplos.cl",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPZElhNHlmM1FjRU9taUozSFQ3MV9vclNiRk1fQkdvWWVDOElIcnF6aG56MXhSSnlVSGpoRHVUejUwWk9UaTB1bGJNTzBmUmMzMG5WZzNURV9BVUE1UFRuNDRBN05BLVpobjFDenZhbnRZbVRoWlNFNER4c2FmcWhDZndlRXBjcnVFZ2JXc25FMGdFTFlnUzZxYlNnSHZwUGFxTkVETWcyU2NrSlJlYTZGRm1qV1VQRjdRbG1FcnlhSVhqRzRMd3l3QUJYZDRRdw?oc=5",
+   "fecha": "2026-12-26T21:15:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T16:05:23.084342+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

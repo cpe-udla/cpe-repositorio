@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T15:05:37.007897+00:00",
+ "actualizado": "2026-12-31T16:05:36.344788+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -565,6 +565,12 @@
    "original": "https://www.theclinic.cl/2026/12/30/minsal-realiza-estudios-para-determinar-los-efectos-de-anos-de-contaminacion-del-mapocho-y-evalua-hacer-un-barrido-nacional-de-los-rios/",
    "revisado": "2026-12-31T13:05:37.564063+00:00"
   },
+  "10fc5bee9408": {
+   "copias": 1,
+   "huella": "71e3db91e5dcfd5b1c363d9f575105f47118182101551ee61bb0a3b843dc61b4",
+   "original": "https://uchile.cl/agenda/249010/conversatorio-derrame-de-los-bronces-en-el-rio-mapocho",
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
+  },
   "114221b9559e": {
    "copias": 1,
    "huella": "29f76fef6e1ad3100c66f3061b85c14fdabaec05e3abe2e320a3b2697f958fd7",
@@ -885,6 +891,12 @@
    "original": "https://www.meganoticias.cl/nacional/539541-gobierno-defiende-solicitud-asistencia-tecnica-onu-contaminacion-rio-mapocho-26-12-2026.html",
    "revisado": "2026-12-31T01:05:40.308549+00:00"
   },
+  "1b8e8979c112": {
+   "copias": 1,
+   "huella": "636f48a95ea67cd3146f7fa66db50214712acb548b7bc7d295af5c57c1424e4d",
+   "original": "https://www.ex-ante.cl/nacional/los-bronces-comision-investigadora-boric/",
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
+  },
   "1c07a958e9da": {
    "error": "ValueError",
    "fallos": 7,
@@ -1076,10 +1088,10 @@
   "2301609300d7": {
    "copias": 1,
    "error": "URLError",
-   "fallos": 3,
+   "fallos": 4,
    "huella": "b598c10fae42dd9255af1557b28c80b71901df47b0eb76b0bbeebb54d06dcd80",
    "original": "https://estadodiario.com/columnas/contaminacion-del-rio-mapocho/",
-   "revisado": "2026-12-30T15:06:18.815248+00:00"
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
   },
   "233b4b30e24b": {
    "copias": 1,
@@ -2640,7 +2652,7 @@
    "copias": 1,
    "huella": "0ebe375a502028356ec6badf7c463c5afe4b5341f1731824ac842b8e93b40d9c",
    "original": "https://www.meganoticias.cl/nacional/539454-toxicologa-riesgos-consumir-lechuga-agua-contaminada-mapocho-24-12-2026.html",
-   "revisado": "2026-12-30T15:06:18.815248+00:00"
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
   },
   "532e9e540a0d": {
    "copias": 1,
@@ -3296,7 +3308,7 @@
    "copias": 1,
    "huella": "5d2afd5d4ad53ece57925c0007338be40bcfcb140e072d07cd22c59f65ea7eb5",
    "original": "https://www.elmostrador.cl/cultura/2026/12/24/la-voz-del-rio-poetas-convocan-a-una-lectura-colectiva-frente-a-la-emergencia-ambiental-del-mapocho/",
-   "revisado": "2026-12-30T15:06:18.815248+00:00"
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
   },
   "6aa3c97af4da": {
    "copias": 1,
@@ -5011,6 +5023,12 @@
    "original": "https://apnews.com/article/chile-mineria-derrame-vertido-crisis-ambiental-cobre-073b62d355ade6998cd4c489d4e3e0e2",
    "revisado": "2026-12-31T01:05:40.308549+00:00"
   },
+  "9959b1372ab6": {
+   "copias": 1,
+   "huella": "079004656f44200b257df0883065fe29bf74357131943a44e4f9b885e2c4a50e",
+   "original": "https://www.ciperchile.cl/2026/12/31/derrame-de-los-bronces-el-presidente-pasmado/",
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
+  },
   "9980e262e5c5": {
    "copias": 1,
    "huella": "50f776dd321263723e0a19bfbf8e096cefd07d75694b5e05d5820a0f578cb914",
@@ -5124,6 +5142,12 @@
    "huella": "829b82cc1df99adbc28a07f7bc9beaf3d4aaee3d81ab615699409d740a2be489",
    "original": "https://www.redimin.cl/actualizacion-contingencia-en-los-bronces",
    "revisado": "2026-12-30T16:05:44.866266+00:00"
+  },
+  "9da2c028dbd6": {
+   "copias": 1,
+   "huella": "5b259607c65b77c0cde91155fb9383cb11958803e538a9dd167a1a5323b986de",
+   "original": "https://radio.uchile.cl/2026/12/31/laurence-golborne-por-crisis-en-los-bronces-genera-un-dano-horroroso-al-sector-minero/",
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
   },
   "9dcc0bacf820": {
    "copias": 1,
@@ -6019,6 +6043,12 @@
    "huella": "102dde988e12635dc00aa8b610d785956875409ae6f7d057b84832bdb7a0ddee",
    "original": "https://www.perfil.com/internacional/contaminacion-de-manganeso-en-el-rio-mapocho-en-chile-cuales-son-los-riesgos-para-la-salud-a50-aEUvw3I294rh",
    "revisado": "2026-12-31T14:05:33.445649+00:00"
+  },
+  "ba2bf51106ad": {
+   "copias": 1,
+   "huella": "1990c0362f1d7281ebc25861b8986f0730c0eed9abadf97a7ed42164e2c786f5",
+   "original": "https://www.eldinamo.cl/opinion/2026/12/30/el-mapocho-y-los-gatos-de-minamata/",
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
   },
   "ba8fa49e1902": {
    "copias": 1,
@@ -7233,6 +7263,12 @@
    "original": "https://loncocheinformado.cl/2026/12/28/mapocho-descenso-manganeso-bocatoma-san-enrique-28-diciembre-2026/",
    "revisado": "2026-12-30T16:05:44.866266+00:00"
   },
+  "df908a8fcec5": {
+   "copias": 1,
+   "huella": "6091a9df024d17b4b8dc8e77203efbe60289f2cdcee729ee749512eb92974054",
+   "original": "https://www.pauta.cl/actualidad/2026/12/30/anglo-american-destinara-us100-millones-a-afectados-por-derrames-de-la-minera-los-bronces.html",
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
+  },
   "dfdc7a5b76c0": {
    "copias": 1,
    "huella": "35c5a5627c53cc997ac8b5bd8a06523571590e07974901afbe7d219812989e20",
@@ -7256,6 +7292,12 @@
    "huella": "aa28d2a2be095ba621c62978a7100c0b4f9bf3eb0f9b22cb20dda1db21058720",
    "original": "https://tropicalisima.cl/2026/12/26/gobernador-claudio-orrego-advierte-riesgo-de-catastrofe-por-tranque-perez-caldera-de-mina-los-bronces-acuso-que-el-gobierno-lo-excluyo-de-temas-relevantes/",
    "revisado": "2026-12-31T06:05:52.827165+00:00"
+  },
+  "e068987e346a": {
+   "copias": 1,
+   "huella": "9c9d4d0925e7c4f410220ef8864c1e7627bd174f3b3f2fdb3d40f4bdb1f3c089",
+   "original": "https://duplos.cl/actualidad/los-bronces-10-obras-pendientes-17-planta-catodos-tranque-perez-caldera-fiscalizacion/298428/2026/12/26/",
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
   },
   "e08104404977": {
    "copias": 1,
@@ -7853,6 +7895,12 @@
    "original": "https://www.meganoticias.cl/shorts/6b32750da0164bffb09d1472-balance-de-ministra-de-salud-por-rio-mapocho",
    "revisado": "2026-12-30T20:05:38.160464+00:00"
   },
+  "f3216920db2c": {
+   "copias": 1,
+   "huella": "d1ed6e0a196857bcd56ae907b295bcf4764c19a2bead3ecbb8a2360ea4ab1300",
+   "original": "https://www.adnradio.cl/2026/12/30/fiscalia-incauta-correos-de-15-altos-ejecutivos-de-anglo-american-en-investigacion-por-contaminacion-del-mapocho/",
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
+  },
   "f36e1949ac22": {
    "copias": 1,
    "huella": "b3edb7d11d8ea767792e2d22452da0aca8f075837cab1e498f501bd27a3550a6",
@@ -8188,7 +8236,7 @@
    "copias": 1,
    "huella": "98f376dfd134b7b40b43df85eb06d166f5723e7a30ede77f4a04fe6c0bdda71c",
    "original": "https://www.biobiochile.cl/noticias/nacional/chile/2026/12/26/gobierno-responde-a-propuesta-de-boric-por-crisis-del-mapocho-y-cuestiona-actuar-de-su-administracion.shtml",
-   "revisado": "2026-12-30T15:06:18.815248+00:00"
+   "revisado": "2026-12-31T16:05:36.344788+00:00"
   },
   "fd0fe4224e8e": {
    "copias": 1,
