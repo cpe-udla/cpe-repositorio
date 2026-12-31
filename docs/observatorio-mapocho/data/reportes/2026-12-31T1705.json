@@ -1,0 +1,137 @@
+{
+ "id": "2026-12-31T1705",
+ "generado": "2026-12-31T20:05:20.744932+00:00",
+ "total": 7,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 7
+ },
+ "por_eje": {
+  "extractivismo": 4,
+  "politicas": 3,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "e596756db6eb",
+   "titulo": "Emergencia ambiental del río Mapocho: INTA detecta exceso de manganeso en agua de riego y mayor presencia de metales en suelos de Curacaví – La Razón",
+   "medio": "La Razon.cl",
+   "dominio": "larazon.cl",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNFptVFBsNTZESV8wZWducXl4Qmpub0dnM2ZURHNrZ3h0MVVXdmtqR0M4RTB1YWdVUEVuM0hsbjRycXhLNlFMcnhJLW1oemtqY2Z1bHlvVFZ0cTBabEdBd1JERDlMd2U5eWRxWHA2QVZPa0tfcm9sejN6cEgzU1AxN1FWR0FKUGRHV0RyOENuV1RpWmR4OW9YajBQNEZXOGQ3Yy0zM0xlRGVkeE1sRDZNODJnV2JWaTNWV1ZXMlQtWjRIdkNVVWlTb1lhbVF4Y0dSLXZpMThqV0FjMVJqcnhneVNqOTkwRDZUdjJBOEZUZnA3WnA4NEptM1RyV3VyZTFQZGc?oc=5",
+   "fecha": "2026-12-31T19:53:22+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T20:05:20.744932+00:00"
+  },
+  {
+   "id": "0d849354c4bf",
+   "titulo": "Ecoansiedad: cuando la crisis ambiental del Mapocho irrumpe en nuestra vida cotidiana",
+   "medio": "El Heraldo Austral",
+   "dominio": "eha.cl",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHV5QjZLQzNxVmdEWnNJX3dCMzI5dE55X1ZEaURKTGhlN2gtUUlkbGtscmstb2VwazVBSzZVWE15VUktTVdleEZsN0dMNXowNmowZ19tUGp4TWdMYjRzOEN5VS1NUXpBM2E0eGtCY3B0M3BxdFpLSEdtbU54eXJhb2xlSUo0dU02TlVMemlsY2g3YWtyVXRYZC1TMFNHWkczdUhYR09CbkNwOEZ1cDdjQzBxbEM2b0NYMDcw0gHAAUFVX3lxTE90clhiMjNVa2pFZlhaU1pmMTR2UWl1aFFWb3dqdlc0aGpYRkhOWWFGWU1wWUxRb1hsZlJ0MzI0dkVOSkRLSTZmOTBibWhPam1DYzdmaDBzNktkVDVaUEdsdVBXVk5EX2UzdjRPT2pQcnF5VGp6aUowdTZVbmtxc3l4WmFKOUZhSkpKbVFBbU1SNUh2R0JnX3ZpUlpQVmh2dG1TNlV0SFFJMjRaUXV2bzRfWDRBRUVwcThpbGFwdzIxWg?oc=5",
+   "fecha": "2026-12-31T19:00:16+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T20:05:20.744932+00:00"
+  },
+  {
+   "id": "fc16cc950d9a",
+   "titulo": "Contaminación en el Mapocho: Fiscalía advierte que habría otros sectores con animales muertos",
+   "medio": "El Periodista",
+   "dominio": "elperiodista.cl",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbUZYbWdhQ1Y1c2RkNzh0S2hSRWNLYnVyWFZYekFLeTU4UFlCb2NBeF9CZFk4NUZNaWlSeWJTSGF6OVJkdVBLODl2amQ1MzZKUVVOUUZlMXlCLWVfWDZSc0pZVzB4RWpnUm8xVVRxMktFNGF4T19tSzRuZk9SaHhRcnNaZzl2UEVqQkVnS3RHak1UZEhYOG81cG5yeVNZRjRuaERfZUNfZjlJRl82RFhFT1hkcDljQ0xpbjN6YlEzd1JVQ0tKWmlTLQ?oc=5",
+   "fecha": "2026-12-31T13:33:22+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-31T20:05:20.744932+00:00"
+  },
+  {
+   "id": "01f3f8eb8593",
+   "titulo": "Anglo American anuncia fondo de US$100 millones tras derrame de Los Bronces",
+   "medio": "Chilevisión",
+   "dominio": "chilevision.cl",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOU1ZWMzhqSnJUMXNNbGs1TmRSSkMzdi1wdE5jVWQ3NS1JYW1KV2RudUJYUmJKSTFkd1c0ZHUxQXZvNVRjbXNlVnpNb3lKSHpGYllSR3Q3Q3lPbElDNTVZMThRMklFZ0JxbDZwY1N4eHpXcXpvLUhjNGE3eVdWdm92NzhVNVpreU9kUkVmejJIeWFFNm1PSWdFODJPNGpQUGtLckxOWlZ6aHJYYmZETUVqYVBrX09Rb01zekx3cw?oc=5",
+   "fecha": "2026-12-30T14:55:36+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T20:05:20.744932+00:00"
+  },
+  {
+   "id": "75c7c806f301",
+   "titulo": "Contaminación del río Mapocho: alertan sobre riesgos para vacunos, caballos y cerdos en la actividad ganadera de la zona central",
+   "medio": "Portal Agro Chile",
+   "dominio": "portalagrochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYWhZX3prS202LTVnakktQWwyUTh1LW5QTEprWDRWSVpiU0tOWFEyb0JzZ2E5U3Y4YllYcHllY0JnWmtLektNN2pycUNublRSUnFlSkxYdVROSXE5enZ5UDdGLV9PQ29RdTZaZEZsaDJmMzk5clkyUkFrX3RrV3lqYnpORU5IMFNxalBfTE4zVjlQeDN6N2JwalIya21JakRJaGE4M1pxUDl0d0ctelhqZ3hTRk9zRGdIYzJSZnd1bk9wc240OGQwZV9SRjhCN1FMSGx4UHQ5ZFhLUUZaZzlsZXVWZWJJb0c2a2ljT0VLNEdCNzdIYzRWOVlyTG5kZw?oc=5",
+   "fecha": "2026-12-29T14:42:18+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T20:05:20.744932+00:00"
+  },
+  {
+   "id": "5ae7bc1d3315",
+   "titulo": "Crisis ambiental Los Bronces: Alerta en río Mapocho",
+   "medio": "Enfoque Digital TV",
+   "dominio": "enfoquedigital.cl",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMHFORGloQ3hUM3Q5RXBOUkFlTVBzRHNhZVlNSkZYOTM0eldSQWJ2NDA3TzlTVUFWbHZ3QjExUFkyMWptLXBoS2xIUFgycERlSEZrZ282NjUzaUNxRDVKcTBpN0Naamp0V3NZclY1WERrSUVLN0pQVmllcTU1cVJtRVVlZGNhWDAzLWpBNXptTGdsU3dsMzlGeHpqRHIzLVU5LUFEdWIyOEFRcGZ6WUZaU0JkSHFJUmxoN0ZFUFgzT0pvMXJ2RUE?oc=5",
+   "fecha": "2026-12-29T08:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2026-12-31T20:05:20.744932+00:00"
+  },
+  {
+   "id": "04575081ae73",
+   "titulo": "Cadem: 92% desaprueba gestión de Anglo American y 76% cree que el Gobierno reaccionó tarde por crisis del Mapocho",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTHVDRTVOaUlmeldTWWk3eVoxNFRHdkR6ZGVEVW83Ym5ZZTYxUEQwYXAxWHMtY3ZBRlBBSU05OWdWdUkzS09ud1BSN09za01lYURaWncwMjJhTkVXdTZpMnNHb3dLa2lYQTIyOUF4VWFmdjYtZkhyOWVMbkEzVDdMbC0yQ3NQV3FmQ2dFNUxOa3B2aDgtNHJ3a3QzZm5ZSzkyWGZORDlQOC1qaEdtenpYUmk5Ty1NeDhwVUdFTHZidmxabmNnV2lNelA1bXRJcFhwWVhEZUlsWHdIbjVjXzZv0gHzAUFVX3lxTFBGMzY0bzNpMjRndnVOb2R0OTJKSWhNSTFyZzZQNHZpelZhY3JSZmpHMkVwRWdQMHJKQ1N6WDUzMzhnZjRWZEpQVW8xZ1hIeC1Vc1JBQkNpT3JlRWFNTmtBWUdPQmNOSmFjTmdHTnAzTmVhOTBvQTJTY2dWTk9JMjdSNjVzcXQ1c3QyaHE4WTRzdWhjNElBYng5X3d4MXpIRzJBOXJSeEhpUV81MnZOZy11ZEVvM21ScVV2WmMycGQtOF9qeTJHQkMzc0FoQWktMTBVc2RxdllZLVpLa3BkdUh2a2llc3A2eGNBMmJyLUlsV3JoWQ?oc=5",
+   "fecha": "2026-12-27T23:27:45+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2026-12-31T20:05:20.744932+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
