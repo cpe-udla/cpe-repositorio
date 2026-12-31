@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-31T0805",
+ "generado": "2026-12-31T11:05:22.527172+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "politicas": 1,
+  "extractivismo": 1,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "21a9c0012fcd",
+   "titulo": "Nuevos reportes por animales muertos se suman a investigación por contaminación del río Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMHk2aGNDZUtLRkY0QUNYdGNjeTAtajk1YUYzcWx4Yy1ERG5MWUMtb0htM0pNYzZaSXRwNHNFeENvcmRHNzVHZlhPNngwZmRRd2hUUGpzZmplTHVTbk95d1NpRnNWaGwzTk9WbGhZdzFiTkYtQmZGd3lLX0hLbTVnOUFvUnNhZzFDc051NXM4SjVNZWFVbW5QSzhDbUlDa3dFeTQzbHBPR1dzSE1FQ2lXTWp4bm9YV2VpcWJVaGtmR1RYOTdpbVN5UlNhZDh3N3pubkRNclcwX2JMZkl4ODUybmxjVVNPaXFfM01kczNFSEk1ekhMeTg3R2FMNU45aGNlNTZkTWF6YzBWZw?oc=5",
+   "fecha": "2026-12-31T10:43:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T11:05:22.527172+00:00"
+  },
+  {
+   "id": "970feec14eeb",
+   "titulo": "El Mapocho arrastra a Kast al río",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTDAzeDZubFFPT2RGX2M2MDk3ZjhqcnUwYV9PSXlPTXpERmVWS0s2OTh3eVdWeTl2bTFzajZPRUtKVDNaVkdvVGFQS3FhZC1ZcnNSc1g1WHVNYkJpaWgxQ0JSZWdHVDhqbWx5cklsbUk1OVdVU3ltLUpUTWFFWGttbGc0MTV5OGY3?oc=5",
+   "fecha": "2026-12-27T08:16:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-31T11:05:22.527172+00:00"
+  },
+  {
+   "id": "723f16e1b0ee",
+   "titulo": "32 mil hectáreas en vilo y metales que pueden permanecer décadas en suelos: el mapa de la amenaza agrícola provocada por Los Bronces",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcWYwREtJcmVtQ3UyYTNWVjZvUGZZSW9iWEp3S0JCTzJMdS1vZ0JEUlFDZTVjY0FHSjNIcGZaWmtSYlAtdS1rY0xYSFpNLVV5cmF0Sk1ZTTRyQzBwd0x1V3NESjhzejZkdk5XQ19rNWtYZ01ZS3IxVkJtNGg1bW5DUHNFX2dZaHlPZXBpcDEwdUVsNWNFTjF4V3lQWW5vZGVBaVlOYThjdERSZTdYT1NfS1AtRTBzOUFiVExKbDhrZ1RQV1lzbENENE1SOHpxd2ROdHhEZEc2MkxGOEJjQXNlaTRVcDJfcUhvdTRvN1BCazliVmVBS0ZKWXRZUljSAZ4CQVVfeXFMUGw4bHBCNHI3WGkxb2U4TEZUM1NSLUZYMThBNVN0LW1BODd5UDZ0TDljdDVaNjYtTUlTTktiYkdCTS1LOWhfZGJrcU1qRmRvUnFjbExPSWdRUVctNTVONzZWT20wZEFTUFdVY3VBSHMzRDZ0cXpGbmtFR3BGRkthWkJ6by1KZDQ4R3huNlRRSFNCMWc2NFA4Q3pEN3hvTTJLMVVlVUFrVHh0VU90WjlFYjhJQkdyMXpnQzJpUlNyd0lrUVNhSFRnSEJyQVQ2czgyc293a0FLdjgwVkxRODR0ZjZxSm05RGc3Z1h1a2lhbm5QandaNDBfQW9yQUtna04yaURQbWM4ZTNvWUZBMjdzc2VfSE5ySjNkUGR6bGRSdw?oc=5",
+   "fecha": "2026-12-24T16:29:55+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T11:05:22.527172+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

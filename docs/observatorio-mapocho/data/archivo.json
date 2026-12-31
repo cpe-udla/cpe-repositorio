@@ -1,6 +1,17 @@
 {
- "actualizado": "2026-12-31T10:05:22.395649+00:00",
+ "actualizado": "2026-12-31T11:05:22.527172+00:00",
  "items": [
+  {
+   "id": "21a9c0012fcd",
+   "titulo": "Nuevos reportes por animales muertos se suman a investigación por contaminación del río Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNMHk2aGNDZUtLRkY0QUNYdGNjeTAtajk1YUYzcWx4Yy1ERG5MWUMtb0htM0pNYzZaSXRwNHNFeENvcmRHNzVHZlhPNngwZmRRd2hUUGpzZmplTHVTbk95d1NpRnNWaGwzTk9WbGhZdzFiTkYtQmZGd3lLX0hLbTVnOUFvUnNhZzFDc051NXM4SjVNZWFVbW5QSzhDbUlDa3dFeTQzbHBPR1dzSE1FQ2lXTWp4bm9YV2VpcWJVaGtmR1RYOTdpbVN5UlNhZDh3N3pubkRNclcwX2JMZkl4ODUybmxjVVNPaXFfM01kczNFSEk1ekhMeTg3R2FMNU45aGNlNTZkTWF6YzBWZw?oc=5",
+   "fecha": "2026-12-31T10:43:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2026-12-31T11:05:22.527172+00:00"
+  },
   {
    "id": "47a77e1b7c00",
    "titulo": "Hallan más animales muertos mientras investigan contaminación del río Mapocho",
@@ -4934,6 +4945,19 @@
    "visto": "2026-12-28T15:05:39.254687+00:00"
   },
   {
+   "id": "970feec14eeb",
+   "titulo": "El Mapocho arrastra a Kast al río",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTDAzeDZubFFPT2RGX2M2MDk3ZjhqcnUwYV9PSXlPTXpERmVWS0s2OTh3eVdWeTl2bTFzajZPRUtKVDNaVkdvVGFQS3FhZC1ZcnNSc1g1WHVNYkJpaWgxQ0JSZWdHVDhqbWx5cklsbUk1OVdVU3ltLUpUTWFFWGttbGc0MTV5OGY3?oc=5",
+   "fecha": "2026-12-27T08:16:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2026-12-31T11:05:22.527172+00:00"
+  },
+  {
    "id": "fd0a9d80f59c",
    "titulo": "Gobierno responde a propuesta de Boric por crisis del Mapocho y cuestiona actuar de su administración",
    "medio": "BioBioChile",
@@ -7821,6 +7845,20 @@
     "extractivismo"
    ],
    "visto": "2026-12-30T14:05:23.865237+00:00"
+  },
+  {
+   "id": "723f16e1b0ee",
+   "titulo": "32 mil hectáreas en vilo y metales que pueden permanecer décadas en suelos: el mapa de la amenaza agrícola provocada por Los Bronces",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPcWYwREtJcmVtQ3UyYTNWVjZvUGZZSW9iWEp3S0JCTzJMdS1vZ0JEUlFDZTVjY0FHSjNIcGZaWmtSYlAtdS1rY0xYSFpNLVV5cmF0Sk1ZTTRyQzBwd0x1V3NESjhzejZkdk5XQ19rNWtYZ01ZS3IxVkJtNGg1bW5DUHNFX2dZaHlPZXBpcDEwdUVsNWNFTjF4V3lQWW5vZGVBaVlOYThjdERSZTdYT1NfS1AtRTBzOUFiVExKbDhrZ1RQV1lzbENENE1SOHpxd2ROdHhEZEc2MkxGOEJjQXNlaTRVcDJfcUhvdTRvN1BCazliVmVBS0ZKWXRZUljSAZ4CQVVfeXFMUGw4bHBCNHI3WGkxb2U4TEZUM1NSLUZYMThBNVN0LW1BODd5UDZ0TDljdDVaNjYtTUlTTktiYkdCTS1LOWhfZGJrcU1qRmRvUnFjbExPSWdRUVctNTVONzZWT20wZEFTUFdVY3VBSHMzRDZ0cXpGbmtFR3BGRkthWkJ6by1KZDQ4R3huNlRRSFNCMWc2NFA4Q3pEN3hvTTJLMVVlVUFrVHh0VU90WjlFYjhJQkdyMXpnQzJpUlNyd0lrUVNhSFRnSEJyQVQ2czgyc293a0FLdjgwVkxRODR0ZjZxSm05RGc3Z1h1a2lhbm5QandaNDBfQW9yQUtna04yaURQbWM4ZTNvWUZBMjdzc2VfSE5ySjNkUGR6bGRSdw?oc=5",
+   "fecha": "2026-12-24T16:29:55+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2026-12-31T11:05:22.527172+00:00"
   },
   {
    "id": "b2efc23f54e7",
