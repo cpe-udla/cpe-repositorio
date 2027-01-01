@@ -1,0 +1,44 @@
+{
+ "id": "2027-01-01T0533",
+ "generado": "2027-01-01T08:33:43.737194+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "extractivismo": 1
+ },
+ "items": [
+  {
+   "id": "a3379294cbd1",
+   "titulo": "Los Bronces: Anglo American designó a René Aguilar para liderar la ayuda a los afectados",
+   "medio": "SoyChile.cl",
+   "dominio": "soychile.cl",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSlBLX05BQzdaeTRsLTZYQlRiVUZyWURpOWhZMms3UXZ1S242UjFxZVl4RXFRQTdZbGkzX2lwZE5iUkZaU1ZkcDBlRXhwajI1TnJWcjN6RldhS2l2azl6bkxVZVZQV2RkdWdya1V4cVlvVzJJVG1udFJCRFBMcXYteDA2WUNxMDlfZFNjTGJMcG1RdmJoVFFwZWh6Yw?oc=5",
+   "fecha": "2026-12-31T00:09:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T08:33:43.737194+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
