@@ -1,6 +1,50 @@
 {
  "historias": [
   {
+   "id": "2027-01-01T1805",
+   "generado": "2027-01-01T21:05:29.787583+00:00",
+   "novedades": 1,
+   "slides": [
+    "historias/2027-01-01T1805/slide-1.jpg",
+    "historias/2027-01-01T1805/slide-2.jpg",
+    "historias/2027-01-01T1805/slide-3.jpg",
+    "historias/2027-01-01T1805/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Seremi de Salud mantiene cuatro sumarios sanitarios contra Los Bronces por contingencia ambiental",
+     "medio": "Epicentro Chile",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU3E3ZVlxWkFOTEIzNnFyYTNraTBONjZTVHNHMFdILUZWcHIwa3cwdFRMRUt6Q2xrSUVtVHVVT3lEcGpVSDNYcE9BWm03aUxPb3VlWFdvNVBYeTJkUlVsc1NNeENSRnV1TEZWWWMzRzZadGVmWXQxb1ZnRGVIU1JWOS1UU1NfQXpKaFo3RVBxQmpFdm9JNTFGc1ZpZEVWRkoyN3doM0E0b1VwQmZJYWlRQjBxQmp6eTB5UTFhVTFNZ0JmSURnV24zSi11bWdWcnJLcG1NLVpqdw?oc=5"
+    },
+    {
+     "titulo": "Contaminación del Mapocho: expertos alertan sobre riesgos para la salud",
+     "medio": "Portal Metropolitano",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVJOQUE1X1VnUGhBd2pVbXk3MkYzekNON3hqT3Y0dnVkNVFfN09KNTl5TjA0Z2M2WUREb0NRY0ZBWUc1TUsySm5tc1JLcFBUYjBKQUxrV2RnTTJvcXVPbHM1QnY5SnE4VkhXUFQwLUJOSWF3V09JczdqNFNvMnNIYjg2NC1ldjBjeUpwUWdXckotYWZPN3cyWUc1c1k3eEtVSHR2Zw?oc=5"
+    },
+    {
+     "titulo": "Gobierno afirma que los deshielos en Los Bronces están controlados y Anglo cumple 18 de 30 medidas",
+     "medio": "Canal 9 Bío Bío Televisión",
+     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNmkxbmYxYWFsRFpqTFQ4bkhhY1Z0elZXZktfbFVfOGdpNnJQQzFJYVdLYXhfUHRvN1Rxb3ZleEliRjFXaDcxUk5lWFR0UkZLWWkwbUV5amR5eGtrcGpaSlBZeHdBSUdhRW9qQmJyU0ZoRHBmSmlPV1hleHdVR3Z6aEhYREVhUGZXQ3lLVzdtQXFkYmtNM183OVNrdnRiUG1JX00wSkItdDlWTjVFVEkzM0J2bkowd0FoVUdiQWFFSVJVV00tSDEwU3Q4a0tvSDJrd1Q5OHF0WWk?oc=5"
+    },
+    {
+     "titulo": "\"El sueño es que vamos a recuperar el Mapocho\": Ministro Mas asegura que no 'bajarán la guardia' ante contaminación del río",
+     "medio": "The Clinic",
+     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNHlMMC1EVHBDaWlfN2dxRTZVc1YwMFU4b3VWVzNTZnVfeFM0VlZydnB6V2FUZU9JTnRYV2pkWE8teUozYUMtVzJRVDB0b1pHV2RoM3BSbWtCTExEdjZCVFd0VkZOc0std0FxQldLelNjQWZZR3JieGZodWZJaFY5Y3BJakhMbGJ2b0hZckxiUkhSQWNQbTZONE1ZcG8tUnFEcTBaMExBU3lJSGl3TktlZHlrZ0hWV2tFbHU4cnBpZnh6XzExWW5jUjBlMjI5UWlPS2M3UHpUVTQ2aGNHTkNrTFFiaElwbWJMMXFB?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Extractivism",
+    "revista": "Climate and Development (2026)",
+    "url": "../publicaciones.html#pub-7-extractivism",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2027-01-01T1505",
    "generado": "2027-01-01T18:05:20.168533+00:00",
    "novedades": 4,
@@ -2265,62 +2309,6 @@
      "18017850413831213"
     ],
     "fecha": "2026-12-28T00:07:53.749280+00:00"
-   }
-  },
-  {
-   "id": "2026-12-27T1805",
-   "generado": "2026-12-27T21:05:24.470836+00:00",
-   "novedades": 2,
-   "slides": [
-    "historias/2026-12-27T1805/slide-1.jpg",
-    "historias/2026-12-27T1805/slide-2.jpg",
-    "historias/2026-12-27T1805/slide-3.jpg",
-    "historias/2026-12-27T1805/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Ministro Mas tras sobrevolar mina Los Bronces: 'Verificamos que está sin actividad'",
-     "medio": "Meganoticias",
-     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWlVJRURuVGRsNTJvUVNnaGxDOFpSREtETGo0aktMTHFjbm5UT0lQa0RTM0lsZU1vcjZid2VreTNtQ0k2UDdsRzJZdDhqcEJkc3RNYVNpMGRmT3RWT2w3dDFMNEFPMXA3amlyUkFVVUdyYUZsSlZJUU1teFU0ZEFpbHpjdXJzbjItXzA4azNqN0ZwY1ZYd0VlTlB2NnpxYzZOTXBOdjE0NDl1dUl6bWhyRmxuUHV6VlR5SFhWbTdzdTl0enljakhpZzllQXFyX2ZCcVhPNmxOZ9IB3AFBVV95cUxOdERzLUZQX2VySW5Ub2ZvUXVIaDByOUdMd1FpR09uMkpIdEJSX1dFd0F1UXBNNkEtU1U3WkxMTjVLS09ITmhpc3kxU3ZQOGdJZk9lUHFCSzBqZkJ3UjVsQlNwMm0xTkZja3F6REY5clo4d2dtQmwxbVZWdlhoT2pFeFh5cVNybmplMG8wY3NuVEFDMlZzcWduT2lEVFZJUzdubjdYYmRXMEhya193b3AxVGw0WkNuUWRheVpmanZ2VmkyR0VablJBclB3ZEpGYzZZVlpXNWJMX0ZDRkFi?oc=5"
-    },
-    {
-     "titulo": "Los Bronces descargó al estero San Francisco una solución que seguía ácida tras disolver cobre",
-     "medio": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObVk1ZnF5NHJYTU03RDc4cVppLWtXSG5wMjZKUTBjUmJRMUYzM0NJNlBlTC12VS1KeWhuX0FGSzBoaTNIYlY3QmNDbENsTDl2RnJpblBpMndRQlA0al9ENjhWS0dXZG5KSFFqdzlsQmlpRVVHUjZMLXRWUjBKc2RZeHlIUGU1dEtDM1hCNlFzSVFtQ1lwYkpIclNpRkNJSjBVdE9VQlRPOGRPc3JLZ0R5WEQyY1R0OFUw?oc=5"
-    },
-    {
-     "titulo": "Manganeso en el Mapocho cae un 22% y disminuye el riesgo de racionamiento de agua en Santiago",
-     "medio": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUTAzQ3ZKQU03Z2NMVEZfRWplcmtqT09VQXF6ZndsQmQ2R2taY3ZmR1h5TWcyNGtGdWJ5SHVNV3lGUmM5QWktalp1SHhxRGJ6dlF2Y3ZrSVNFX1JBMHQtRmVXLTZENU8xMGlfVlJyMGg1MlpiRzlfNTRfMEQxb0FzTnV3blkxcVhRLUtGZmh6anhhT29relRoZlhtbTg2UTRGWXMtQjJFRXpsakFtSnVHaENXeHozdw?oc=5"
-    },
-    {
-     "titulo": "Mas evalúa “revisar” acuerdo entre Codelco y Anglo American ante posibles sanciones a Los Bronces por contaminación en río Mapocho",
-     "medio": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVU4tNEpFbTJVQm42MDFTbEZLaXlENXhHY2pCZXE5a1VvbjNYSVFjOGc1bGpxRVRvcWlfaVdHWkNsem9Hcy1QZDc1b2hnZUktc1Y1SUdhWjg1emQ4Sm9LM1Z5N0YzYjVYZWNBQjVISlZzd3J4WW5MWGk3SGszR3p2bUx5S0F3Y3hrT3U2UG5OUVFTdm1wU2wwN1lkYVpCaXNkUHZLOXlHNERBNDkydnlxd3VtT0pEdGR5bzJVYmRmUjQxcDBtUENqU2Q4WHZTYWZWNUE?oc=5"
-    },
-    {
-     "titulo": "Manifestaciones por la contaminación del río Mapocho provocan desvíos de tránsito",
-     "medio": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQXdmWlMzT0F2U2NBbkw0bGFqNV90YmtnMWZtanV6dnVQVWhKSnJQRWEtdHdDX1ZkRWpfcTRoWlZ5eU5EOTBKQkJJM1hUX20zNUpLbFBsaUpPQWZRbUh3VjdpalhMb2xqYnNELUdQVHR3RERaQnBTYTBYeHJwVEJ3VFdoMlFmbGNiNnIwT1k2b0tiaDZBVEtNdVJMWWloenJuQms0RHhtSE84SC1SWWZJN0tjTXhhY2tYQUhyWlZzeUEwVDjSAeQBQVVfeXFMTTFzNVl6VnVaQ1I5OGdaZTZYZTR4dXhFdWYzb1hMOHBxdDAxT24ydjBTaXluRE9RbnNIVW5RQS1zd2RHWVR4eDRGYkExS1JwZ3psaXdoTURRWjQ3MWFzcWxEQlFSR1FpcS1jUTN0S1VSYXFBVk1mZ3FyYnF4bW9YNHVrWnRWamJLWmt0aXBYYURQTGxWWWotandiRTNUNWZDejB6Wi1zVDE5andINEdnaGxseExCUWtoajhGZVp2REF6RlhVSHEtN0Q2SEJoT0FTaUNCOGJJV05Tb2UxNlUwMlFwTXRT?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Extractivism",
-    "revista": "Climate and Development (2026)",
-    "url": "../publicaciones.html#pub-7-extractivism",
-    "externo": ""
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "18118791907877382",
-     "18175671874472227",
-     "18011142941861662",
-     "18142252159814454"
-    ],
-    "fecha": "2026-12-27T21:08:08.465931+00:00"
    }
   }
  ]

@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T20:05:16.984032+00:00",
+ "actualizado": "2027-01-01T21:05:29.787583+00:00",
  "items": [
   {
    "id": "e3f511c0a6b3",
@@ -5169,6 +5169,17 @@
    "visto": "2026-12-28T16:05:25.212664+00:00"
   },
   {
+   "id": "ffc09d335653",
+   "titulo": "\"Las autoridades no han querido liberar las concentraciones de arsénico\": académico por río Mapocho",
+   "medio": "24Horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ2VyYXdZR2U2TGFGUTdhLUVtbzBzd2pJNm5nRUpDZDJtNEwzcWZVMC1lWTFCb09Vd1RCdHVQWDFUUHBVUG9UOEpaamVYcTg2YUFGQW9GOS1LU1BrMlFxd1FwVG9NYWVQTzRRNjZSWDBJaWVjeUZUU01JbTBjMVlfN1NyTGhTVDBQNjUzZmxSdHFUZ0hkRnFxa3JjWVJzb0Za?oc=5",
+   "fecha": "2026-12-28T14:48:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T21:05:29.787583+00:00"
+  },
+  {
    "id": "2b24ee0857f8",
    "titulo": "Alcalde de Peñaflor por calidad del agua tras contaminación del Mapocho: “No podemos tener ninguna seguridad",
    "medio": "Universidad de Chile",
@@ -5646,6 +5657,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-28T05:05:35.300840+00:00"
+  },
+  {
+   "id": "ed0c45fa41d4",
+   "titulo": "Presidente José Antonio Kast por crisis del río Mapocho: «Desde el primer día nuestro gobierno ha enfrentado esta crisis",
+   "medio": "laconexion.cl",
+   "dominio": "laconexion.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLWY0Sk9tdUZxNWlDNmtyWk10cy15djdKWmZHeDBSaEFGU2JjUjFXSXZMdHFoRlYtd0t4R244MWVRUUt6X1JtQXB4dl9ESUtpYldLdVJQMXMwdHBxVFpMUThlOUlpSEY4T1l3OUR2S18zTTREd3AwaDZzYUxFSzl2T0hlV1ZaQ2hVdWVNU3BzRGs3SnhiSEdDTjdBSVdPYmhWdUNvWDRzRHlIUGFZOGp6WmMtSzNwU1pGa2x3eUFhMzR0dkZGNC1rdVdpTVpNN2dxMDZFbWZvaVA?oc=5",
+   "fecha": "2026-12-28T03:30:22+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-01T21:05:29.787583+00:00"
   },
   {
    "id": "f2256eda83df",
