@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T16:05:19.263252+00:00",
+ "actualizado": "2027-01-01T17:05:18.736687+00:00",
  "items": [
   {
    "id": "74f396de1b18",
@@ -65,6 +65,17 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2027-01-01T13:05:18.453815+00:00"
+  },
+  {
+   "id": "914b02488620",
+   "titulo": "Crisis en el río Mapocho: la importancia de los bioensayos para evaluar la contaminación",
+   "medio": "Universidad Católica de la Santísima Concepción",
+   "dominio": "ucsc.cl",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPejFzSjFGQm9xSE94Qk5INHBNa1hqQW52Y0g5LXRYeFVVMWtpMU1fdE8tZ1A0UnJLcG15TmpBMXVVcGNyNHd1eGF3clV2RnVMaXJpc0pKdVpDaXA5V09FejJUQVZmeGdLU0VPUzBkMm9rY0xkb3N2NV9ZbjI0emVhQmdHZ2JqQ1NGN3JUNWtMVDZCUjZrVFg2TVBmUUdkQUpvbkluaA?oc=5",
+   "fecha": "2027-01-01T12:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T17:05:18.736687+00:00"
   },
   {
    "id": "93361e2b77c2",
@@ -278,6 +289,20 @@
     "politicas"
    ],
    "visto": "2026-12-31T18:05:22.369914+00:00"
+  },
+  {
+   "id": "cff687317fa9",
+   "titulo": "Descargas de Los Bronces al Mapocho: Fiscalía suscribe convenio con U. de Chile para apoyo científico en investigaciones",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSHNScUhlWV9Ma1FZby1rSXZRNGVuS0pROEUyYXF4SDh3QUxuTzVHSkhoWGZ4SVFncDRqMDNhM3hiNmdZTlBwbHRrUXFjWmtYaVIzOTZ3ejRaWi1mX2JxeEdhWFdCVGxLT3JKZEY5LVo0SVZHNnJyU1RZcmc0VFA4OUlNZFZFczZ2bDBndzc5U2lzdVdPcUlvUkxBbmcxS0VLaHZ0Nlozdmc3UGdNeDhPTlhRa0V2bUMzeHQ0dk90Mjludmgycmp1c2lkaTZVcFRvNnJzd2Z4ZEZfRUNWdXBhd3RaaGViRFpkY0Jhc045WTBXSy1a0gGWAkFVX3lxTE1SeFRISXI1a0t4UVRXYmFzaGZoMnVsYWFJUUtNWU9zbnpZRUJkWk1tRUhKQjZnLWFKdkk2NEhlcFMxZWo3cG91dlRqNVdJd25iOEM5a3ZNUUhCWkZrS00zOGd1LXoydEZGeGMwZlVPSHg3Vl9fajFQYnlLUkF4NWNYZTB6QVo4YXdIbnBLRWpadElnMXJvLVhlbjRDTFg3SVRfaUxIQUE1RDFCY1JnVzB1VWpycC1vQ3ZzUFAtS2lUcDU0dm9iNjZ0WnVvNDR6OGpnekdieV9kcVJiWHNvajlQNmxaZEY4NTVqaklNbnVYVGdtZXh4NC1oVUZwTEVKOE5XOVpSZGhPbXBMQUV0aDJ0UG5GZVdB?oc=5",
+   "fecha": "2026-12-31T16:44:38+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2027-01-01T17:05:18.736687+00:00"
   },
   {
    "id": "c27f8fad40f9",
@@ -4525,6 +4550,20 @@
    "visto": "2026-12-28T20:05:23.401487+00:00"
   },
   {
+   "id": "77928e3295ef",
+   "titulo": "Ministro Campos afirma que \"no hay riesgo\" de consumir productos regados con aguas del río Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQdC1sek41VjVmMHY0b3J1THNlXzZnM0JVM1E5QnJTc01ycEprc1k3ejF3Y05wcmkzQ09CYVFaUVIza2Y4QVp4UEtNY3RRSXNUOWMzaXFhOWlRajcwX09HYUtkODhDSVdyNFpudWgtYm56a3VKV0xMbnFHeGZMcTRrTnJBQzItdnFqTHB2N1NNblA2NWJwMS1YSExHZnhDY2ZYd2ZteUhiaXRJekFRbWZtNEYwLXdVX3pSWVNfSzVobnJqYW53ZGRYTjM1T2hZbHVwY3hWNkk3MkVDTTAxdWE1em9qeHJMZE82UENad2JrX0RZbUZTSTFYbXFTVjNKWVpqRUsteHlkMUJwdUk?oc=5",
+   "fecha": "2026-12-28T20:00:03+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2027-01-01T17:05:18.736687+00:00"
+  },
+  {
    "id": "c67ea387ad57",
    "titulo": "Anglo American compromete ayuda para afectados por contaminación del Mapocho",
    "medio": "El Dínamo",
@@ -5055,6 +5094,19 @@
     "politicas"
    ],
    "visto": "2026-12-30T13:05:22.841489+00:00"
+  },
+  {
+   "id": "aa1e8cc62c7e",
+   "titulo": "\"Reconstruir la confianza requerirá acciones sostenidas\": CEO de Anglo American aborda desde Londres la crisis del Mapocho",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd2hQcGpOSnIxb20tdmV6bFdUTlU5c3dKbTlGWHdMRWhEZHl6QkloMUg2SXB0T3FGVERKNEM4THZaTlhNVmVBMkNvRVVQR3lKbUVtcFRrdjNNY3ZhcnlWZG5VZXZDMXp6MktISzR0ODl1ZVZVemdaekpLdTFkQ1YxU2lVT3U5Z1FQY2djeHBhYWZ3U3FLbjVuU3JnNHRSZ3RlTTBMcGViOWhnZ21zeHVmRG1yXy1NYlo0UGN0WDdQZDRHQQ?oc=5",
+   "fecha": "2026-12-28T14:16:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T17:05:18.736687+00:00"
   },
   {
    "id": "9f844e67b9d8",
@@ -5810,6 +5862,19 @@
    "visto": "2026-12-31T17:05:26.927626+00:00"
   },
   {
+   "id": "e5321718b328",
+   "titulo": "Catástrofe del Mapocho: Gobierno asegura que índices de contaminación “siguen bajando”",
+   "medio": "Chilevisión",
+   "dominio": "chilevision.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdEZJX0JaYnRCeFlTSm9fRnVrM1ZtTWlSU3Fkclp0RDhJYjFiNjhiRWtFbGJXb2tHbDFvX1l5aV9Vb2NRUEMweEZIc3hTM2k5VTE0bzEtd3A3c2Z0Vk9ucnJka3FVYWFod29TZmpmYVdMTUlzYUVjWHVHM2x3LXN1d0xOam1EbjFPRFRiallVN1hHX09HYW83OUNFRkFTZTFIM09uZDlyX2RFNjA4ckY0YlJlNEt2ZWFQeXNic3pYanpCOWFrb1R1d0VTT3lmYlRUS0hDbF8xaWUzY3c2Zzc0V3lBS2NCcHdIeDlPalNB?oc=5",
+   "fecha": "2026-12-27T18:16:49+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-01T17:05:18.736687+00:00"
+  },
+  {
    "id": "7dd90976d4c9",
    "titulo": "Manganeso en el Mapocho cae un 22% y disminuye el riesgo de racionamiento de agua en Santiago",
    "medio": "Revista Digital Minera REDIMIN",
@@ -6161,6 +6226,17 @@
     "politicas"
    ],
    "visto": "2026-12-27T03:05:22.440635+00:00"
+  },
+  {
+   "id": "52243819f064",
+   "titulo": "Rusia ofrece ayuda a Chile por crisis del Mapocho y gestiona donación de insumos médicos",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOc3JJOUNJbkthS2d6WE4tVlluTzdVR0x3RWVRdmdsZXJsTUxOa2xTRmVyaUducVk4TUxJb3Y3UEQ2X29oZ3JYSDZUWmtEVzlzQ2xMSUV3cjBsMmlOYXlfNDVHczhRZ2dYT2VVbXdIR2I1NjAtSkJ0NDR4d3FmOURJNUxCWmhST2FKOG14dWtJSkMxSENMR09ZWUdldVFVY1JVWmxTN2tTeW8xM1JYRnlXOXhQb1pVQVhxeFVWcW5OenBxQzZZeThnbDBJR2dSaERRVkN2NnpGLTZJRWFmNHNQOUsxREJlLXY3cFNYTQ?oc=5",
+   "fecha": "2026-12-27T01:58:46+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T17:05:18.736687+00:00"
   },
   {
    "id": "1b0a461bf71f",
