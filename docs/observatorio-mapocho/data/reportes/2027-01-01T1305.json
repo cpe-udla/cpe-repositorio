@@ -1,0 +1,99 @@
+{
+ "id": "2027-01-01T1305",
+ "generado": "2027-01-01T16:05:19.263252+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 4
+ },
+ "por_eje": {
+  "politicas": 2,
+  "extractivismo": 2,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "74f396de1b18",
+   "titulo": "Monitoreo del tranque Pérez Caldera: Ministro Mas reporta aumento del caudal del estero San Francisco por deshielos",
+   "medio": "Chilevisión",
+   "dominio": "chilevision.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMVRfTVAySWw0YmNGeGI0Y3doRlhzZEhNODRqSVVMbzA1cXhjamRrTFY3ZXVJVGF5RXBHYXFXa2FmZFNhcnQ5RHZvaFZybzFmc1RCbm44dVJsdGlOdnlNUWVUbDZrR2JsS0hjVVRKRmxKMnRUZTU1X0ZIQ3NrQWs5cHVldUlTWEZHYThsTWw0ZEREdFBfS2xma0c0SFM4UmloQ05fVFl1cXhwSXhKQzNKVmtZMHA5WXA0NE1NRUJIMU9BdnRFZWg1ZzN1Z0w3SGE5T29HMWtpRVc2RnlhRV9KeERNNm14WV9yYXpOT210Q3lHQQ?oc=5",
+   "fecha": "2027-01-01T15:53:12+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-01T16:05:19.263252+00:00"
+  },
+  {
+   "id": "0f7622d05aa2",
+   "titulo": "Los Bronces: ministro Mas muestra aumento del caudal del estero San Francisco producto de los deshielos",
+   "medio": "Radio Pauta 100.5",
+   "dominio": "pauta.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxON3p6M1ZJMEVPejFzbXU1NWMyVlBLM0lXM1d3YTJ1M0hacGNiWHBKUklaVDR5eHU5MnZQcDJBN1dlUHJILXVHdXVSc0wySXRiMWxnUVFTRlZ4cnN2Q3lhWUxRX0M4R2ZPVTI1dng0TEdVTGM1a05oRGhadUlkTVlQOFZIaUNYbkZxMkVQTGFrYS1yUk52dVZLUVpDTXdwQUVIUXUyU2lWV3BxeWNwcmxhRm9zS29Cc1dIUkJ2eXhPU3VQejVUWjBpYjh3Zi02dHN3WDRJdEVVd09NMGNQTmFnY2FHUnQ?oc=5",
+   "fecha": "2027-01-01T15:50:02+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2027-01-01T16:05:19.263252+00:00"
+  },
+  {
+   "id": "bab87b47cd2f",
+   "titulo": "Piden rechazar ayuda de Israel por el Mapocho porque su estatal Mekorot colabora con asentamientos ilegales en Palestina",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbl9RdV9CYk5vNHN6eENmaXRUOVlTTWh2Q3ZlZHB0WERSTUZVa3JRdVF0UzZoRG5GX0RQTDRsaDVIWkJYdEo2QlBoM1N2NnVIX09qWF81eHBTT2FmcUZpaG1KVG91VFVGaE9GWGoyZGpPakYwUmdoX1V1dmRpVTNiMTExYUxuWkdOT2NNMkQ4UjJUN1FNbjNzX0dRZC1MSEJLeDhJMDFJTkJQSEJ0TGJrNHNCWWNETGl2ZkF0SHJMYzdZc1RtUnpqR2pDc0RaSW9FcHNVbHpHUWk1ZXBCdFFBNXVjUTlxc3M?oc=5",
+   "fecha": "2026-12-30T22:10:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T16:05:19.263252+00:00"
+  },
+  {
+   "id": "b7286bee5ced",
+   "titulo": "Contaminación del Mapocho: experta en Salud Pública detalla los riesgos del manganeso",
+   "medio": "ACCDiS",
+   "dominio": "accdis.cl",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb2lteGtIcFFBeDRGSVUtY0UyLUFHSmdiX0lwaERCeWt4QnQ4MTlfMm4tMUgwckE2LTRCdm9kdjdzZlFVQXdqUW92RTAtLUZSd3IyMDVJX2lncXF6a3hTMTJYNk5uODktaXZPN3U2bTEwa1ZiX2d3d2ZvcldoVDdVMnBYV0VUQ0s5VlZzdHlvSC1KZk9wZktFYkszbk1RWEhSVEdXbTZn?oc=5",
+   "fecha": "2026-12-29T22:28:23+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2027-01-01T16:05:19.263252+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
