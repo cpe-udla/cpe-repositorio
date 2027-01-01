@@ -1,6 +1,19 @@
 {
- "actualizado": "2027-01-01T09:05:19.129731+00:00",
+ "actualizado": "2027-01-01T10:05:35.412561+00:00",
  "items": [
+  {
+   "id": "93361e2b77c2",
+   "titulo": "Chile parte 2027 sin saber cuánto daño dejó Los Bronces en el Mapocho",
+   "medio": "Interferencia |",
+   "dominio": "interferencia.cl",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNk1mcThKOHp5TGRLVFRnMlhoeGNSUGpmS2FPXzJWUGQ5OVVCVGVnN21ZNkRWaU5FNEkxSFppU3V3cV95UFVvNjEtOTF5VW11WFk3QnFkc2hXNUVxMnlyVDZRNHdRRFR0X1lvLUFOWWNOeXNHX2JJdDlZYVljRkhxYzR6dEhSSzdkZEl6WmV4aFNDYmd4dkhjeklLS0VOWXZJaGtOYWZibw?oc=5",
+   "fecha": "2027-01-01T09:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T10:05:35.412561+00:00"
+  },
   {
    "id": "83e3c87925f8",
    "titulo": "Chile calificó como “un deber de justicia” el fondo de USD 100 millones de Anglo American para los afectados por la contaminación del río Mapocho",
@@ -313,6 +326,19 @@
     "politicas"
    ],
    "visto": "2026-12-31T15:05:22.880084+00:00"
+  },
+  {
+   "id": "06b6b9d228a5",
+   "titulo": "Gobierno descarta contaminación de alimentos tras análisis del Mapocho",
+   "medio": "24Horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXZpVFdubGZzWVozazRxb19lTkF2NmlxaldwdUNoTjFpWUlNb3Y0SWYzZFpVczk4ejBFSTgyckJGbG9Eb0tCc0U0ZmtoU1Mtdy1lQl9sODVxbkRQcVQ1MmttZC12UXNGbnVHOXpvdjR1S1NmOWVqYUFmMFRuNWI2YtIBhgFBVV95cUxORUMyZ3dhM0lfSXhzTUwwSlh5YmEycmlHRE5OcUJabjdkNkd0bkVVX21pbEwyUVMyX2tFdWNPTUpGdldTOF9BN1F2NjZDd1BoZXVubHBWUHpwUUV0bUQ3d09xeHkwSk1kQzFxdy1JUUx5V0oyclYtcXBsaFlIYTZPSm5CY1pBdw?oc=5",
+   "fecha": "2026-12-31T13:40:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-01T10:05:35.412561+00:00"
   },
   {
    "id": "fc16cc950d9a",
@@ -1120,6 +1146,19 @@
     "politicas"
    ],
    "visto": "2026-12-31T05:05:31.544972+00:00"
+  },
+  {
+   "id": "48c7bb6c0355",
+   "titulo": "Anglo American dispone fondo de US$100 millones para afectados por los derrames de Los Bronces al río Mapocho",
+   "medio": "Puranoticia",
+   "dominio": "puranoticia.pnt.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVm91TUZCb3l2MUpVMUlEazVNeGw1Uk1lSGg4OVVKNDNWVGZKazB1RGN6S05mdjVzX1hJNm9IR19xSFU1LXlZQ0FPUWYxTHoxUElva1JQMjJ4aXNrSzZKVjl0OXFNbi0xMFNvbjdYSjR0dHBpbXhscnZxWEROeE1XV3JBYXZXYnZsV3hGenVLM29wY1Z4blY5ZHJjTzZxUTd6QlBNZUp3a0RLdw?oc=5",
+   "fecha": "2026-12-30T16:58:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T10:05:35.412561+00:00"
   },
   {
    "id": "583a0031e4de",

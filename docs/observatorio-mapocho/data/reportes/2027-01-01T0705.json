@@ -1,0 +1,85 @@
+{
+ "id": "2027-01-01T0705",
+ "generado": "2027-01-01T10:05:35.412561+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "extractivismo": 2,
+  "politicas": 1
+ },
+ "items": [
+  {
+   "id": "93361e2b77c2",
+   "titulo": "Chile parte 2027 sin saber cuánto daño dejó Los Bronces en el Mapocho",
+   "medio": "Interferencia |",
+   "dominio": "interferencia.cl",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNk1mcThKOHp5TGRLVFRnMlhoeGNSUGpmS2FPXzJWUGQ5OVVCVGVnN21ZNkRWaU5FNEkxSFppU3V3cV95UFVvNjEtOTF5VW11WFk3QnFkc2hXNUVxMnlyVDZRNHdRRFR0X1lvLUFOWWNOeXNHX2JJdDlZYVljRkhxYzR6dEhSSzdkZEl6WmV4aFNDYmd4dkhjeklLS0VOWXZJaGtOYWZibw?oc=5",
+   "fecha": "2027-01-01T09:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T10:05:35.412561+00:00"
+  },
+  {
+   "id": "06b6b9d228a5",
+   "titulo": "Gobierno descarta contaminación de alimentos tras análisis del Mapocho",
+   "medio": "24Horas",
+   "dominio": "24horas.cl",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXZpVFdubGZzWVozazRxb19lTkF2NmlxaldwdUNoTjFpWUlNb3Y0SWYzZFpVczk4ejBFSTgyckJGbG9Eb0tCc0U0ZmtoU1Mtdy1lQl9sODVxbkRQcVQ1MmttZC12UXNGbnVHOXpvdjR1S1NmOWVqYUFmMFRuNWI2YtIBhgFBVV95cUxORUMyZ3dhM0lfSXhzTUwwSlh5YmEycmlHRE5OcUJabjdkNkd0bkVVX21pbEwyUVMyX2tFdWNPTUpGdldTOF9BN1F2NjZDd1BoZXVubHBWUHpwUUV0bUQ3d09xeHkwSk1kQzFxdy1JUUx5V0oyclYtcXBsaFlIYTZPSm5CY1pBdw?oc=5",
+   "fecha": "2026-12-31T13:40:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-01T10:05:35.412561+00:00"
+  },
+  {
+   "id": "48c7bb6c0355",
+   "titulo": "Anglo American dispone fondo de US$100 millones para afectados por los derrames de Los Bronces al río Mapocho",
+   "medio": "Puranoticia",
+   "dominio": "puranoticia.pnt.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVm91TUZCb3l2MUpVMUlEazVNeGw1Uk1lSGg4OVVKNDNWVGZKazB1RGN6S05mdjVzX1hJNm9IR19xSFU1LXlZQ0FPUWYxTHoxUElva1JQMjJ4aXNrSzZKVjl0OXFNbi0xMFNvbjdYSjR0dHBpbXhscnZxWEROeE1XV3JBYXZXYnZsV3hGenVLM29wY1Z4blY5ZHJjTzZxUTd6QlBNZUp3a0RLdw?oc=5",
+   "fecha": "2026-12-30T16:58:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T10:05:35.412561+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
