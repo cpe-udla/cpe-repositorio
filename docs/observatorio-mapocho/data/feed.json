@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T07:05:21.976666+00:00",
+ "actualizado": "2027-01-01T08:05:18.582575+00:00",
  "items": [
   {
    "id": "83e3c87925f8",
@@ -37,6 +37,28 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-31T22:05:32.945500+00:00"
+  },
+  {
+   "id": "3b16de8be2a1",
+   "titulo": "Crisis del Mapocho: ¿qué alimentos podemos comer hoy?",
+   "medio": "El Mostrador",
+   "dominio": "elmostrador.cl",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVlc0MDQxNktQYThGUHd6cVZuamJlLXZwaXVzWnpvV1dsbkZOMUljY3ROaUI1bHQyTFMxcXhoWDNvYXBJZXVwTnNaR3BOQjl1TUt1bWQxWUVzVEVOcGNoazF4eDMyLXdZMHNUcExPVXd6OG9fZTFOMzVPSU5sR1pKbHhaM2JUejBRMHRHM2thZmlqdk5nNC11ZndHcUQ2TDNzWjUxc3l0cw?oc=5",
+   "fecha": "2026-12-31T21:04:54+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T08:05:18.582575+00:00"
+  },
+  {
+   "id": "5f040c4d1194",
+   "titulo": "​El Mapocho y la debilidad del estado ante las crisis",
+   "medio": "Diario Estrategia",
+   "dominio": "diarioestrategia.cl",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdDJPeXVXMWdfTk5NWU9sWV9mNTMzLVl0TmhYSndFN0lNSHU4YUw0MUFpU0lVV2l6cXR1bWVRaS1NRFpvdlRsWUY4cEtKRU8wZTktb25CeWlhdTU5Z3RERWNHWnViYU8zRTltTm9Pa0NLRmd6UTlsY1lnWnY3elZ5MWYzTkFUc1dwUXNkZEJGS3dpS3JjWDlua0x3T2gtQQ?oc=5",
+   "fecha": "2026-12-31T20:54:18+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T08:05:18.582575+00:00"
   },
   {
    "id": "e5e2383a3765",
@@ -265,6 +287,19 @@
     "extractivismo"
    ],
    "visto": "2026-12-31T16:05:23.084342+00:00"
+  },
+  {
+   "id": "67c912bb2f17",
+   "titulo": "CSN instala sismógrafos para monitorear el tranque Pérez Caldera de Minera Los Bronces",
+   "medio": "Universidad de Chile",
+   "dominio": "uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVnFpQlRYRGdkTGJYV1ZZQ01EWWdfLVl3S21KWXFlQzdkbXg3SlFmazlZYWxvZ254RVNVdjd5SGRJNDY0UHNvUnpjcV9BWTltSlFEeHpCSFBvc2pheWlKZ2lLZG85R3hxNUxsRjlJc2N0emJHaUlMN1dLMGFnZERqRVZLNkdvV1ViU1BaSzlmNDhfM0FweERBTi1sdUhUdmtPZ3Jaeg?oc=5",
+   "fecha": "2026-12-31T14:19:16+00:00",
+   "tipo": "Universidad",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T08:05:18.582575+00:00"
   },
   {
    "id": "71ed1aab9c86",
