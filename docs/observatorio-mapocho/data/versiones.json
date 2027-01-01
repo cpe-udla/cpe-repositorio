@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T04:05:31.458536+00:00",
+ "actualizado": "2027-01-01T05:05:34.033525+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -1148,7 +1148,7 @@
    "copias": 1,
    "huella": "5188a6adde559654aeb2f699ecfdaad7df99c3b2253431990c3fc78dd4d547e9",
    "original": "https://www.latercera.com/nacional/noticia/crisis-ambiental-en-el-rio-mapocho-gobierno-asegura-que-el-agua-potable-es-segura-y-mantiene-restricciones-para-el-riego/",
-   "revisado": "2026-12-31T03:05:37.101405+00:00"
+   "revisado": "2027-01-01T05:05:34.033525+00:00"
   },
   "234f6a82eefd": {
    "copias": 1,
@@ -2545,7 +2545,7 @@
    "copias": 1,
    "huella": "026bf391f8b1e19a141a2e43c0088c9c299e52f9d94a172c3288ac7e5ac5ad9d",
    "original": "https://www.t13.cl/noticia/nacional/contaminacion-del-mapocho-experta-explica-por-las-lechugas-son-clave-para-detec-20-12-2026",
-   "revisado": "2026-12-31T03:05:37.101405+00:00"
+   "revisado": "2027-01-01T05:05:34.033525+00:00"
   },
   "4e88457a4c55": {
    "copias": 1,
@@ -3051,7 +3051,7 @@
    "copias": 1,
    "huella": "3b3c88658955df24cd4c6cb24ee0d2f5f5db07061ad87bda794ae9da4c86dc6b",
    "original": "https://www.diarioelcentro.cl/2026/12/20/anglo-american-presenta-plan-para-frenar-descargas-al-estero-san-francisco-a-traves-de-comunicado/",
-   "revisado": "2026-12-31T03:05:37.101405+00:00"
+   "revisado": "2027-01-01T05:05:34.033525+00:00"
   },
   "5cde2a3e0814": {
    "copias": 1,
@@ -4128,9 +4128,9 @@
   },
   "7b8dadb96d3d": {
    "error": "HTTPError",
-   "fallos": 7,
+   "fallos": 8,
    "original": "https://apnews.com/article/chile-mina-derrame-rio-mapocho-4495789c2e724439f5e0a8889b5beea9",
-   "revisado": "2026-12-31T03:05:37.101405+00:00"
+   "revisado": "2027-01-01T05:05:34.033525+00:00"
   },
   "7bcf92108d92": {
    "copias": 1,
@@ -4473,6 +4473,12 @@
    "huella": "2b94d9e30bb5c59b25509843cec020d925bbd0bf76685154fd6ce9dd8aefe2e1",
    "original": "https://www.cooperativa.cl/noticias/pais/medioambiente/contaminacion/contaminacion-del-mapocho-comision-especial-de-la-camara-baja-inicio-su/2026-12-28/113503.html",
    "revisado": "2026-12-31T13:05:37.564063+00:00"
+  },
+  "850372b7f4ba": {
+   "copias": 1,
+   "huella": "79d5e5d56927a322a20f15d6be942bfa32d40e27e66fa91b8078ec70bb0d44b9",
+   "original": "https://radiopaulina.cl/2026/12/30/los-bronces-14-de-22-obras-deshielos-ministro-mas-estado-de-catastrofe/",
+   "revisado": "2027-01-01T05:05:34.033525+00:00"
   },
   "8522c037a48a": {
    "copias": 1,
@@ -6551,7 +6557,7 @@
    "copias": 1,
    "huella": "f3def0a754c6c034f6632de27fd1b4954cf7db222ffa1675c15e344cf5cb901a",
    "original": "https://www.adnradio.cl/2026/12/27/ejercito-instala-puesto-de-mando-al-interior-de-los-bronces-por-derrames-de-anglo-american/",
-   "revisado": "2026-12-31T04:05:37.225501+00:00"
+   "revisado": "2027-01-01T05:05:34.033525+00:00"
   },
   "c320dc83f3ca": {
    "error": "HTTPError",

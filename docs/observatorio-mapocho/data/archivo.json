@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T04:05:18.518041+00:00",
+ "actualizado": "2027-01-01T05:05:22.308478+00:00",
  "items": [
   {
    "id": "83e3c87925f8",
@@ -879,6 +879,20 @@
     "vulnerabilidad"
    ],
    "visto": "2026-12-30T20:05:22.963519+00:00"
+  },
+  {
+   "id": "850372b7f4ba",
+   "titulo": "Los Bronces: Anglo American termina 14 de 22 obras y el Gobierno confía en que resistirán los deshielos",
+   "medio": "Radio Paulina",
+   "dominio": "radiopaulina.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSTF5S0xrSXVobklPTFdGa0hrLTNTV0YzWi1vU1VPS3VnVzBkSTRQMmU5bXdPYTRuZ2RSUmlLTWlDRzUtaVcyRktkUE9tNUhvckF1d1ItNXFkX2wtMkc4Y2ROU2tMTVlGMWVmTVNEaVdPLXdnRDB6Vzg5N0lnRDMxcEJMbHFsOUxScGRRQVdVcFBVZkRJdFBBX2dMc3lHTElOaWRoZW1zQkt5UQ?oc=5",
+   "fecha": "2026-12-30T19:20:11+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2027-01-01T05:05:22.308478+00:00"
   },
   {
    "id": "f3216920db2c",
