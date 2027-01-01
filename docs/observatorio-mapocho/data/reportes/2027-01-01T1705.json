@@ -1,0 +1,55 @@
+{
+ "id": "2027-01-01T1705",
+ "generado": "2027-01-01T20:05:16.984032+00:00",
+ "total": 2,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 2
+ },
+ "por_eje": {
+  "extractivismo": 1
+ },
+ "items": [
+  {
+   "id": "c9d58bcc13cf",
+   "titulo": "Contaminación del río Mapocho: alertan sobre riesgos en la actividad ganadera de la zona central",
+   "medio": "FEDELECHE F.G.",
+   "dominio": "fedeleche.cl",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNOENCaGRndEFCZndneXp6N2lTOEdXZGFNY0t1UGxoUUZpX29RQnRGbnNSaWNPOU9lSTY2M3VVZFlvWDVXb2tOMU8wVGJZVzhVZWoyd2RzM21VRk1BalF5cEt2c1kzMzVLSWdMU3RGc2dKUl9xQm1ORFNFYjR3eXB6SnFFLWV4U3BoeXBfTGZkUEJVcFhuMDF5V2ZsLU9rcXhBZnl2a2ZSQlhnS0FHVnBaRUdjckN1V0doSUJCdEVnamZsOWRFR05TWTVmZUEwVEtKbk9TTFNYZWdQRnJXdFo2b01qcVlyWVFzenNtTU1WZnFlTVlVQ2F4NktLeGRodw?oc=5",
+   "fecha": "2026-12-30T11:46:44+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T20:05:16.984032+00:00"
+  },
+  {
+   "id": "2714bff6a351",
+   "titulo": "Penas de cárcel, demandas millonarias y alerta por cáncer a futuro: el crudo escenario judicial contra Anglo American tras la crisis del Mapocho",
+   "medio": "Radio Concierto Chile - Sólo grandes canciones",
+   "dominio": "concierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMWY3M2VpSDBnYWVxMkF1LXlIUVo5Zk40LTFEV2FXRkFpc2lGQ0NzVFl3cDFhWVVlQ01rQl9OUVlxaE9BMGZhcUFiY1JOaUdpRG40dTM5c21TbGFwTGRwVkRLRUc2TkNrRlIyMkpkWnp4bXhoRGFwQWpPUktzb2tfZ3lGdkxXWXQxM29zU25iSGF0Tk9MaGJLV2RVUzFjekhCV1pXaXlqNU5rdVdIM190cTd2YmE1Z3JNQWVOV0tRX3RyTURfQU9kNVg3cGdQMVNoeFRiUXd4dU4ydU9iNk1MVk9OQVlVVUJkT2s4aUtCOHlIT1BSZnlJMWVPRkFDWHFjT3M4b09mONIBjAJBVV95cUxQOWhYeWc0NjFVOGptZHFSU1pRY3daeF9JMVQzZjcteklNbFc2LVZUNWQtaDdrX0xXZFpac3VXYlRXcXI4UDlJdm95RjN5OEdXZ0hXZUtYN1dUaW9hZlBxUGhxdnNEV1R0RktDTVhkQWNNbjg0QllaZFdnSXJyaVpHTnU1LUlPT0VJemw3aW1tSi01bU5LNHVhS0k5V09BemNGVzNwbkFNcUZkd0MwZlVPc3RoUHpPTEZ3UW4xdVlxTTVpZzA4SHdOWkt2WC05c3RVYVo2Z0hPa2tZUGJVSnlyLVdta1B0T3BvQllERk4xa3ZWVlZYY0IyeGJmUm0wZE5pUXNQZDN5R1NpdnRG?oc=5",
+   "fecha": "2026-12-29T22:06:42+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T20:05:16.984032+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
