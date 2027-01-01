@@ -1,12 +1,12 @@
 {
- "ultima_verificacion": "2027-01-01T00:05:17.601747+00:00",
+ "ultima_verificacion": "2027-01-01T00:49:00.686993+00:00",
  "nuevos_en_esta_verificacion": 3,
- "detectados_ultima_hora": 7,
+ "detectados_ultima_hora": 6,
  "publicados_ultima_hora": 0,
- "total_items": 1361,
+ "total_items": 1364,
  "consultas": 25,
  "consultas_con_error": [
-  "Mapocho site:gob.cl: HTTPError"
+  "Mapocho site:mop.gob.cl: HTTPError"
  ],
  "cobertura": "parcial",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
