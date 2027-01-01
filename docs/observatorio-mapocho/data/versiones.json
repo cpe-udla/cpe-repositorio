@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T21:05:42.206058+00:00",
+ "actualizado": "2027-01-01T22:05:30.891337+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -645,7 +645,7 @@
    "copias": 1,
    "huella": "29f76fef6e1ad3100c66f3061b85c14fdabaec05e3abe2e320a3b2697f958fd7",
    "original": "https://auroranoticias.cl/actualidad/kast-convoca-a-reunion-ministerial-para-este-lunes-ante-emergencia-ambiental-en-el-rio-mapocho/",
-   "revisado": "2026-12-31T21:05:37.132948+00:00"
+   "revisado": "2027-01-01T22:05:30.891337+00:00"
   },
   "11737a750d9f": {
    "copias": 1,
@@ -1012,6 +1012,12 @@
    "original": "https://www.latercera.com/nacional/noticia/sernageomin-ordena-clausura-temporal-de-los-bronces-hasta-que-cumpla-exigencias-solicitadas/",
    "revisado": "2027-01-01T02:05:41.605003+00:00"
   },
+  "1d35b9054a75": {
+   "copias": 1,
+   "huella": "c9fc45c4768d40c3d6104e02dee104c6f17a737fb3738977c64f4701e811a085",
+   "original": "https://www.redimin.cl/los-bronces-enfrenta-el-maximo-de-los-deshielos-sin-nuevos-derrames-segun-el-gobierno",
+   "revisado": "2027-01-01T22:05:30.891337+00:00"
+  },
   "1d4d8b2528ca": {
    "copias": 1,
    "huella": "bd1ec9853335a1f383fea3f4bc64f4add8a023b40fc3baf889bf1e2242034a1a",
@@ -1270,7 +1276,7 @@
    "copias": 1,
    "huella": "6dc781a86f5312b25afea96917394ed24969bd266318c13a49ea3ef29fe7b13d",
    "original": "https://revistacrisol.cl/2do-tribunal-ambiental-paralizo-durante-10-dias-faenas-de-los-bronces/",
-   "revisado": "2026-12-31T21:05:37.132948+00:00"
+   "revisado": "2027-01-01T22:05:30.891337+00:00"
   },
   "25c969421c2e": {
    "copias": 1,
@@ -1352,6 +1358,12 @@
    "huella": "81b5bdf350e2654c6e1e8ba0a90f4b9f5812dd823d6051c7dd6a86bb83f09ca6",
    "original": "https://www.ex-ante.cl/nacional/claves-caso-anglo-american-los-bronces/",
    "revisado": "2027-01-01T07:05:35.231997+00:00"
+  },
+  "2964a8a84257": {
+   "copias": 1,
+   "huella": "f6d28df1b161902b315b09ce8a513290a69267ed0bb098e55692ec0489225ecc",
+   "original": "https://www.meganoticias.cl/nacional/539648-ceo-de-anglo-american-aborda-desde-londres-la-crisis-del-mapocho-28-12-2026.html",
+   "revisado": "2027-01-01T22:05:30.891337+00:00"
   },
   "2982393318b3": {
    "copias": 1,
@@ -3751,6 +3763,12 @@
    "original": "https://www.portalfruticola.com/noticias/2026/12/23/indemnizacion-mapocho/",
    "revisado": "2027-01-01T04:05:31.458536+00:00"
   },
+  "701c835866e1": {
+   "copias": 1,
+   "huella": "684d0ebf1656ab512cdfc21bd17f6406a45c58909bb17f74e9161e2419a993d9",
+   "original": "https://www.tvn.cl/noticias/anglo-american-asegura-que-no-retomara-operaciones-en-los-bronces-hasta",
+   "revisado": "2027-01-01T22:05:30.891337+00:00"
+  },
   "7047b5251e02": {
    "copias": 1,
    "huella": "6e30ba3205546d93cb2355552cdca68fe317ed1d0dd066f2e6582e7d331c41f9",
@@ -3812,7 +3830,7 @@
    "copias": 1,
    "huella": "af53bdbe0970a813e83203295331f61b696f546a81268925682da8b20576bb4a",
    "original": "https://www.biobiochile.cl/noticias/economia/negocios-y-empresas/2026/12/21/en-plena-crisis-del-mapocho-anglo-american-logra-frenar-demanda-por-intoxicacion-con-plomo-en-zambia.shtml",
-   "revisado": "2026-12-31T21:05:37.132948+00:00"
+   "revisado": "2027-01-01T22:05:30.891337+00:00"
   },
   "71cd3573d7fd": {
    "copias": 1,
@@ -3916,7 +3934,7 @@
    "copias": 1,
    "huella": "62f47cc12a0cb389f3aab7a139368c02a0f3ed314fcd53b87a2eb05174571949",
    "original": "https://www.adnradio.cl/2026/12/21/emergencia-del-rio-mapocho-advierten-riesgos-de-consumir-agua-con-metales-pesados-y-efectos-en-la-salud-mental/",
-   "revisado": "2026-12-31T21:05:37.132948+00:00"
+   "revisado": "2027-01-01T22:05:30.891337+00:00"
   },
   "73f77c6f40a0": {
    "cambios": [
@@ -5180,6 +5198,12 @@
    "huella": "fcf3a4a76b89554bf8267642fd0e59690710ab797df31c648ddb83434b33f039",
    "original": "https://interferencia.cl/articulos/chile-parte-2027-sin-saber-cuanto-dano-dejo-los-bronces-en-el-mapocho",
    "revisado": "2027-01-01T21:05:42.206058+00:00"
+  },
+  "9337cceb1d7a": {
+   "copias": 1,
+   "huella": "63ca4ea2e78d7e6d86401f43c327a3200e91dbb91a5570e9d92d9cfc637076b8",
+   "original": "https://chilepaisminero.com/dos-expertos-de-codelco-lideraran-medidas-en-los-bronces/",
+   "revisado": "2027-01-01T22:05:30.891337+00:00"
   },
   "933a30186785": {
    "copias": 1,
@@ -6451,6 +6475,12 @@
    "original": "https://www.soychile.cl/santiago/sociedad/2026/12/28/977683/ministromas-losbronces-nuevasdecargas.html",
    "revisado": "2027-01-01T02:05:41.605003+00:00"
   },
+  "b8a2dfefb235": {
+   "copias": 1,
+   "huella": "a819ac1d3d7f5bb6ef327f45cd9587a10f99af41656f2a78259bde03e7f3b1e3",
+   "original": "https://www.laizquierdadiario.cl/Del-rio-Mapocho-al-mar-urge-vigilar-nuestra-costa",
+   "revisado": "2027-01-01T22:05:30.891337+00:00"
+  },
   "b8ca894e9642": {
    "copias": 1,
    "huella": "d3cac0755118f88704e69ec5c34c2984c10aaff86afbfb28516ef0cd1d25720a",
@@ -7174,6 +7204,12 @@
    "huella": "7e5cdc2a0786f675c90f01a86cc749e2634f43d85f63f21507aa4b0ce30de3f4",
    "original": "https://www.latercera.com/nacional/noticia/gobierno-informa-a-agricultores-medidas-adoptadas-tras-cierre-de-bocatomas-por-contaminacion-en-rio-mapocho/",
    "revisado": "2027-01-01T07:05:35.231997+00:00"
+  },
+  "ce3cb87325dd": {
+   "copias": 1,
+   "huella": "0981fac3b93e01bb9231e6dd791f7becfd0f36462526596caed4241596a4f5ca",
+   "original": "https://www.diariosostenible.cl/noticia/actualidad/2026/12/reapertura-de-canales-de-riego-en-mapocho-desata-criticas-de-organizaciones",
+   "revisado": "2027-01-01T22:05:30.891337+00:00"
   },
   "ce3e85861f5e": {
    "copias": 1,

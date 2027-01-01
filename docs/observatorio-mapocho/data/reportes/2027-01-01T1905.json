@@ -1,0 +1,124 @@
+{
+ "id": "2027-01-01T1905",
+ "generado": "2027-01-01T22:05:18.140146+00:00",
+ "total": 6,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 6
+ },
+ "por_eje": {
+  "extractivismo": 4,
+  "politicas": 1,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "1d35b9054a75",
+   "titulo": "Los Bronces enfrenta el máximo de los deshielos sin nuevos derrames, según el Gobierno",
+   "medio": "Revista Digital Minera REDIMIN",
+   "dominio": "redimin.cl",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT1RQN0szSjl1LTNYMVpNT0x6U1hDSHl1V043aFp1anZhM0syMTk1Sm41a21wNy1FLVpuMWlMUk9RMXAtNXl5dHNlUkF6YjFvUWRHRVdGOUk2M1N0Z0VNeE5UVGZwc0lzMDQ0eGZ4Tk9tb0VNcmJJc0ExMWEyU1hBdTdJb2ZfOW43dFozeWs1dzBuX1NHQ01wZ2o3bHNvN3BuUEVrRWxGNzhuZEEt?oc=5",
+   "fecha": "2027-01-01T19:09:56+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2027-01-01T22:05:18.140146+00:00"
+  },
+  {
+   "id": "ce3cb87325dd",
+   "titulo": "Reapertura de canales de riego en Mapocho desata críticas de organizaciones",
+   "medio": "Diario Sostenible",
+   "dominio": "diariosostenible.cl",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPODhrTEo2bklpbjZlMHlrVDlhYkVYQ2k3alZjdTFnRzE4X1oxbHV5dVN2R3RMVWJENlBUSGpjaVp4TWpoNC1aajNYV0Iyb0l6RElLWl94cldqbGJ1SzI5N0ctbXk4c05YZlhmaXFkcnp6SGp2UzloUG1pTENPX01Ebko3MU9YQXd3NHZWZHZsUG9BR2UtYWxrSzR3MkJFNnp0WUhmcUZXQ2ZzeWh4TU9PQUU4T3A2MlVRUEFjVUVwaHlUS0hvOG02R0htWGtsTVU?oc=5",
+   "fecha": "2026-12-29T12:36:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2027-01-01T22:05:18.140146+00:00"
+  },
+  {
+   "id": "9337cceb1d7a",
+   "titulo": "Dos expertos de Codelco liderarán medidas en Los Bronces",
+   "medio": "Chile País Minero",
+   "dominio": "chilepaisminero.com",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGNkRGRGcHFCLUhteW1MMW1SMGs3UFctT1RhV1BDdnJZMEFJZVY3b0JBaHJfRUFyT3BLM2xTWEIzTmpFTjRQNWZtUlJfZm56MW9tMlZBV2VuTEwtOFZZNlFDUUJHSENoZGVQLXJQZmZDZWJZTk1CY1I2cDJlQTR0MnZWSWtpV3pmanJNajl3?oc=5",
+   "fecha": "2026-12-29T09:37:31+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T22:05:18.140146+00:00"
+  },
+  {
+   "id": "2964a8a84257",
+   "titulo": "'Reconstruir la confianza requerirá acciones sostenidas': CEO de Anglo American aborda desde Londres la crisis del Mapocho",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd2hQcGpOSnIxb20tdmV6bFdUTlU5c3dKbTlGWHdMRWhEZHl6QkloMUg2SXB0T3FGVERKNEM4THZaTlhNVmVBMkNvRVVQR3lKbUVtcFRrdjNNY3ZhcnlWZG5VZXZDMXp6MktISzR0ODl1ZVZVemdaekpLdTFkQ1YxU2lVT3U5Z1FQY2djeHBhYWZ3U3FLbjVuU3JnNHRSZ3RlTTBMcGViOWhnZ21zeHVmRG1yXy1NYlo0UGN0WDdQZDRHQdIBxwFBVV95cUxNNGZmZTVJVmJlVVlGeGNCUFpfNVc5djlrOVNFZTZHZENNSmNaZE5NLXh3YXFXWDQwNW0zd0xjaTg3UzRFRHVaRk5tamxPSUZjMmxIODlsQ05RVldWTDhPYXRMTGFKak02ZUVIM0Y1TjBwajNXcEtITEt4MWxFRzdVTEdiMGpaM2NjQ0lzanFNeXo3WUdVUU5qcG5pRE1BemRobTBXT2RJNEpkMzZlUXNNeG1uajNYSGdZdHBNdDdkcTJxSWVRYVVJ?oc=5",
+   "fecha": "2026-12-28T14:16:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T22:05:18.140146+00:00"
+  },
+  {
+   "id": "701c835866e1",
+   "titulo": "Anglo American asegura que no retomará operaciones en Los Bronces hasta completar reparaciones",
+   "medio": "TVN",
+   "dominio": "tvn.cl",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOGd5bEUwNDVhZGphcC02X25BazZjU2hmSWNhZDJ6NWg2b21qZGhjNDhoMWMxbFQ5Z3NXZ0FESGtId2M4SnQ1S3V2S0RlSGF6bDNsN1JLaE1jSmdpS0hjMHlEWmJzNVBXbVEzTUhaTHdER25qaHBnWlA3SU1MVFpVVDh3dmJoMHplS0VCT3lMYlh6aTNwb29MY3c2YUtlcDc10gGmAUFVX3lxTE1aSzVmaklmTFBoZENqd2Y5SzFpWjVwUnpNSXhiWjN5Q2k4UWE0S3ZQZHo2a1d5TXpxLU1CRnh5T3ZaYlpMRUFXU3ROdkt4THpZaFFkQzFIUjF4SGtsRnl5V2ZiZ0VpeWhHZGV4SGM1ZHVrNHNhTWlvcXZTZ0pLM1JQWGk0SGNsTXZ3RVpFbG1fY2xrbmJiYU9lRWFUUU1MbzAzU2xVaFE?oc=5",
+   "fecha": "2026-12-28T13:50:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T22:05:18.140146+00:00"
+  },
+  {
+   "id": "b8a2dfefb235",
+   "titulo": "Del río Mapocho al mar: urge vigilar nuestra costa",
+   "medio": "laizquierdadiario.cl",
+   "dominio": "laizquierdadiario.cl",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVnJNQmhJTWxiaWdENTB4MlVpYmF2NmJOTDllQXFfM2FuNjEwNnp4Y29hYVdLY1pvUjhvX3pEMXhpRmZnZEZIUmxhNmxqQ3pJUHgzX2VJcTAyT2M5UEEzQW9SR2JaNmVKQ0JMNWRnVWxDQ2VxbTNrZy1EdW0ySWdWdktFM3Z1XzVQWnfSAZIBQVVfeXFMTkRSMW9FUkdtbnZ2QVRwRVg4Tm5nMTUwdkRLd1kwTmdpampIdWZYdzJQV0pHWlZrTXJka3l5ZTRMczR1blczenNLZGFOcVo4NG5rWXN6RFFFb05Idy1aczU0NjFIWHdBeFpZY1ZWZm1VMC1ob2RCMVRKUFNXVnk5UkxmVktFTnhKc0hZUGRnMzFBWlE?oc=5",
+   "fecha": "2026-12-28T05:36:04+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T22:05:18.140146+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
