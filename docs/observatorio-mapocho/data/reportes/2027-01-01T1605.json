@@ -1,0 +1,134 @@
+{
+ "id": "2027-01-01T1605",
+ "generado": "2027-01-01T19:05:21.611997+00:00",
+ "total": 7,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 7
+ },
+ "por_eje": {
+  "extractivismo": 2,
+  "politicas": 2,
+  "vulnerabilidad": 2
+ },
+ "items": [
+  {
+   "id": "e3f511c0a6b3",
+   "titulo": "Seremi de Salud mantiene cuatro sumarios sanitarios contra Los Bronces por contingencia ambiental",
+   "medio": "Epicentro Chile",
+   "dominio": "epicentrochile.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU3E3ZVlxWkFOTEIzNnFyYTNraTBONjZTVHNHMFdILUZWcHIwa3cwdFRMRUt6Q2xrSUVtVHVVT3lEcGpVSDNYcE9BWm03aUxPb3VlWFdvNVBYeTJkUlVsc1NNeENSRnV1TEZWWWMzRzZadGVmWXQxb1ZnRGVIU1JWOS1UU1NfQXpKaFo3RVBxQmpFdm9JNTFGc1ZpZEVWRkoyN3doM0E0b1VwQmZJYWlRQjBxQmp6eTB5UTFhVTFNZ0JmSURnV24zSi11bWdWcnJLcG1NLVpqdw?oc=5",
+   "fecha": "2027-01-01T18:15:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas",
+    "vulnerabilidad"
+   ],
+   "visto": "2027-01-01T19:05:21.611997+00:00"
+  },
+  {
+   "id": "6251c746eb3c",
+   "titulo": "Contaminación del Mapocho: expertos alertan sobre riesgos para la salud",
+   "medio": "Portal Metropolitano",
+   "dominio": "portalmetropolitano.cl",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVJOQUE1X1VnUGhBd2pVbXk3MkYzekNON3hqT3Y0dnVkNVFfN09KNTl5TjA0Z2M2WUREb0NRY0ZBWUc1TUsySm5tc1JLcFBUYjBKQUxrV2RnTTJvcXVPbHM1QnY5SnE4VkhXUFQwLUJOSWF3V09JczdqNFNvMnNIYjg2NC1ldjBjeUpwUWdXckotYWZPN3cyWUc1c1k3eEtVSHR2Zw?oc=5",
+   "fecha": "2027-01-01T18:04:39+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2027-01-01T19:05:21.611997+00:00"
+  },
+  {
+   "id": "a46fb4aac251",
+   "titulo": "CUT lleva a Anglo American ante la OCDE para exigir resguardo de empleos y remuneraciones en Los Bronces",
+   "medio": "Universidad de Chile",
+   "dominio": "radio.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNejBjNkNNZks5UjJON2NQdnRVeUVCNVAxY0pZa3R4MDh4bmd6aFVDdXVEYlN4YWRQTGtEYVU0WU9wQzFoVkhEOGtZX3E1VEFSeWNhUzBaRnNKTUp3b3h0Tk5fTldzMjd1YURLUWo0bExDRTBTd2R1cXNET1NqWVFrVWlMc1hpMGxyTTJQRlNTMS1KU3puanlwTWd6OVNibkpWQVNnMUNWSlRLdGlFZG9ITzQyZDROWXAwWFlySjRXNFhKYl9ITVVzVDN2T2J0b0R4SXRsV3ktVQ?oc=5",
+   "fecha": "2026-12-30T20:53:25+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T19:05:21.611997+00:00"
+  },
+  {
+   "id": "b3fea9e6062b",
+   "titulo": "Contaminación del Mapocho: especialistas advierten sobre malformaciones en aves y mortandad de peces",
+   "medio": "VOXPOPULI - Noticias que entretienen",
+   "dominio": "voxpopuli.net.ar",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMUk5MHJTVWEta0JGN0p6UzMtV2VYdUYtODI1Q3NVQzJ1Z0tVSGR2NEcydjBpbEhFdS1FRVVyQ2w4ZS05TEx2MEZBTE9jQkZDRE0yam84bUNlTURsdi1lUW9vbngxa3NuTkRMZEIyajVfemVBSTJXRlA3SVJySVoyQ01EdXhQZUZRVG1RTHRvSTFFdE90eWhvcE9aZ0dLMEVzVERraU9kYTFXcEhreDdFb0pBWGVLTlNVNDRvS3ZLbnFyWHRFTklRYnZXb00xQkU4Vm1IX1FtdGY2ZWvSAdcBQVVfeXFMT0x5dkVrZkZueVpXRml2bENCQm9PRms0VTBiWGtkbFlaeFhEcnIwVnptWnJvTU1tT2dhSGllRnQxRjZsc1lvbzFFTVZFVXhzUFBVTTU3MWp0ZDJxek13UTB1Z29vTUd0dFJEdGZCWnBtM3lWTnlqaTBrTEY3cDR3VTdsSjh1aFd3N2Z4dWNVd0RPMkJ3U2RnVFZWMFdzMjQyamxDUFpqUjRiUGU0aTM2NDlYSWw3UEJnTXdhRE9PczBqZXhNWnp5QUZGdUg2eVkxajNQSUxwZ2s?oc=5",
+   "fecha": "2026-12-30T18:44:57+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T19:05:21.611997+00:00"
+  },
+  {
+   "id": "09586b55a41e",
+   "titulo": "Estudio satelital: El tranque Pérez Caldera tuvo un llenado anómalo en 2025, cuando el Mapocho se vio \"calipso\"",
+   "medio": "Diario El Heraldo · Linares Chile",
+   "dominio": "diarioelheraldo.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQLTEtMTlNN3RyWDRodS0xLUJPNU9nUjNtdmhoOUM1VjJ1dHFDSWpUdmhMNkhfV2lOTzk5VDJXYTE5TEZhMnVTelF5TlRaSzBvS2hjUGtZb2pBTW80NXFmQmdnaGxvNnAycXduYmg4RV84RHNwVlFpUzNWS2ZLS3k3NHMwS1JZQTQ4Z0hkLXVPdUZ3Ty1IaFdxYkI4S21wODFlLWo2VWV4ZzR2WVRFd2lsazJpb2MyRXZqTGV1bjMtYzRfQU03czJMeGdCUE03dU1DU0RBY2lBY1ZjbENSOXVZ?oc=5",
+   "fecha": "2026-12-30T04:22:29+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T19:05:21.611997+00:00"
+  },
+  {
+   "id": "91de5571a9d2",
+   "titulo": "Drones, radares y batimetría: directora nacional de Senapred explicó cómo se monitorea el tranque Pérez Caldera",
+   "medio": "Chilevisión",
+   "dominio": "chilevision.cl",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNnhMeWNDQXI2cXlUYlFzZ0NrNURBTnlxLXQtSnlmNkNvSDJCTVFxVkZqbEl4Z1J4UWktaFloQ3d5c0M5cXdxb05hdXdjaF9rQW9jOEh5ZDA2ZW5XWnIzOUJ1OGZxcHRMdFN4OG9qZ3FOY0c0aGRfZy1rX2s3QUdObDJ3Zm9IWkZLLXZwN1hHZHFZRTR5bTFmZWVWcWlTWDhtakZLcW9wM1U5TzFtR3hjU0piWmFBR2VYTUhpX1JVeTBNYnN2d0czYk9zZU54OWRvRVBhT3lLdXBTSHpRYTJZTlFCNXR6aUtBU2xJ?oc=5",
+   "fecha": "2026-12-29T21:40:24+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T19:05:21.611997+00:00"
+  },
+  {
+   "id": "aeb9813ad1c6",
+   "titulo": "Gobierno inspeccionó tranque Pérez Caldera durante pruebas clave por emergencia ambiental",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPUDN1cDBmakx1aF9DMHBGYkl2RkRvV3lWaFRoM1hjRmlxWmUwNm5BTVhqVVdETHNGX0VOZWpMY2lkWnRZWHp4WXNiM2xreWNrNVNoQU5OaDUzRnJnZGdzNVMzYTNZSHk3QU5SR2dfNW8wSUtXT1RKRDdWOHNQWi02cm95aHVyMTE3a1BQSzQ0Q2NCQ1FVVzhHTVhBb1V5U1IxWEdXTHc2STJHZXRQNVhOR0l0UFBMY045QUVDem9ocDhIdzRQdTRtOHRZc0J0WWVDUmlzS2V2OGV6a1djcG0tSk5zVU16N1ZiVGJFa3Q3ajhLd9IBjAFBVV95cUxNcFJHb0paZ2UtRjNaSFFUMUJFT3QzZDROTXI1ZXRBb3VhVzVLVlJyV1k0NGhpeldEM2llUW9DVDZ5dWdxeVdkQkRBN3ZKaUZBZWh0bVdrT0kzN0NXUTFJeFNRYVp0NE5mb3ptNTVNOXBTVnBMNmlpZnZJeW9lWFFxa2w1cWl5endHNjlGcQ?oc=5",
+   "fecha": "2026-12-26T19:32:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-01T19:05:21.611997+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

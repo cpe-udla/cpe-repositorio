@@ -1,13 +1,11 @@
 {
- "ultima_verificacion": "2027-01-01T18:05:20.168533+00:00",
- "nuevos_en_esta_verificacion": 5,
- "detectados_ultima_hora": 5,
- "publicados_ultima_hora": 2,
- "total_items": 1410,
+ "ultima_verificacion": "2027-01-01T19:05:21.611997+00:00",
+ "nuevos_en_esta_verificacion": 7,
+ "detectados_ultima_hora": 7,
+ "publicados_ultima_hora": 1,
+ "total_items": 1417,
  "consultas": 25,
- "consultas_con_error": [
-  "\"río Mapocho\": HTTPError"
- ],
- "cobertura": "parcial",
+ "consultas_con_error": [],
+ "cobertura": "completa",
  "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
 }
