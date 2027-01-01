@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T00:49:00.686993+00:00",
+ "actualizado": "2027-01-01T01:05:22.572179+00:00",
  "items": [
   {
    "id": "83e3c87925f8",
@@ -4234,6 +4234,19 @@
    "visto": "2026-12-28T20:05:23.401487+00:00"
   },
   {
+   "id": "f781b68465e2",
+   "titulo": "“Reconocemos plenamente la gravedad de este incidente”: CEO global de Anglo American anuncia fondos de ayuda para afectados por derrames de Los Bronces",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObWR0Mk1feHgxSHJoeE5OaWpnQ3FiQWxMbHRmTF9MWkJqVFV1YklBZElSX2dRc3Jka09DQ0lTdmxNMTgxZ0R3NmVMMm5PdDFtb3QxOE5Rd09ZT3U1YXlfUlIwbXBPdGlvUkxpREg3S3M4ODdpcVFPVjVMR2ZTQzIyRzhxZEI1dWFFb0dWTWtsY1RLbDlQTExoejZSbE0zLUNzTk1KbXdkNlVuMm4zbkhrdGh0ZjJHcHRleU94dXlTOVVGREx1ZXpKSWc4VFJYZmhfb01CYzk5TkpqSm9QTFhwaDZOX3Z1TUNGUGI1RExxTjFsT3RkVWt4VHE3QnhHMHJpYkg4bUJYMjBiS3RIdkxnSHFsbw?oc=5",
+   "fecha": "2026-12-28T19:27:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T01:05:22.572179+00:00"
+  },
+  {
    "id": "fcb532917b20",
    "titulo": "Gobierno evalúa \"modificaciones estructurales\" al sistema y presenta plan multisectorial para enfrentar contaminación de la cuenca del Mapocho",
    "medio": "The Clinic",
@@ -7344,6 +7357,20 @@
     "politicas"
    ],
    "visto": "2026-12-25T23:03:52.236074+00:00"
+  },
+  {
+   "id": "674f754b6764",
+   "titulo": "Incertidumbre y miedo en cinturón agrícola de Santiago tras derrame en Río Mapocho",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQ0pYLXJRN3lpcnE5UUFvVjdRYWpOdmJSTndBcVZxbDNlUjR6LWlqNVI4cmlJT0p6RWktdEZ3SkExM3RWeXF0YzdKLURIWmNNNmsxdGwzSXlsbGpOVkIzQ2xFd2lVcy1jQTFmazF4dGRzQklYTGYtUnVlMGotcTUtRkpYRzlteW9NSHI5a2dBbmFFUy0yakV5VzhRTFBpMUVKVGRDNDM5bTFQZVFTOExWT0xXcFltQmVBdmtCdExxbEhRY241Y2tsMWVuQklpNGtqYnBNd2hoRTB0T3dMVmU2QnZtSVA3M3dGaTZXRm5EMVRfbVgy0gGMAUFVX3lxTE5JTGFlYThUTTVXRDVGZDJjNEFRWDU0Xzd3NkZBX0xwb0U4bHpUdmdVUVB4M2ZHNGg2SVBkV3piMms3WlROalVRZWpCV0NBNk83VGdBR0IxOEpLeTNBak02Q19GRF9tXzktVmJiSjZkdzY1dVd6dUNtNFc4Q3NwS1pXQ1FKNi15RkEzTFZo?oc=5",
+   "fecha": "2026-12-25T18:56:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2027-01-01T01:05:22.572179+00:00"
   },
   {
    "id": "27dfeb5b6420",

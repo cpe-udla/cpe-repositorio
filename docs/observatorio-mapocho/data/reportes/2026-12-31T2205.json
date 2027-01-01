@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-31T2205",
+ "generado": "2027-01-01T01:05:22.572179+00:00",
+ "total": 2,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 2
+ },
+ "por_eje": {
+  "extractivismo": 2,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "f781b68465e2",
+   "titulo": "“Reconocemos plenamente la gravedad de este incidente”: CEO global de Anglo American anuncia fondos de ayuda para afectados por derrames de Los Bronces",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObWR0Mk1feHgxSHJoeE5OaWpnQ3FiQWxMbHRmTF9MWkJqVFV1YklBZElSX2dRc3Jka09DQ0lTdmxNMTgxZ0R3NmVMMm5PdDFtb3QxOE5Rd09ZT3U1YXlfUlIwbXBPdGlvUkxpREg3S3M4ODdpcVFPVjVMR2ZTQzIyRzhxZEI1dWFFb0dWTWtsY1RLbDlQTExoejZSbE0zLUNzTk1KbXdkNlVuMm4zbkhrdGh0ZjJHcHRleU94dXlTOVVGREx1ZXpKSWc4VFJYZmhfb01CYzk5TkpqSm9QTFhwaDZOX3Z1TUNGUGI1RExxTjFsT3RkVWt4VHE3QnhHMHJpYkg4bUJYMjBiS3RIdkxnSHFsbw?oc=5",
+   "fecha": "2026-12-28T19:27:47+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T01:05:22.572179+00:00"
+  },
+  {
+   "id": "674f754b6764",
+   "titulo": "Incertidumbre y miedo en cinturón agrícola de Santiago tras derrame en Río Mapocho",
+   "medio": "Cooperativa",
+   "dominio": "cooperativa.cl",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQ0pYLXJRN3lpcnE5UUFvVjdRYWpOdmJSTndBcVZxbDNlUjR6LWlqNVI4cmlJT0p6RWktdEZ3SkExM3RWeXF0YzdKLURIWmNNNmsxdGwzSXlsbGpOVkIzQ2xFd2lVcy1jQTFmazF4dGRzQklYTGYtUnVlMGotcTUtRkpYRzlteW9NSHI5a2dBbmFFUy0yakV5VzhRTFBpMUVKVGRDNDM5bTFQZVFTOExWT0xXcFltQmVBdmtCdExxbEhRY241Y2tsMWVuQklpNGtqYnBNd2hoRTB0T3dMVmU2QnZtSVA3M3dGaTZXRm5EMVRfbVgy0gGMAUFVX3lxTE5JTGFlYThUTTVXRDVGZDJjNEFRWDU0Xzd3NkZBX0xwb0U4bHpUdmdVUVB4M2ZHNGg2SVBkV3piMms3WlROalVRZWpCV0NBNk83VGdBR0IxOEpLeTNBak02Q19GRF9tXzktVmJiSjZkdzY1dVd6dUNtNFc4Q3NwS1pXQ1FKNi15RkEzTFZo?oc=5",
+   "fecha": "2026-12-25T18:56:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2027-01-01T01:05:22.572179+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
