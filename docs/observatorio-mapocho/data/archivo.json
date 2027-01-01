@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T11:05:17.407066+00:00",
+ "actualizado": "2027-01-01T12:05:16.643602+00:00",
  "items": [
   {
    "id": "93361e2b77c2",
@@ -3237,6 +3237,20 @@
    "visto": "2026-12-31T02:50:31.585616+00:00"
   },
   {
+   "id": "0849483e6259",
+   "titulo": "Cuenca del río Mapocho: Chomali anuncia plan enfocado en salud, seguridad alimentaria y medio ambiente tras descargas de Los Bronces",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdWFMSFVvNWlXSkhaUmNRSHhfLVVtSWNxUVVzeEhCSU1hQW44VkVfZTZadTFxU0o3Y3dMUGZqMnVDTEdRU3ozQl9DT2VmTW5hQmVCNnl0SVNiUU1hc2dLR0Z3M3dVdHNneS15RmJMdUpHOWZHeXJiNXQ2NHdfMWt3bFpvVlhsblE4Z3ZQbnRXdzZKTjBRb2hOV2h6M3FKdTNKdWhYQTBDTk5BUl9YY3NmTXRhZkItc1RWN21PYXNZSXdoVmVUSDlySXJKRWNpekZnTnU1bkQxa3c2c2FNZ0h3UldFUDVNY19JX2F1LXZIYVY2aXM?oc=5",
+   "fecha": "2026-12-29T11:19:32+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2027-01-01T12:05:16.643602+00:00"
+  },
+  {
    "id": "3dc6224671d7",
    "titulo": "Crisis del Mapocho: Tecnologías de purificación de agua surgen como alternativa para consumo",
    "medio": "Tierramarillano",
@@ -3541,6 +3555,17 @@
     "extractivismo"
    ],
    "visto": "2026-12-29T01:05:24.938180+00:00"
+  },
+  {
+   "id": "27acd47f6b00",
+   "titulo": "Contaminación del río Mapocho: Delegación de Cardenal Caro no responde consultas sobre eventual impacto en la costa provincial",
+   "medio": "El Marino",
+   "dominio": "diarioelmarino.cl",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZ2xBa0lCYU1sYURZeUhyYUtsbXZjTE5NQjhoOHpUMUMzN000cjVrYmtOMGJUZUh0bnBzaExUSEMyeld5RG1VU3daMlRndjlSMHY5Z1lSNzd0bHJVN1FfRnNZd0hZdmdPNnlLM2hVMzdxNHZjTlZxSndzbFRERXdjOFlpelRkdlpnVVhJS2I3Slg4cDR2eVo5dWl2NkxiOUdPOHV3d2drYzVwSm9WNmExSUhCVHNIbFFBLUc0d3VpSVo0SzdUQlUwX3Z0b2wzOVdVdEt6S1FXSzNkZWd1eTZ5X1A4UVZlU0tYdktZMlJLMXcyZ25kU3BJZ0hKOA?oc=5",
+   "fecha": "2026-12-29T01:00:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T12:05:16.643602+00:00"
   },
   {
    "id": "a536b80aa57c",

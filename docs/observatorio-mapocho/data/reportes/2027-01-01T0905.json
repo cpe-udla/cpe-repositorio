@@ -1,0 +1,71 @@
+{
+ "id": "2027-01-01T0905",
+ "generado": "2027-01-01T12:05:16.643602+00:00",
+ "total": 2,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 2
+ },
+ "por_eje": {
+  "extractivismo": 1,
+  "vulnerabilidad": 1
+ },
+ "items": [
+  {
+   "id": "0849483e6259",
+   "titulo": "Cuenca del río Mapocho: Chomali anuncia plan enfocado en salud, seguridad alimentaria y medio ambiente tras descargas de Los Bronces",
+   "medio": "CNN Chile",
+   "dominio": "cnnchile.com",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdWFMSFVvNWlXSkhaUmNRSHhfLVVtSWNxUVVzeEhCSU1hQW44VkVfZTZadTFxU0o3Y3dMUGZqMnVDTEdRU3ozQl9DT2VmTW5hQmVCNnl0SVNiUU1hc2dLR0Z3M3dVdHNneS15RmJMdUpHOWZHeXJiNXQ2NHdfMWt3bFpvVlhsblE4Z3ZQbnRXdzZKTjBRb2hOV2h6M3FKdTNKdWhYQTBDTk5BUl9YY3NmTXRhZkItc1RWN21PYXNZSXdoVmVUSDlySXJKRWNpekZnTnU1bkQxa3c2c2FNZ0h3UldFUDVNY19JX2F1LXZIYVY2aXM?oc=5",
+   "fecha": "2026-12-29T11:19:32+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "vulnerabilidad"
+   ],
+   "visto": "2027-01-01T12:05:16.643602+00:00"
+  },
+  {
+   "id": "27acd47f6b00",
+   "titulo": "Contaminación del río Mapocho: Delegación de Cardenal Caro no responde consultas sobre eventual impacto en la costa provincial",
+   "medio": "El Marino",
+   "dominio": "diarioelmarino.cl",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQZ2xBa0lCYU1sYURZeUhyYUtsbXZjTE5NQjhoOHpUMUMzN000cjVrYmtOMGJUZUh0bnBzaExUSEMyeld5RG1VU3daMlRndjlSMHY5Z1lSNzd0bHJVN1FfRnNZd0hZdmdPNnlLM2hVMzdxNHZjTlZxSndzbFRERXdjOFlpelRkdlpnVVhJS2I3Slg4cDR2eVo5dWl2NkxiOUdPOHV3d2drYzVwSm9WNmExSUhCVHNIbFFBLUc0d3VpSVo0SzdUQlUwX3Z0b2wzOVdVdEt6S1FXSzNkZWd1eTZ5X1A4UVZlU0tYdktZMlJLMXcyZ25kU3BJZ0hKOA?oc=5",
+   "fecha": "2026-12-29T01:00:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T12:05:16.643602+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
