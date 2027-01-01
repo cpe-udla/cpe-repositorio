@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T17:36:41.971696+00:00",
+ "actualizado": "2027-01-01T18:05:33.299833+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -290,7 +290,7 @@
    "copias": 1,
    "huella": "c56d5bbd8dfdeaf03c3b80e3c1a0dc211602205644faca0ea2163394480d8b02",
    "original": "https://www.eldinamo.cl/pais/2026/12/30/caso-anglo-american-fiscalia-advierte-posibles-nuevos-focos-de-contaminacion-y-apunta-a-muerte-de-animales/",
-   "revisado": "2027-01-01T15:05:31.723733+00:00"
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
   },
   "089b83fd7d2b": {
    "copias": 1,
@@ -967,6 +967,12 @@
    "original": "https://www.ex-ante.cl/nacional/los-bronces-comision-investigadora-boric/",
    "revisado": "2027-01-01T17:05:33.210456+00:00"
   },
+  "1bd154a86f3b": {
+   "copias": 1,
+   "huella": "835cc81feaecc3e7769f67b9eba391909d5b52750ab1a3a963a8ff4ea41a384b",
+   "original": "https://www.theclinic.cl/2027/01/01/el-sueno-es-que-vamos-a-recuperar-el-mapocho-ministro-mas-asegura-que-no-bajaran-la-guardia-ante-contaminacion-del-rio/",
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
+  },
   "1c07a958e9da": {
    "error": "ValueError",
    "fallos": 8,
@@ -1486,6 +1492,12 @@
    "original": "https://www.meganoticias.cl/nacional/539128-gobierno-descarta-riesgos-consumo-agua-potable-contaminacion-rio-mapocho-20-12-2026.html",
    "revisado": "2027-01-01T07:05:35.231997+00:00"
   },
+  "2f15f826d414": {
+   "copias": 1,
+   "huella": "af435516159b9dd59ef260718f15759ac857a6b9ef5306447742aeefc02d451c",
+   "original": "https://www.canal9.cl/episodios/2027/01/01/gobierno-asegura-que-deshielos-en-los-bronces-estan-controlados-anglo-ha-cumplido-18-de-30-medidas",
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
+  },
   "2f8ce40fbee6": {
    "copias": 1,
    "huella": "324d4b79c590f1a2de067321de6da2dff6c1cd2f1777c1ef9a3be4bd9206b5b8",
@@ -1509,6 +1521,12 @@
    "huella": "87c161bc4cf038e30d6bdeff73c73087de8740108d3478be07990c0d7adf57dd",
    "original": "https://www.ciperchile.cl/2026/12/21/cde-pide-medidas-cautelares-contra-anglo-american-por-contaminacion-del-mapocho-quiroz-defiende-bencinazo-e-insiste-en-que-la-economia-crecera-33-en-2027-y-gobierno-presenta-proyecto-de/",
    "revisado": "2027-01-01T03:05:31.958481+00:00"
+  },
+  "3063d3b59e39": {
+   "copias": 1,
+   "huella": "f50891e95b277ebff94178e39242ae2ebacec11e69fec5da39468308bce59bf6",
+   "original": "https://www.eldinamo.cl/pais/2026/12/30/greenpeace-denuncia-a-anglo-american-por-uso-de-tranque-perez-caldera-como-botadero-sin-permiso/",
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
   },
   "3079248dbbe9": {
    "cambios": [
@@ -1616,7 +1634,7 @@
    "copias": 1,
    "huella": "1855d66548ab340750a5b24c7f3e413eae8fa7d5b190a45707fdb64a75e0cb68",
    "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2027/01/01/sbap-prepara-monitoreo-a-largo-plazo-para-evaluar-impacto-del-derrame-en-el-rio-mapocho.shtml",
-   "revisado": "2027-01-01T15:05:31.723733+00:00"
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
   },
   "3345ab5d3870": {
    "copias": 1,
@@ -1934,7 +1952,7 @@
    "copias": 1,
    "huella": "521a2bd42fc816f7c06dff7ccd6dbe5f954f558c7edf7aa6250c3c18d76674b1",
    "original": "https://www.elmostrador.cl/efecto-placebo/2026/12/31/crisis-del-mapocho-que-alimentos-podemos-comer-hoy/",
-   "revisado": "2027-01-01T15:05:31.723733+00:00"
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
   },
   "3b32b0acf406": {
    "cambios": [
@@ -3175,7 +3193,7 @@
    "copias": 1,
    "huella": "208f3cc73d2597f17db58f53420f1eff864914a073c88f95e606538f8c11a191",
    "original": "https://www.diarioestrategia.cl/texto-diario/mostrar/6151118/mapocho-debilidad-estado-ante-crisis",
-   "revisado": "2027-01-01T15:05:31.723733+00:00"
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
   },
   "5f144af3bc11": {
    "copias": 1,
@@ -3424,7 +3442,7 @@
    "copias": 1,
    "huella": "8c0be6e2f748127e857a7f476827dc9e75be7725f879dfe168a5cd21cc78a1f7",
    "original": "https://www.uchile.cl/noticias/249053/csn-instala-sismografos-para-monitorear-el-tranque-perez-caldera",
-   "revisado": "2027-01-01T15:05:31.723733+00:00"
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
   },
   "67d37511e6da": {
    "copias": 1,
@@ -4579,7 +4597,7 @@
    "copias": 1,
    "huella": "79d5e5d56927a322a20f15d6be942bfa32d40e27e66fa91b8078ec70bb0d44b9",
    "original": "https://radiopaulina.cl/2026/12/30/los-bronces-14-de-22-obras-deshielos-ministro-mas-estado-de-catastrofe/",
-   "revisado": "2027-01-01T15:05:31.723733+00:00"
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
   },
   "8522c037a48a": {
    "copias": 1,
@@ -6035,6 +6053,12 @@
    "original": "https://ucvradio.cl/news/sernageomin-explica-por-que-los-bronces-seguira-clausurada-pese-a-detener-descarga-de-soluciones/",
    "revisado": "2026-12-31T21:05:37.132948+00:00"
   },
+  "ae0a41b87d53": {
+   "copias": 1,
+   "huella": "e778ad958aa6e3646b1198c18432814aa180fcdcef9a6c24c7d089e51ca2e7a6",
+   "original": "https://www.adnradio.cl/2026/12/26/pese-a-advertencias-de-sernageomin-anglo-american-asegura-que-el-tranque-perez-caldera-resistiria-un-terremoto-de-magnitud-92/",
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
+  },
   "ae16f2e6a9ea": {
    "copias": 1,
    "huella": "fbe53ece81fc79d6ee2ce75a29972d4a80bdb7ae85b316773c33ea3a6fac0a67",
@@ -6678,6 +6702,12 @@
    "original": "https://sabes.cl/2026/12/26/reabren-19-bocatomas-del-rio-mapocho-tras-contaminacion-y-autorizan-nuevamente-venta-de-lechugas/",
    "revisado": "2026-12-31T21:05:37.132948+00:00"
   },
+  "c238efef8398": {
+   "copias": 1,
+   "huella": "ffd2d9acde778b31f78b8568eee706e460d74f6c9a2132bfca3e68d9d7873222",
+   "original": "https://www.insularfm.cl/anglo-american-asegura-que-tranque-perez-caldera-se-mantiene-estable-pese-a-acumular-620-mil-metros-cubicos-de-liquido/",
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
+  },
   "c2511997dd1d": {
    "copias": 1,
    "huella": "b0a5a4a979d89728e9c5195be0091c6785a5d6647f965f83d8d13e8b68294e7c",
@@ -6748,7 +6778,7 @@
    "copias": 1,
    "huella": "64732174f4156cf47f2e348e33ff6ee3a24db81046fbef1e0822585ffcb62267",
    "original": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2027/01/01/ministro-de-mineria-constata-aumento-del-caudal-del-estero-san-francisco-por-deshielos.shtml",
-   "revisado": "2027-01-01T15:05:31.723733+00:00"
+   "revisado": "2027-01-01T18:05:33.299833+00:00"
   },
   "c37de5b306cf": {
    "copias": 1,
