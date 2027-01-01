@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T13:05:18.453815+00:00",
+ "actualizado": "2027-01-01T14:05:16.676778+00:00",
  "items": [
   {
    "id": "cf831c990d09",
@@ -2944,6 +2944,17 @@
    "visto": "2026-12-30T22:05:43.176562+00:00"
   },
   {
+   "id": "67545eb50fe7",
+   "titulo": "[CodexVerde] Fitorremediación: el potencial de las plantas para recuperar ambientes afectados por la contaminación del Mapocho – Fundación Terram",
+   "medio": "Fundación Terram",
+   "dominio": "terram.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdWtQcl9HaHhtRlAzN05wdTlhc0RucjM3T2tFTVkwUWdfbWtLSUNURGt0aGRsdC1QdTBMeEltUkhqUzBUNFVZTDBESFdNV0E4RXpJTTh3OUFSaFV1ek1QM1A2VUxOT0ZYb2J1MGg3SXNvak9CYW5uVzQyVV90akxmazh4R0NQM2Q1N0V1T0U4elNqRjdERVQ3MkFMNml1dkI2T0d2dHY0eTFmSnJMU1BoQkhFakY2V1FIVWFudl9odHpWUW5hd2xPRnFkMVhGaFJlSjN6WDhzUkx0TUlHQVRJ?oc=5",
+   "fecha": "2026-12-29T14:05:31+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T14:05:16.676778+00:00"
+  },
+  {
    "id": "852f7b36a022",
    "titulo": "Crisis en el Río Mapocho: ministra Chomali aborda la contaminación de hortalizas y lamenta cruce de información sobre consumo de verduras",
    "medio": "Futuro Chile",
@@ -5263,6 +5274,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-31T19:05:20.529833+00:00"
+  },
+  {
+   "id": "38f443a79c42",
+   "titulo": "El olvidado precedente de 1943: el día que los relaves de mina La Disputada contaminaron al Mapocho",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPczlpdG9YNm04RHVOWE9XMTIwcXpRb2trN2FDeUk0MFdoeVJUQUVveGx0TEVJSjN0bTYtZkNTdzc0SkhUVVMwczZDLUhMcXdtT19ENkRkdU5NbnBmM2pGa3ZCbFYzbzZVYlRJYTZzOG5mekVoY251SzZvQm9oTHp5NmlRNFdKMS1pS2FuNTItUlB2eXRGNTFoWWFUdXdtajkzMkNWMWJXTXc1V2NYblJWelFHMTAyMm00ZlE5dy1UcU9hX2piOXhSZmVONTZRTVg1WkZuYmtB0gH3AUFVX3lxTE1pYnBlZ2tQUS1XZjBkdmVjc0s5bHJ5Q3p0aFlSWkkyYWdibWxPeGhkMEFmaEVDSnVuUUpDdXVGdW0tck9DbVF5SERUeHN5SEg2eVRUei0xazFQQloyMTU1Q24teU1GdEdlTkpFOXlWdDVSb0txaVdxZzRlQXhLUzRoTE9CTW1QbmN6ZmdlR1FGalpoel9paHRkNFRFbWZpWmJFU2owVFlaT1d4T1NSOVNUUElHUEE1aTNiLTF0YVF1R0FwVE1DMUc0UjlpdU0wNHVEajBpU292cjNkUzhJcjh4cThwblV1SjgtTDJBUXFNUVVRdHFUVXc?oc=5",
+   "fecha": "2026-12-28T09:02:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T14:05:16.676778+00:00"
   },
   {
    "id": "3a20e6c0917a",
