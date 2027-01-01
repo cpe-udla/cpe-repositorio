@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2027-01-01T0005",
+   "generado": "2027-01-01T03:05:19.246412+00:00",
+   "novedades": 0,
+   "slides": [
+    "historias/2027-01-01T0005/slide-1.jpg",
+    "historias/2027-01-01T0005/slide-2.jpg",
+    "historias/2027-01-01T0005/slide-3.jpg",
+    "historias/2027-01-01T0005/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Chile calificó como “un deber de justicia” el fondo de USD 100 millones de Anglo American para los afectados por la contaminación del río Mapocho",
+     "medio": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbzJWSFNaZDdBQkN2NDhJRTN3VDdRc2VZV1RaRF85WEN4Wmx1UzJFUzJReExCZTFhXzFSRzN0bFBZN3ZOSTRPc3haZ2pjM0ctYjhkQXJkZjhSYkw3U1NvUW1Id00wUnd5bnByR2ZveDhmYS12WmtFZmxyUDc0MVRteExweTVFc3JfVllKM25MR0REUTRpaGdqSlNVV3RBWWx4ZGp3eEFNRDZTNWNmdlE0Vm9hUVhjT0pyX1dacWplTzNRUmdHNENEQllkblZQU016T18wVVBxNmdUSGkxdnBGSGlNci05cm5LWGRxTGVsbVpNcG5WUmVyZ1JxM0ZHQ1NteFdVbEhKUDJiVlRyUTNNWGR3U2N6ZFdqd1JOc3FFN3hhNkVUZFRHQjdn0gHEAkFVX3lxTE94d0daMGp0VkNiQ1c3NmVza3EyUUhNNFg5ZWJvel9QTjM0MWNaLWFrLVFCcXhkSmo0akxlLTdFa3lIb09GMm1iMVhXT2tkNHN5QWY2UG9ibFpvWmIyX2RTdkRucUVFU09ISWFXd0lIZWlmcjU4TDhkMV9oV1dBMzlmSUlMUEFrM0NfSndJMUpZMFdOLWlTdlg1dXVzZkk3eW5JNkRiVXZhUE5hZmZ5TklHRDdxLVNkM3NBY0dPMm1tdVNPQ285WWZyYlZUcHpuOVY1YlZDMGhHQ3BwZmg0Nkc3aHRSNmZtQVpBWnRNUFFtM2xmWkRMdWpCTzMycXJhYnItaWQtc3FIVF8xVU5JbEtOUGE5VFdBOXJFMkpzdkV4dmM2OHo0SkVhWUxxSERIYmVFemV1Yl83NkJkd0lMdUUyY04tTQ?oc=5"
+    },
+    {
+     "titulo": "La decisión de la Sociedad Nacional de Minería contra Anglo American tras contaminación del Mapocho",
+     "medio": "El Dínamo",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSFBaU2dUUjlFME1wOVp1ZElSaFA0UkFlVXd0bjFVam9COEJoREl5QWlLNEp4QzNnVFE2MmcwUlo3MGtLQnBBUmFvRk52Qmk3MEd4QVpjX0xZMzFIWVVfVXBjVUFwcnJNYnNHQVhhYWxuemVRcUVwMi1laTZXcW9JX2Y3bTRhdEJQbnR5VzFWU1lLUFFMaV9MU1ZweVRUWTVOdGRKZ2lTdVQwLUR4b1E?oc=5"
+    },
+    {
+     "titulo": "Crisis del Mapocho: Tecnologías de purificación de agua surgen como alternativa para consumo",
+     "medio": "G5noticias",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVTI5Tlo5OFdyZmEwS1BMSlFhMnRQbjluTGh4dldRSl8taG5WdnpHSW9HX0EtRzBTZFlPTTdGRHlPVUFaSDgwTWRaOHlQeXNGWXluSHQwa0FFRVBTMlcxSDJGUS04c0pVcUtsRHhVVUpTdGNncEw5ZW8yWGVTYzh6Q3hNSlAycTlORy1rSS1DLUZMUUJQNF9vR1V3d3gwWm5jaExvQ2Rub3lNTVBZa28tSjVGUV9BcjNuVWtwcGhDRWkweVE?oc=5"
+    },
+    {
+     "titulo": "SBAP desarrolla programa de monitoreo para evaluar el impacto en la biodiversidad de la cuenca del río Mapocho",
+     "medio": "sbap.gob.cl",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQV2JuTzNIcDl3YkdwakU1M2U5a2xxUU9mbkZybTE5R0xYY2kyZWZTZjZzTXZiTWdnTXl2ZkZDYnBpX05qTDR1WXdFSVZQWDhnOFBCNlB3aUhfc1JaNFMxdzh6VjNtWElBNVg5YUNIdzZzNURoNWF5eko5dWN4X1FrUTZOUnhVRkZGM1llQjhjN2g0RjJBMW1CRGprN0FhY1hwT3R6R2k5UUFmVk0xdDF3UG5JNms3VExVUmU4Y1pNUEJHQVZfTk9QalBwZ3NFOW5mLUdLSFUzTk1iZWl2LS1IaUN4dm9lUHdMdGJyMy1ncDZwWnJTZUNENk5iek5ldFBxcmQtaVlwNzNFdGVkNE1qYzJPaGZnSTFHaDktVg?oc=5"
+    },
+    {
+     "titulo": "Minsal revela resultados de muestras de lechugas regadas con aguas del Mapocho tras emergencia ambiental",
+     "medio": "Teletrece",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2JyRXptTUVCblo4d3R1dkRRWGFqb3YxRWtKTFMzN1dNUm5zTkZWRExtUWg4UWxodFliVkN5M3A0Q0wwNk4zdDU2OTVPQkx6U1UyNTJuR2lURlVTb0c0T3JPeTJIUkdtNnc4bDFnZEs3NUdtaHlUOTFXRHFrMmtEd1BlUmR1MFJ2Mmo5VUtwbFVLRUxCYm9RTUN2Vm1OM1JIZ19xOURnU1FCNU91OWlZcG9XUHpJdw?oc=5"
+    },
+    {
+     "titulo": "Crisis del río Mapocho se extiende al estero San Francisco: registran 17 derrames y Salud admite no tener trazabilidad de lechugas",
+     "medio": "El Pingüino",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV1hGWlN3VlFyX05DZloyS2pMTlZjMTRaOHBZTThKRHBNZ25hMkp0dU5zX0xxbTdqbXBJcU5ZbWx6dVJFaEJ2Z1Q4X1RPb00yeUNzczV0dkxSOWVsS1Fwa092WEVKMUE3R3BBcHVJbkdEMG1LRjlHR1FSV0dRRUxHMFlQM0xPTTBKZEdKa085YWV5ams3NWtCcVlkOWlOYzdJQVk1QjlPWTlEWkowZkctRjJvZGgwdW1YdU1GbDZRbkp0QU45MWF4VExnWkd2TU1fbzlYU3JtSGZjLTNkeDZPYklkeE53VDFZZ1BvWmdNTEdjdnVLVzNMazRR?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-31T2105",
    "generado": "2027-01-01T00:05:17.601747+00:00",
    "novedades": 3,
@@ -2260,62 +2314,6 @@
      "18020134496994866"
     ],
     "fecha": "2026-12-27T06:10:16.452912+00:00"
-   }
-  },
-  {
-   "id": "2026-12-27T0005",
-   "generado": "2026-12-27T03:05:22.440635+00:00",
-   "novedades": 5,
-   "slides": [
-    "historias/2026-12-27T0005/slide-1.jpg",
-    "historias/2026-12-27T0005/slide-2.jpg",
-    "historias/2026-12-27T0005/slide-3.jpg",
-    "historias/2026-12-27T0005/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Claudio Orrego, gobernador de Santiago, por los tóxicos en el río Mapocho: “El dolor de todos es que nos contaminaron el alma de la ciudad”",
-     "medio": "EL PAÍS",
-     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNTVBXai0xRDFsYk1WMTVRVnNHQzlXM1NoWHdLUWtwT0N4czhkUVhQTEp2ZGJLOXdYZ1lsakQwS0JhU2tMbjJ1bUl5a2gzdkN6bnNkY2tZaUx2ODk5SGRwSThzaTVPVVNma2FHRWJYNFQ1cDdvX0ZVdUJiOHJzcXRlSktBSTB4UG9UYkVYMmRiT0EwZE04c3pTSWpTVGdOUjB4MHlDLXlyMlphUkNzREZ0NDJxcFhqeFBRV0liTFBydWgxVm82OGpkNWFXRUhOTEJxS0xDczRWdlQ5dzl5ZHlQaFBjMGdlaVhERlNlS2hfSVQwZjdNRFhrRE1CNU5jSldQWm5WU0NB0gGaAkFVX3lxTE5Gb181QVVpR0NPeE5pTlo5SmF4TzFtVlRGQzNOVjJvRVJLMzBiak1uRXhxVWtTOEpDZ0RNY1IwNFRnQ0hyV3gzektlWWxFV2pGVmJfaHZCV0lSMkZpRU1uaXNGNmFpRDlQNVpDYkNtOGR6SFZZV0Q2SXRGVGdtMGJEdUcxNFBWYW1SYlJwY0d0cXloTG1yVTV6ellaTUxlWFBJY1BhNWNBQWp0OE9TX0ZHTkNkT2ZTUE1DVjNsaHRBT3JEaWpxNkpWMUtFTXVVVm5wTWpZRUJmYUxoRkxnZXA5Sk1BVF8yaER4NlpyY2EyMzA4bl9GQnhhYm05ckJSMm95dHMxenVjTENuRVJ1bXQ2aGJmLTE0ckQ1UQ?oc=5"
-    },
-    {
-     "titulo": "Contaminación del Mapocho: Gobierno defiende solicitud de asistencia técnica a la ONU",
-     "medio": "Meganoticias",
-     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMDZycXhnSjVvXzN4dUZTeG9qZmF2RDVTbUdUaklHNXZNVTU1dTA4OWkyZWFYanc1RVVocDFpSF9nVktHekpuQ3VyRjF3VFVCV0Q5ZktjNnFIeWVnYkh1c2NxU1Q1UENMamlKSU1ia3ptdjZPZm1wUnNrLW5IZERtY3dLNWNNazJFR2xTLW1LbGxlSUxLOUdXU1BpR0x1ZVpqb01ST1FjeUp1eUN1RmJXTl94dl9VdFVQWHFpSjE5emNId3hNeXd5YmdKNnJRem44SmfSAdcBQVVfeXFMTlZBUm5RNUJWUnQxOHJZLVluNFQ1OU9DQ3VTU3lhc2dBM0p3OTJCTk9jTE82VzN2OVQ5ZFE0SzlHQjdLUWhOaXA0SzRrUEpLOVlVUDN4czFoSUFoYUJ3WnpKRUt6VXFoc2xOQmxieGNZcS1XNDJIVzZwS0hERk9fRXB6b0c3S1RBVnhnaGFuOEJtdjN5NlE2MjhqVWJPWnpybjI3MWxPbE1yU2hpb1Y4SndhSVRCbW4wNk1vMmpoTGRlMWstTFJfVTk1SGlpMHU3UVEwZV85X2s?oc=5"
-    },
-    {
-     "titulo": "Los Bronces: comienzan las pruebas de bombeo de soluciones ácidas en Pérez Caldera",
-     "medio": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZU80cEpZSW9RYTFYbFNpSTVBOUVGNUd4dVZGSTFrTGJ5OWphVUVJR0IybUN4T0QwNVQwS1RfMFExeVhoR1dqemRrdUJfMlN5eDJuWTNZMVNhZ0c5TWoyUUhxWkFYamNnUHdoXzdKaVJwMFFiWjhnYkZ3d1pBUVJTWHlTZlBkTnFVTFllcllMUkdya0dhdWZFNW5XRlZ6ekVscEEyTTAzOA?oc=5"
-    },
-    {
-     "titulo": "Crisis del Mapocho: Anglo American y Gobierno acuerdan trabajar en compensaciones para afectados",
-     "medio": "BioBioChile",
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPaXNiVHlTanVNVDJuaDdMLWVhc0VxVmtwQ2tFZnBWYU9lQjRmRUp4UmVINVpKeWVCbmZ4U3huWnNPeXRmTW5IbGtaMHlYZ08zRDVKblpZbFdxdDBVWWxUNVh4N2s4eTI4eG5TbDRwQ1NpU0ozYXVteExHWVBUZDdDMGRFUWgtVTJORWw4aThPdTBIVUs4SUZXTHRBQTVZSU5IQUcyVVpLX3VacXNHX1hOREF3RU5SMDRpNnl2VDZlSzRjTnM1cm41bkpGLUNiV3Y2eDM5WmF1aWMyRHpLQkJHSDExdnJuLUVkXzZ3dmk2U0NPQnNCWVJLd19kalhYUU1UemtqTWxjdHJIZw?oc=5"
-    },
-    {
-     "titulo": "Responsabilidades compartidas en contaminación del Mapocho",
-     "medio": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQ3o0UHcteUNkRWY0QWV2eHBVOGU1X0ZGczRlVF9ITEpYNmZ1eFpjNU5ZSHRpZVZhR2xFVU9aZDNpdjhQLUs0WFYzd1FKZks3QVh5V2NuUjZSLTJWR2ZpWk5pbWU5OS0ySjd2di01aVExYUZIZXh6Mi1qOFhWMVZ2S1k2cEdXb1UxTzE1QVUyaThLTWdRSm9qTEZOZHRRQUpac2VSM3JR0gHHAUFVX3lxTE15Tk83bE1pUHNjb3FZMHFYVFdIelE5MXRiMVl1WktUcWdXYVlJQkg3cnpPSVUyNjJmRm56bER1X1hiWFRqLVBBNW9iUDBzQk51LUJDRFpWRW4zeUtyeUJZNVFSRzlJRHotd0R1d3phY2R1VWI2a3ljOTQ0aEhWT2hYRDJibFFLOXgxS2ZOaFJ0NnNIQzM2Y0hLdk9CZzdlbjBYWFZXeHMxYzc3c1lqXzVVY01xaUltMGNQZF9xSl9TMmhTRDE3MVE?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "politicas",
-    "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
-    "revista": "Revista de Arquitectura (2026)",
-    "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
-    "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "18387175378213776",
-     "18119927567144918",
-     "18116982254233906",
-     "18170175898494586"
-    ],
-    "fecha": "2026-12-27T03:08:35.297162+00:00"
    }
   }
  ]

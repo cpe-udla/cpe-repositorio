@@ -1,0 +1,83 @@
+{
+ "id": "2027-01-01T0005",
+ "generado": "2027-01-01T03:05:19.246412+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "politicas": 1,
+  "extractivismo": 1
+ },
+ "items": [
+  {
+   "id": "c9d05853d74d",
+   "titulo": "Minsal revela resultados de muestras de lechugas regadas con aguas del Mapocho tras emergencia ambiental",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2JyRXptTUVCblo4d3R1dkRRWGFqb3YxRWtKTFMzN1dNUm5zTkZWRExtUWg4UWxodFliVkN5M3A0Q0wwNk4zdDU2OTVPQkx6U1UyNTJuR2lURlVTb0c0T3JPeTJIUkdtNnc4bDFnZEs3NUdtaHlUOTFXRHFrMmtEd1BlUmR1MFJ2Mmo5VUtwbFVLRUxCYm9RTUN2Vm1OM1JIZ19xOURnU1FCNU91OWlZcG9XUHpJdw?oc=5",
+   "fecha": "2026-12-31T20:15:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-01T03:05:19.246412+00:00"
+  },
+  {
+   "id": "abde9e85f545",
+   "titulo": "Anglo American designa a René Aguilar para liderar la recuperación ambiental y social en Los Bronces",
+   "medio": "Portal Minero",
+   "dominio": "portalminero.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa216eFp2UjhZbVYta3BxVEpORlA0dHFOdnloYkVodVg2WWU0eFpXUW9UZENSWEg4X3hub2ZaV0NFZU8wanI0ZkhNYldnb2JfZk0wSkdMMlI3VzIyTndUdGI4LW83SnNkWWFVZ3dVNDRaNTNEdmxDd1FveU4zNnI4UGZNb0tQdi15TnhXSWJ4Q2l5TEZKdEM1LXVlUEVGQmZ3UnJMTUxmWWpMOE8wRzFvMHc0SjdIUUwwRmVJMzBDZ0lFWEhKMnU3WA?oc=5",
+   "fecha": "2026-12-31T10:38:39+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T03:05:19.246412+00:00"
+  },
+  {
+   "id": "e7932f210e65",
+   "titulo": "El Mapocho también perdió el plebiscito",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWHd0cmdKUG02c3A4YUhTX0pSWkRBT0JJRy1BV3VXNklIMGNpR25PdW9TZXM5eHgtWFZ3dXdLZXdVOExmWXJNYm44Xzc1UHFkOVhwY25UVW1GeDEyZVF0RER6RldDajYwakl2YktRSTBUNWNTSWtSNTlzN0F1VWwxQTBoNEVEYmk2dlE?oc=5",
+   "fecha": "2026-12-27T12:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T03:05:19.246412+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

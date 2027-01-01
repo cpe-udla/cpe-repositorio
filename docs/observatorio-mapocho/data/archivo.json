@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T02:05:29.695893+00:00",
+ "actualizado": "2027-01-01T03:05:19.246412+00:00",
  "items": [
   {
    "id": "83e3c87925f8",
@@ -48,6 +48,19 @@
    "tipo": "Comunicado oficial",
    "ejes": [],
    "visto": "2026-12-31T23:05:24.067471+00:00"
+  },
+  {
+   "id": "c9d05853d74d",
+   "titulo": "Minsal revela resultados de muestras de lechugas regadas con aguas del Mapocho tras emergencia ambiental",
+   "medio": "Teletrece",
+   "dominio": "t13.cl",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX2JyRXptTUVCblo4d3R1dkRRWGFqb3YxRWtKTFMzN1dNUm5zTkZWRExtUWg4UWxodFliVkN5M3A0Q0wwNk4zdDU2OTVPQkx6U1UyNTJuR2lURlVTb0c0T3JPeTJIUkdtNnc4bDFnZEs3NUdtaHlUOTFXRHFrMmtEd1BlUmR1MFJ2Mmo5VUtwbFVLRUxCYm9RTUN2Vm1OM1JIZ19xOURnU1FCNU91OWlZcG9XUHpJdw?oc=5",
+   "fecha": "2026-12-31T20:15:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-01T03:05:19.246412+00:00"
   },
   {
    "id": "dfca6319e873",
@@ -391,6 +404,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-31T11:05:22.527172+00:00"
+  },
+  {
+   "id": "abde9e85f545",
+   "titulo": "Anglo American designa a René Aguilar para liderar la recuperación ambiental y social en Los Bronces",
+   "medio": "Portal Minero",
+   "dominio": "portalminero.com",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNa216eFp2UjhZbVYta3BxVEpORlA0dHFOdnloYkVodVg2WWU0eFpXUW9UZENSWEg4X3hub2ZaV0NFZU8wanI0ZkhNYldnb2JfZk0wSkdMMlI3VzIyTndUdGI4LW83SnNkWWFVZ3dVNDRaNTNEdmxDd1FveU4zNnI4UGZNb0tQdi15TnhXSWJ4Q2l5TEZKdEM1LXVlUEVGQmZ3UnJMTUxmWWpMOE8wRzFvMHc0SjdIUUwwRmVJMzBDZ0lFWEhKMnU3WA?oc=5",
+   "fecha": "2026-12-31T10:38:39+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T03:05:19.246412+00:00"
   },
   {
    "id": "47a77e1b7c00",
@@ -5678,6 +5704,17 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-30T17:05:24.431338+00:00"
+  },
+  {
+   "id": "e7932f210e65",
+   "titulo": "El Mapocho también perdió el plebiscito",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWHd0cmdKUG02c3A4YUhTX0pSWkRBT0JJRy1BV3VXNklIMGNpR25PdW9TZXM5eHgtWFZ3dXdLZXdVOExmWXJNYm44Xzc1UHFkOVhwY25UVW1GeDEyZVF0RER6RldDajYwakl2YktRSTBUNWNTSWtSNTlzN0F1VWwxQTBoNEVEYmk2dlE?oc=5",
+   "fecha": "2026-12-27T12:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T03:05:19.246412+00:00"
   },
   {
    "id": "68060246bd7c",
