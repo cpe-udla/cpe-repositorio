@@ -1,0 +1,68 @@
+{
+ "id": "2026-12-31T2105",
+ "generado": "2027-01-01T00:05:17.601747+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 3
+ },
+ "por_eje": {
+  "politicas": 2
+ },
+ "items": [
+  {
+   "id": "e08c55dfc3f2",
+   "titulo": "Toledo y Campos: los ministros de Kast que quedaron en la mira de la oposición tras la crisis del río Mapocho",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORk1hMDdHanFpZnVqSzNWMC0wbHpQajNQUXlVN0I5bm5xRTgycDhNcGtwbS1JdTVYLTNQLVJWaVY3WnZOOW9jaXdrYmVfYWR1bllDcDBKbHU2Tkp2TG9QRGpueWtoTFVRRkh4b21BaHBRMXVPVDFpZ1VEVlk3RWV2aGx6MF9UYS1tSXpSdFN4TDNYdE9EcmJuRTNBejkwVUVWYTJoelNYcXBJSUZzVmN0a1BTaHNlcVAwbmVUUllkTDM1MFNFdW12ZEp0emxIYkhndEFpZHdSWGZ0eFNsLVE?oc=5",
+   "fecha": "2026-12-31T15:49:22+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-01T00:05:17.601747+00:00"
+  },
+  {
+   "id": "440b7d2adf80",
+   "titulo": "[EN VIVO] Diputada Emilia Schneider: Contaminación en el Mapocho, represión en las marchas y ataque a Cuba",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObURiRVgxS3VYVmxzZ1JiRW94NDlMVmNzcFY0N3EyYW55ZnI5eDNBb25iRlZWUERIUEtvM3ZUY29nY1daUTJ2TkpRQzdkMUJPb1Y3WHRxSzJYVG5qTXdPMXdhN0JtbV9ORTRBYTdjTVJLN3pUTG16a21wZGFrQURlSlVOSkNxYTJCUFVLQzUzUVpwSkRzaGstZ0RPa0k5RE82eFV0R1U3ejFSRFlmZzdxRWpTNlhMcFBhX3dGRl9VOEx5Wnlvd3lTOEVmclRlaGh3bjR1akRWU2U?oc=5",
+   "fecha": "2026-12-29T17:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T00:05:17.601747+00:00"
+  },
+  {
+   "id": "4ad830c7f782",
+   "titulo": "Evaluar Estado de Catástrofe y compensaciones: Gabriel Boric contactó a Presidente Kast ante contaminación del río Mapocho",
+   "medio": "The Clinic",
+   "dominio": "theclinic.cl",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPS2tHMUpZNWc4WEc3QkgwYmZKWVFoTlFmWVZ6RGNiSHRYMk1EcktlQjZVWGpaZmdNWnZHdXdLQXZVZ3pKMkR4NzczTTNZLXNSRUFCVU05cWoxNXZBLWNmeXRyaFNOYmhOX3Q4dFJXbkg5bmh2T1k5TlF6WmlsV0N1WEVKR2tpemVVS2tscEoxdmpZbGJfSnRpdUpxanRUU1NJT3R0dUQ5Y08zLXZUcE0wVlNSeUMyem9zOG1qX2NJMkdfV0F5R21fNTg2Qnl0OG9PQnNSM3lNampXazA5SmVDZmdqVTN2SkdSSUFmekd0eV9xTzA?oc=5",
+   "fecha": "2026-12-26T22:52:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-01T00:05:17.601747+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}

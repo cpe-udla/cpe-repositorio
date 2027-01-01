@@ -1,6 +1,60 @@
 {
  "historias": [
   {
+   "id": "2026-12-31T2105",
+   "generado": "2027-01-01T00:05:17.601747+00:00",
+   "novedades": 3,
+   "slides": [
+    "historias/2026-12-31T2105/slide-1.jpg",
+    "historias/2026-12-31T2105/slide-2.jpg",
+    "historias/2026-12-31T2105/slide-3.jpg",
+    "historias/2026-12-31T2105/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Chile calificó como “un deber de justicia” el fondo de USD 100 millones de Anglo American para los afectados por la contaminación del río Mapocho",
+     "medio": "Infobae",
+     "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQbzJWSFNaZDdBQkN2NDhJRTN3VDdRc2VZV1RaRF85WEN4Wmx1UzJFUzJReExCZTFhXzFSRzN0bFBZN3ZOSTRPc3haZ2pjM0ctYjhkQXJkZjhSYkw3U1NvUW1Id00wUnd5bnByR2ZveDhmYS12WmtFZmxyUDc0MVRteExweTVFc3JfVllKM25MR0REUTRpaGdqSlNVV3RBWWx4ZGp3eEFNRDZTNWNmdlE0Vm9hUVhjT0pyX1dacWplTzNRUmdHNENEQllkblZQU016T18wVVBxNmdUSGkxdnBGSGlNci05cm5LWGRxTGVsbVpNcG5WUmVyZ1JxM0ZHQ1NteFdVbEhKUDJiVlRyUTNNWGR3U2N6ZFdqd1JOc3FFN3hhNkVUZFRHQjdn0gHEAkFVX3lxTE94d0daMGp0VkNiQ1c3NmVza3EyUUhNNFg5ZWJvel9QTjM0MWNaLWFrLVFCcXhkSmo0akxlLTdFa3lIb09GMm1iMVhXT2tkNHN5QWY2UG9ibFpvWmIyX2RTdkRucUVFU09ISWFXd0lIZWlmcjU4TDhkMV9oV1dBMzlmSUlMUEFrM0NfSndJMUpZMFdOLWlTdlg1dXVzZkk3eW5JNkRiVXZhUE5hZmZ5TklHRDdxLVNkM3NBY0dPMm1tdVNPQ285WWZyYlZUcHpuOVY1YlZDMGhHQ3BwZmg0Nkc3aHRSNmZtQVpBWnRNUFFtM2xmWkRMdWpCTzMycXJhYnItaWQtc3FIVF8xVU5JbEtOUGE5VFdBOXJFMkpzdkV4dmM2OHo0SkVhWUxxSERIYmVFemV1Yl83NkJkd0lMdUUyY04tTQ?oc=5"
+    },
+    {
+     "titulo": "La decisión de la Sociedad Nacional de Minería contra Anglo American tras contaminación del Mapocho",
+     "medio": "El Dínamo",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSFBaU2dUUjlFME1wOVp1ZElSaFA0UkFlVXd0bjFVam9COEJoREl5QWlLNEp4QzNnVFE2MmcwUlo3MGtLQnBBUmFvRk52Qmk3MEd4QVpjX0xZMzFIWVVfVXBjVUFwcnJNYnNHQVhhYWxuemVRcUVwMi1laTZXcW9JX2Y3bTRhdEJQbnR5VzFWU1lLUFFMaV9MU1ZweVRUWTVOdGRKZ2lTdVQwLUR4b1E?oc=5"
+    },
+    {
+     "titulo": "Crisis del Mapocho: Tecnologías de purificación de agua surgen como alternativa para consumo",
+     "medio": "G5noticias",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVTI5Tlo5OFdyZmEwS1BMSlFhMnRQbjluTGh4dldRSl8taG5WdnpHSW9HX0EtRzBTZFlPTTdGRHlPVUFaSDgwTWRaOHlQeXNGWXluSHQwa0FFRVBTMlcxSDJGUS04c0pVcUtsRHhVVUpTdGNncEw5ZW8yWGVTYzh6Q3hNSlAycTlORy1rSS1DLUZMUUJQNF9vR1V3d3gwWm5jaExvQ2Rub3lNTVBZa28tSjVGUV9BcjNuVWtwcGhDRWkweVE?oc=5"
+    },
+    {
+     "titulo": "SBAP desarrolla programa de monitoreo para evaluar el impacto en la biodiversidad de la cuenca del río Mapocho",
+     "medio": "sbap.gob.cl",
+     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQV2JuTzNIcDl3YkdwakU1M2U5a2xxUU9mbkZybTE5R0xYY2kyZWZTZjZzTXZiTWdnTXl2ZkZDYnBpX05qTDR1WXdFSVZQWDhnOFBCNlB3aUhfc1JaNFMxdzh6VjNtWElBNVg5YUNIdzZzNURoNWF5eko5dWN4X1FrUTZOUnhVRkZGM1llQjhjN2g0RjJBMW1CRGprN0FhY1hwT3R6R2k5UUFmVk0xdDF3UG5JNms3VExVUmU4Y1pNUEJHQVZfTk9QalBwZ3NFOW5mLUdLSFUzTk1iZWl2LS1IaUN4dm9lUHdMdGJyMy1ncDZwWnJTZUNENk5iek5ldFBxcmQtaVlwNzNFdGVkNE1qYzJPaGZnSTFHaDktVg?oc=5"
+    },
+    {
+     "titulo": "Crisis del río Mapocho se extiende al estero San Francisco: registran 17 derrames y Salud admite no tener trazabilidad de lechugas",
+     "medio": "El Pingüino",
+     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPV1hGWlN3VlFyX05DZloyS2pMTlZjMTRaOHBZTThKRHBNZ25hMkp0dU5zX0xxbTdqbXBJcU5ZbWx6dVJFaEJ2Z1Q4X1RPb00yeUNzczV0dkxSOWVsS1Fwa092WEVKMUE3R3BBcHVJbkdEMG1LRjlHR1FSV0dRRUxHMFlQM0xPTTBKZEdKa085YWV5ams3NWtCcVlkOWlOYzdJQVk1QjlPWTlEWkowZkctRjJvZGgwdW1YdU1GbDZRbkp0QU45MWF4VExnWkd2TU1fbzlYU3JtSGZjLTNkeDZPYklkeE53VDFZZ1BvWmdNTEdjdnVLVzNMazRR?oc=5"
+    },
+    {
+     "titulo": "Emergencia ambiental del río Mapocho: INTA detecta exceso de manganeso en agua de riego y mayor presencia de metales en suelos de Curacaví – La Razón",
+     "medio": "La Razon.cl",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNFptVFBsNTZESV8wZWducXl4Qmpub0dnM2ZURHNrZ3h0MVVXdmtqR0M4RTB1YWdVUEVuM0hsbjRycXhLNlFMcnhJLW1oemtqY2Z1bHlvVFZ0cTBabEdBd1JERDlMd2U5eWRxWHA2QVZPa0tfcm9sejN6cEgzU1AxN1FWR0FKUGRHV0RyOENuV1RpWmR4OW9YajBQNEZXOGQ3Yy0zM0xlRGVkeE1sRDZNODJnV2JWaTNWV1ZXMlQtWjRIdkNVVWlTb1lhbVF4Y0dSLXZpMThqV0FjMVJqcnhneVNqOTkwRDZUdjJBOEZUZnA3WnA4NEptM1RyV3VyZTFQZGc?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Bargaining the dark side? Fragmented extractivist governance under hybrid political arrangements",
+    "revista": "Journal of Economic Geography (2025)",
+    "url": "../publicaciones.html#pub-19-bargaining-the-dark-side-fragmented-extr",
+    "externo": "https://doi.org/10.1093/jeg/lbaf036"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2026-12-31T1805",
    "generado": "2026-12-31T21:05:23.141849+00:00",
    "novedades": 6,
@@ -2255,57 +2309,6 @@
      "18170175898494586"
     ],
     "fecha": "2026-12-27T03:08:35.297162+00:00"
-   }
-  },
-  {
-   "id": "2026-12-26T2105",
-   "generado": "2026-12-27T00:05:24.100712+00:00",
-   "novedades": 1,
-   "slides": [
-    "historias/2026-12-26T2105/slide-1.jpg",
-    "historias/2026-12-26T2105/slide-2.jpg",
-    "historias/2026-12-26T2105/slide-3.jpg",
-    "historias/2026-12-26T2105/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Extienden hasta el 15 de enero la paralización de la faena Los Bronces tras contaminación en Río Mapocho",
-     "medio": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOSzhXY3k2Q0hUckJJbnB4NExqak1zZ2tZTG5jbGszRUJ1c1RYeFJ6R3owSldKN0V3dUZUd2xYWWN2Xy1GOGxjRF9IQmtEV1RJbkVEdEpUVnlfenlRZE5hY0lMOWxocTg4LXR0LU9JT3NnLXJkc3ZSQVhEaFc1WS1mSERYLVFoem9zMm94ZzV4V3g2UjJIMWVtYnpjX3BRemItUFNzU1NDTWxPM0N4bnpIYzczRHQ4cVhjUE5sSjk2Tk1lQ09mcVNCSERUUjQ3R3ZWc0lwNDZsckM5UXE1VXdtWDB30gGDAkFVX3lxTFBQekVZbEtqUW93blpkQ0ZhYU9TMzhsd0NMSWhMZS1wb3VtQWtpZXlSNWVzT2ZzdDV3YkpPQ1RWZGRNTFJ4UFpGVmc3ZUxpcEk2T3VWblJUYWNhU3piOE5GWl9rQnJKSkpNem84X2I5YXltQkg1WUtTWFNVaGpBcEQwZkE3dGo5LTRnYmpDY0N5MDJzT0otRnRhSGZzajVsZ3BZNTRSMHNDbVBlU1JuazVrSktoYS1WbllwT24yMHBsUGdGZ0dHXzhVenhpTlBPYmJTRVdkU2EtdUZRVzJUb2syVHZscElWMEJSUDJCQWhueVFNd195d015R3V5MUdiMFhhOU0?oc=5"
-    },
-    {
-     "titulo": "Experto advierte que contaminación del Mapocho puede detonar ecoansiedad y entrega claves para enfrentarla",
-     "medio": "The Clinic",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeVpnV2VmRjJWUUdrS25RMEZ2MDFKS2J1UDJkclliYWFuekxzTlpyWEZ6U3Bqa0t3TG1aWlptbEJ2UUd6SFBpY3V6anJMcTFvMk5Vc3pwWWlHVzNHdEhjUmxHeGRNRFR2dmp1eW5QSzROaTRuZDF2b3hHUEtEdXpNRnRlTUdNUDNfM21MQmRVY0F0N1hvT3c1WjRURUpXc1lrX1Z3V29LdGtGVEx2UVlQdHgzZC1tVXFnRnV1dlE5d2JXdU9yN0kya2l6MVhKVmJkWTVVMXdEOXRLc00?oc=5"
-    },
-    {
-     "titulo": "Del Plan de Búsqueda a la emergencia del Mapocho: las controversias que marcaron el 2026 en derechos humanos",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPelMzY1d5cGJCYnMyTVR0bzl1dGhYbUx6U1JydklsZEl5VEd3azh2VFNtZHE4d2RXTVR3bl9xX1lsRmsydmlrdVEzSTVkTGwzTllEOVByS1U2U3lRdHFFZXFfbnNHeGxSMjF1WHh1dlpOMVJyQ0l3VkhoV1Znck9ESldnV0JJZkJtV3h4UFY0dEFQSUJhTC1PY3N1NkhrOGktckExMVhZS0tTcFRFUHpjb0ZKTXhkZmE0WEVra29EWlZFc0NNZVF6VTlYM0dWNWprRjZGVk5SQlRyYTg?oc=5"
-    },
-    {
-     "titulo": "Expresidente Boric propone a Kast paquete de medidas frente a la crisis ambiental del río Mapocho",
-     "medio": "Universidad de Chile",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWDUzRnRvbU12UmNTWndzbjlTN0ZyVXM3aHB2cWJPU2cyYVpiQ1RpeFBjQTJCOWEwQmJDODJnSFBvSWllLXA0bmJoai1CREN1MmxOTGdtcl9BdjBHNVRsbFBkaUdqcjBuMzNtVlk2QXlIMjJMQXJZSFhaWll0LUwxdFR4dFgyU0J1OHp4MkRxTUZDcnFHbDRKYUo0MEhLR2ZlMDhaWGlsdFBQYl90Y21FdFU2M3NCNnVSTEVKNm4zTVgzT1pnTGFDOGp6TXc4UQ?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Bargaining the dark side? Fragmented extractivist governance under hybrid political arrangements",
-    "revista": "Journal of Economic Geography (2025)",
-    "url": "../publicaciones.html#pub-19-bargaining-the-dark-side-fragmented-extr",
-    "externo": "https://doi.org/10.1093/jeg/lbaf036"
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "17960253069035422",
-     "17896909599687723",
-     "18007649610035224",
-     "17965414110299029"
-    ],
-    "fecha": "2026-12-27T00:09:24.444634+00:00"
    }
   }
  ]

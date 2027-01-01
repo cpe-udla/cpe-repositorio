@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T23:05:40.732449+00:00",
+ "actualizado": "2027-01-01T00:05:31.984823+00:00",
  "items": {
   "0003e09ef6f0": {
    "copias": 1,
@@ -2199,6 +2199,12 @@
    "original": "https://www.latercera.com/nacional/noticia/los-bronces-gobierno-reporta-avances-en-medidas-de-mitigacion-pero-advierte-que-dejamos-de-creerle-a-la-empresa/",
    "revisado": "2026-12-31T11:05:34.965959+00:00"
   },
+  "440b7d2adf80": {
+   "error": "ValueError",
+   "fallos": 1,
+   "original": "https://eldesconcierto.cl/entrevistas/en-vivo-diputada-emilia-schneider-contaminacion-el-mapocho-represion-las-marchas-y-ataque-cuba-n5465305",
+   "revisado": "2027-01-01T00:05:31.984823+00:00"
+  },
   "440b96c35bb4": {
    "copias": 1,
    "huella": "b9cf13d017a2e06b7fefd1e5a691724e552cd9ce2f2954268e0068b034540753",
@@ -2393,6 +2399,12 @@
    "huella": "55d1102f82b8699ef5737d292cbc7a0434390e1cef80de3964ca760cf8b57a64",
    "original": "https://www.dw.com/es/anglo-american-dar%C3%A1-100-mill-de-ayuda-por-derrame-t%C3%B3xico-en-chile/a-80323233",
    "revisado": "2026-12-31T22:05:45.415882+00:00"
+  },
+  "4ad830c7f782": {
+   "copias": 1,
+   "huella": "6900588384742c62c2fbf3e5ab01a5f67aec9fa211c6cee4af2a68c4e7d73e7d",
+   "original": "https://www.theclinic.cl/2026/12/26/evaluar-estado-de-catastrofe-y-compensaciones-gabriel-boric-contacto-a-presidente-kast-para-apoyar-en-catastrofe-del-mapocho/",
+   "revisado": "2027-01-01T00:05:31.984823+00:00"
   },
   "4afd78584683": {
    "error": "HTTPError",
@@ -7542,6 +7554,12 @@
    "huella": "1273b69b6a3b5807983ee190a57f39872dbe74eb7b7e37e9a6a770b58ec9cb70",
    "original": "https://www.meganoticias.cl/nacional/539045-superintendencia-medio-ambiente-solicita-paralizar-faena-los-bronces-anglo-american-nueva-descarga-estero-san-francisco-19-12-2026.html",
    "revisado": "2026-12-31T07:05:34.265720+00:00"
+  },
+  "e08c55dfc3f2": {
+   "copias": 1,
+   "huella": "d9164a18efccc482fd2c1cbfbb5a1130a7dee78b42b2923878929ec3392d0ec1",
+   "original": "https://www.theclinic.cl/2026/12/31/toledo-y-campos-los-ministros-de-kast-que-quedaron-en-la-mira-de-la-oposicion-tras-la-crisis-del-rio-mapocho/",
+   "revisado": "2027-01-01T00:05:31.984823+00:00"
   },
   "e0e08455ddb3": {
    "copias": 1,
