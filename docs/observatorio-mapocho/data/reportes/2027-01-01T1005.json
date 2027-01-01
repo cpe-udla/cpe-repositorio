@@ -1,0 +1,84 @@
+{
+ "id": "2027-01-01T1005",
+ "generado": "2027-01-01T13:05:18.453815+00:00",
+ "total": 3,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 2,
+  "Universidad": 1
+ },
+ "por_eje": {
+  "vulnerabilidad": 1,
+  "extractivismo": 1
+ },
+ "items": [
+  {
+   "id": "cf831c990d09",
+   "titulo": "El Mapocho, la verdad y la confianza",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUHplNk5zMkVIaERhbXVpWWVCLWd2R0NVMFE1LTVBdVdoME5ORHhMVGdaeEFvbzVmSXJidklxUjczLVVJVFpIYUVWeXB0QWk5SUtSdW9xcUtkOGlKVGRhMzg3STNjM2tOUGtFUlJBM2ZEd1phakRfLXY4c2RINlBuT1gzOG8?oc=5",
+   "fecha": "2027-01-01T12:00:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-01T13:05:18.453815+00:00"
+  },
+  {
+   "id": "ad9ca79f9985",
+   "titulo": "Escuela de Salud Pública respalda las recomendaciones preventivas del INTA ante la contaminación de la cuenca del río Mapocho",
+   "medio": "Escuela de Salud Pública",
+   "dominio": "saludpublica.uchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMDU2M3VOby1qeXBBTHBPNUx5dnNUNUNaNWpkaDczNndrY01LWlZyMnB0Ql9LU1JMbnRsR0lQd3JaZWU0XzJsQXhhczBVSzd1NVVfT196MWVoa21wTjlBbmVuLXJ0U2dpdG1RNmtWUTg1TDFOV2hJN0o2MnpsaXQwZVdSTTg0Y0pSOGpMUzdvdmhaOG9xY3I0SDdGYk8xa2ZfUmxreG10OTIxd242dWdTYjJITmtrVUR4RmhRVXBR?oc=5",
+   "fecha": "2026-12-31T19:24:16+00:00",
+   "tipo": "Universidad",
+   "ejes": [
+    "vulnerabilidad"
+   ],
+   "visto": "2027-01-01T13:05:18.453815+00:00"
+  },
+  {
+   "id": "e8e274b7dd39",
+   "titulo": "Chile pide asistencia técnica a la ONU por los vertidos ácidos Anglo American con arsénico en el Mapocho",
+   "medio": "MONCLOA.COM",
+   "dominio": "moncloa.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWFdNZXRYVzlITXVET0dqOUFjU0syeEF5M2pIRGZrS1huSTB5MTR6VVZEbk53dmpobTlVWnZPZnFpeFJXbE1IV2JvS3lGVWp3S1QwRlgzdkJ3NE1UbkRuR25FQ2NzU3VZcVpaTDJuNlNtb3ZIVHdkMUJpOFZLcWU2NE9qekJLQy15Z1E?oc=5",
+   "fecha": "2026-12-25T18:56:13+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-01T13:05:18.453815+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Rural gentrification and health: The case of Pucón, Chile",
+   "revista": "Gentrification and Public Health (2026)",
+   "url": "../publicaciones.html#pub-12-rural-gentrification-and-health-the-case",
+   "externo": "https://doi.org/10.4324/9781003496953-24"
+  },
+  {
+   "eje": "vulnerabilidad",
+   "titulo": "Privatizar las ganancias y socializar el riesgo: Los estragos del desarrollo inmobiliario",
+   "revista": "Revista de Estudios Latinoamericanos sobre Reducción del Riesgo de Desastres (2025)",
+   "url": "../publicaciones.html#pub-31-privatizar-las-ganancias-y-socializar-el",
+   "externo": "https://doi.org/10.55467/reder.v9i2.197"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
