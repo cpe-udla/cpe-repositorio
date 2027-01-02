@@ -1,0 +1,44 @@
+{
+ "id": "2027-01-02T0505",
+ "generado": "2027-01-02T08:05:18.929954+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "extractivismo": 1
+ },
+ "items": [
+  {
+   "id": "6b9d16f710f8",
+   "titulo": "Lo que dejó Anglo American: Cuenca del Mapocho, un verdor terrible",
+   "medio": "Contrapoder Chile",
+   "dominio": "contrapoderchile.cl",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM0RZS2FBdmk3ajJYQVdkbVUyN3pVZjZkSXR5amhmaS0yWGNFNmwwNTBLRnRkZ25EXzVYZFFvcFpCaThrZXNJSnViQnpocG12U1pHbFA5dWlBdEVHcmZ2WGpERG81R3h6ZlREeWh0UWhwOTM3S0hfdmRPSnZfSGpza0tqeHRVYzc3RGUtZkZIMlE5SzJjamM2VQ?oc=5",
+   "fecha": "2026-12-30T16:57:52+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-02T08:05:18.929954+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
