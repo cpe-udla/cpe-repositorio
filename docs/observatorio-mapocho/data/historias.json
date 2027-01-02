@@ -1,6 +1,50 @@
 {
  "historias": [
   {
+   "id": "2027-01-02T0005",
+   "generado": "2027-01-02T03:05:17.767322+00:00",
+   "novedades": 1,
+   "slides": [
+    "historias/2027-01-02T0005/slide-1.jpg",
+    "historias/2027-01-02T0005/slide-2.jpg",
+    "historias/2027-01-02T0005/slide-3.jpg",
+    "historias/2027-01-02T0005/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Los Bronces y el sentido de la catástrofe",
+     "medio": "Diario Constitucional",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV1A4WHJvMDhEWW4yMFBjN1FUUnAtWDIteFE2N3BZcVdkaEJHV2hiSjNKbDVFY3pEb3J4ekhNZmhzZ2dXSGFCNVZ2VmhCNUszSm1kcXdiZ0ZkYzhmRi1wNnlhSEctcWFUV2xZZ3JWZjlSU2g5SFB5ZWRlWWJKTjNaXzJyYnBJbVJZTVdPZmJIcTI4R1RWd0xSUmZCMDY?oc=5"
+    },
+    {
+     "titulo": "Río Mapocho y tutela preventiva: el umbral legal antes del daño ambiental",
+     "medio": "Diario Constitucional",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRzB3MHQxZmpNcFhnRDRTZFVLdm96SzJGSUNxWUZGcXpHLVJLWFFHaEc5aTFSd2ZoLXVsaTc4a2lQeVAtYnBYMmxkZF9HMkNwbzNDTjhXQjJvSFpsakxuUkFkS0djVjlQSm9HVmJLaTNERElRQ3dTVEk2SlM4NlFZNXJmeVdfWDhLY01LT3YwS1RSaHBDVGk1a0FqbFBuT0E0eDVKSjZOWlNjMGczNEtOLUZlRy1JTXo4bUVPcnd1NHZnMnZCeHc?oc=5"
+    },
+    {
+     "titulo": "Datos sobre el estado de Los Bronces",
+     "medio": "Anglo American Chile",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdkdGdWVXZS1WNl94WGhwOVFUU2h1N0dwS0hudDg4ZWdSUTV6TXBNVTgzNjIzNWJRQ1ZVZV9OT05nVWNQb25SbGJId01DR2VRYzZ2dThuc3hBeEl3emw1ekpJWEZCSmN2RG5ndWhqazVra3d3ek9PQXEzWVFDeHJqMnc0RTFDbUE0cXdN?oc=5"
+    },
+    {
+     "titulo": "Los Bronces enfrenta el máximo de los deshielos sin nuevos derrames, según el Gobierno",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT1RQN0szSjl1LTNYMVpNT0x6U1hDSHl1V043aFp1anZhM0syMTk1Sm41a21wNy1FLVpuMWlMUk9RMXAtNXl5dHNlUkF6YjFvUWRHRVdGOUk2M1N0Z0VNeE5UVGZwc0lzMDQ0eGZ4Tk9tb0VNcmJJc0ExMWEyU1hBdTdJb2ZfOW43dFozeWs1dzBuX1NHQ01wZ2o3bHNvN3BuUEVrRWxGNzhuZEEt?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2027-01-01T2105",
    "generado": "2027-01-02T00:05:17.463913+00:00",
    "novedades": 1,
@@ -2255,57 +2299,6 @@
      "17981479299139762"
     ],
     "fecha": "2026-12-28T06:08:00.768708+00:00"
-   }
-  },
-  {
-   "id": "2026-12-28T0005",
-   "generado": "2026-12-28T03:05:48.397870+00:00",
-   "novedades": 4,
-   "slides": [
-    "historias/2026-12-28T0005/slide-1.jpg",
-    "historias/2026-12-28T0005/slide-2.jpg",
-    "historias/2026-12-28T0005/slide-3.jpg",
-    "historias/2026-12-28T0005/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Crisis del Mapocho: inician bombeo en tranque Pérez Caldera",
-     "medio": "El Reporte Diario",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHpTOWRQMXh3MVRhV0RDQUxzbW9La29LMGFCdDZnN25rSWdqX05sSEhFTEdualB1RHVjX0p6OGNXU3JyWW1HWmhzeVZsRXJhcElaUl9FZE90eHdJVC1aNjVhQ3R4UnpqbUdoallUQmpmaFZiNG5Za2tlcS16cm1mMnh3QXZfNzdyY1JGaHJZUFFEWkpVUjVEVWhQNm51LU1iajVZem14RjRUY2Z4LUhVd05wdTA?oc=5"
-    },
-    {
-     "titulo": "Los Bronces: comienza bombeo en Pérez Caldera y extracción podría tardar 70 días",
-     "medio": "El Mostrador",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQXg2QTBjVFVjYmtUbmsxMDB3QTMza3pKRWFiTFE0dWVxRTN0NGhJQVU0a3AycFpfOFladzRaVkhDV2hsRzVwSm5qekFKeVFBNTRhdG9td1BYS0VpMDZwNnZ4TWVRa0pjN3ZMRjZYT2h0ekR0bnBJTTgxVE5UWXZXaEw2WmxDRzlzc1V2TTF1NFhZQ1daX3N5WkRLNkZVWjJwZVBlN21YMy1RbUhmWjBJOUxKRWxyOFpZMzJmZFc2elJDbDJlS1VleGlHUHg?oc=5"
-    },
-    {
-     "titulo": "Contaminación del Mapocho, información pública y deber de diligencia a la luz de las lecciones del 27F",
-     "medio": "Diario Constitucional",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUU40OHpJQlMwZF8zMFNHSGZsQ1hYcmVOS1NSWDE1TjFVeHNNQVlKQ0dUWmlKV2U1dVZjVE5lNUh3dkZxY0luelhXZlFRcmxhSDRKeDdJM2JLN0tYdFAyNV92Wk1IbzYtSng4emw4VUhtWUlpcUY3V1VXbVhzbGxncVdHMXpjalR3UXBBb0hSUkNpblp6eS1PLU50RjdQRjZ6MEFNVElvZkxrajBoY3VYOV9tMkpqcTQtNHF6SGNqanhyOEdmYkZRTzBuT2Zzb1pJUmh3UWYwV3cxdWYxcElKQ0NVV3lsX0U?oc=5"
-    },
-    {
-     "titulo": "Los Bronces inicia bombeo permanente de líquido acumulado en tranque Pérez Caldera",
-     "medio": "https://auroranoticias.cl/",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNXzRLY0VNbWpkdFl4TmhkemJfVjlJNW1vc0Z1S0V2WGtYRmtXWkVRS1N4QUJMbzNpaU5qMnRhWTF4dnRBVV94OXNaemN5ck01X19ZR2E3MnpObjdBREN6QlRmcGViSUxZWmRFZ0R1S2pFXzdZdFVaMDdHelFRLW5NWWxqMEh3NHhmNkpEQm1CM2RyWnIyTDBpbUd1WUR2TEd0N3lrbTMyWWdGd3ZUTF9kSEFHLUtmcEJLMEc1Ng?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
-    "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
-    "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
-    "externo": ""
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "18015595109778592",
-     "17934487464179863",
-     "18218585134369215",
-     "17917677042484329"
-    ],
-    "fecha": "2026-12-28T03:08:33.059214+00:00"
    }
   }
  ]

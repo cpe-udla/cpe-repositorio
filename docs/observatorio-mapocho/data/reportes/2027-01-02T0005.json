@@ -1,0 +1,82 @@
+{
+ "id": "2027-01-02T0005",
+ "generado": "2027-01-02T03:05:17.767322+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Comunicado de empresa": 1,
+  "Noticia": 3
+ },
+ "por_eje": {
+  "extractivismo": 3
+ },
+ "items": [
+  {
+   "id": "7cb2300c7e52",
+   "titulo": "Datos sobre el estado de Los Bronces",
+   "medio": "Anglo American Chile",
+   "dominio": "chile.angloamerican.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdkdGdWVXZS1WNl94WGhwOVFUU2h1N0dwS0hudDg4ZWdSUTV6TXBNVTgzNjIzNWJRQ1ZVZV9OT05nVWNQb25SbGJId01DR2VRYzZ2dThuc3hBeEl3emw1ekpJWEZCSmN2RG5ndWhqazVra3d3ek9PQXEzWVFDeHJqMnc0RTFDbUE0cXdN?oc=5",
+   "fecha": "2027-01-01T21:54:00+00:00",
+   "tipo": "Comunicado de empresa",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-02T03:05:17.767322+00:00"
+  },
+  {
+   "id": "7cef6eed13c3",
+   "titulo": "Crisis del Mapocho golpea a Anglo American: renuncian seis consejeros y SFF activa comisión de ética",
+   "medio": "Nuevo Poder",
+   "dominio": "nuevopoder.cl",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQ2R5YnpEVWFqYm1GUUxTcTQyaEhOSnZoMUNaTWx2VmpSWDFJV0dEeGl2dWswakNyRnJQX2hHVldUMzVCYS1tOG54LU1IN3RXQWhHeGZUZWYyaDZBTllMd0tsdkRyRlE2UWpCaWNIU2RvdGtqM2toMVNTRkg1ZXVqVW1iNDJmWU82Uzg2M3l0QlpIUlc1OFVTSVBSM1lEbmdJN3NQeDhVcXZ1NmpNZmRPdUtOcHlhR3BoUC1SbE4zR0JTSnQz?oc=5",
+   "fecha": "2027-01-01T11:58:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-02T03:05:17.767322+00:00"
+  },
+  {
+   "id": "412cdd965e1a",
+   "titulo": "Mañalich advierte que la crisis en Los Bronces podría tener graves efectos en Santiago",
+   "medio": "Canal 9 Bío Bío Televisión",
+   "dominio": "canal9.cl",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSE5PMXZkT0ZfZjV4Ylpvc2h5UVBuT0s4dk5WOGNReXloZEw4M1hQOVVjS3Jtb3FJQWVxcnlBcmFVNU9MSGtUOEp1QmJwaGVwNXV3M2FGd0p0TFQ2blVBX2RUU3lFVHBvV0RKSTN0QXE3bXBMU3NQWUhUczk3T1NadmdBWG8yQy1Gdjc5bElua1BXQ09wQm9wQlducFZqRTdJWWlCdE04RHZZSG42anZjUVNsb2NSOVhDdHZpbkpxQ1pEak1pZTVRdDgzUXg0WDlzelg0dFZFOUxqdw?oc=5",
+   "fecha": "2026-12-29T10:24:52+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-02T03:05:17.767322+00:00"
+  },
+  {
+   "id": "8ac3fbbe753c",
+   "titulo": "[Radio UChile] Directora de Fundación Terram por contaminación del río Mapocho: “Habría condiciones para empezar a hablar de ecocidio” – Fundación Terram",
+   "medio": "Fundación Terram",
+   "dominio": "terram.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObHRrSXNLX2hCSG5Cbk92MnNnY19LUEVRVXZYSk5mN1J5U2VNODd0d1FUOWRZQVNMN1BaS3JYX3gtOVFOLWtqRzQ0MVlfMUNqZER5aTZfbkRpLUJCSzhLYng5dDVqQ2ttVzBfU3JaZHNUZGpMSmlhRFFUaElrM0ozN0kzTXJwdl9JeVJkalZ5VHBjU0N3SWxlTGpkMkNRSjhIRW5SR2hyWmJUcll2ejFFS1ZCRnhTLWJTSExrdmZYYUJxRDZKemZyN1g4cmRuWHlxeURyZDFaTmJJejZCaHdic2NfV1dwcUE?oc=5",
+   "fecha": "2026-12-28T14:35:56+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-02T03:05:17.767322+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
