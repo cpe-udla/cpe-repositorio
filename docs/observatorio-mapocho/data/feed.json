@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T01:05:19.029145+00:00",
+ "actualizado": "2027-01-02T02:05:22.714806+00:00",
  "items": [
   {
    "id": "46cc70c67f0d",
@@ -253,6 +253,19 @@
    "tipo": "Comunicado oficial",
    "ejes": [],
    "visto": "2026-12-31T23:05:24.067471+00:00"
+  },
+  {
+   "id": "2ab4ae7b6247",
+   "titulo": "Bioensayos en el río Mapocho: la ciencia clave para medir el daño real tras el vertimiento minero de Los Bronces",
+   "medio": "El Desconcierto",
+   "dominio": "eldesconcierto.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZFVTY2xtaU0xaks2cjE0V210by1zaHIyNmpmMzFacnV4bGZHUmdVTENVd2lxSnZHNFJURFhSVVFxZTNPa0lnZ3FjdjdLRW8xdXg5UXFLLWpJLWw5cG5CSnpPVm53RkQzTTFsVGhab0N6eUwtSURaMGJjYUtqaUo5UWlucDZSRkwzcW96QUwwNUpIZzhRZUg1VVphNV8zeVRZdXlVTW5vTTZMVGJ2Y1dZb1UzZGwtLWdIa1ltMGFkX2NJb2Vqc2N3MWNZYTk1ZzFtcnVoLXdRSQ?oc=5",
+   "fecha": "2026-12-31T20:45:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-02T02:05:22.714806+00:00"
   },
   {
    "id": "c9d05853d74d",
@@ -1457,6 +1470,33 @@
     "extractivismo"
    ],
    "visto": "2027-01-01T11:05:17.407066+00:00"
+  },
+  {
+   "id": "a54eff62647c",
+   "titulo": "Valencia dice que “no es una buena idea apresurarse” en la investigación por descargas de Los Bronces al Mapocho",
+   "medio": "La Tercera",
+   "dominio": "latercera.com",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQTNYaHFLcTlnS1BpeGRoa21vdVJWc0xoR1hfVXcyYURBaFZmd2FkUG8wNHQzd251UGViSnp1QkJYMFJYQVhnS3drTFJjcDUtRFJDbDB4UkVuVlFUWVpaNEt5NXd2Vlc3cUtqX3djNzlycHd5cTRSOEcwWjhUOW1SNF9GbHBqUzJUT3I2amo0UU9qOTJoWE56NTJKU2ZVaGRSZEdrSU9ndUtFRVhhTG1sTnY1S1ltWGV4bmNjSE9Id3RIVnVSelh3N2RwaHRXZG_SAfABQVVfeXFMTVVHVERPUGVoWDdNc0xZa195TFltMnhYX2dHN0FQNmJnT0htNHIzZG9QSTIwSVRCNkt5cXFBR3F6cGhnbXFyQ181dkExQkpkMXN1MmNXVTgtU2VydkFpbzBIdkJTSDlxak9FZnlvUU5ESkdKT2dhTjlSMTZXWkNoclIxR2MwRWFyOHBZMmprUGNrbTJWUERjV3ZTWldfZ3FxMTNWaGJmWC0xOTJRdWJkdnJvdDhmQUJtc01BamY4VzNPcXF0blNlUGZOMG1lTkRDelJPVm9wbms3dnZnNmNrSnVzWFBTOWh2RnZHNVo4SWdn?oc=5",
+   "fecha": "2026-12-30T16:17:18+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-02T02:05:22.714806+00:00"
+  },
+  {
+   "id": "f6da5c855288",
+   "titulo": "Ministro Mas descarta Estado de Catástrofe: sostiene que la situación en Los Bronces “está bajo control”",
+   "medio": "Chilevisión",
+   "dominio": "chilevision.cl",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONHlTR21GMzZ2Y0dLZEhvN2JBQlNzSHRDVTVJQVcycVNJemF4c3Nic1FIQ1ByTnJLWnRhRGVuZ2lvWVBHT19HQmsxdkZKZC1GQi1NS1locWktM2EzS2RJU3hSUGw2OEx5bk1GcGIzc1MzRVdtWkEteHduVk96SnZYMTFDamxQbS16bWZXczJ4YWhxUGdRWUtYZDJmbWpPOEFXMmNqSFNrd0I2Z3lYeWRkRVBZcGw5V0c2Ym5PSG1EYzg5YTViek5sMU5FMUVKbmdkMGpPTmdGVUt1TDFrdVpKdQ?oc=5",
+   "fecha": "2026-12-30T16:16:22+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2027-01-02T02:05:22.714806+00:00"
   },
   {
    "id": "ba2bf51106ad",
