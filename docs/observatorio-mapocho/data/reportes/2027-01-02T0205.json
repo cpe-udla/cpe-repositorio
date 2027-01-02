@@ -1,0 +1,99 @@
+{
+ "id": "2027-01-02T0205",
+ "generado": "2027-01-02T05:05:21.437818+00:00",
+ "total": 4,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 4
+ },
+ "por_eje": {
+  "extractivismo": 2,
+  "politicas": 3
+ },
+ "items": [
+  {
+   "id": "871e4970b9d2",
+   "titulo": "\"Tenía un agua verde turquesa\": Artista recorrió el río Mapocho y sus afluentes 10 años antes de la crisis de Los Bronces",
+   "medio": "elciudadano.com",
+   "dominio": "elciudadano.com",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWENYa0ZpV0NER2VYSVRiaVpkVVpURHJ4LXQwbjlQaVZ2dVJKQjAtd2h6dFEzTUJMallHRTBNa2RMREhGSmRnd0Yyb0ZNaWEtTlpYNkN2LUdnWGZhLWFZNGR6NDVhSjEybTBEajhxeUNUYjd4ZHVXY2R2LXgyaEVybnZyNVh5ZktCejRab2pCYktfUWx1ekoyNm9vT0dJeG1QOG5pRjNOdnRDbUYyQWxuX2t4ci1jaEQwcTdCcjhPMUtkeTVVLUdZcVpES1Byb1RIX3pmbXJER0Nha0J4Y3p3Q0U2cDVpcFpMcnprM3laSEk?oc=5",
+   "fecha": "2026-12-31T19:36:07+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-02T05:05:21.437818+00:00"
+  },
+  {
+   "id": "454e3b1a5e71",
+   "titulo": "“Cumplen con la norma”: Gobierno descarta contaminación en alimentos analizados tras crisis del río Mapocho",
+   "medio": "ADN Radio",
+   "dominio": "adnradio.cl",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYXZKZlo2ckU4VHBWdWg3SXZUZ3hRWDZsM1RFdUJ0aFc2Z1ZhdnpKSk5vdnVCSVo0VzY3X2gyRzFpckNQenJ3ckl5ZVBGTjNUNTZpLVNfSGZfM3NyV2s5WWtwVTVkRW4tdm5IbVl1dW1YdnhKLTRzYUF3TkNnT05FNUU0bmthck1Ec0s0YlFkOEczcHdiczQxempUZHpqcS1OSjFGS1FaZlhnNDhYYXozdmVLZnl6NFcwWkNOelZkam5MMTFqWkdNY0lKc2ZRVUExUjViMVVGNNIB6wFBVV95cUxOSEw5YXFINUtIVmgybEVNdHQxMjVSQ3NYaW5PWE84V1hOWThJNmJqcHdZM3NtNU9samdzNFBCa09GMzM2R3BtbFI3Zl8wMmZLUFpzQ3Q0LUtkeDRQTGRETkVUeEhkV0ljOE9BX1RiYlBVLUc5RFpFQkJpZ29YdnhNOWJaTU90SmdPelZta3pQd2c4VHFTVkk4b3RHOUNtckNwMUJaSnVhdld2cXE4anVOLVA1OGcwMjlORWU4elEyRUpDTVlXWno0M09hSDAwcmR5T2ltcTdnZ2ZXY3BweGpYZ0E4My0zTzEyb0VF?oc=5",
+   "fecha": "2026-12-31T15:03:35+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-02T05:05:21.437818+00:00"
+  },
+  {
+   "id": "ffc2dc736018",
+   "titulo": "Ministro Mas aseguró que “ya no hay filtraciones” en Los Bronces y se refirió a deshielos en la cordillera",
+   "medio": "Chilevisión",
+   "dominio": "chilevision.cl",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNzF1eTh6OVpnU05tSkp3UW9XMEt1X3gxaVBwU0VObVRVbHROQlZEbWo1aFR4T1ZaYzBHMV82N3RQSVJraTVUbW1qSXByQXkzMWk0eFlzZ1BaTlhzcWVfS3hnWlZDNEdPeFpkeFc5MWVTUUJJMlpScURTRkJHMlc2OVVWbTBFcHdpN1BFRTlTOWxFbDNnSlZ6TjhQWVNHMlNzREZ1Rl8wSThoTF8wY3V4X0RxWmpKZlBwYWU1VDhtUDNuLUpVLU5rTmpUTDh6QkFKV2R4d2VlY0VBUTlHTGJIb1AtZmY?oc=5",
+   "fecha": "2026-12-29T20:05:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo",
+    "politicas"
+   ],
+   "visto": "2027-01-02T05:05:21.437818+00:00"
+  },
+  {
+   "id": "7758b0fed24e",
+   "titulo": "Emergencia en el Mapocho: Aguas Andinas mantendrá cerradas las plantas hasta lograr una 'estabilidad sostenida'",
+   "medio": "Meganoticias",
+   "dominio": "meganoticias.cl",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc2IxX3ZzNHZTS2owUFp1aFdweDlZRm5LOVRCWE83QjRyc1k1QzNWeHRmYXZ5amNraE1kYzhoN3FQbjlxUF9yZmdoYXkxX1pvNDJnbDNwd19ONGljNEtJMlBrSVhpcHFhT1JxeGZNcHZBMXFFMVlCbWwxTkpKc0plYTRHbTdMLTNBOVFmYWdodVdTRnVfb3VYQy10TDFzaTFZeVEzQ2UxeDJpanFfTkk0aVN4S215c1pDOXhJX1BPUWN5SlpKMGfSAcsBQVVfeXFMTjJIQnFmc1c4ZHV2b0g5NHlabndwMFBqZlNxSXc1UUEtVWZQRnVhRnpfUTdBUE5sUldmemo2eDBTVjgzOXJSbDVrY1YxMTF1RFVrQzVVSG9hQ3NBbGVuTlZzaDFnbGpVNlJPMXExcm1NeUR6ZVpsZE41R2dURXp3eVVGaWxzYmhFa1JTQVNlbXExdEIyNElBQTFMSU9kaG05X2J2M1BzNFAxbk1ndUIwX0ZDTzRMZFM5SWViRVBMV1I3Xy1hVGFreUs1OFU?oc=5",
+   "fecha": "2026-12-29T19:34:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-02T05:05:21.437818+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "politicas",
+   "titulo": "Arquitectura e inteligencia artificial: vulnerabilidad encarnada y política del espacio",
+   "revista": "Revista de Arquitectura (2026)",
+   "url": "../publicaciones.html#pub-2-arquitectura-e-inteligencia-artificial-v",
+   "externo": "https://doi.org/10.5354/0719-5427.2026.83912"
+  },
+  {
+   "eje": "politicas",
+   "titulo": "Urban Neofractures and Land Mafias: Criminalised Informality, Property Violence and the Politics of Space",
+   "revista": "Antipode (2026)",
+   "url": "../publicaciones.html#pub-17-urban-neofractures-and-land-mafias-crimi",
+   "externo": "https://doi.org/10.1111/anti.70204"
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
