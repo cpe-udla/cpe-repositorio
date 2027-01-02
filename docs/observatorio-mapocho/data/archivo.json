@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T09:05:40.960560+00:00",
+ "actualizado": "2027-01-02T10:05:21.798598+00:00",
  "items": [
   {
    "id": "a56eb46d8c95",
@@ -3583,6 +3583,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-29T13:05:19.604330+00:00"
+  },
+  {
+   "id": "460455c4dc15",
+   "titulo": "Contaminación del Mapocho: académicos UOH advierten que metales pesados pueden permanecer décadas en suelos agrícolas",
+   "medio": "Diario El Pulso",
+   "dominio": "diarioelpulso.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa1VlSW5JM3ZyVzV5NTdXaHdiNWw3ZVc2UThQV2lmc2oxM3duZ3VuNFBFdUpyVHJjTzBnMTFDZXZpZ2htcUVyVGF2eklGblJHUTZULXZGNDlVaFRZdWhsczlzQXA5enRyOHViUk95b0pwU0F2MzB4Q1AxVzFLYkE1N3BmUWFaMWhvX1QtYVRLWVdacENkNEJoQU5ZS1ZoblBGVGpXZnh0Zkp1MndCTFpFdVRrSkxjTHRKUkgtVy1zUjdQQ2c2YUt1ek5HNk4waGlEcHBpNlNnNVZLRzBJdXVETXN1RUNwME9yVmpyajBn0gHzAUFVX3lxTE5RWThrR1pWRjFnTVJqYUttTW51bEpteHNHRXBhb01ONUY5LUZzM0JfcmNVb1lqSFFoMERfeWYxNmpLcW1teDhOR01Cd2J5SVgyTWFwemVOSDlnZU9pem5zVzJybEdycXI0Y3BkeEF4VF9MdmNtYi1tYlBYa3VsdzVhdHpsby1LdFAwUk5iSDJrR2ZsV05wNXpHdlJMcFNMSjlqVnhDRXlyTl9rLVk1WmxMdTZQV3UzdFRmZU5qcDAzTUdvT0FmWklWWUhZM1psWWVPd3RTbmxySUVsTnM2T3M2dDdLUF91Yy0yMHA2WDVPU3VaOA?oc=5",
+   "fecha": "2026-12-29T12:46:21+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-02T10:05:21.798598+00:00"
   },
   {
    "id": "ce3cb87325dd",

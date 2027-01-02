@@ -1,0 +1,44 @@
+{
+ "id": "2027-01-02T0705",
+ "generado": "2027-01-02T10:05:21.798598+00:00",
+ "total": 1,
+ "inicial": false,
+ "por_tipo": {
+  "Noticia": 1
+ },
+ "por_eje": {
+  "extractivismo": 1
+ },
+ "items": [
+  {
+   "id": "460455c4dc15",
+   "titulo": "Contaminación del Mapocho: académicos UOH advierten que metales pesados pueden permanecer décadas en suelos agrícolas",
+   "medio": "Diario El Pulso",
+   "dominio": "diarioelpulso.cl",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQa1VlSW5JM3ZyVzV5NTdXaHdiNWw3ZVc2UThQV2lmc2oxM3duZ3VuNFBFdUpyVHJjTzBnMTFDZXZpZ2htcUVyVGF2eklGblJHUTZULXZGNDlVaFRZdWhsczlzQXA5enRyOHViUk95b0pwU0F2MzB4Q1AxVzFLYkE1N3BmUWFaMWhvX1QtYVRLWVdacENkNEJoQU5ZS1ZoblBGVGpXZnh0Zkp1MndCTFpFdVRrSkxjTHRKUkgtVy1zUjdQQ2c2YUt1ek5HNk4waGlEcHBpNlNnNVZLRzBJdXVETXN1RUNwME9yVmpyajBn0gHzAUFVX3lxTE5RWThrR1pWRjFnTVJqYUttTW51bEpteHNHRXBhb01ONUY5LUZzM0JfcmNVb1lqSFFoMERfeWYxNmpLcW1teDhOR01Cd2J5SVgyTWFwemVOSDlnZU9pem5zVzJybEdycXI0Y3BkeEF4VF9MdmNtYi1tYlBYa3VsdzVhdHpsby1LdFAwUk5iSDJrR2ZsV05wNXpHdlJMcFNMSjlqVnhDRXlyTl9rLVk1WmxMdTZQV3UzdFRmZU5qcDAzTUdvT0FmWklWWUhZM1psWWVPd3RTbmxySUVsTnM2T3M2dDdLUF91Yy0yMHA2WDVPU3VaOA?oc=5",
+   "fecha": "2026-12-29T12:46:21+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "extractivismo"
+   ],
+   "visto": "2027-01-02T10:05:21.798598+00:00"
+  }
+ ],
+ "lecturas_cpe": [
+  {
+   "eje": "extractivismo",
+   "titulo": "Locked in extraction: unveiling the path dependence of Chile's neoextractivist economy in a global context",
+   "revista": "Cambridge Journal of Regions, Economy and Society (2026)",
+   "url": "../publicaciones.html#pub-10-locked-in-extraction-unveiling-the-path",
+   "externo": ""
+  },
+  {
+   "eje": "extractivismo",
+   "titulo": "Extractivism",
+   "revista": "Climate and Development (2026)",
+   "url": "../publicaciones.html#pub-7-extractivism",
+   "externo": ""
+  }
+ ],
+ "aviso": "Este reporte fue realizado con ayuda de inteligencia artificial para suplir labores durante los días festivos. Cada entrada reproduce el titular de su fuente original, enlazada para su verificación."
+}
