@@ -1,6 +1,17 @@
 {
- "actualizado": "2027-01-02T10:05:21.798598+00:00",
+ "actualizado": "2027-01-02T11:05:18.731768+00:00",
  "items": [
+  {
+   "id": "2cf0c44cdb51",
+   "titulo": "Reportaje | Crisis en el río Mapocho: la importancia de los bioensayos para evaluar la contaminación",
+   "medio": "Portal Innova",
+   "dominio": "portalinnova.cl",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTXcwcXoxNHNkVjl3Q3JlSGJveWZnYmRqUDdGUFFnZzBLWXNnbmJKbm5hbDZhN3NqTlVHSEhKdzQ1Wlg4cHk3OVlwVFFwSzNXSHZDdEpPRkEwbXUxUDFLd0syTnp4V3ZxN0hDUnhIdjVlUUNYYm54QnZldUhLZXRQM3JmdDZRNE5vZFFoRHpHbWd5RHV1LVpsRUlGSUdZdHhxOGJBMUFFUGRkQnUzcnRVMlhwMmdMZUFRbHE1MGhIWQ?oc=5",
+   "fecha": "2027-01-02T04:49:28+00:00",
+   "tipo": "Noticia",
+   "ejes": [],
+   "visto": "2027-01-02T11:05:18.731768+00:00"
+  },
   {
    "id": "a56eb46d8c95",
    "titulo": "Gobierno elevó a 30 las medidas a Anglo American por emergencia en el río Mapocho",
@@ -1523,6 +1534,19 @@
     "extractivismo"
    ],
    "visto": "2027-01-02T08:05:18.929954+00:00"
+  },
+  {
+   "id": "bfe2119e1c31",
+   "titulo": "\"Te voy a mandar a matar\": Chomali declara en Fiscalía tras denunciar amenazas por crisis del Mapocho",
+   "medio": "BioBioChile",
+   "dominio": "biobiochile.cl",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORHlwaUFuWUxwNHNDUTNXVXBXV01qTnJOeExRV0pGQWxHZnA3VWs4aHhfMXlOcUVBZUl4SmtZZXJoT2poOWZtcUFaWlp5VGpqeExCc3Mxc1J1UTkzMldrZTRRdlhfYlVJbjBXTzh2U0VFZXFvejBOX3pwRWNIalRUd3A4aVpaUDRVY0pOU2NuQXBNTWpGRWVrQk5rMmRxWlpyY0F0OEhLZjl2aU5GUnJENGdTUFo2TTVuSmFqRVVMNXYyZWZVWV9NRm5fSTRkSDJNOFUxa0JRWlkzczFRMkFxWXRpT2o5WDN5eDRjRWxST29ydFRVUFV0eVpYOHVVNlNYdVh3elFuLXF6Wmk4QUE?oc=5",
+   "fecha": "2026-12-30T16:48:26+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-02T11:05:18.731768+00:00"
   },
   {
    "id": "583a0031e4de",
