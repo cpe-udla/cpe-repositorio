@@ -1,6 +1,50 @@
 {
  "historias": [
   {
+   "id": "2027-01-01T2105",
+   "generado": "2027-01-02T00:05:17.463913+00:00",
+   "novedades": 1,
+   "slides": [
+    "historias/2027-01-01T2105/slide-1.jpg",
+    "historias/2027-01-01T2105/slide-2.jpg",
+    "historias/2027-01-01T2105/slide-3.jpg",
+    "historias/2027-01-01T2105/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Río Mapocho y tutela preventiva: el umbral legal antes del daño ambiental",
+     "medio": "Diario Constitucional",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRzB3MHQxZmpNcFhnRDRTZFVLdm96SzJGSUNxWUZGcXpHLVJLWFFHaEc5aTFSd2ZoLXVsaTc4a2lQeVAtYnBYMmxkZF9HMkNwbzNDTjhXQjJvSFpsakxuUkFkS0djVjlQSm9HVmJLaTNERElRQ3dTVEk2SlM4NlFZNXJmeVdfWDhLY01LT3YwS1RSaHBDVGk1a0FqbFBuT0E0eDVKSjZOWlNjMGczNEtOLUZlRy1JTXo4bUVPcnd1NHZnMnZCeHc?oc=5"
+    },
+    {
+     "titulo": "Los Bronces enfrenta el máximo de los deshielos sin nuevos derrames, según el Gobierno",
+     "medio": "Revista Digital Minera REDIMIN",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT1RQN0szSjl1LTNYMVpNT0x6U1hDSHl1V043aFp1anZhM0syMTk1Sm41a21wNy1FLVpuMWlMUk9RMXAtNXl5dHNlUkF6YjFvUWRHRVdGOUk2M1N0Z0VNeE5UVGZwc0lzMDQ0eGZ4Tk9tb0VNcmJJc0ExMWEyU1hBdTdJb2ZfOW43dFozeWs1dzBuX1NHQ01wZ2o3bHNvN3BuUEVrRWxGNzhuZEEt?oc=5"
+    },
+    {
+     "titulo": "Seremi de Salud mantiene cuatro sumarios sanitarios contra Los Bronces por contingencia ambiental",
+     "medio": "Epicentro Chile",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOU3E3ZVlxWkFOTEIzNnFyYTNraTBONjZTVHNHMFdILUZWcHIwa3cwdFRMRUt6Q2xrSUVtVHVVT3lEcGpVSDNYcE9BWm03aUxPb3VlWFdvNVBYeTJkUlVsc1NNeENSRnV1TEZWWWMzRzZadGVmWXQxb1ZnRGVIU1JWOS1UU1NfQXpKaFo3RVBxQmpFdm9JNTFGc1ZpZEVWRkoyN3doM0E0b1VwQmZJYWlRQjBxQmp6eTB5UTFhVTFNZ0JmSURnV24zSi11bWdWcnJLcG1NLVpqdw?oc=5"
+    },
+    {
+     "titulo": "Contaminación del Mapocho: expertos alertan sobre riesgos para la salud",
+     "medio": "Portal Metropolitano",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdVJOQUE1X1VnUGhBd2pVbXk3MkYzekNON3hqT3Y0dnVkNVFfN09KNTl5TjA0Z2M2WUREb0NRY0ZBWUc1TUsySm5tc1JLcFBUYjBKQUxrV2RnTTJvcXVPbHM1QnY5SnE4VkhXUFQwLUJOSWF3V09JczdqNFNvMnNIYjg2NC1ldjBjeUpwUWdXckotYWZPN3cyWUc1c1k3eEtVSHR2Zw?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Bargaining the dark side? Fragmented extractivist governance under hybrid political arrangements",
+    "revista": "Journal of Economic Geography (2025)",
+    "url": "../publicaciones.html#pub-19-bargaining-the-dark-side-fragmented-extr",
+    "externo": "https://doi.org/10.1093/jeg/lbaf036"
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2027-01-01T1805",
    "generado": "2027-01-01T21:05:29.787583+00:00",
    "novedades": 1,
@@ -2255,67 +2299,6 @@
      "17917677042484329"
     ],
     "fecha": "2026-12-28T03:08:33.059214+00:00"
-   }
-  },
-  {
-   "id": "2026-12-27T2105",
-   "generado": "2026-12-28T00:05:20.570870+00:00",
-   "novedades": 8,
-   "slides": [
-    "historias/2026-12-27T2105/slide-1.jpg",
-    "historias/2026-12-27T2105/slide-2.jpg",
-    "historias/2026-12-27T2105/slide-3.jpg",
-    "historias/2026-12-27T2105/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Inicia el bombeo de residuos en el tranque Pérez Caldera tras derrames en Los Bronces",
-     "medio": "Enfoque Digital TV",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVEZWNTVVVm84dEtROUJ0X183TWxZQjRINmtadEZtS3pJOGdXblR6RlNFZDUwdDdicU9iNzJidWliWHRLRGUzVHBHS1RSbzF6WXJlbXZTa0hNVjUxTmJMaVRqRnFiTGt3REV5Qm5xaEJGSXRKLTdheVhtcmtHZ3hORHp5dFJ5R1pGQ3VzRTdsZjF3VVFfNHVPejIzbzZkaDB1LUJ1T3ZoTkpubS1wdzU3cnZB?oc=5"
-    },
-    {
-     "titulo": "Los Bronces destina sus relaves a Las Tórtolas, pero en la emergencia acumuló líquidos en Pérez Caldera",
-     "medio": "Revista Digital Minera REDIMIN",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZWROU2NGU09hb29qLTlBRU1jdTE1U3ZsX3pKUGptalVKOEdUdTVsWXMtV3lZSFVxczBFajZuQ1FWaHQwQ0hZWEQzc2xEVXRscS1rczdIbVZKMHJsZ0tjdUxIYm0yQld3V0pRUlBOeml0dWFjRy13U0ZIVUdHRXdrTmIwRUpMeG0zUmpKR1haQ1hXMjR3cmJmdDNUUExvTDVvbmtyLUo4UXhYcWpMM2lNeDNiM19kLVd2MnpZaHFBUTUtMzg?oc=5"
-    },
-    {
-     "titulo": "Gobierno instaló puesto de mando en Los Bronces y descartó nuevos vertimientos tras sobrevuelo",
-     "medio": "Cooperativa",
-     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQTUxtQ0NwN3h5OGtjcTZ5a01tSUlfVzlKcUpQeHdrV0dvTlE2dGpvZ2dGUm8yWndHZWZHRENCS3QyckFpY3F3N1VEY0FWY2N0X3dHZUgtdWN0VFFqQjdmWDQ3RTQxRjJ5ckxnQTk3MklzRWliNTZ5Wkp0REtuQ1EtMzNPcW5hZU9CSG5hbVZ0Q3I5QTFnOTNBa2NWb1FfOTlHSW1EU0p3YzN4bDFtTDFfSnMySlhFbDI4ZS1aRGkxN1Z3YU5ib1BpZl9GajlpSVM5eXZWRW5vSENxMDVQT3NJRmd0U1p5bmpiLTdwT2xR0gGMAUFVX3lxTE1qVkU1U3FUeXI0dnd4Vlo0UjR2NXZfdkR5LWE2UVM0VUhrN25fTzhUQXJLOTRSbXFjTlN4R1RpS1NIQUM2OG5NckdncjJZUEh0NzhadjgzdTFpVDFfYnhyYU9tNEdEcGJxV2d2Q1lITF8yeTZlT0Z1VGQ5WV9FaHJEUTZBcnR6bHJDN09z?oc=5"
-    },
-    {
-     "titulo": "Contaminación del río Mapocho: cerca de 4 mil personas marcharon en Santiago",
-     "medio": "Teletrece",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQk94QzQ2S05UWEctbzNXb1FueDVKWTVoSnVIaHB5Z3JzV2JoNHhVTUV2ZUx0TU1rTEJpSWpCZkxrRFZkNFc1SmVaYklWSUlxWGtqam9DQkZJN2xFRmVLM2g1b2h2NldBcVVoWE9jeEREM0RRRVBVRjNvOWt3eWpIaXZhWnBTemlLOGNPNXFvc0s1ZC1SR1BoTWlCcGtaVnNDbjVwOUt4X1NvN0hMaGd6SkppUDVEdHM?oc=5"
-    },
-    {
-     "titulo": "Los Bronces: Mas confirma inicio del bombeo en tranque Pérez Caldera, que está al 87% de su capacidad",
-     "medio": "Radio Pauta 100.5",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdHVMRWlGckJzRVlIOFc0ZFNFaDlTaU9jSmtLQlVIOWk3Z0Q3dlBHbklTWUE0NFR4QWtKWnFlQjlOc0x3VXp0Z0VvekczQlNaRUVhaE5MemkxUmd0Qmotd1hXcnBLUmZyekxZMUVxMWJHWDJYUHJhVmJGSEtNMmRtbGwzVXJ1SUFmVzF1QWE2NGdaNmktMHp0LVZFeEZGdXhPT3Q3RGIwRkpna09sSFA3ejVodXNUNjJJaVd5ZUNSTW4ybEdScUxrb1lVaklXUE1Vd09QUDlOdHpEWTZMZF9R?oc=5"
-    },
-    {
-     "titulo": "Los Bronces: inicia el bombeo en el tranque Pérez Caldera y Mas estima que el proceso podría tardar 70 días",
-     "medio": "La Tercera",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS3ZrM1BnTkJ6bE5GYjZiQUR3cTZnczRQcG93al9sVlpieXJwS1VpYlZ3ampjSkQ5aW4xb0N2TWJ3WnFhWjUtbUVnT3dvSVdrRzBqcnFSeXAtWlFDNU8zaUlxS0VpQ1Rwek5WYV9URjZnSk5oNm9OXzJFbnNzYVVFd2VkMEFnLVluWW16N3UtVVRvSml0R0tITE9oOVR3cHl6Mkw0RnllajRvSGJHMVJ4NUN5MjNqUWFhRjJjY3FyUFRPR3FDYzR2Y0tjbFd2cG5sTDJLTlJNWWlMUUNKVXdBTlE4TlrSAYYCQVVfeXFMT0FoaTQ0UkRPRGk5cWpOQU5HTERNUW02N05Nbms1MlhNUENZRU9NVHkwUmU2TUo0LV9Oc0ZuWms0ME51X1VvWU54ZFA0SmRjWENqOGRiVFA2TE5fS2FtMFo0QWliUDhTdzJfcHIxVjNQMGlsR0k2SDNUaFF0ZFppRGVTRmdvaUZRWW1tOXRqdzZDQl95Y1BoSW4tT3BxeTB6OUVpajNadW5TTnpUYThhSVg5RGI1OUtUVkZQSkNVenU1bUVPR19oYXRub0V4eFdtc0p5YnM3RkdJWGhaRXgyRjh0V3NjdFZXQ3ZtYmhoRFc2Qzd1RTJHaXJJZ2ptVmI3TnUyaXUtdw?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Bargaining the dark side? Fragmented extractivist governance under hybrid political arrangements",
-    "revista": "Journal of Economic Geography (2025)",
-    "url": "../publicaciones.html#pub-19-bargaining-the-dark-side-fragmented-extr",
-    "externo": "https://doi.org/10.1093/jeg/lbaf036"
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "18145198108538309",
-     "18137729252495179",
-     "17975645513961320",
-     "18017850413831213"
-    ],
-    "fecha": "2026-12-28T00:07:53.749280+00:00"
    }
   }
  ]
