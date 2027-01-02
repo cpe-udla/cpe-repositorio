@@ -1,6 +1,50 @@
 {
  "historias": [
   {
+   "id": "2027-01-02T0305",
+   "generado": "2027-01-02T06:05:18.773659+00:00",
+   "novedades": 1,
+   "slides": [
+    "historias/2027-01-02T0305/slide-1.jpg",
+    "historias/2027-01-02T0305/slide-2.jpg",
+    "historias/2027-01-02T0305/slide-3.jpg",
+    "historias/2027-01-02T0305/slide-4.jpg"
+   ],
+   "ilustracion_ia": false,
+   "fuentes": [
+    {
+     "titulo": "Gobierno elevó a 30 las medidas a Anglo American por emergencia en el río Mapocho",
+     "medio": "Cooperativa",
+     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaGxZTHE1eUE0R21KVHR6cDVlc0dGSXJ5WnFqNlJRN0gyT1o5YjJyREIzcFVqRE9nSDRtUEk1SlQ3YjloM00yOHhTMFdScW1oZm1VblVuWVowOUUzd2tURkRKem0tRWxadWFNeXY2RmRLQXo2aWdlN2MxY2Zack1mZG1fWnNMTzV3X3E5QVFRMElxSlhfTnY4dVZIRFFfZ2QxMU9pZTBhY2dsRDBoX0xFMXR1cHhfWXdBVEI0TEl4SFctbGhmUjBRRjc4cmlvTGxaamw4bnlFdmt4ZldoRG54SzU4NkRyZFVaNVM0MXhKN1AxVEHSAYwBQVVfeXFMT3M3UHdQalVHZXgtT3NPdEVIVXZOcUd4b0tya1U3S2ZhaHpXRk5Kb3drWl9mRkxCY3Q1N0wySXJ0MThaZ0Q3QUVFVHZ5NUdiSlRxLXR5bWRsemNxZDZ3endLVnFUaTZSMU1vaTVZUG5qY0J3VDNnejRydEh1UW5lYVNBeGFtd0tBX2hxNXg?oc=5"
+    },
+    {
+     "titulo": "Los Bronces y el sentido de la catástrofe",
+     "medio": "Diario Constitucional",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPV1A4WHJvMDhEWW4yMFBjN1FUUnAtWDIteFE2N3BZcVdkaEJHV2hiSjNKbDVFY3pEb3J4ekhNZmhzZ2dXSGFCNVZ2VmhCNUszSm1kcXdiZ0ZkYzhmRi1wNnlhSEctcWFUV2xZZ3JWZjlSU2g5SFB5ZWRlWWJKTjNaXzJyYnBJbVJZTVdPZmJIcTI4R1RWd0xSUmZCMDY?oc=5"
+    },
+    {
+     "titulo": "Río Mapocho y tutela preventiva: el umbral legal antes del daño ambiental",
+     "medio": "Diario Constitucional",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNRzB3MHQxZmpNcFhnRDRTZFVLdm96SzJGSUNxWUZGcXpHLVJLWFFHaEc5aTFSd2ZoLXVsaTc4a2lQeVAtYnBYMmxkZF9HMkNwbzNDTjhXQjJvSFpsakxuUkFkS0djVjlQSm9HVmJLaTNERElRQ3dTVEk2SlM4NlFZNXJmeVdfWDhLY01LT3YwS1RSaHBDVGk1a0FqbFBuT0E0eDVKSjZOWlNjMGczNEtOLUZlRy1JTXo4bUVPcnd1NHZnMnZCeHc?oc=5"
+    },
+    {
+     "titulo": "Datos sobre el estado de Los Bronces",
+     "medio": "Anglo American Chile",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdkdGdWVXZS1WNl94WGhwOVFUU2h1N0dwS0hudDg4ZWdSUTV6TXBNVTgzNjIzNWJRQ1ZVZV9OT05nVWNQb25SbGJId01DR2VRYzZ2dThuc3hBeEl3emw1ekpJWEZCSmN2RG5ndWhqazVra3d3ek9PQXEzWVFDeHJqMnc0RTFDbUE0cXdN?oc=5"
+    }
+   ],
+   "lectura": {
+    "eje": "extractivismo",
+    "titulo": "Extractivism",
+    "revista": "Climate and Development (2026)",
+    "url": "../publicaciones.html#pub-7-extractivism",
+    "externo": ""
+   },
+   "instagram": {
+    "estado": "pendiente"
+   }
+  },
+  {
    "id": "2027-01-02T0005",
    "generado": "2027-01-02T03:05:17.767322+00:00",
    "novedades": 1,
@@ -2255,57 +2299,6 @@
      "18123901781085826"
     ],
     "fecha": "2026-12-28T09:07:44.391545+00:00"
-   }
-  },
-  {
-   "id": "2026-12-28T0305",
-   "generado": "2026-12-28T06:05:22.833218+00:00",
-   "novedades": 1,
-   "slides": [
-    "historias/2026-12-28T0305/slide-1.jpg",
-    "historias/2026-12-28T0305/slide-2.jpg",
-    "historias/2026-12-28T0305/slide-3.jpg",
-    "historias/2026-12-28T0305/slide-4.jpg"
-   ],
-   "ilustracion_ia": false,
-   "fuentes": [
-    {
-     "titulo": "Los Bronces: parte el bombeo del tranque Pérez Caldera y el plazo de 70 días depende de una condición",
-     "medio": "Portal Innova",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xNG9faFEwSUJYOUk2LVV0UVNpTFlnWnlZaXpBdWowbHJGQUtJeVc0RjFqdmlkY0s0QWZ5R2xXeWJQUDNpR1BKVDY4cDBXcGkxT3JkdENsamdkZ3Zwc0RYX1BCd1EtRzdnMm9KU3JtbWxnN0E?oc=5"
-    },
-    {
-     "titulo": "Crisis del Mapocho: inician bombeo en tranque Pérez Caldera",
-     "medio": "El Reporte Diario",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcHpTOWRQMXh3MVRhV0RDQUxzbW9La29LMGFCdDZnN25rSWdqX05sSEhFTEdualB1RHVjX0p6OGNXU3JyWW1HWmhzeVZsRXJhcElaUl9FZE90eHdJVC1aNjVhQ3R4UnpqbUdoallUQmpmaFZiNG5Za2tlcS16cm1mMnh3QXZfNzdyY1JGaHJZUFFEWkpVUjVEVWhQNm51LU1iajVZem14RjRUY2Z4LUhVd05wdTA?oc=5"
-    },
-    {
-     "titulo": "Los Bronces: comienza bombeo en Pérez Caldera y extracción podría tardar 70 días",
-     "medio": "El Mostrador",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQXg2QTBjVFVjYmtUbmsxMDB3QTMza3pKRWFiTFE0dWVxRTN0NGhJQVU0a3AycFpfOFladzRaVkhDV2hsRzVwSm5qekFKeVFBNTRhdG9td1BYS0VpMDZwNnZ4TWVRa0pjN3ZMRjZYT2h0ekR0bnBJTTgxVE5UWXZXaEw2WmxDRzlzc1V2TTF1NFhZQ1daX3N5WkRLNkZVWjJwZVBlN21YMy1RbUhmWjBJOUxKRWxyOFpZMzJmZFc2elJDbDJlS1VleGlHUHg?oc=5"
-    },
-    {
-     "titulo": "Contaminación del Mapocho, información pública y deber de diligencia a la luz de las lecciones del 27F",
-     "medio": "Diario Constitucional",
-     "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUU40OHpJQlMwZF8zMFNHSGZsQ1hYcmVOS1NSWDE1TjFVeHNNQVlKQ0dUWmlKV2U1dVZjVE5lNUh3dkZxY0luelhXZlFRcmxhSDRKeDdJM2JLN0tYdFAyNV92Wk1IbzYtSng4emw4VUhtWUlpcUY3V1VXbVhzbGxncVdHMXpjalR3UXBBb0hSUkNpblp6eS1PLU50RjdQRjZ6MEFNVElvZkxrajBoY3VYOV9tMkpqcTQtNHF6SGNqanhyOEdmYkZRTzBuT2Zzb1pJUmh3UWYwV3cxdWYxcElKQ0NVV3lsX0U?oc=5"
-    }
-   ],
-   "lectura": {
-    "eje": "extractivismo",
-    "titulo": "Extractivism",
-    "revista": "Climate and Development (2026)",
-    "url": "../publicaciones.html#pub-7-extractivism",
-    "externo": ""
-   },
-   "instagram": {
-    "estado": "publicado",
-    "ids": [
-     "17993809541874535",
-     "18136838836877102",
-     "18138656494748613",
-     "17981479299139762"
-    ],
-    "fecha": "2026-12-28T06:08:00.768708+00:00"
    }
   }
  ]

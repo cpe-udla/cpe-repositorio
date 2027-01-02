@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-02T05:05:21.437818+00:00",
+ "actualizado": "2027-01-02T06:05:18.773659+00:00",
  "items": [
   {
    "id": "a56eb46d8c95",
@@ -7547,6 +7547,19 @@
    "tipo": "Noticia",
    "ejes": [],
    "visto": "2026-12-26T16:30:26.743871+00:00"
+  },
+  {
+   "id": "a2268a165aea",
+   "titulo": "Gobierno levanta prohibición de venta de lechugas tras derrames en río Mapocho",
+   "medio": "TVN",
+   "dominio": "tvn.cl",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNWFwYXpPXzBIdzhZb0pRUlJVa01ZaGd2Zkk3Q3dpamVuVWZjRkV4UGNYOUlXT3pMU3dITnY3OEtZR2xoN1dhbEdMNkZlV0R3X2k5eGRWa0EtaFh1ZTNSU002MVluN3hIUVNhRVI5ZXNDZkFMQjhjenFWZ0FhSXBqUEhZbmIxNXk3YmxTTEZjTU1kcDVWME5VMEFKTXdSSU4tU2laa0RYTFc5UdIBrwFBVV95cUxPTjg0WVR6ZV9iM21CQUpPX1dVcWdVTDJ2V2Y1SG05dHgydW41Um9SQkZ0SEdXYlV0OFBhUFZxaE9VU1JCLUdOc1BzYWRjOUh3NDhCWkNCSVVqaTNGNG8zSk5TU1RoLU8zaENuN050aUN4U01rRUY0Y1hXNG5kUmtQc0FoRjJkUzl1MERCdWppOV9rb0NmeEVuazlUV21ocndxY0ZreGYyallfUG43WklB?oc=5",
+   "fecha": "2026-12-26T14:13:00+00:00",
+   "tipo": "Noticia",
+   "ejes": [
+    "politicas"
+   ],
+   "visto": "2027-01-02T06:05:18.773659+00:00"
   },
   {
    "id": "e58533f6c27b",
